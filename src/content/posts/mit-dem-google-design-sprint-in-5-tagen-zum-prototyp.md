@@ -34,7 +34,7 @@ Der Sprint ist ein fünftägiger Prozess zur Beantwortung kritischer Geschäftsf
 
 <figure><img src="/wp-content/uploads/2019/07/sprint-diagram.png" alt="Google Design Sprint" loading="lazy"><figcaption>The sprint gives teams a shortcut to learning without building and launching.</figcaption></figure>
 
-Beim Design Sprint geht es jedoch nicht nur um Effizienz. Es ist auch eine hervorragende Möglichkeit, die alten Standardeinstellungen der Büroarbeit aufzuhalten und sie durch eine intelligentere, respektvollere und effektivere Methode zur Lösung von Problemen zu ersetzen, die die besten Beiträge aller im Team - einschließlich des Entscheidungsträgers - hervorhebt.
+Beim Design Sprint geht es jedoch nicht nur um Effizienz. Es ist auch eine hervorragende Möglichkeit, die alten Standardeinstellungen der Büroarbeit aufzuhalten und sie durch eine intelligentere, respektvollere und effektivere Methode zur Lösung von Problemen zu ersetzen, die die besten Beiträge aller im Team - einschließlich des Entscheidungsträgers - hervorhebt. Wie der Sprint zu verwandten Modellen steht, zeige ich im Artikel zum [Double Diamond](/double-diamond-erst-das-richtige-problem/).
 
 In einem Design Sprint kannst du in Zusammenarbeit den endlosen Debattenzyklus verkürzen und Monate in einer einzigen Woche zusammenfassen. Anstatt auf die Einführung eines Minimalprodukts zu warten, um zu verstehen, ob eine Idee gut ist, erhältst du klare Daten von einem realistischen Prototyp.
 

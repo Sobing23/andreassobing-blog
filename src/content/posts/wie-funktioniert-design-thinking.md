@@ -50,7 +50,7 @@ Für den größtmöglichen Lerneffekt wird immer auf greifbare und konkrete Erge
 
 ![Grafik: Design-Thinking-Phasen Understand, Observe, Synthesis, Ideation, Prototyping Testing, Implementing](/wp-content/uploads/2019/04/img_4530.png)
 
-Er führt Teams in iterativen Schleifen durch sechs verschiedene Phasen. Die einzelnen Schritte müssen nicht unbedingt nacheinander angegangen werden. Das Vor- und Zurückspringen in andere Phasen an einem beliebigen Zeitpunkt ist durchaus erwünscht. Das „frühe scheitern“ wirkt sich positiv auf das Ergebnis des Prozesses aus und spart dem Unternehmen wertvolle Ressourcen. (Prototyping - Fail often and early)
+Er führt Teams in iterativen Schleifen durch sechs verschiedene Phasen. Den Rhythmus dahinter, erst sammeln und dann entscheiden, zeigt der [Double Diamond](/double-diamond-erst-das-richtige-problem/) in seiner einfachsten Form. Die einzelnen Schritte müssen nicht unbedingt nacheinander angegangen werden. Das Vor- und Zurückspringen in andere Phasen an einem beliebigen Zeitpunkt ist durchaus erwünscht. Das „frühe scheitern“ wirkt sich positiv auf das Ergebnis des Prozesses aus und spart dem Unternehmen wertvolle Ressourcen. (Prototyping - Fail often and early)
 
 **Verstehen**: Abstecken des Problemraums (Glossar, gemeinsamer Arbeitsplatz, Recherche)
 

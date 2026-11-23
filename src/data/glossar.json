@@ -1740,6 +1740,18 @@
   "buchstabe": "D"
  },
  {
+  "begriff": "Divergentes und konvergentes Denken",
+  "definition": "Zwei Denkweisen, die sich in kreativen Prozessen abwechseln. Divergentes Denken öffnet: Es sammelt möglichst viele Beobachtungen oder Ideen, ohne zu bewerten. Konvergentes Denken schließt: Es ordnet, wählt aus und entscheidet. Der Double Diamond und Design Thinking bauen auf diesem Wechsel auf.",
+  "artikel": [
+   {
+    "slug": "double-diamond-erst-das-richtige-problem",
+    "titel": "Double Diamond: Erst das richtige Problem finden, dann die richtige Lösung"
+   }
+  ],
+  "anker": "divergentes-und-konvergentes-denken",
+  "buchstabe": "D"
+ },
+ {
   "begriff": "Door-in-the-Face-Technik",
   "definition": "Eine Verhandlungsstrategie, bei der zuerst ein großes, oft unvernünftiges Angebot gemacht wird, das abgelehnt werden soll. Danach folgt ein kleineres Angebot, das im Vergleich vernünftiger wirkt und eher angenommen wird. Die Technik beruht auf Reziprozität und dem Kontrasteffekt.",
   "artikel": [
@@ -1749,6 +1761,18 @@
    }
   ],
   "anker": "door-in-the-face-technik",
+  "buchstabe": "D"
+ },
+ {
+  "begriff": "Double Diamond",
+  "definition": "Modell des britischen Design Council von 2004, das einen Gestaltungsprozess in zwei Rauten und vier Phasen teilt: Discover und Define für das richtige Problem, Develop und Deliver für die richtige Lösung. Jede Raute öffnet sich erst (sammeln) und schließt sich dann (entscheiden). Der Ablauf ist ausdrücklich nicht linear gemeint.",
+  "artikel": [
+   {
+    "slug": "double-diamond-erst-das-richtige-problem",
+    "titel": "Double Diamond: Erst das richtige Problem finden, dann die richtige Lösung"
+   }
+  ],
+  "anker": "double-diamond",
   "buchstabe": "D"
  },
  {
