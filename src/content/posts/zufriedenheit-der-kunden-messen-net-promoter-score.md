@@ -15,7 +15,7 @@ tags:
 wpId: 407
 ---
 
-Der Net Promoter Score (NPS) misst, wie wahrscheinlich Kunden ein Unternehmen, eine Marke oder ein Produkt weiterempfehlen. Er beruht auf einer einzigen Frage und ist deshalb schnell erhoben und leicht zu kommunizieren. Genau diese Einfachheit macht ihn beliebt, und genau sie ist auch der Kern der Kritik.
+Der Net Promoter Score (NPS) misst, wie wahrscheinlich Kunden ein Unternehmen, eine Marke oder ein Produkt weiterempfehlen. Er beruht auf einer einzigen Frage und ist deshalb schnell erhoben und leicht zu kommunizieren. Genau diese Einfachheit macht ihn beliebt, und genau sie ist auch der Kern der Kritik. Was Kunden tatsächlich zum Weitererzählen bringt, beschreibe ich im Artikel zum [Empfehlungsmarketing](/empfehlungsmarketing-mundpropaganda/).
 
 ## Woher der NPS stammt
 

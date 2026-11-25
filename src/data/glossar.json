@@ -1956,6 +1956,30 @@
   "buchstabe": "E"
  },
  {
+  "begriff": "Empfehlungsmarketing",
+  "definition": "Alles, was ein Unternehmen tut, damit Kunden anderen Menschen von ihm erzählen. Dazu gehören Empfehlungen, die von selbst entstehen, und Empfehlungsprogramme mit Prämien. Geworbene Kunden bleiben laut einer Studie von Schmitt, Skiera und Van den Bulte länger und sind im Schnitt mehr wert als andere Neukunden.",
+  "artikel": [
+   {
+    "slug": "empfehlungsmarketing-mundpropaganda",
+    "titel": "Empfehlungsmarketing: Warum Kunden weitererzählen und wann Prämien helfen"
+   }
+  ],
+  "anker": "empfehlungsmarketing",
+  "buchstabe": "E"
+ },
+ {
+  "begriff": "Empfehlungsprogramm (Referral-Programm)",
+  "definition": "Programm, bei dem Kunden für eine erfolgreiche Empfehlung eine Prämie erhalten, oft zusammen mit einem Vorteil für den Geworbenen. Prämien wirken laut Ryu und Feick vor allem bei schwächeren Marken und bei losen Bekannten. Empfehlungsmails, die das Unternehmen selbst an Dritte verschickt, sind in Deutschland ohne Einwilligung unzulässig.",
+  "artikel": [
+   {
+    "slug": "empfehlungsmarketing-mundpropaganda",
+    "titel": "Empfehlungsmarketing: Warum Kunden weitererzählen und wann Prämien helfen"
+   }
+  ],
+  "anker": "empfehlungsprogramm",
+  "buchstabe": "E"
+ },
+ {
   "begriff": "Empirische Prozesssteuerung",
   "definition": "Ein Ansatz zur Prozessverbesserung, der auf Beobachtungen und Experimenten statt auf detaillierten, im Voraus festgelegten Plänen beruht. Er folgt den Prinzipien Inspektion, Anpassung und Transparenz und ist ein zentraler Bestandteil agiler Methoden wie Scrum.",
   "artikel": [
@@ -3948,6 +3972,18 @@
   "buchstabe": "M"
  },
  {
+  "begriff": "Mundpropaganda (Word of Mouth)",
+  "definition": "Weitergabe von Erfahrungen mit Produkten oder Unternehmen im persönlichen Gespräch oder in Nachrichten zwischen Menschen, die sich kennen. Sie gilt als besonders glaubwürdig, weil der Empfehlende nichts zu verkaufen hat. Der größere Teil findet außerhalb des Internets statt und ist deshalb schwer zu messen.",
+  "artikel": [
+   {
+    "slug": "empfehlungsmarketing-mundpropaganda",
+    "titel": "Empfehlungsmarketing: Warum Kunden weitererzählen und wann Prämien helfen"
+   }
+  ],
+  "anker": "mundpropaganda",
+  "buchstabe": "M"
+ },
+ {
   "begriff": "MVP (Minimum Viable Product)",
   "definition": "Das einfachste Produkt, mit dem du deine Grundidee ausdrücken und den Markt testen kannst. Das Konzept wurde in der Lean-Startup-Bewegung populär. Du baust das MVP, testest es am Markt, sammelst Nutzerfeedback und verbesserst das Produkt schrittweise.",
   "artikel": [
@@ -5725,6 +5761,18 @@
    }
   ],
   "anker": "stepppa-modell",
+  "buchstabe": "S"
+ },
+ {
+  "begriff": "STEPPS",
+  "definition": "Sechs Gründe, warum Menschen etwas weitererzählen, nach Jonah Berger (Contagious, 2013): Social Currency (es lässt mich gut aussehen), Triggers (der Alltag erinnert daran), Emotion, Public (ich sehe es bei anderen), Practical Value (es nützt jemandem) und Stories (es ist eine gute Geschichte).",
+  "artikel": [
+   {
+    "slug": "empfehlungsmarketing-mundpropaganda",
+    "titel": "Empfehlungsmarketing: Warum Kunden weitererzählen und wann Prämien helfen"
+   }
+  ],
+  "anker": "stepps",
   "buchstabe": "S"
  },
  {

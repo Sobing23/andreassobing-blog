@@ -36,7 +36,7 @@ Schwierig wird es bei Kunden, die vor drei Jahren zweimal gekauft haben und seit
 
 ## Was Bestandskunden wert sind
 
-uptain nennt eine Reihe von Vorteilen: Bestandskunden bringen Planungssicherheit, empfehlen weiter, kaufen oft mehr pro Bestellung, reagieren weniger empfindlich auf Preiserhöhungen, kommen schneller durch den Checkout und verursachen weniger Werbekosten. Das ist plausibel und deckt sich mit der Erfahrung vieler Händler. Bei den Zahlen, die solche Aussagen stützen sollen, lohnt aber ein genauer Blick.
+uptain nennt eine Reihe von Vorteilen: Bestandskunden bringen Planungssicherheit, [empfehlen weiter](/empfehlungsmarketing-mundpropaganda/), kaufen oft mehr pro Bestellung, reagieren weniger empfindlich auf Preiserhöhungen, kommen schneller durch den Checkout und verursachen weniger Werbekosten. Das ist plausibel und deckt sich mit der Erfahrung vieler Händler. Bei den Zahlen, die solche Aussagen stützen sollen, lohnt aber ein genauer Blick.
 
 **„Ein Neukunde kostet so viel wie sieben Bestandskunden.“** Diese Zahl steht in einer Grafik im uptain-Beitrag, ohne Quelle. In der Harvard Business Review schrieb Amy Gallo 2014, ein Neukunde sei fünf- bis 25-mal teurer als das Halten eines bestehenden Kunden. Die Spanne zeigt schon das Problem: Der Wert hängt so stark von Branche, Kanal und Geschäftsmodell ab, dass eine einzelne Zahl wenig aussagt.
 
