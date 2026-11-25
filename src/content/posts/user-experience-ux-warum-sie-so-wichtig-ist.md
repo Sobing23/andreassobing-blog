@@ -107,7 +107,7 @@ Unterschiedliche Versionen einer Website testen und vergleichen, welche besser f
 2. **Einfache Navigation:** Reduziere Menüpunkte und gestalte klare Strukturen.
 3. **Schnelle Ladezeiten:** Komprimiere Bilder und optimiere den Code.
 4. **Visuelle Hierarchie beachten:** Wichtige Inhalte hervorheben.
-5. **Barrierefreiheit verbessern:** Klare Kontraste, Alternativtexte für Bilder, einfache Sprache.
+5. **Barrierefreiheit verbessern:** Klare Kontraste, Alternativtexte für Bilder, einfache Sprache. Mehr dazu im Artikel zur [Barrierefreiheit im Marketing](/barrierefreiheit-im-marketing-bfsg/).
 
 ## **Fazit: Eine gute UX zahlt sich aus**
 

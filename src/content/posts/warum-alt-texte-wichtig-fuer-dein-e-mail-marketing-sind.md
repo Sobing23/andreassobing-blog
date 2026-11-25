@@ -14,7 +14,7 @@ wpId: 3626
 
 Die Alt Texte sind ebenfalls ein wichtiger Bestandteil deines Mailings. Wir wissen ja bereits das viele Mail Clients die Bilder im Newsletter nicht anzeigen und man diese manuell herunterladen muss. Dies hat auch etwas mit dem Punkt Tracking zu tun. Denn durch die nachladenden Grafiken vom Server kann man ermitteln, ob ein Empfänger die Mail geöffnet hat. Weitere Anwendungsbeispiele können eine langsame Internetverbindung oder eine fehlerhafte Grafik sein. Durch den Alt-Text, welcher für Alternativer Text steht, kannst du die Anzeige deines Newsletters selbst mit unterdrückten Bildern aufwerten. Die Alt Texte kennst du sonst eventuell auf dem Bereich der Suchmaschinenoptimierung (SEO).
 
-Die Alt-Texte werden nicht vom Empfänger gesehen, wenn die Bilder herunter geladen werden. Andernfalls verrät der Alternative Texte, was auf den Bildern zu sehen ist. Hierdurch wirkt der Newsletter auf den jeweiligen Mail Client vertrauenswürdig, da sich viele Spammer solch eine Arbeit nicht machen würden. Ein zusätzlicher Pluspunkt ist die Barrierefreiheit. Denn der Alt Text kann von Screenreadern erfasst werden und hat somit Bildinformationen für Menschen mit einer Sehbehinderung.
+Die Alt-Texte werden nicht vom Empfänger gesehen, wenn die Bilder herunter geladen werden. Andernfalls verrät der Alternative Texte, was auf den Bildern zu sehen ist. Hierdurch wirkt der Newsletter auf den jeweiligen Mail Client vertrauenswürdig, da sich viele Spammer solch eine Arbeit nicht machen würden. Ein zusätzlicher Pluspunkt ist die [Barrierefreiheit](/barrierefreiheit-im-marketing-bfsg/). Denn der Alt Text kann von Screenreadern erfasst werden und hat somit Bildinformationen für Menschen mit einer Sehbehinderung.
 
 ## Wie sollte dieser sein?
 

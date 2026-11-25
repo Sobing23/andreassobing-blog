@@ -109,6 +109,7 @@ Warum einfache Texte überzeugender wirken, beschreibe ich im Artikel zur [kogni
 - Die häufigsten Einwände sind beantwortet: Preis, Dauer, Daten, Kündigung.
 - Menü und Fußzeile sind auf das Nötige reduziert. Impressum und Datenschutzerklärung bleiben erreichbar.
 - Die Seite lädt auf dem Smartphone schnell.
+- Text und Button haben genug Kontrast, und alle Formularfelder sind sichtbar beschriftet. Mehr dazu im Artikel zur [Barrierefreiheit im Marketing](/barrierefreiheit-im-marketing-bfsg/).
 - Die Messung ist eingerichtet und getestet, und die Links der Kampagne tragen UTM-Parameter.
 - Jemand außerhalb des Teams hat die Seite fünf Sekunden gesehen und kann sagen, worum es geht.
 

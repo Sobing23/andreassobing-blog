@@ -558,6 +558,10 @@
    {
     "slug": "warum-alt-texte-wichtig-fuer-dein-e-mail-marketing-sind",
     "titel": "Warum Alt Texte wichtig für dein E-Mail Marketing sind"
+   },
+   {
+    "slug": "barrierefreiheit-im-marketing-bfsg",
+    "titel": "Barrierefreiheit im Marketing: Was das BFSG verlangt und was du sofort verbessern kannst"
    }
   ],
   "anker": "alt-text",
@@ -745,6 +749,30 @@
    }
   ],
   "anker": "bandwagon-effekt",
+  "buchstabe": "B"
+ },
+ {
+  "begriff": "Barrierefreiheit (digital)",
+  "definition": "Digitale Barrierefreiheit bedeutet, dass Menschen eine Website, einen Newsletter oder eine App nutzen können, unabhängig davon, wie sie sehen, hören, sich bewegen oder Informationen verarbeiten. Maßstab sind die WCAG. Die häufigsten Hürden sind zu wenig Kontrast, fehlende Alternativtexte und Formularfelder ohne Beschriftung.",
+  "artikel": [
+   {
+    "slug": "barrierefreiheit-im-marketing-bfsg",
+    "titel": "Barrierefreiheit im Marketing: Was das BFSG verlangt und was du sofort verbessern kannst"
+   }
+  ],
+  "anker": "barrierefreiheit",
+  "buchstabe": "B"
+ },
+ {
+  "begriff": "Barrierefreiheitsstärkungsgesetz (BFSG)",
+  "definition": "Deutsches Gesetz, das seit dem 28. Juni 2025 gilt und bestimmte Produkte und Dienstleistungen für Verbraucher zur Barrierefreiheit verpflichtet, darunter Onlineshops und Online-Buchungen. Ausgenommen sind Kleinstunternehmen, die Dienstleistungen erbringen, und reine Angebote für Geschäftskunden. Bei Verstößen drohen Bußgelder bis zu 100.000 Euro.",
+  "artikel": [
+   {
+    "slug": "barrierefreiheit-im-marketing-bfsg",
+    "titel": "Barrierefreiheit im Marketing: Was das BFSG verlangt und was du sofort verbessern kannst"
+   }
+  ],
+  "anker": "bfsg",
   "buchstabe": "B"
  },
  {
@@ -6573,6 +6601,18 @@
    }
   ],
   "anker": "warenkorbabbruch-mail",
+  "buchstabe": "W"
+ },
+ {
+  "begriff": "WCAG (Web Content Accessibility Guidelines)",
+  "definition": "Internationale Richtlinien des W3C für barrierefreie Webinhalte. Sie ordnen alle Anforderungen vier Grundsätzen zu: wahrnehmbar, bedienbar, verständlich und robust. Es gibt die Stufen A, AA und AAA. Die europäische Norm EN 301 549 verweist auf die WCAG 2.1 in den Stufen A und AA.",
+  "artikel": [
+   {
+    "slug": "barrierefreiheit-im-marketing-bfsg",
+    "titel": "Barrierefreiheit im Marketing: Was das BFSG verlangt und was du sofort verbessern kannst"
+   }
+  ],
+  "anker": "wcag",
   "buchstabe": "W"
  },
  {
