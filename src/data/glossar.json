@@ -258,6 +258,10 @@
    {
     "slug": "a-b-test-im-e-mail-marketing",
     "titel": "A/B Test im E-Mail Marketing"
+   },
+   {
+    "slug": "conversion-rate-optimierung-cro-ueberblick",
+    "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
    }
   ],
   "anker": "a-b-test",
@@ -1334,9 +1338,25 @@
    {
     "slug": "landing-page-aufbau-beispiele-checkliste",
     "titel": "Landing Page: Aufbau, Beispiel und Checkliste für Seiten, die ein Ziel erreichen"
+   },
+   {
+    "slug": "conversion-rate-optimierung-cro-ueberblick",
+    "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
    }
   ],
   "anker": "conversion-rate",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Conversion-Rate-Optimierung (CRO)",
+  "definition": "Systematisches Vorgehen, um den Anteil der Besucher zu erhöhen, die eine gewünschte Handlung ausführen. Der Prozess umfasst Messen, wo Besucher abspringen, Verstehen, warum, eine Hypothese, Priorisieren und Testen. Einzelne Tipps sind dabei Hypothesen, keine Lösungen.",
+  "artikel": [
+   {
+    "slug": "conversion-rate-optimierung-cro-ueberblick",
+    "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
+   }
+  ],
+  "anker": "conversion-rate-optimierung",
   "buchstabe": "C"
  },
  {
@@ -3898,6 +3918,10 @@
    {
     "slug": "ux-writing-in-zahlen-fuer-mehr-erfolg",
     "titel": "UX Writing in Zahlen für mehr Erfolg"
+   },
+   {
+    "slug": "conversion-rate-optimierung-cro-ueberblick",
+    "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
    }
   ],
   "anker": "micro-conversion",
@@ -4476,6 +4500,18 @@
   "buchstabe": "P"
  },
  {
+  "begriff": "Peeking (A/B-Test)",
+  "definition": "Das wiederholte Nachschauen in einem laufenden A/B-Test mit Abbruch, sobald ein Ergebnis signifikant aussieht. Dadurch steigt die Zahl falscher Gewinner stark. Abhilfe: Stichprobengröße und Laufzeit vorher festlegen oder ein sequenzielles Testverfahren nutzen.",
+  "artikel": [
+   {
+    "slug": "conversion-rate-optimierung-cro-ueberblick",
+    "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
+   }
+  ],
+  "anker": "peeking",
+  "buchstabe": "P"
+ },
+ {
   "begriff": "Personal Branding",
   "definition": "Personal Branding bezeichnet den Aufbau einer persönlichen Marke. Im Kern ist eine Personal Brand deine Reputation, also wie Menschen dich wahrnehmen, wenn du nicht im Raum bist, und nicht dein Logo oder Design. Es geht darum, Verlässlichkeit aufzubauen und deinen Nutzen sichtbar zu machen.",
   "artikel": [
@@ -4518,6 +4554,10 @@
    {
     "slug": "so-formulierst-du-ideen-mit-dem-pie-framework",
     "titel": "So formulierst du Ideen mit dem PIE Framework"
+   },
+   {
+    "slug": "conversion-rate-optimierung-cro-ueberblick",
+    "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
    }
   ],
   "anker": "pie-framework",
@@ -4990,6 +5030,10 @@
    {
     "slug": "priorisieren-mit-dem-pxl-framework",
     "titel": "Priorisieren mit dem PXL-Framework"
+   },
+   {
+    "slug": "conversion-rate-optimierung-cro-ueberblick",
+    "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
    }
   ],
   "anker": "pxl-framework",
@@ -6137,6 +6181,18 @@
    }
   ],
   "anker": "teslers-gesetz",
+  "buchstabe": "T"
+ },
+ {
+  "begriff": "Testhypothese",
+  "definition": "Begründete Annahme, die ein Test prüfen soll. Sie verbindet eine Beobachtung mit einer Änderung und einer messbaren Wirkung, etwa: Weil viele Besucher bei den Versandkosten abbrechen, erwarten wir, dass deren frühere Angabe die Abbrüche senkt.",
+  "artikel": [
+   {
+    "slug": "conversion-rate-optimierung-cro-ueberblick",
+    "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
+   }
+  ],
+  "anker": "testhypothese",
   "buchstabe": "T"
  },
  {

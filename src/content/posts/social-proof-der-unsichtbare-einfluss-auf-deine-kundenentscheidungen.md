@@ -41,3 +41,5 @@ Es gibt viele Möglichkeiten, soziale Beweise auf deiner Website zu nutzen. Hier
 Denke daran, dass soziale Beweise nur dann wirksam sind, wenn sie authentisch sind. Versuche also nicht, sie zu fälschen oder zu übertreiben. Sei ehrlich und transparent und deine Kunden werden es zu schätzen wissen.
 
 Lerne auch die [7P des Marketings](/7ps-des-marketings-eine-erweiterung-des-klassischen-4ps-modells/) kennen.
+
+Social Proof ist einer von mehreren Hebeln. Einen Überblick gibt der Artikel zur [Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).

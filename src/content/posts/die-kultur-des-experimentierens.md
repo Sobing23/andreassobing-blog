@@ -91,4 +91,7 @@ Mein Rat: Teste dort, wo es schnell, günstig und mit genug Daten möglich ist. 
 
 Weitere Artikel zu Tests und Wachstum findest du im Handbuch-Kapitel [Growth Marketing](/thema/growth/). Inspiriert hat mich der Artikel von [Growth Method](https://www.growthmethod.com/experimentation-culture/).
 
+
+Wie Experimente konkret auf der Website ablaufen und wie viele Besucher ein Test braucht, steht im Artikel zur [Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).
+
 *Quellen: [Growth Method: Experimentation culture](https://www.growthmethod.com/experimentation-culture/), [Harvard Business School Working Knowledge: Creating the Experimentation Organization](https://www.library.hbs.edu/working-knowledge/creating-the-experimentation-organization), [Amazon: 2016 Letter to Shareholders](https://www.aboutamazon.com/company-news/2016-letter-to-shareholders), [Irving Wladawsky-Berger: The Surprising Power of Business Experimentation](https://blog.irvingwb.com/blog/2021/01/the-surprising-power-of-business-experimentation.html)*

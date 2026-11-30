@@ -125,6 +125,9 @@ Mein Rat: Fang mit dem Test für fünf Sekunden an. Zeig die Seite jemandem, der
 
 Wie eine Landing Page für eine wiederkehrende Aktion dauerhaft bestehen kann, zeigt der Artikel zur [Black-Friday-Landingpage](/black-friday-landingpage-das-ganze-jahr/). Alle Artikel zum Thema findest du im Handbuch-Kapitel [Content, SEO und Social Media](/thema/content/).
 
+
+Wie die Landing Page in die Conversion-Rate-Optimierung insgesamt passt, zeigt der [Überblick zur Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).
+
 *Bild: 200degrees, Pixabay*
 
 *Quellen: [Unbounce: What is a landing page?](https://unbounce.com/landing-page-articles/what-is-a-landing-page/), [Unbounce: Conversion Benchmark Report 2024](https://unbounce.com/conversion-benchmark-report/), [Google Ads-Hilfe: Anzeigen und Landingpages optimieren](https://support.google.com/google-ads/answer/6238826?hl=de), [Google Ads-Hilfe: Nutzererfahrung mit der Landingpage](https://support.google.com/google-ads/answer/2404197?hl=de)*

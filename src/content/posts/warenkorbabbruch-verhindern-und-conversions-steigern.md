@@ -118,4 +118,7 @@ Und: Sei sparsam mit Rabatten. Wer jeden Abbruch mit einem Gutschein belohnt, er
 
 Alle Artikel zum Thema findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
 
+
+Wie der Warenkorb in die Conversion-Rate-Optimierung insgesamt passt, zeigt der [Überblick zur Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).
+
 *Quellen: [Baymard Institute: Cart Abandonment Rate](https://baymard.com/lists/cart-abandonment-rate), [Haufe: Warenkorberinnerungen per E-Mail sind unzulässige Werbung](https://www.haufe.de/recht/weitere-rechtsgebiete/warenkorberinnerungen-per-e-mail-sind-unzulaessige-werbung_216_692002.html), [eRecht24: Warenkorbabbrecher-Mail](https://www.e-recht24.de/online-marketing/11015-warenkorbabbrecher-mail-erlaubt-oder-nicht.html), [§ 7 UWG (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/uwg_2004/__7.html)*

@@ -2,7 +2,7 @@
 title: "Conversions im Checkout optimieren"
 slug: "conversions-im-checkout-optimieren"
 date: 2023-10-27T23:50:02
-description: "Tatsächlich werden 70 bis 90 Prozent aller Kaufvorgänge vor dem Abschluss abgebrochen. Der Checkout bietet großes Optimierungspotenzial."
+description: "Rund 70 Prozent aller Warenkörbe werden vor dem Abschluss abgebrochen. Der Checkout bietet großes Optimierungspotenzial."
 image: "/wp-content/uploads/2023/10/laptop-5820171_6401.png"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/86b17497efb94c29a55d228a0aebc22d"
@@ -65,3 +65,5 @@ Der Checkout ist ein kritischer Moment im Einkaufsprozess. Mit den richtigen Opt
 Weitere Informationen findet ihr auf dem [Uptain Blog](https://uptain.de/blog/conversion-optimierung-checkout). Sieh dir auch meinen Guide zu [Content Marketing KPIs](/dein-ultimativer-guide-zu-content-marketing-kpis/) an.
 
 ---
+
+Wie der Checkout in die Conversion-Rate-Optimierung insgesamt passt und wie du prüfst, ob eine Änderung wirkt, zeigt der [Überblick zur Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).

@@ -84,7 +84,7 @@ Die Rechnung für den Nussshop sieht so aus:
 | CPA | CPC ÷ Conversion Rate 4 % | 10,00 Euro |
 | ROAS | Warenkorb 40 Euro ÷ CPA | 4,0 |
 
-Die Kette zeigt, wo die Hebel liegen. Verdoppelt sich die Conversion Rate auf der Zielseite von 4 auf 8 Prozent, halbiert sich der CPA auf 5 Euro, und der ROAS steigt auf 8. Die Anzeige ist dafür nicht teurer geworden. Ein höherer Warenkorb wirkt genauso. Wer nur am TKP oder an den Klickpreisen dreht, übersieht oft die größeren Hebel weiter hinten im Ablauf.
+Die Kette zeigt, wo die Hebel liegen. Verdoppelt sich die Conversion Rate auf der Zielseite von 4 auf 8 Prozent, halbiert sich der CPA auf 5 Euro, und der ROAS steigt auf 8. Die Anzeige ist dafür nicht teurer geworden. Ein höherer Warenkorb wirkt genauso. Wer nur am TKP oder an den Klickpreisen dreht, übersieht oft die größeren Hebel weiter hinten im Ablauf. Wie du die Conversion Rate systematisch verbesserst, steht im Artikel zur [Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).
 
 ## Ab wann sich eine Kampagne lohnt
 

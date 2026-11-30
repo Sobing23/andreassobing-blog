@@ -51,3 +51,5 @@ Das Erstellen von A/B Test und die Bildung der Hypothesen sowie Definition der Z
 ## Aktualisierung Oktober 2026
 
 Seit 2021 lädt Apples Mail Privacy Protection Bilder und Zählpixel vieler E-Mails vorab. Dadurch werden Öffnungen gezählt, obwohl niemand die Mail gelesen hat, und Öffnungsraten fallen zu hoch aus. Lass den Gewinner eines A/B-Tests deshalb besser über Klicks oder Conversions bestimmen statt über die Öffnungsrate. [Quelle: Validity](https://www.validity.com/blog/case-closed-the-mystery-of-declining-email-open-rates/)
+
+Wie A/B-Tests auf der Website funktionieren und wie viele Besucher sie brauchen, steht im Artikel zur [Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).
