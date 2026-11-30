@@ -4,6 +4,7 @@ slug: "die-sieben-prinzipien-des-ueberzeugens"
 date: 2017-12-07T13:06:53
 updated: 2022-12-12T22:30:30
 description: "Im Marketing geht es darum die Käufer von deinem Produkt oder deiner Dienstleistung zu überzeugen damit diese konvertieren. Aber wie gelingt Dir das?"
+image: "/wp-content/uploads/2026/11/titel/die-sieben-prinzipien-des-ueberzeugens.jpg"
 category: "psychologie"
 vgwort: "https://vg06.met.vgwort.de/na/74b26197fb804f25a5e286b8a3f9010d"
 tags:

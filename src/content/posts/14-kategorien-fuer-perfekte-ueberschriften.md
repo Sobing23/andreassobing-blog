@@ -4,6 +4,7 @@ slug: "14-kategorien-fuer-perfekte-ueberschriften"
 date: 2018-10-02T01:48:56
 updated: 2026-10-10T12:00:00
 description: "Eine Überschrift sollte einiges an Infos liefern und den Leser zum Weiterlesen ermutigen. Lerne die 14 Kategorien für eine perfekte Überschrift kennen."
+image: "/wp-content/uploads/2026/11/titel/14-kategorien-fuer-perfekte-ueberschriften.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/bf31d4eff7f8465eaffc4ff30904dad3"
 tags:

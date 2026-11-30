@@ -4,6 +4,7 @@ slug: "der-billionen-dollar-coach-bill-campbell"
 date: 2019-07-05T23:56:51
 updated: 2019-07-06T01:53:50
 description: "Bill Campbell half dabei, einige der größten Unternehmen aufzubauen wie Google und Apple und einen Marktwert von über einer Billion Dollar zu erzielen."
+image: "/wp-content/uploads/2026/11/titel/der-billionen-dollar-coach-bill-campbell.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/f30e436498f14df09d4045df872fbfd3"
 tags:

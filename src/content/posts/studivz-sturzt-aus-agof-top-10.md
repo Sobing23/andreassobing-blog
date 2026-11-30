@@ -4,6 +4,7 @@ slug: "studivz-sturzt-aus-agof-top-10"
 date: 2009-03-20T14:24:12
 updated: 2022-09-23T10:19:46
 description: "Bei StudiVz ist immer noch das Prinzip gegeben Nutzer ohne Nutzen. StudiVz hat zwar eine enorme Reichweite."
+image: "/wp-content/uploads/2026/11/titel/studivz-sturzt-aus-agof-top-10.jpg"
 category: "fundstuecke"
 vgwort: "https://vg06.met.vgwort.de/na/1ec3905719b84a559b572c55a18c08b5"
 tags:

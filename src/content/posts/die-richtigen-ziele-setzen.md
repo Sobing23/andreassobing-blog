@@ -4,6 +4,7 @@ slug: "die-richtigen-ziele-setzen"
 date: 2017-12-17T23:12:24
 updated: 2018-04-10T17:43:34
 description: "Es hilft Dir Ziele zu setzen um diese zu erreichen. Dies hört sich zuerst einfach an. Aber es gibt auch hier einige hilfreiche Tipps zur richtigen Zielsetzung."
+image: "/wp-content/uploads/2026/11/titel/die-richtigen-ziele-setzen.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/08110660768e476681e6b7b5e56e96b6"
 wpId: 1492

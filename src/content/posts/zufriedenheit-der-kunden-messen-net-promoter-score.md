@@ -5,6 +5,7 @@ slug: "zufriedenheit-der-kunden-messen-net-promoter-score"
 date: 2009-11-29T17:24:28
 updated: 2026-11-11T18:00:00
 description: "Wie du den Net Promoter Score berechnest, woher er stammt, was er über Kundenloyalität aussagt und welche Kritik Forschung und sein Erfinder selbst äußern."
+image: "/wp-content/uploads/2026/11/titel/zufriedenheit-der-kunden-messen-net-promoter-score.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/e4f8d74c54064d7982ff2fa2975b2311"
 tags:

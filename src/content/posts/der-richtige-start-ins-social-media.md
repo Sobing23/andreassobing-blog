@@ -4,6 +4,7 @@ slug: "der-richtige-start-ins-social-media"
 date: 2010-02-18T23:06:21
 updated: 2021-10-09T18:39:23
 description: "Der richtige Start ins Social Media"
+image: "/wp-content/uploads/2026/11/titel/der-richtige-start-ins-social-media.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/5d92cdb048484306ae6365f440ff1bbd"
 tags:

@@ -5,6 +5,7 @@ slug: "5-regeln-zur-neuen-produktivitat"
 date: 2010-02-28T17:01:14
 updated: 2026-11-11T18:00:00
 description: "Fünf Regeln für produktive Wissensarbeit: warum Überstunden wenig bringen, Druck schadet und Zufriedenheit zählt. Mit Studien und Tipps."
+image: "/wp-content/uploads/2026/11/titel/5-regeln-zur-neuen-produktivitat.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/d29fd034995e4280a9a0dbb7f6eaa42a"
 tags:

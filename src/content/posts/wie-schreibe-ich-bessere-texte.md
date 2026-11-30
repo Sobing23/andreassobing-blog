@@ -4,6 +4,7 @@ slug: "wie-schreibe-ich-bessere-texte"
 date: 2018-04-05T21:40:56
 updated: 2026-10-10T12:00:00
 description: "Wir schreiben jeden Tag eine Vielzahl von unterschiedlichen Texten. Dies können Produktbeschreibungen, Imagetexte oder auch Artikel für den Blog sein. Ein paar Grundregeln sollen Dir beim nächsten Text helfen."
+image: "/wp-content/uploads/2026/11/titel/wie-schreibe-ich-bessere-texte.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/b112e84b624143e5951296e2dee4e1e3"
 tags:

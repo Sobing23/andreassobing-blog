@@ -4,6 +4,7 @@ slug: "17-ideen-fur-trigger-mails-kostenloses-whitepaper"
 date: 2011-12-06T17:53:24
 updated: 2026-10-10T12:00:00
 description: "René Kulka,Emailmarketing, hat ein kostenlose Whitepaper mit dem Titel: \"17 Trigger-Mails, die Sie noch nicht unbedingt versenden\" verfasst."
+image: "/wp-content/uploads/2026/11/titel/17-ideen-fur-trigger-mails-kostenloses-whitepaper.jpg"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/a43a39815a2847839a343ec828916fee"
 tags:

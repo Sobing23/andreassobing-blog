@@ -5,6 +5,7 @@ slug: "5-tips-fur-erfolgreiches-e-mail-marketing"
 date: 2010-01-21T21:30:41
 updated: 2026-11-11T18:00:00
 description: "Fünf Grundregeln für E-Mail-Marketing heute: Einwilligung, Zustellbarkeit mit SPF, DKIM und DMARC, einfache Abmeldung, Relevanz und die richtigen Kennzahlen."
+image: "/wp-content/uploads/2026/11/titel/5-tips-fur-erfolgreiches-e-mail-marketing.jpg"
 category: "email-marketing"
 vgwort: "https://vg06.met.vgwort.de/na/e0f495a9b3df4ed5896aa801a02c278a"
 tags:

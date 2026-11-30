@@ -4,6 +4,7 @@ slug: "6-fragen-um-die-regeln-zu-brechen"
 date: 2017-10-29T02:19:53
 updated: 2017-11-13T12:58:56
 description: "Heute stelle ich Euch 6 Fragen von Timothy Ferriss aus dem Buch Tools der Titanen vor. In diesen geht es darum eine neue Denkweise zu erhalten."
+image: "/wp-content/uploads/2026/11/titel/6-fragen-um-die-regeln-zu-brechen.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/be4248c7c9a9432582d28f0c01ed0050"
 tags:

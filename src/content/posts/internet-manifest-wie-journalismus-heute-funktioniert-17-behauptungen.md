@@ -4,6 +4,7 @@ seoTitle: "Internet-Manifest: 17 Thesen zum Journalismus"
 slug: "internet-manifest-wie-journalismus-heute-funktioniert-17-behauptungen"
 date: 2009-09-09T18:32:18
 updated: 2018-02-12T16:34:56
+image: "/wp-content/uploads/2026/11/titel/internet-manifest-wie-journalismus-heute-funktioniert-17-behauptungen.jpg"
 category: "fundstuecke"
 vgwort: "https://vg06.met.vgwort.de/na/2d04aa12fd5345a8b5b53399db37311b"
 wpId: 325

@@ -4,6 +4,7 @@ slug: "suchen-und-gefunden-werden-google-einfuhrung-in-seo"
 date: 2012-04-23T14:47:11
 updated: 2026-10-10T12:00:00
 description: "Das Thema SEO ist auch dieses Jahr wieder ein Trendthema für die Shop Betreiber. Hierzu hat Google einmal Einsteigerleitfaden raus gebaracht."
+image: "/wp-content/uploads/2026/11/titel/suchen-und-gefunden-werden-google-einfuhrung-in-seo.jpg"
 category: "marketing"
 vgwort: "https://vg09.met.vgwort.de/na/321b2395da724f51b42a746b559762d5"
 tags:

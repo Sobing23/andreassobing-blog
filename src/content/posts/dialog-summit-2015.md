@@ -5,6 +5,7 @@ slug: "dialog-summit-2015"
 date: 2015-04-24T17:27:09
 updated: 2018-02-12T16:34:57
 description: "Beim DialogSummit 2015 unterhalten sich über 250 Experten über Trends, Entwicklungen und Erfahrungen beim E-Mail-Marketing und digitalen Dialogmarketing."
+image: "/wp-content/uploads/2026/11/titel/dialog-summit-2015.jpg"
 category: "fundstuecke"
 vgwort: "https://vg06.met.vgwort.de/na/461e0095cf754565ab8477f99f712ad2"
 tags:

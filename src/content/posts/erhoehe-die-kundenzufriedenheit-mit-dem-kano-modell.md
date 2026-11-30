@@ -4,6 +4,7 @@ slug: "erhoehe-die-kundenzufriedenheit-mit-dem-kano-modell"
 date: 2019-07-24T23:56:24
 updated: 2023-03-28T11:30:10
 description: "Mit dem Kano-Modell hast du ein weiteres Tool um neue Erkenntnisse in dem Bereich zu gewinnen."
+image: "/wp-content/uploads/2026/11/titel/erhoehe-die-kundenzufriedenheit-mit-dem-kano-modell.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/48e2c3bee37b45f281ac16f7a8b38fd4"
 wpId: 2218

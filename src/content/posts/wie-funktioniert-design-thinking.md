@@ -4,6 +4,7 @@ slug: "wie-funktioniert-design-thinking"
 date: 2019-04-02T00:11:30
 updated: 2019-04-15T23:01:29
 description: "Die Methode geht weit über die klassischen Design-Disziplinen hinaus. Design Thinking hilft dabei, mehr Ideen in kürzerer Zeit zu erforschen."
+image: "/wp-content/uploads/2026/11/titel/wie-funktioniert-design-thinking.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/53196081cb3745e986bc33bbcccb58e6"
 tags:

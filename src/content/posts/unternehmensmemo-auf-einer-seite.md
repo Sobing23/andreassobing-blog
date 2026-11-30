@@ -4,6 +4,7 @@ slug: "unternehmensmemo-auf-einer-seite"
 date: 2019-04-29T23:12:50
 updated: 2019-05-03T08:28:00
 description: "Aber wieso Memos? Diese langweiligen Abhandlungen, die niemand liest? Die einseitigen Unternehmensmemos können viele Unternehmensbereiche verbessern und vereinfachen."
+image: "/wp-content/uploads/2026/11/titel/unternehmensmemo-auf-einer-seite.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/9499001be8854572b6f16502fd236d80"
 wpId: 2185

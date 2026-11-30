@@ -3,6 +3,7 @@ title: "5 Tipps zur Erleichterung der Kundenkäufe"
 slug: "5-tipps-zur-erleichterung-der-kundenkaufe"
 date: 2009-07-27T18:13:33
 updated: 2015-03-10T17:16:27
+image: "/wp-content/uploads/2026/11/titel/5-tipps-zur-erleichterung-der-kundenkaufe.jpg"
 category: "psychologie"
 vgwort: "https://vg06.met.vgwort.de/na/75f6ab2d12c34013bd54dc7830810ef3"
 wpId: 300

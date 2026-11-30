@@ -4,6 +4,7 @@ slug: "ein-scribble-sagt-mehr-als-tausend-worte"
 date: 2017-11-13T10:42:32
 updated: 2026-10-10T12:00:00
 description: "Ein Scribble ist ein angerissener Grobentwurf für ein Werbemittel. Er steht am Anfang und ermöglicht die Darstellung von Entwurfsideen und Lösungsvarianten."
+image: "/wp-content/uploads/2026/11/titel/ein-scribble-sagt-mehr-als-tausend-worte.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/ad1354ae81f84de4893232e8479aad0c"
 tags:

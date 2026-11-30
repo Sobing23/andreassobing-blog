@@ -3,6 +3,7 @@ title: "eStrategy-Magazin kostenlos downloaden - Ausgabe 04 / 2011"
 slug: "estrategy-magazin-kostenlos-downloaden-ausgabe-04-2011"
 date: 2011-12-19T11:38:15
 updated: 2017-12-06T16:22:13
+image: "/wp-content/uploads/2026/11/titel/estrategy-magazin-kostenlos-downloaden-ausgabe-04-2011.jpg"
 category: "fundstuecke"
 vgwort: "https://vg06.met.vgwort.de/na/28245a62391e4dd580fb829028f28559"
 wpId: 646

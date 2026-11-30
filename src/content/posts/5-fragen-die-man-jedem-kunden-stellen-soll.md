@@ -4,6 +4,7 @@ slug: "5-fragen-die-man-jedem-kunden-stellen-soll"
 date: 2010-02-14T17:59:29
 updated: 2026-10-10T12:00:00
 description: "Es ist heute sehr einfach im Internet Feedback von seinen Kunden zu erhalten und auszuwerten."
+image: "/wp-content/uploads/2026/11/titel/5-fragen-die-man-jedem-kunden-stellen-soll.jpg"
 category: "marketing"
 wpId: 486
 ---

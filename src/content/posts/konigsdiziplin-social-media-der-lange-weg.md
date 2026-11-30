@@ -3,6 +3,7 @@ title: "Königsdiziplin Social Media - Der lange Weg"
 slug: "konigsdiziplin-social-media-der-lange-weg"
 date: 2010-04-22T23:17:52
 updated: 2015-03-10T17:16:33
+image: "/wp-content/uploads/2026/11/titel/konigsdiziplin-social-media-der-lange-weg.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/58808a9b7682429ba13019c55e0e7d99"
 tags:

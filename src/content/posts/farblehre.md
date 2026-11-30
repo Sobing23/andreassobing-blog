@@ -4,6 +4,7 @@ slug: "farblehre"
 date: 2009-03-20T12:10:42
 updated: 2026-10-10T12:00:00
 description: "Ich habe mich dann für das Standard Theme entschieden nachdem ich mich schlau gemacht habe was die Farbe blau suggeriert. Seht selbst"
+image: "/wp-content/uploads/2026/11/titel/farblehre.jpg"
 category: "marke"
 vgwort: "https://vg09.met.vgwort.de/na/8e6a67389f614d448363d423b13c6939"
 wpId: 32

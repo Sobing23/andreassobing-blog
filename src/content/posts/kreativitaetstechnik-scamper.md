@@ -4,6 +4,7 @@ slug: "kreativitaetstechnik-scamper"
 date: 2017-10-28T01:56:22
 updated: 2017-11-13T12:59:10
 description: "SCAMPER eignet sich als Kreativitätstechnik besonders gut um ein bereits bestehendes Produkt oder eine Dienstleistung neu interpretieren zu können."
+image: "/wp-content/uploads/2026/11/titel/kreativitaetstechnik-scamper.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/a042c9ed53e1417fbad0614bae9ed169"
 tags:

@@ -3,6 +3,7 @@ title: "Glänzen im Social Web: 10 steps..."
 slug: "glanzen-im-social-web-10-steps"
 date: 2009-08-30T19:17:30
 updated: 2015-03-10T17:14:28
+image: "/wp-content/uploads/2026/11/titel/glanzen-im-social-web-10-steps.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/0d94795a9863438ea45d923b9611928d"
 wpId: 314

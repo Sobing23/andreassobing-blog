@@ -3,6 +3,7 @@ title: "Das Internet 2009 in Zahlen"
 slug: "das-internet-2009-in-zahlen"
 date: 2010-02-01T13:01:24
 updated: 2015-03-10T17:14:42
+image: "/wp-content/uploads/2026/11/titel/das-internet-2009-in-zahlen.jpg"
 category: "fundstuecke"
 vgwort: "https://vg06.met.vgwort.de/na/9c0db10ae7594420bb032be914543f4d"
 wpId: 473

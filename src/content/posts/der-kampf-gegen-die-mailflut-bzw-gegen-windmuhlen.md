@@ -3,6 +3,7 @@ title: "Der Kampf gegen die Mailflut bzw. gegen Windmühlen"
 slug: "der-kampf-gegen-die-mailflut-bzw-gegen-windmuhlen"
 date: 2012-06-05T18:17:15
 updated: 2015-03-13T10:27:22
+image: "/wp-content/uploads/2026/11/titel/der-kampf-gegen-die-mailflut-bzw-gegen-windmuhlen.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/4e4dff44ccaf42fd8509cd74438dd99e"
 tags:

@@ -4,6 +4,7 @@ slug: "unternehmensphilosophie-leitbild-des-unternehmens"
 date: 2010-02-08T18:56:09
 updated: 2026-10-10T12:00:00
 description: "Ein Leitbild ist eine langfristige bezogene Zielvorgabe eines Unternehmens und kann sich auf die Firmenphilosophie beziehen."
+image: "/wp-content/uploads/2026/11/titel/unternehmensphilosophie-leitbild-des-unternehmens.jpg"
 category: "strategie"
 vgwort: "https://vg09.met.vgwort.de/na/350fec834cf3406a9d83f68fc37b17f2"
 tags:

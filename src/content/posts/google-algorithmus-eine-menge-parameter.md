@@ -3,6 +3,7 @@ title: "Google Algorithmus - Eine Menge Parameter"
 slug: "google-algorithmus-eine-menge-parameter"
 date: 2010-01-14T22:59:30
 updated: 2015-03-10T17:16:33
+image: "/wp-content/uploads/2026/11/titel/google-algorithmus-eine-menge-parameter.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/be77ea1c6db8487c88b7a7dcef5f6fcc"
 tags:

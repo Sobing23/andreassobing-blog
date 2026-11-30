@@ -4,6 +4,7 @@ slug: "unterschiedliche-perspektiven-mit-der-walt-disney-methode"
 date: 2019-04-15T23:18:38
 updated: 2023-07-20T09:24:54
 description: "Die Walt Disney Methode kann sowohl allein als auch in der Gruppe genutzt werden. Diese bietet sich besonders bei fest gefahrenen Denkstrukturen an."
+image: "/wp-content/uploads/2026/11/titel/unterschiedliche-perspektiven-mit-der-walt-disney-methode.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/51302747f35744e78673bc5763d3ee62"
 tags:

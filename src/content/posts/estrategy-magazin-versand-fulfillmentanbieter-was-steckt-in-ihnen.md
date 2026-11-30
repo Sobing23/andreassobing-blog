@@ -4,6 +4,7 @@ seoTitle: "eStrategy Magazin: Versand- und Fulfillment-Anbieter"
 slug: "estrategy-magazin-versand-fulfillmentanbieter-was-steckt-in-ihnen"
 date: 2012-03-13T17:50:51
 updated: 2021-10-14T06:35:02
+image: "/wp-content/uploads/2026/11/titel/estrategy-magazin-versand-fulfillmentanbieter-was-steckt-in-ihnen.jpg"
 category: "fundstuecke"
 vgwort: "https://vg06.met.vgwort.de/na/ce9eb80e417c405a87fc8db369ab0558"
 wpId: 704

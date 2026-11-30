@@ -4,6 +4,7 @@ slug: "android-is-ahead-of-the-iphone-eric-schmidts-le-web-keynote"
 date: 2011-12-08T11:19:58
 updated: 2022-09-23T10:19:46
 description: "Ich hatte ja schon vorgestern von der LeWeb 2011 Konferenz in Paris (07.12.-09.12.) berichtet wo sich das Who is Who der digitalen Szene vereint."
+image: "/wp-content/uploads/2026/11/titel/android-is-ahead-of-the-iphone-eric-schmidts-le-web-keynote.jpg"
 category: "fundstuecke"
 vgwort: "https://vg09.met.vgwort.de/na/9c48b870110f42f6b19d145cf174dd8f"
 tags:

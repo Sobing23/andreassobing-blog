@@ -3,6 +3,7 @@ title: "10 Trends der Gründerszene"
 slug: "10-trends-der-grunderszene"
 date: 2011-12-22T14:50:43
 updated: 2015-03-10T17:16:43
+image: "/wp-content/uploads/2026/11/titel/10-trends-der-grunderszene.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/1b0605c2234f46748cf631c10fa1e3be"
 tags:

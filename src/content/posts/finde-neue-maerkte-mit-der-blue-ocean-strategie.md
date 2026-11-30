@@ -4,6 +4,7 @@ slug: "finde-neue-maerkte-mit-der-blue-ocean-strategie"
 date: 2020-10-16T07:20:24
 updated: 2023-02-02T11:09:33
 description: "Blue Ocean Strategie: \"Die Konkurrenz lässt sich nur auf eine Weise schlagen: indem man aufhört, es zu versuchen.\" Das Ziel ist es neue Märkte zu finden."
+image: "/wp-content/uploads/2026/11/titel/finde-neue-maerkte-mit-der-blue-ocean-strategie.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/2d58535ac4cc4fd884f1b978a4ff33db"
 tags:

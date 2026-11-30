@@ -3,6 +3,7 @@ title: "5 Tipps zur Erhöhung der Kundenbindung durch Social Commerce"
 slug: "5-tipps-zur-erhohung-der-kundenbindung-durch-social-commerce"
 date: 2009-06-24T09:27:30
 updated: 2015-03-10T17:16:27
+image: "/wp-content/uploads/2026/11/titel/5-tipps-zur-erhohung-der-kundenbindung-durch-social-commerce.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/59126a8f1b2a4e9d849fbca5e3a4861c"
 tags:

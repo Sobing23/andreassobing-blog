@@ -4,6 +4,7 @@ slug: "der-analoge-und-der-digitale-schreibtisch"
 date: 2017-11-25T00:47:29
 updated: 2017-12-06T16:28:44
 description: "Wir verbringen Stunden an unserem Schreibtisch. Während dieser Zeit werden wir auch immer wieder abgelenkt. Aber wie können wir noch produktiver arbeiten?"
+image: "/wp-content/uploads/2026/11/titel/der-analoge-und-der-digitale-schreibtisch.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/90f1d2c621af49ffa57d6845ef400459"
 tags:

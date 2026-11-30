@@ -5,6 +5,7 @@ slug: "die-4-felder-der-umgekehrten-pyramide"
 date: 2018-04-10T08:01:37
 updated: 2026-11-11T18:00:00
 description: "Die umgekehrte Pyramide erklärt: Kern, Quelle, Einzelheiten, Hintergrund, die Herkunft aus dem Journalismus und der Einsatz in Webtexten und Mails."
+image: "/wp-content/uploads/2026/11/titel/die-4-felder-der-umgekehrten-pyramide.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/e35120a28249436798d0a03cf9b12c14"
 tags:

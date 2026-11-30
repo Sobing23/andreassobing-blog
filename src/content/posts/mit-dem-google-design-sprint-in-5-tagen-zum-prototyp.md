@@ -4,6 +4,7 @@ slug: "mit-dem-google-design-sprint-in-5-tagen-zum-prototyp"
 date: 2019-07-29T22:56:30
 updated: 2019-07-30T00:24:08
 description: "Mit dem Design Sprint von Google ist es möglich in fünf Tagen einen Prototyp zu erstellen und Benutzer diesen testen zu lassen.So sprt man Kosten."
+image: "/wp-content/uploads/2026/11/titel/mit-dem-google-design-sprint-in-5-tagen-zum-prototyp.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/16b4f99325cb4c419703c2c47e623c8a"
 tags:

@@ -4,6 +4,7 @@ slug: "storytelling-thats-what-it-is-all-about"
 date: 2012-03-10T00:23:06
 updated: 2026-10-10T12:00:00
 description: "Heute geht es einmal um das Thema Storytelling und ein klasse TED Video zu dem Thema. Das ist eine Erzählmethode."
+image: "/wp-content/uploads/2026/11/titel/storytelling-thats-what-it-is-all-about.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/39978f4ae5da44eca4b927a71529da7e"
 wpId: 700

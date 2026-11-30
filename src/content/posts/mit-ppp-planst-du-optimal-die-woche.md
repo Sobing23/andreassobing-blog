@@ -4,6 +4,7 @@ slug: "mit-ppp-planst-du-optimal-die-woche"
 date: 2019-08-30T23:17:09
 updated: 2023-03-08T11:13:07
 description: "PPP steht für Progress, Plans, Problems. Dies ist eine Methodik für wöchentliche Planung und Statusberichte."
+image: "/wp-content/uploads/2026/11/titel/mit-ppp-planst-du-optimal-die-woche.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/09222bdbe0234f2cab3d2e4909cf7557"
 wpId: 2247

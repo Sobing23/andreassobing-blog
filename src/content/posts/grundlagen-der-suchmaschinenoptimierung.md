@@ -5,6 +5,7 @@ slug: "grundlagen-der-suchmaschinenoptimierung"
 date: 2009-10-25T20:27:00
 updated: 2026-11-11T18:00:00
 description: "SEO-Grundlagen für Marketingprofis: wie Google arbeitet, was technisch zählt, wie Inhalte und Links wirken und wie du die Suchintention triffst."
+image: "/wp-content/uploads/2026/11/titel/grundlagen-der-suchmaschinenoptimierung.jpg"
 category: "marketing"
 tags:
   - "SEO"

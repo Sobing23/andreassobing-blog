@@ -4,6 +4,7 @@ slug: "die-drei-grundregeln-der-lesbarkeit"
 date: 2018-04-26T18:33:13
 updated: 2026-10-10T12:00:00
 description: "Bei den drei Grundregeln der Lesbarkeit geht es darum die notwendigen Informationen in einem Text sofort zu finden. Die Lösung lautet concise, scannable and objective. Was steckt hinter diesen drei Eigenschaften, die für hohe Leserfreundlichkeit stehen?"
+image: "/wp-content/uploads/2026/11/titel/die-drei-grundregeln-der-lesbarkeit.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/4298c3065ab54b24a55fb6efbf364266"
 tags:

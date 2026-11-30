@@ -4,6 +4,7 @@ slug: "25-inspirierende-zitate-zum-thema-fuehrung"
 date: 2015-03-17T17:39:23
 updated: 2023-10-12T22:50:56
 description: "Jeder Unternehmer weiß dass der Unternehmensfolg letzlich abhängig von ihm ist. Hier sind 25 inspirierende Zitate zum Thema Führung!"
+image: "/wp-content/uploads/2026/11/titel/25-inspirierende-zitate-zum-thema-fuehrung.jpg"
 category: "fundstuecke"
 vgwort: "https://vg06.met.vgwort.de/na/15390f4b707346389ff85e1b9223a3d8"
 tags:

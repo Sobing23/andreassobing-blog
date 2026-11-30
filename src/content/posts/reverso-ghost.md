@@ -4,6 +4,7 @@ slug: "reverso-ghost"
 date: 2017-11-03T02:37:36
 updated: 2017-11-13T12:58:38
 description: "Heute möchte ich Euch das Lieblingsspiel von Seth Godin vorstellen. Es nennt sich Reverso g-h-o-s-t. Probiert es einfach einmal aus."
+image: "/wp-content/uploads/2026/11/titel/reverso-ghost.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/42911c0dc0444723a02ece5494e77e6e"
 tags:

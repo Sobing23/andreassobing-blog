@@ -4,6 +4,7 @@ slug: "das-harvard-konzept-verhandeln-mit-erfolg"
 date: 2011-09-27T11:58:05
 updated: 2026-10-10T12:00:00
 description: "Das Harvard Konzept erzielt eine konstruktive und friedliche Einigung in Konfliktsituationen."
+image: "/wp-content/uploads/2026/11/titel/das-harvard-konzept-verhandeln-mit-erfolg.jpg"
 category: "psychologie"
 vgwort: "https://vg06.met.vgwort.de/na/09963aaa2bcc4940a408aa517a1afd9b"
 wpId: 564

@@ -4,6 +4,7 @@ slug: "osborn-checkliste"
 date: 2017-11-07T15:28:37
 updated: 2026-10-10T12:00:00
 description: "Die Osborn-Checkliste hilft Euch, eine Idee oder ein Produkt aus verschiedenen Blickwinkeln zu testen und bestmöglich zu präzisieren."
+image: "/wp-content/uploads/2026/11/titel/osborn-checkliste.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/0c87997690c743ae9518cee14c7288bd"
 tags:

@@ -3,6 +3,7 @@ title: "12 Tipps für ein erfolgreiches Startup von Bill Gross"
 slug: "12-tipps-fur-ein-erfolgreiches-startup-von-bill-gross"
 date: 2011-12-09T13:54:40
 updated: 2017-12-06T16:22:13
+image: "/wp-content/uploads/2026/11/titel/12-tipps-fur-ein-erfolgreiches-startup-von-bill-gross.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/96144d42b69e4493866ee462eabb1a18"
 tags:
