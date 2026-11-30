@@ -57,7 +57,7 @@ Entwickle einen spezifischen Anzeigentext und eine Zielseite, die genau auf das 
 
 ## Formel für den Erfolg
 
-Die Effektivität einer SKAG kann durch die Formel für die Berechnung der Return on Ad Spend (ROAS) bewertet werden:
+Die Effektivität einer SKAG kann durch die Formel für die Berechnung der [Return on Ad Spend (ROAS)](/roas-cpa-tkp-werbekennzahlen/) bewertet werden:
 
 ROAS=Umsatz aus der Anzeige / Kosten der Anzeige​
 

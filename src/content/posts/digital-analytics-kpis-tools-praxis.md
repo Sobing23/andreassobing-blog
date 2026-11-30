@@ -76,7 +76,7 @@ Miss Drop-offs je Stufe. Optimiere Formulare, Optionen und Trust-Elemente.
 - **Conversion Rate (CR)** = Conversions ÷ Sessions
 - **CPC** = Kosten ÷ Klicks
 - **CPA/CAC** = Kosten ÷ Conversions
-- **ROAS** = Umsatz ÷ Anzeigenausgaben
+- **ROAS** = Umsatz ÷ Anzeigenausgaben (ab welchem Wert sich eine Kampagne lohnt, steht im Artikel zu [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/))
 - **Bounce Rate** = Ein-Seiten-Besuche ÷ Sessions
 
 Diese Formeln sind simpel. Die Kunst liegt in sauberem Tracking und klaren Zielen.

@@ -43,4 +43,6 @@ Auch Airbnb konnte seine CAC durch eine Kombination aus Inbound-Marketing und ef
 
 Der CAC ist ein wichtiger Indikator für die Effektivität von Marketing- und Vertriebsstrategien und sollte von jedem Unternehmen im Auge behalten werden. Durch eine gezielte Optimierung der Marketing- und Vertriebsstrategien kann der CAC gesenkt werden, was letztendlich zu einer höheren Effizienz und Rentabilität des Unternehmens führt.
 
+Wie sich die Werbekosten einzelner Kampagnen bewerten lassen, erkläre ich im Artikel zu [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
+
 Hast du schon einmal etwas von [Moals gehört und wie man diese formuliert](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/)?

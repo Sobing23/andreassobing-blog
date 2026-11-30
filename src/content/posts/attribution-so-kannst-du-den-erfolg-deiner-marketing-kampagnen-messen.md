@@ -40,7 +40,7 @@ Es gibt verschiedene Methoden und Tools, um Attribution zu messen. Hier einige w
 
 - **Konversionsrate**: Anzahl der Besucher, die eine bestimmte Aktion auf Ihrer Website durchgeführt haben, im Verhältnis zur Gesamtzahl der Besucher.
 - **Cost-per-Acquisition (CPA)**: Die Kosten für jede erfolgreiche Konversion, die durch eine bestimmte Marketingkampagne generiert wurde.
-- **Return on Ad Spend (ROAS)**: Der durch eine bestimmte Marketingkampagne erzielte Gewinn im Verhältnis zu den Kosten dieser Kampagne.
+- **Return on Ad Spend (ROAS)**: Der Umsatz einer Marketingkampagne im Verhältnis zu ihren Werbekosten. Er misst Umsatz, nicht Gewinn. Ab welchem Wert sich eine Kampagne lohnt, erkläre ich im Artikel zu [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
 - [**Customer Lifetime Value (CLTV)**](/customer-lifetime-value-der-wert-deiner-kunden/): Der geschätzte Wert eines Kunden über die gesamte Dauer der Geschäftsbeziehung.
 
 Darüber hinaus gibt es verschiedene Tools, die bei der Messung helfen können. [Google Analytics](https://analytics.google.com/analytics/web/) ist eines der bekanntesten Tools für die Attributionsmessung und bietet verschiedene Modelle an, darunter das Last-Click-Modell, das First-Click-Modell und das lineare Modell. Andere Tools wie Adobe Analytics, Mixpanel und Kissmetrics bieten ebenfalls Attributionsmodelle an.

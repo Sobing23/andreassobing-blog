@@ -944,6 +944,18 @@
   "buchstabe": "B"
  },
  {
+  "begriff": "Break-even-ROAS",
+  "definition": "Der ROAS, ab dem eine Kampagne ihre Werbekosten gerade einspielt. Er berechnet sich als 1 geteilt durch den Deckungsbeitrag vor Werbung in Prozent. Bei 35 Prozent Marge liegt er bei 2,86, bei 50 Prozent bei 2.",
+  "artikel": [
+   {
+    "slug": "roas-cpa-tkp-werbekennzahlen",
+    "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
+   }
+  ],
+  "anker": "break-even-roas",
+  "buchstabe": "B"
+ },
+ {
   "begriff": "BRICE (Brand Return on Investment from Consumer Engagement)",
   "definition": "BRICE bedeutet sinngemäß Markenrendite durch Konsumentenbindung. Der Ansatz misst den Return on Investment einer Marke anhand des Engagements und der Interaktion der Konsumenten. Dahinter steht die Idee, dass Loyalität und Interaktion oft ein besserer Maßstab für Markenerfolg sind als traditionelle Marketingmetriken.",
   "artikel": [
@@ -1328,12 +1340,28 @@
   "buchstabe": "C"
  },
  {
+  "begriff": "Cost per Acquisition (CPA)",
+  "definition": "Durchschnittliche Werbekosten pro Abschluss: Werbekosten geteilt durch die Zahl der Abschlüsse. Was als Abschluss zählt, etwa Bestellung, Anmeldung oder Anfrage, legst du selbst fest. Verwandt sind Cost per Lead und Cost per Order.",
+  "artikel": [
+   {
+    "slug": "roas-cpa-tkp-werbekennzahlen",
+    "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
+   }
+  ],
+  "anker": "cost-per-acquisition",
+  "buchstabe": "C"
+ },
+ {
   "begriff": "Cost per Click (CPC)",
   "definition": "Cost per Click (CPC) steht für den Preis pro einzelnem Klick beim Abrechnungsmodell Pay per Click (PPC), bei dem die Werbeleistung pro Klick abgerechnet wird. PPC und CPC werden oft synonym verwendet, wobei PPC eigentlich das Verfahren bezeichnet.",
   "artikel": [
    {
     "slug": "abrechnungsmodelle-cost-per",
     "titel": "Abrechnungsmodelle Cost per..."
+   },
+   {
+    "slug": "roas-cpa-tkp-werbekennzahlen",
+    "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
    }
   ],
   "anker": "cost-per-click",
@@ -1346,6 +1374,10 @@
    {
     "slug": "abrechnungsmodelle-cost-per",
     "titel": "Abrechnungsmodelle Cost per..."
+   },
+   {
+    "slug": "roas-cpa-tkp-werbekennzahlen",
+    "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
    }
   ],
   "anker": "cost-per-lead",
@@ -3142,6 +3174,10 @@
    {
     "slug": "alles-ueber-kundenakquisitionskosten",
     "titel": "Alles was du über Kundenakquisitionskosten wissen musst"
+   },
+   {
+    "slug": "roas-cpa-tkp-werbekennzahlen",
+    "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
    }
   ],
   "anker": "kundenakquisitionskosten",
@@ -4856,6 +4892,18 @@
   "buchstabe": "P"
  },
  {
+  "begriff": "Profit on Ad Spend (POAS)",
+  "definition": "Verhältnis von Rohgewinn zu Werbekosten: Deckungsbeitrag vor Werbung geteilt durch Werbekosten. Anders als beim ROAS liegt die Gewinnschwelle immer bei 1. Dafür muss der Werbeplattform der Gewinn je Bestellung statt des Umsatzes übermittelt werden.",
+  "artikel": [
+   {
+    "slug": "roas-cpa-tkp-werbekennzahlen",
+    "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
+   }
+  ],
+  "anker": "profit-on-ad-spend",
+  "buchstabe": "P"
+ },
+ {
   "begriff": "Prompt",
   "definition": "Prompts sind kurze Texte oder Anweisungen, die einem Chatbot wie ChatGPT gegeben werden, um bestimmte Antworten oder Aktionen auszulösen. Sie geben Richtung und Kontext der Unterhaltung vor. Je genauer und spezifischer ein Prompt formuliert ist, desto besser fällt die Antwort aus.",
   "artikel": [
@@ -5149,6 +5197,18 @@
    }
   ],
   "anker": "retention-marketing",
+  "buchstabe": "R"
+ },
+ {
+  "begriff": "Return on Ad Spend (ROAS)",
+  "definition": "Verhältnis von Umsatz zu Werbekosten einer Kampagne: Umsatz geteilt durch Werbekosten. Ein ROAS von 4 (oder 400 Prozent) heißt, dass ein Euro Werbung vier Euro Umsatz gebracht hat. Er misst Umsatz, nicht Gewinn. Ob eine Kampagne sich lohnt, zeigt erst der Vergleich mit dem Break-even-ROAS.",
+  "artikel": [
+   {
+    "slug": "roas-cpa-tkp-werbekennzahlen",
+    "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
+   }
+  ],
+  "anker": "return-on-ad-spend",
   "buchstabe": "R"
  },
  {
@@ -6053,6 +6113,18 @@
    }
   ],
   "anker": "taktisches-marketing",
+  "buchstabe": "T"
+ },
+ {
+  "begriff": "Tausend-Kontakt-Preis (TKP)",
+  "definition": "Kosten für 1.000 Kontakte mit einer Werbung: Kosten geteilt durch Kontakte mal 1.000. Im Englischen CPM (Cost per Mille). Der TKP macht unterschiedliche Medien vergleichbar, zählt aber meist Bruttokontakte und sagt nichts über Aufmerksamkeit oder Passung der Zielgruppe.",
+  "artikel": [
+   {
+    "slug": "roas-cpa-tkp-werbekennzahlen",
+    "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
+   }
+  ],
+  "anker": "tausend-kontakt-preis",
   "buchstabe": "T"
  },
  {

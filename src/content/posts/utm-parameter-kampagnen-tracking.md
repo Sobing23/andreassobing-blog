@@ -112,6 +112,8 @@ Man sollte sie aber nicht überschätzen. Erstens messen sie nur Klicks. Wer ein
 
 Mein Rat: Fang klein an. Fünf Quellen, vier Medien, ein Muster für Kampagnen und eine gemeinsame Tabelle reichen für die meisten Teams. `utm_term` brauchst du nur, wenn du bezahlte Suche ohne automatische Kennzeichnung betreibst. Und erkläre die Konvention jedem, der Links baut, auch der Agentur und der Kollegin, die nur ab und zu einen Social-Media-Post absetzt. Ein einziger Link mit eigener Schreibweise reicht, um einen Bericht unbrauchbar zu machen.
 
+Wie du die sauber gemessenen Kampagnen anschließend bewertest, erkläre ich im Artikel zu [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
+
 Weitere Artikel zum Thema findest du im Handbuch-Kapitel [Growth Marketing](/thema/growth/).
 
 *Bild: mrwashingt0n, Pixabay*
