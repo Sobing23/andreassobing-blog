@@ -1,78 +1,107 @@
 ---
-title: "Die Relative Weight Methode"
+title: "Relative-Weight-Analyse: Welcher Kanal trägt wie viel zum Ergebnis bei?"
+seoTitle: "Relative-Weight-Analyse: Methode, Beispiel, Grenzen"
 slug: "die-relative-weight-methode"
 date: 2024-05-10T13:32:02
-description: "Welchen Beitrag leisten verschiedene Strategien und Kanäle zum Gesamterfolg? Die Relative Weight Methode ist hierfür eine Analysetechnik."
-image: "/wp-content/uploads/2024/05/hook-479270_6401.jpg"
+updated: 2026-11-30T16:00:00
+description: "Die Relative-Weight-Analyse verteilt die erklärte Varianz einer Regression auf korrelierte Einflussgrößen. Mit Rechenbeispiel, Grenzen und der Abgrenzung zu Wiegers."
+image: "/wp-content/uploads/2026/11/relative-weight-titelbild.jpg"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/6e798248ac2a47118fb214d30a063f01"
 wpId: 6367
 ---
 
-Im Marketing ist es wichtig zu verstehen, welchen Beitrag verschiedene Strategien und Kanäle zum Gesamterfolg leisten. Die Relative Weight Methode bietet eine leistungsstarke Analysetechnik, um genau dies herauszufinden. In diesem Artikel erfährst du, wie du mit dieser Methode die Effektivität deiner Marketingaktivitäten genau messen und optimieren kannst.
+Unter dem Namen „Relative Weight“ laufen zwei Methoden, die nichts miteinander zu tun haben. Die eine ist ein statistisches Verfahren, das zeigt, wie stark einzelne Einflussgrößen zu einem Ergebnis beitragen. Die andere ist ein Rechenschema, mit dem du Vorhaben in eine Reihenfolge bringst. Dieser Artikel behandelt die erste. Damit du nicht im falschen Text landest, steht die Abgrenzung gleich am Anfang.
 
-## Was ist die Relative Weight Methode?
+## Zwei Methoden, ein Name
 
-Die Relative Weight Methode ist eine statistische Technik, die verwendet wird, um den relativen Beitrag von unabhängigen Variablen (z.B. Marketingkanäle oder -strategien) zu einer abhängigen Variablen (z.B. Verkaufserfolg) zu bestimmen. Diese Methode hilft zu erkennen, welche Faktoren den größten Einfluss auf das gewünschte Ergebnis haben.
+| | Relative-Weight-Analyse | Relative Weighting nach Wiegers |
+| --- | --- | --- |
+| Frage | Welche Einflussgröße erklärt wie viel vom Ergebnis? | Welches Vorhaben kommt zuerst? |
+| Herkunft | Jeff W. Johnson, 2000, Statistik | Karl Wiegers, 1999, Anforderungsmanagement |
+| Grundlage | gemessene Daten über viele Wochen oder Fälle | Schätzungen des Teams auf einer Skala von 1 bis 9 |
+| Rechnung | Zerlegung von R² einer Regression | Wert geteilt durch Kosten und Risiko |
+| Ergebnis | Anteil jeder Größe an der erklärten Varianz | Rangfolge der Vorhaben |
+| Blickrichtung | zurück: was hat gewirkt | nach vorn: was tun wir als Nächstes |
 
-## Wesentliche Vorteile der Relative Weight-Methode
+Suchst du das Priorisierungsverfahren, bei dem Nutzen, Schaden bei Fehlen, Kosten und Risiko bewertet werden, dann findest du es in meinem Überblick über [Priorisierungsmethoden](/wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst/) im Abschnitt „Relative Weighting“. Alles Weitere hier dreht sich um die Statistik.
 
-- Klare Gewichtung der Beiträge: Es wird deutlich, wie stark jeder einzelne Marketingkanal oder jede einzelne Strategie zum Gesamterfolg beiträgt.
-- Effektive Budgetallokation: Mit diesen Informationen kann das Marketingbudget gezielter und effektiver eingesetzt werden.
-- Bessere strategische Entscheidungen: Du erhältst eine fundierte Grundlage für zukünftige Marketingentscheidungen.
+![Zwei Methoden mit ähnlichem Namen: die statistische Relative-Weight-Analyse und Relative Weighting nach Wiegers im Vergleich](/wp-content/uploads/2026/11/relative-weight-abgrenzung.jpg)
 
-## Anwendung der Relativgewichtsmethode
+## Was die Relative-Weight-Analyse leistet
 
-1. Datenerhebung: Sammeln Sie Daten aus allen relevanten Marketingkanälen und -aktivitäten. Dazu gehören Verkaufszahlen, Kundeninteraktionen und andere messbare Ergebnisse.
-2. Modellbildung: Mit Hilfe eines statistischen Modells werden die Beziehungen zwischen den Marketingaktivitäten (unabhängige Variable) und den Verkaufsergebnissen (abhängige Variable) analysiert.
-3. Gewichtung berechnen: Die Methode der relativen Gewichtung hilft dir, die Gewichtung jeder unabhängigen Variable in Bezug auf ihren Einfluss auf die abhängige Variable zu berechnen.
-4. Analyse und Interpretation: Analysiere die berechneten Gewichte, um zu verstehen, welche Marketingmaßnahmen den größten Einfluss haben und warum.
-5. Strategische Anpassungen: Nutze die Ergebnisse, um deine Marketingstrategie zu optimieren. Konzentriere deine Ressourcen auf die effektivsten Kanäle und passe weniger effektive Strategien an.
+Stell dir vor, du willst wissen, welche Kanäle deinen Wochenumsatz treiben. Du rechnest eine multiple Regression mit den Ausgaben für Newsletter, Suchanzeigen, Social Ads und Display als Einflussgrößen. Das Modell erklärt einen Teil der Schwankungen im Umsatz, ausgedrückt im Bestimmtheitsmaß R². Die naheliegende Frage lautet: Wie viel davon geht auf welchen Kanal zurück?
 
-## Praktische Tipps für den effektiven Einsatz der Relative Weight Methode
+Die Regressionskoeffizienten beantworten diese Frage schlecht, sobald die Einflussgrößen untereinander zusammenhängen. Im Marketing ist das der Normalfall. Wer in einer Woche mehr für Social Ads ausgibt, erhöht oft auch Display und Suche, weil alle drei an derselben Kampagne hängen. Die Regression kann dann nicht sauber trennen, welcher Kanal was bewirkt hat. Sie schreibt den gemeinsamen Anteil einem Kanal zu und lässt den anderen fast leer ausgehen. Koeffizienten werden instabil und können sogar das Vorzeichen wechseln.
 
-- Datenqualität sicherstellen: Die Genauigkeit deiner Analyse hängt stark von der Qualität der verwendeten Daten ab. Stelle sicher, dass deine Daten vollständig und korrekt sind.
-- Regelmäßige Überprüfung: Marketingtrends können sich schnell ändern. Führe regelmäßige Analysen durch, um sicherzustellen, dass deine Strategien weiterhin wirksam sind.
-- Kombiniere mit anderen Methoden: Die Relative Weight Methode liefert die besten Ergebnisse, wenn sie mit anderen Analysetechniken kombiniert wird. Dies kann dir helfen, ein noch vollständigeres Bild deiner Marketingeffektivität zu erhalten.
+Genau für diesen Fall hat Jeff W. Johnson im Jahr 2000 die Relative-Weight-Analyse vorgeschlagen. Sie verteilt R² so auf die Einflussgrößen, dass auch der gemeinsam erklärte Anteil nach einer festen Regel aufgeteilt wird. Die Gewichte sind nie negativ und ergeben zusammen genau R². Deshalb lassen sie sich als Anteile lesen: Dieser Kanal steht für 30 Prozent dessen, was das Modell erklärt.
 
-## Wichtige Überlegungen für die Relative Weight Methode
+Scott Tonidandel und James LeBreton haben das Verfahren 2011 als Ergänzung zur Regression empfohlen und später mit RWA-Web ein kostenloses Werkzeug dafür veröffentlicht. Wichtig ist das Wort Ergänzung. Die Analyse ersetzt die Regression nicht, sie macht deren Ergebnis lesbarer.
 
-1. **Datenqualität und -umfang**: Die Qualität und der Umfang der gesammelten Daten sind entscheidend. Stelle sicher, dass die Daten ausreichend, genau und relevant für die Fragen sind, die du beantworten möchtest.
-2. **Auswahl der Variablen**: Wähle sorgfältig die Variablen aus, die in das Modell einbezogen werden sollen. Eine unangemessene Auswahl kann zu irreführenden Ergebnissen führen.
-3. **Multikollinearität vermeiden**: Multikollinearität, also eine hohe Korrelation zwischen unabhängigen Variablen, kann die Ergebnisse der Relative Weight Analyse verzerren. Prüfe die Daten auf Multikollinearität und nimm gegebenenfalls Anpassungen vor.
-4. **Verständnis und Interpretation der Ergebnisse**: Es ist wichtig, dass die Ergebnisse korrekt interpretiert werden. Ein tiefes Verständnis dafür, wie die Methode funktioniert und was die Ergebnisse bedeuten, ist entscheidend.
-5. **Aktionsorientierte Anwendung**: Die Ergebnisse der Analyse sollten handlungsorientiert sein. Sie sollten klare Hinweise darauf geben, welche Änderungen vorgenommen werden sollten, um die Marketingeffizienz zu verbessern.
+## So funktioniert die Rechnung
 
-## Praktische Beispiele für die Anwendung der Relative Weight Methode
+Du musst die Mathematik nicht selbst ausführen, solltest aber wissen, was passiert.
 
-### Beispiel 1: Multikanal-Einzelhandelsmarketing
+1. Aus den zusammenhängenden Einflussgrößen wird ein Satz neuer Größen gebildet, die untereinander nicht mehr zusammenhängen und den ursprünglichen so ähnlich wie möglich sind.
+2. Das Ergebnis, etwa der Umsatz, wird auf diese neuen Größen regressiert. Weil sie unabhängig sind, lässt sich die erklärte Varianz hier eindeutig aufteilen.
+3. Die Anteile werden auf die ursprünglichen Größen zurückgerechnet. Jede bekommt ein Gewicht.
+4. Die Gewichte werden durch R² geteilt. So erhältst du Prozentanteile, die zusammen 100 ergeben.
 
-Ein Einzelhändler möchte den relativen Einfluss verschiedener Marketingkanäle auf den Gesamtumsatz verstehen. Die Kanäle umfassen Online-Werbung, E-Mail-Marketing, soziale Medien und traditionelle Werbung.
+Eine verwandte Methode ist die Dominanzanalyse. Sie rechnet alle denkbaren Teilmodelle durch und mittelt, was jede Größe zusätzlich erklärt. Die Ergebnisse beider Verfahren liegen in der Regel sehr nah beieinander. Bei vielen Einflussgrößen wird die Dominanzanalyse aber aufwendig, weil sich die Zahl der Modelle mit jeder Größe verdoppelt. Die Relative-Weight-Analyse kommt ohne diesen Aufwand aus.
 
-- **Datensammlung**: Sammlung von Umsatzdaten, die mit spezifischen Kampagnen in jedem Kanal verbunden sind.
-- **Analyse**: Anwendung der Relative Weight Methode, um den Beitrag jedes Kanals zum Gesamtumsatz zu bewerten.
-- **Ergebnisse**: Die Analyse könnte zeigen, dass E-Mail-Marketing den größten Beitrag leistet, gefolgt von Online-Werbung und sozialen Medien, während traditionelle Werbung weniger effektiv ist.
-- **Maßnahmen**: Der Einzelhändler könnte beschließen, das Budget für E-Mail-Marketing zu erhöhen und Ressourcen von traditioneller Werbung umzuschichten.
+## Ein Rechenbeispiel
 
-### Beispiel 2: Produktlaunch
+Das folgende Beispiel ist konstruiert, die Zahlen sind aber tatsächlich nach Johnsons Verfahren gerechnet. Ein Onlinehändler betrachtet vier Kanäle. Suchanzeigen, Social Ads und Display hängen untereinander deutlich zusammen, mit Korrelationen zwischen 0,5 und 0,65. Der Newsletter läuft weitgehend unabhängig davon. Das Modell erklärt 43 Prozent der Umsatzschwankungen.
 
-Ein Technologieunternehmen führt ein neues Produkt ein und verwendet verschiedene Marketingstrategien, um das Bewusstsein und den Verkauf zu steigern, darunter PR, Online-Marketing und Produktdemonstrationen auf Branchenevents.
+| Kanal | Korrelation mit dem Umsatz | Regressionskoeffizient (Beta) | Anteil an der erklärten Varianz |
+| --- | --- | --- | --- |
+| Suchanzeigen | 0,55 | 0,31 | 34,5 % |
+| Newsletter | 0,45 | 0,30 | 29,6 % |
+| Social Ads | 0,50 | 0,21 | 23,5 % |
+| Display | 0,40 | 0,05 | 12,4 % |
 
-- **Datensammlung**: Erfassung der Anzahl der Leads und Verkäufe, die jeder Strategie zugeordnet sind.
-- **Analyse**: Durchführung einer Relative Weight Analyse, um den Einfluss jeder Strategie auf die Lead-Generierung und Verkaufszahlen zu bestimmen.
-- **Ergebnisse**: Die Analyse könnte offenbaren, dass Online-Marketing den größten Einfluss auf Leads hat, während Produktdemonstrationen den größten Einfluss auf tatsächliche Verkäufe haben.
-- **Maßnahmen**: Das Unternehmen könnte mehr Ressourcen für Produktdemonstrationen bereitstellen und die Online-Marketingstrategien anpassen, um die Conversion-Raten zu verbessern.
+![Rechenbeispiel mit vier Kanälen: Regressionskoeffizienten und Anteile an der erklärten Varianz nach der Relative-Weight-Analyse im Vergleich](/wp-content/uploads/2026/11/relative-weight-beispiel.jpg)
 
-#### Zusammenfassung in einer Tabelle
+Zwei Dinge fallen auf. Display hat ein Beta von 0,05. Wer nur auf die Koeffizienten schaut, hält den Kanal für wirkungslos und streicht ihn. Die Analyse weist ihm aber gut zwölf Prozent der erklärten Varianz zu. Der Grund: Display hängt eng mit Social Ads und Suche zusammen, und die Regression hat den gemeinsamen Anteil fast vollständig den beiden anderen gutgeschrieben.
 
-| Schritt | Beschreibung |
-| --- | --- |
-| Datensammlung | Erfasse umfassende Daten aus allen Marketingkanälen. |
-| Modellerstellung | Erstelle ein statistisches Modell, das die Beziehung zwischen deinen Marketingaktionen und den Verkaufsergebnissen abbildet. |
-| Gewichtung berechnen | Bestimme den relativen Beitrag jeder Marketingaktion zum Gesamterfolg. |
-| Analyse und Interpretation | Analysiere die Ergebnisse, um die effektivsten Marketingstrategien zu identifizieren. |
-| Strategische Anpassungen | Passe deine Marketingstrategie basierend auf den Analyseergebnissen an, um die Effizienz zu maximieren. |
+Zweitens liegen Newsletter und Suchanzeigen beim Beta fast gleichauf. In den Anteilen hat die Suche einen klaren Vorsprung, weil sie zusätzlich an dem beteiligt ist, was die drei bezahlten Kanäle gemeinsam erklären.
 
-Durch den Einsatz der Relative Weight Methode kannst du nicht nur verstehen, welche Teile deiner Marketingstrategie am besten funktionieren, sondern auch fundierte Entscheidungen treffen, um deine Marketingbemühungen kontinuierlich zu verbessern.
+Das Beispiel zeigt auch, was die Analyse nicht sagt. Zwölf Prozent für Display heißt nicht, dass zwölf Prozent des Umsatzes von Display stammen. Es heißt, dass Display zwölf Prozent dessen erklärt, was das Modell an Schwankungen erklärt. Und das Modell erklärt hier weniger als die Hälfte.
 
-Sieh dir auch meinen Beitrag zu diesem Thema an: [Die 1%-Regel von James Clears Atomic Habits](/die-1-regel-von-james-clears-atomic-habits/)
+## Vorgehen in fünf Schritten
+
+1. **Frage und Modell festlegen.** Bestimme vorab das Ergebnis und die Einflussgrößen. Die Analyse ist kein Verfahren, um Variablen auszuwählen. Sie bewertet die Größen, die du hineingibst.
+2. **Daten sammeln.** Du brauchst viele Beobachtungen. Als Faustregel nennt die Dokumentation des R-Pakets rwa mindestens 10 bis 15 Beobachtungen je Einflussgröße und insgesamt mehr als 100. Bei Wochendaten sind das rund zwei Jahre.
+3. **Regression rechnen und prüfen.** Erklärt das Modell kaum etwas, sind auch die Anteile wenig wert. Ein hoher Anteil an einem winzigen R² ist ein kleiner Befund.
+4. **Gewichte berechnen.** Das geht mit RWA-Web im Browser oder in R mit den Paketen rwa und relaimpo. Lass dir Konfidenzintervalle per Bootstrapping ausgeben.
+5. **Ergebnis einordnen.** Prüfe, ob sich die Gewichte wirklich unterscheiden. Überlappen die Intervalle zweier Kanäle, ist die Rangfolge zwischen ihnen nicht gesichert.
+
+Die Grundlagen dazu findest du in meinen Beiträgen zu [Statistik in der Marktforschung](/die-macht-der-zahlen-statistik-in-der-marktforschung/) und zu [Varianz und Standardabweichung](/varianz-und-standardabweichung-warum-diese-statistischen-kennzahlen-wichtig-sind/).
+
+## Grenzen der Methode
+
+**Sie zeigt keine Ursachen.** Die Gewichte beschreiben Zusammenhänge in den Daten. Tonidandel und LeBreton betonen selbst, dass sie keine kausalen Indikatoren sind und nicht ohne Weiteres vorgeben, was zu tun ist. Wenn du im Advent mehr wirbst und im Advent mehr verkaufst, bekommt die Werbung ein hohes Gewicht, auch wenn die Saison den Umsatz treibt.
+
+**Zusammenhänge zwischen den Größen verschwinden nicht.** Die Analyse geht besser damit um als die Koeffizienten, löst das Problem aber nicht auf. Messen zwei Größen fast dasselbe, teilen sie sich ihren Beitrag, und jede wirkt für sich klein. Dann ist es sinnvoller, sie zusammenzufassen oder eine wegzulassen.
+
+**Kleine Unterschiede bedeuten wenig.** Weil die Gewichte zusammen R² ergeben, hängen sie voneinander ab. Ob ein Kanal bei 23 oder 26 Prozent liegt, entscheidet oft der Zufall der Stichprobe.
+
+**Das Modell ist einfach.** Die übliche Form unterstellt lineare Zusammenhänge. Dass Werbung nachwirkt oder dass der zehnte Euro weniger bringt als der erste, bildet sie nicht ab. Dafür ist [Marketing Mix Modeling](/marketing-mix-modeling/) gebaut.
+
+**Sie ist umstritten.** Es gibt methodische Kritik an der mathematischen Herleitung. Für die Praxis heißt das: Nutze die Gewichte als Lesehilfe und nicht als exakte Messung.
+
+## Wann sich die Analyse lohnt
+
+Im Marketing passt die Methode gut zu Treiberanalysen. Typische Fragen sind: Welche Leistungsmerkmale hängen am stärksten mit der Kundenzufriedenheit zusammen? Welche Imagedimensionen mit der Kaufabsicht? Welche Eigenschaften eines Newsletters mit der Klickrate? Befragungsdaten liefern schnell genug Fälle, und die Merkmale hängen fast immer untereinander zusammen.
+
+Für die Verteilung des Kanalbudgets ist sie nur ein erster Blick. Für einzelne Kundenpfade ist die [Attribution](/attribution-so-kannst-du-den-erfolg-deiner-marketing-kampagnen-messen/) zuständig, für die Wirkung von Budgets über die Zeit das Marketing Mix Modeling. Die sicherste Antwort auf die Frage, ob ein Kanal wirkt, gibt weiterhin ein Experiment, bei dem du ihn in einer Region oder für eine Gruppe abschaltest.
+
+## Was ich davon halte
+
+Die Relative-Weight-Analyse ist ein gutes Werkzeug für ein enges Einsatzfeld. Sie korrigiert einen Fehler, den ich für verbreitet halte: Koeffizienten einer Regression als Rangliste der Wichtigkeit zu lesen. Das Beispiel mit Display zeigt, wie leicht daraus eine falsche Streichung wird.
+
+Skeptisch bin ich bei dem Versprechen, damit das Budget zu verteilen. Die Anteile sehen aus wie eine Antwort auf die Frage, wohin das Geld soll. Sie beschreiben aber nur, was in der Vergangenheit zusammen aufgetreten ist. Wer daraus ableitet, dass ein Kanal mit 35 Prozent Anteil auch 35 Prozent des Budgets bekommen sollte, verwechselt Beschreibung mit Empfehlung. Dazu kommt die Datenmenge. Zwei Jahre saubere Wochendaten ohne große Brüche bei Sortiment, Preisen und Tracking haben die wenigsten Teams.
+
+Mein Rat: Nutze die Methode für Befragungen und Treiberanalysen, dort spielt sie ihre Stärke aus. Bei Kanälen nimm sie als Hinweis, welche Annahme du als Nächstes mit einem Test prüfen solltest.
+
+*Quellen: Jeff W. Johnson, „A Heuristic Method for Estimating the Relative Weight of Predictor Variables in Multiple Regression“, Multivariate Behavioral Research 35 (1), 2000; Scott Tonidandel und James M. LeBreton, „[Relative Importance Analysis: A Useful Supplement to Regression Analysis](https://doi.org/10.1007/s10869-010-9204-3)“, Journal of Business and Psychology 26 (1), 2011; dieselben, „[RWA Web: A Free, Comprehensive, Web-Based, and User-Friendly Tool for Relative Weight Analyses](https://doi.org/10.1007/s10869-014-9351-z)“, Journal of Business and Psychology 30 (2), 2015; Dokumentation des R-Pakets [rwa](https://cran.r-project.org/web/packages/rwa/index.html); Karl Wiegers, „First Things First: Prioritizing Requirements“, 1999.*

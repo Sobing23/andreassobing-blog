@@ -5108,27 +5108,31 @@
   "buchstabe": "R"
  },
  {
-  "begriff": "Relative Weight Methode",
-  "definition": "Die Relative Weight Methode ist eine statistische Technik, die den relativen Beitrag unabhängiger Variablen, etwa Marketingkanäle, zu einer abhängigen Variablen wie dem Verkaufserfolg bestimmt. So erkennst du, welche Faktoren den größten Einfluss haben, und kannst dein Budget gezielter verteilen.",
-  "artikel": [
-   {
-    "slug": "die-relative-weight-methode",
-    "titel": "Die Relative Weight Methode"
-   }
-  ],
-  "anker": "relative-weight-methode",
-  "buchstabe": "R"
- },
- {
   "begriff": "Relative Weighting (nach Wiegers)",
   "definition": "Priorisierungsverfahren von Karl Wiegers (1999). Bewertet werden Nutzen, Schaden bei Fehlen, Kosten und Risiko auf einer Skala von 1 bis 9. Die Priorität ergibt sich aus dem Anteil am Wert geteilt durch den Anteil an Kosten und Risiko. Nicht zu verwechseln mit der statistischen Relative-Weight-Analyse.",
   "artikel": [
    {
     "slug": "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
     "titel": "Priorisieren im Marketing: Erst aussortieren, dann ordnen. 15 Methoden im Vergleich"
+   },
+   {
+    "slug": "die-relative-weight-methode",
+    "titel": "Relative-Weight-Analyse: Welcher Kanal trägt wie viel zum Ergebnis bei?"
    }
   ],
   "anker": "relative-weighting",
+  "buchstabe": "R"
+ },
+ {
+  "begriff": "Relative-Weight-Analyse",
+  "definition": "Statistisches Verfahren von Jeff W. Johnson (2000), das die erklärte Varianz (R²) einer Regression auf die Einflussgrößen verteilt, auch wenn diese untereinander zusammenhängen. Die Gewichte ergeben zusammen R² und lassen sich als Anteile lesen. Sie beschreiben Zusammenhänge und keine Ursachen. Nicht zu verwechseln mit dem Priorisierungsverfahren Relative Weighting nach Wiegers.",
+  "artikel": [
+   {
+    "slug": "die-relative-weight-methode",
+    "titel": "Relative-Weight-Analyse: Welcher Kanal trägt wie viel zum Ergebnis bei?"
+   }
+  ],
+  "anker": "relative-weight-methode",
   "buchstabe": "R"
  },
  {

@@ -89,6 +89,8 @@ Trotz der vielen Vorteile gibt es auch Herausforderungen bei der Anwendung von M
 2. **Zeitaufwand**: Die Erstellung eines Marketing Mix Modells erfordert oft viel Zeit und Ressourcen, insbesondere bei der Datenerfassung und -analyse.
 3. **Nicht-lineare Effekte**: Einige Marketingmaßnahmen haben möglicherweise nicht immer einen gleichmäßigen Einfluss auf den Umsatz. Beispielsweise können Werbeausgaben ab einem bestimmten Punkt abnehmende Erträge bringen, was schwieriger zu modellieren ist.
 
+Hängen deine Kanäle untereinander stark zusammen, lohnt sich als Ergänzung ein Blick auf die [Relative-Weight-Analyse](/die-relative-weight-methode/). Sie verteilt die erklärte Varianz einer Regression fairer auf die einzelnen Einflussgrößen als die Koeffizienten allein.
+
 ## Anwendung in der Praxis
 
 Marketing Mix Modeling wird vor allem in großen Unternehmen verwendet, die über ausreichend Daten und Ressourcen verfügen, um detaillierte Analysen durchzuführen. Branchen wie Konsumgüter, Einzelhandel und Automobilindustrie nutzen diese Methode, um ihre Marketingstrategien zu verfeinern.

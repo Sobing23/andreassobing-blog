@@ -125,6 +125,8 @@ Das Verfahren hat der Softwareberater Karl Wiegers 1999 beschrieben. Es bewertet
 
 Besonders ist die zweite Größe. Manche Vorhaben bringen wenig Glanz, richten aber Schaden an, wenn sie fehlen: die rechtssichere Einwilligung im Formular, die Abmeldung im Newsletter. In ICE oder RICE fallen sie leicht durch. Wiegers selbst nennt das Modell eine Orientierung, die andere Überlegungen nicht ersetzt.
 
+Nicht verwechseln: Die statistische [Relative-Weight-Analyse](/die-relative-weight-methode/) trägt einen ähnlichen Namen, beantwortet aber eine andere Frage. Sie zeigt im Rückblick, welche Einflussgröße wie viel von einem Ergebnis erklärt.
+
 ### Buy a Feature: mit Spielgeld abstimmen
 
 Jeder Teilnehmer bekommt ein Budget in Spielgeld und „kauft“ damit die Vorhaben, die ihm am wichtigsten sind. Was am meisten Geld einsammelt, hat den höchsten Wert. Das Spiel ist durch Luke Hohmanns Buch „Innovation Games“ bekannt geworden. In der ausführlichen Fassung bekommen die Vorhaben Preise nach ihrem Aufwand, und mindestens eines ist so teuer, dass niemand es allein bezahlen kann. Die Teilnehmer müssen dann zusammenlegen und verhandeln, und genau diese Gespräche sind der eigentliche Ertrag.
