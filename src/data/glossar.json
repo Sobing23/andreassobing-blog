@@ -980,6 +980,18 @@
   "buchstabe": "B"
  },
  {
+  "begriff": "Buy a Feature",
+  "definition": "Priorisierungsspiel, bekannt durch Luke Hohmanns Buch „Innovation Games“. Teilnehmer bekommen Spielgeld und kaufen damit die Vorhaben, die ihnen am wichtigsten sind. In der ausführlichen Fassung sind einzelne Vorhaben so teuer, dass die Teilnehmer zusammenlegen und verhandeln müssen. Das Ergebnis zeigt, was den Teilnehmern wichtig ist, nicht unbedingt den Kunden.",
+  "artikel": [
+   {
+    "slug": "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
+    "titel": "Priorisieren im Marketing: Erst aussortieren, dann ordnen. 15 Methoden im Vergleich"
+   }
+  ],
+  "anker": "buy-a-feature",
+  "buchstabe": "B"
+ },
+ {
   "begriff": "Buyer's Journey",
   "definition": "Die Buyer's Journey ist der Weg, den ein Käufer zurücklegt, um von der Unwissenheit über ein Produkt oder eine Dienstleistung bis zum Kauf zu gelangen. Sie hilft zu erkennen, wo sich potenzielle Kunden befinden, um sie passend anzusprechen und Marketing und Vertrieb besser abzustimmen.",
   "artikel": [
@@ -2389,7 +2401,7 @@
   "artikel": [
    {
     "slug": "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
-    "titel": "Priorisierungs-Frameworks im Marketing: ICE, RICE, PXL, MoSCoW und GIST im Vergleich"
+    "titel": "Priorisieren im Marketing: Erst aussortieren, dann ordnen. 15 Methoden im Vergleich"
    }
   ],
   "anker": "gist-framework",
@@ -2697,7 +2709,7 @@
   "artikel": [
    {
     "slug": "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
-    "titel": "Priorisierungs-Frameworks im Marketing: ICE, RICE, PXL, MoSCoW und GIST im Vergleich"
+    "titel": "Priorisieren im Marketing: Erst aussortieren, dann ordnen. 15 Methoden im Vergleich"
    },
    {
     "slug": "priorisieren-mit-der-ice-bewertungsmethode",
@@ -4500,6 +4512,18 @@
   "buchstabe": "P"
  },
  {
+  "begriff": "Plus, Null, Minus (Priorisierung)",
+  "definition": "Einfache Bewertungsmatrix: Jedes Vorhaben wird je Kriterium mit Plus, Null oder Minus bewertet, die Zeichen werden aufaddiert. Alle Kriterien müssen in dieselbe Richtung formuliert sein, sonst ist die Summe wertlos. Die Methode behandelt alle Kriterien als gleich wichtig.",
+  "artikel": [
+   {
+    "slug": "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
+    "titel": "Priorisieren im Marketing: Erst aussortieren, dann ordnen. 15 Methoden im Vergleich"
+   }
+  ],
+  "anker": "plus-null-minus",
+  "buchstabe": "P"
+ },
+ {
   "begriff": "PMF (Produkt-Markt-Fit)",
   "definition": "Produkt-Markt-Fit bedeutet, dass ein Produkt gut zu den Bedürfnissen und Wünschen eines spezifischen Marktes passt und in ausreichender Menge angenommen wird, sodass das Geschäftsmodell nachhaltig und profitabel sein kann. Er zeigt an, dass sich ein Unternehmen auf Wachstum und Skalierung konzentrieren kann.",
   "artikel": [
@@ -4677,7 +4701,7 @@
   "artikel": [
    {
     "slug": "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
-    "titel": "Priorisierungs-Frameworks im Marketing: ICE, RICE, PXL, MoSCoW und GIST im Vergleich"
+    "titel": "Priorisieren im Marketing: Erst aussortieren, dann ordnen. 15 Methoden im Vergleich"
    }
   ],
   "anker": "priorisierungs-framework",
@@ -5093,6 +5117,18 @@
    }
   ],
   "anker": "relative-weight-methode",
+  "buchstabe": "R"
+ },
+ {
+  "begriff": "Relative Weighting (nach Wiegers)",
+  "definition": "Priorisierungsverfahren von Karl Wiegers (1999). Bewertet werden Nutzen, Schaden bei Fehlen, Kosten und Risiko auf einer Skala von 1 bis 9. Die Priorität ergibt sich aus dem Anteil am Wert geteilt durch den Anteil an Kosten und Risiko. Nicht zu verwechseln mit der statistischen Relative-Weight-Analyse.",
+  "artikel": [
+   {
+    "slug": "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
+    "titel": "Priorisieren im Marketing: Erst aussortieren, dann ordnen. 15 Methoden im Vergleich"
+   }
+  ],
+  "anker": "relative-weighting",
   "buchstabe": "R"
  },
  {
