@@ -27,3 +27,5 @@ Bei der Nutzung des Bandwagon-Effekts ist es wichtig, stets ethische Standards e
 Zusammenfassend lässt sich sagen, dass der Bandwagon-Effekt eine effektive Methode ist, um das Interesse an deinem Produkt zu steigern und potenzielle Kunden zum Kauf zu motivieren. Wie bei allen Marketingstrategien ist es wichtig, den Bandwagon-Effekt mit Sorgfalt und Integrität einzusetzen und immer das Wohl deiner Kunden im Auge zu behalten.
 
 Kennst du den [Veblen-Effekt und wie du diesen für Luxusgüter](/der-veblen-effekt-luxusgueter-und-das-phaenomen-des-konsums/) einsetzen kannst?
+
+Was Studien zur Wirkung von Social Proof zeigen und wann er nach hinten losgeht, steht im Artikel zu [Social Proof](/social-proof-der-unsichtbare-einfluss-auf-deine-kundenentscheidungen/).

@@ -106,7 +106,7 @@ Beim [Call-to-Action](/glossar/#call-to-action) kannst du auf „Kaufen“ oder 
 
 ## Retargeting als Ergänzung
 
-Neben der E-Mail gibt es das klassische Retargeting. Der Besucher wird markiert und bekommt in Werbenetzwerken oder sozialen Netzwerken Anzeigen, die auf seinen Warenkorb zugeschnitten sind. Der Vorteil der E-Mail ist die persönliche Ansprache mit dynamischen Inhalten. Diese Logik funktioniert nicht nur beim Warenkorb, sondern auch bei Merkzettel, Registrierung oder Newsletter-Anmeldung. Mehr dazu im Artikel über [Trigger-Mails](/trigger-mails-sind-der-ausloeser-fuer-deinen-e-mail-erfolg/). Schöne Beispiele für Warenkorbabbruch-Mails findest du bei [Really Good Emails](https://reallygoodemails.com/categories/abandoned-cart).
+Neben der E-Mail gibt es das klassische Retargeting. Der Besucher wird markiert und bekommt in Werbenetzwerken oder sozialen Netzwerken Anzeigen, die auf seinen Warenkorb zugeschnitten sind. Der Vorteil der E-Mail ist die persönliche Ansprache mit dynamischen Inhalten. Wie Retargeting-Anzeigen funktionieren und warum ihre Erfolgszahlen oft zu gut aussehen, erkläre ich im Artikel zum [Retargeting](/retargeting-remarketing-grundlagen/). Diese Logik funktioniert nicht nur beim Warenkorb, sondern auch bei Merkzettel, Registrierung oder Newsletter-Anmeldung. Mehr dazu im Artikel über [Trigger-Mails](/trigger-mails-sind-der-ausloeser-fuer-deinen-e-mail-erfolg/). Schöne Beispiele für Warenkorbabbruch-Mails findest du bei [Really Good Emails](https://reallygoodemails.com/categories/abandoned-cart).
 
 ## Was ich davon halte
 

@@ -57,3 +57,5 @@ Hier geht es im Gegensatz zur Sympathie um das Wir-Gefühl. Dies kann auf versch
 Einen ausführlichen Beitrag und weitere Informationen findet Ihr auf dem Blog [Konversionskraft](https://www.konversionskraft.de/behavior-patterns/cialdini-reloaded-6-plus-1-prinzipien-mit-denen-deine-nutzer-konvertieren.html)
 
 Grafik: CC0 Creative Commons pixabay PublicDomainPictures
+
+Was Studien zur Wirkung von Social Proof zeigen und wann er nach hinten losgeht, steht im Artikel zu [Social Proof](/social-proof-der-unsichtbare-einfluss-auf-deine-kundenentscheidungen/).

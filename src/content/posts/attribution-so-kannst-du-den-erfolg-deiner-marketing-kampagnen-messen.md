@@ -50,3 +50,5 @@ Es ist wichtig zu betonen, dass die Attribution ein kontinuierlicher Prozess ist
 ## Aktualisierung Oktober 2026
 
 Universal Analytics hat am 1. Juli 2023 die Datenverarbeitung eingestellt, mit Google Analytics ist heute GA4 gemeint. Im Herbst 2023 hat Google die Modelle First Click, Linear, Zeitverlauf und positionsbasiert aus GA4 und Google Ads entfernt. Verfügbar sind seitdem die datengetriebene Attribution als Standard sowie zwei Last-Click-Varianten. Einen direkten First-Click-Vergleich bietet GA4 damit nicht mehr ([Search Engine Land](https://searchengineland.com/?p=433352)).
+
+Wie stark sich zugeschriebene und tatsächlich zusätzliche Käufe unterscheiden können, zeigt ein Experiment, das ich im Artikel zum [Retargeting](/retargeting-remarketing-grundlagen/) beschreibe.

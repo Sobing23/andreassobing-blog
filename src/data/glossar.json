@@ -996,6 +996,18 @@
   "buchstabe": "B"
  },
  {
+  "begriff": "Button-Lösung",
+  "definition": "Pflicht nach § 312j BGB seit August 2012: Der Bestellbutton im Onlineshop muss eindeutig auf die Zahlungspflicht hinweisen, etwa mit „zahlungspflichtig bestellen“. Unmittelbar davor müssen wesentliche Merkmale und Gesamtpreis stehen.",
+  "artikel": [
+   {
+    "slug": "conversions-im-checkout-optimieren",
+    "titel": "Checkout optimieren: So verlierst du weniger Käufer auf den letzten Metern"
+   }
+  ],
+  "anker": "button-loesung",
+  "buchstabe": "B"
+ },
+ {
   "begriff": "Buy a Feature",
   "definition": "Priorisierungsspiel, bekannt durch Luke Hohmanns Buch „Innovation Games“. Teilnehmer bekommen Spielgeld und kaufen damit die Vorhaben, die ihnen am wichtigsten sind. In der ausführlichen Fassung sind einzelne Vorhaben so teuer, dass die Teilnehmer zusammenlegen und verhandeln müssen. Das Ergebnis zeigt, was den Teilnehmern wichtig ist, nicht unbedingt den Kunden.",
   "artikel": [
@@ -1904,6 +1916,18 @@
   "buchstabe": "D"
  },
  {
+  "begriff": "Dynamisches Retargeting",
+  "definition": "Retargeting, bei dem die Anzeige genau die Produkte zeigt, die eine Person angesehen hat. Wirkte in einem Feldexperiment von Lambrecht und Tucker im Durchschnitt schlechter als allgemeine Markenanzeigen, außer bei Menschen mit bereits klaren Vorlieben.",
+  "artikel": [
+   {
+    "slug": "retargeting-remarketing-grundlagen",
+    "titel": "Retargeting: Wie du Besucher zurückholst und was es wirklich bringt"
+   }
+  ],
+  "anker": "dynamisches-retargeting",
+  "buchstabe": "D"
+ },
+ {
   "begriff": "E-A-T (Expertise, Authoritativeness, Trustworthiness)",
   "definition": "E-A-T steht für Expertise, Autorität und Vertrauenswürdigkeit. Diese drei Faktoren nutzen Suchmaschinen wie Google, um die Qualität von Inhalten zu bewerten. Wer eine Webseite betreibt, sollte diese Kriterien erfüllen, damit Inhalte als relevant und vertrauenswürdig eingestuft werden.",
   "artikel": [
@@ -2340,6 +2364,18 @@
   "buchstabe": "F"
  },
  {
+  "begriff": "Frequency Capping",
+  "definition": "Begrenzung, wie oft eine Person dieselbe Anzeige in einem Zeitraum höchstens sieht. Schützt vor Streuverlust und davor, dass Werbung als aufdringlich wahrgenommen wird.",
+  "artikel": [
+   {
+    "slug": "retargeting-remarketing-grundlagen",
+    "titel": "Retargeting: Wie du Besucher zurückholst und was es wirklich bringt"
+   }
+  ],
+  "anker": "frequency-capping",
+  "buchstabe": "F"
+ },
+ {
   "begriff": "FUD (Fear, Uncertainty, Doubt)",
   "definition": "Englische Abkürzung für Angst, Unsicherheit und Zweifel. Im Marketing beschreibt FUD die offenen Fragen und Bedenken, die einen Kauf verhindern. Ein FAQ-Bereich oder klare Antworten auf typische Einwände bauen FUD ab.",
   "artikel": [
@@ -2386,6 +2422,18 @@
   ],
   "anker": "funf-dimensionen-der-neugier",
   "buchstabe": "F"
+ },
+ {
+  "begriff": "Gastbestellung",
+  "definition": "Bestellung im Onlineshop ohne Anlegen eines Kundenkontos. Fehlt sie, brechen laut Baymard-Befragung 18 Prozent der Käufer ab, die nicht nur stöbern.",
+  "artikel": [
+   {
+    "slug": "conversions-im-checkout-optimieren",
+    "titel": "Checkout optimieren: So verlierst du weniger Käufer auf den letzten Metern"
+   }
+  ],
+  "anker": "gastbestellung",
+  "buchstabe": "G"
  },
  {
   "begriff": "Gemba Walk",
@@ -2857,6 +2905,18 @@
    }
   ],
   "anker": "influencer-marketing",
+  "buchstabe": "I"
+ },
+ {
+  "begriff": "Inkrementalität",
+  "definition": "Der Anteil eines Ergebnisses, der tatsächlich durch eine Maßnahme ausgelöst wurde und ohne sie nicht eingetreten wäre. Gemessen wird sie mit einer Vergleichsgruppe, die die Maßnahme nicht erhält.",
+  "artikel": [
+   {
+    "slug": "retargeting-remarketing-grundlagen",
+    "titel": "Retargeting: Wie du Besucher zurückholst und was es wirklich bringt"
+   }
+  ],
+  "anker": "inkrementalitaet",
   "buchstabe": "I"
  },
  {
@@ -5268,6 +5328,18 @@
   "buchstabe": "R"
  },
  {
+  "begriff": "Retargeting",
+  "definition": "Erneute Ansprache von Menschen, die bereits Kontakt mit einem Angebot hatten, etwa per Anzeige nach einem Website-Besuch. Auch Remarketing genannt. Plattformberichte schreiben Retargeting oft Käufe zu, die auch ohne Anzeige passiert wären.",
+  "artikel": [
+   {
+    "slug": "retargeting-remarketing-grundlagen",
+    "titel": "Retargeting: Wie du Besucher zurückholst und was es wirklich bringt"
+   }
+  ],
+  "anker": "retargeting",
+  "buchstabe": "R"
+ },
+ {
   "begriff": "Retention Marketing",
   "definition": "Retention Marketing ist eine Marketingstrategie, die darauf abzielt, bestehende Kunden zu halten und zu loyalen Stammkunden zu machen. Ziele sind weniger Kundenabwanderung, höhere Kundenzufriedenheit und Kundenbindung sowie mehr Umsatz und Gewinn. Mittel sind etwa personalisierte Kommunikation, Treueprogramme und Kundenservice.",
   "artikel": [
@@ -5801,11 +5873,11 @@
  },
  {
   "begriff": "Social Proof",
-  "definition": "Social Proof, auf Deutsch soziale Beweise, sind Indikatoren dafür, dass andere Menschen eine bestimmte Entscheidung getroffen oder Handlung ausgeführt haben. Dazu zählen Kundenbewertungen, Testimonials, Fallstudien oder Followerzahlen. Im Marketing helfen sie, Vertrauen zu gewinnen und Konversionsraten zu erhöhen.",
+  "definition": "Soziale Bewährtheit: Menschen orientieren sich bei Unsicherheit am Verhalten anderer. Im Marketing etwa Bewertungen, Fallstudien, Kundenlogos oder Nutzerzahlen. Kann nach hinten losgehen, wenn betont wird, wie viele sich falsch verhalten.",
   "artikel": [
    {
     "slug": "social-proof-der-unsichtbare-einfluss-auf-deine-kundenentscheidungen",
-    "titel": "Social Proof: Der unsichtbare Einfluss auf deine Kundenentscheidungen"
+    "titel": "Social Proof: Wie das Verhalten anderer deine Kunden beeinflusst"
    }
   ],
   "anker": "social-proof",
@@ -6822,6 +6894,10 @@
    {
     "slug": "warenkorbabbruch-verhindern-und-conversions-steigern",
     "titel": "Warenkorbabbruch verhindern und Conversions steigern"
+   },
+   {
+    "slug": "retargeting-remarketing-grundlagen",
+    "titel": "Retargeting: Wie du Besucher zurückholst und was es wirklich bringt"
    }
   ],
   "anker": "warenkorbabbruch-mail",
