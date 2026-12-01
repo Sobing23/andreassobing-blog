@@ -32,6 +32,6 @@ Eine der einfachsten Mails neben dem Firmenjubiläum ist die E-Mail für den ers
 
 Zusätzlich würde ich eine Kampagne für die Newsletter Anmeldung aufsetzen, also seit wann der Empfänger diesen bezieht. Dies hebt den Newsletter hervor und verdeutlicht die Kundenbeziehung. Auch hier sollten exklusive Angebote der Inhalt sein. Hebe deinen Newsletter hervor und starte am besten eine Umfrage unter den Empfängern was diese noch vermissen.
 
-Kennst du schon die [5 Fehler, welche du bei der Zustellung deiner Mail vermeiden sollst?](/funf-fehler-die-man-bei-der-e-mail-zustellung-vermeiden-sollte/)
+Kennst du schon die [5 Fehler, welche du bei der Zustellung deiner Mail vermeiden sollst?](/zustellbarkeit-deiner-mails-verbessern/)
 
 Bei Maildesigner365 findest du auch noch einige [Anregungen](https://www.maildesigner365.com/how-to-create-awesome-anniversary-emails/) zum Thema Jubiläum.

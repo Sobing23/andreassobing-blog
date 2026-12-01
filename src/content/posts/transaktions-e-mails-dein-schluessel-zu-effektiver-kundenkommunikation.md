@@ -94,7 +94,7 @@ Auch ohne Werbung kannst du aus einer Transaktions-E-Mail viel herausholen. Der 
 
 Hast du eine Einwilligung oder erfüllst du die Bestandskundenausnahme, kannst du ergänzende Produkte empfehlen oder nach einem Download auf ein weiteres passendes Angebot hinweisen. Ein Beispiel: Ein Onlineshop für Kaffeemaschinen empfiehlt in der Versandbestätigung Entkalker und Filter, aber nur Kunden, die beim Kauf über ihr Widerspruchsrecht informiert wurden. Der Hinweis auf den Widerspruch gehört dann in jede dieser Mails.
 
-Die Transaktion ist oft auch der Start einer Strecke. Was nach der Bestellung sinnvoll ist, liest du im Artikel zur [Mailstrecke nach dem Kauf](/mailstrecke-nach-dem-kauf/). Für weitere automatische Anlässe lohnt sich der Artikel über [Trigger-Mails](/trigger-mails-sind-der-ausloeser-fuer-deinen-e-mail-erfolg/).
+Die Transaktion ist oft auch der Start einer Strecke. Was nach der Bestellung sinnvoll ist, liest du im Artikel zur [Mailstrecke nach dem Kauf](/mehrstufige-e-mail-kampagnen/). Für weitere automatische Anlässe lohnt sich der Artikel über [Trigger-Mails](/trigger-mails-sind-der-ausloeser-fuer-deinen-e-mail-erfolg/).
 
 ## Was ich davon halte
 

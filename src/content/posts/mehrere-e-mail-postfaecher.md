@@ -23,4 +23,4 @@ Als letztes gibt es noch tote Konten. Diese Konten wurden erstellt ohne wirklich
 
 Die übliche Strategie wäre jetzt mehr an die primären also aktiven Postfächer zu senden oder besonders wenig an die toten Postfächer. Hier empfehle ich dir genau den anderen Weg zu gehen, also vorsichtig mit der Versandfrequenz bei den primären Postfächern zu sein. Die Frequenz bei den sekundären Postfächern geringfügig steigern und bei den toten Postfächern eine hohe Versandfrequenz anzustreben. Somit erreichts du ein Branding in der Inbox. Aber die Postfächer auch unbedingt bei Inaktivität später aus dem Versand nehmen und erst nach einigen Monaten erneut einmal beschicken und schauen wie sich dies auf die Performance auswirkt. Wenn auch dann keine Reaktion erfolgt, dann diese Adressen aus dem Verteiler nehmen um die Qualität hochzuhalten.
 
-Welche [5 Fehler kannst du bei der Zustellung](/funf-fehler-die-man-bei-der-e-mail-zustellung-vermeiden-sollte/) deiner Mails vermeiden?
+Welche [5 Fehler kannst du bei der Zustellung](/zustellbarkeit-deiner-mails-verbessern/) deiner Mails vermeiden?

@@ -138,7 +138,7 @@ Mit diesen Tipps kannst Du Deine E-Mail-Kampagnen optimieren und die Klickrate D
 | **Kontaktliste bereinigen** | Verbessere die Qualität Deiner Kontaktliste. |
 | **Leistung überwachen** | Analysiere die Leistung jeder E-Mail. |
 
-Weitere Infos zu den einzelnen Punkten findest du bei [Hubspot](https://blog.hubspot.com/marketing/make-emails-more-clickable-list). Finde auch heraus, welche [E-Mail Kampagnen du zu Halloween und dem Muttertag](/e-mail-kampagnen-zum-muttertag-und-halloween/) machen kannst.
+Weitere Infos zu den einzelnen Punkten findest du bei [Hubspot](https://blog.hubspot.com/marketing/make-emails-more-clickable-list). Finde auch heraus, welche [E-Mail Kampagnen du zu Halloween und dem Muttertag](/e-mail-kampagnen-zu-weihnachten/) machen kannst.
 
 ## Aktualisierung Oktober 2026
 

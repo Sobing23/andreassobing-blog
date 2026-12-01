@@ -125,4 +125,4 @@ Experimentelles Design bietet Unternehmen die Möglichkeit, wissenschaftlich fun
 
 Ob es um die Einführung eines neuen Produkts, die Anpassung von Werbestrategien oder die Preisgestaltung geht, ein gut durchgeführtes Experiment liefert klare und robuste Daten, die direkt in die Praxis umgesetzt werden können.
 
-Du möchtest deine Versandzeit optimieren? Schau dir diesen Beitrag von mir an: [Optimierung der Versandzeit: Eine Case Study](/optimierung-der-versandzeit-eine-case-study/)
+Du möchtest deine Versandzeit optimieren? Schau dir diesen Beitrag von mir an: [Optimierung der Versandzeit: Eine Case Study](/e-mail-marketing-auf-dem-naechsten-level-wie-ich-den-selligent-e-mail-marketing-award-gewonnen-habe/)

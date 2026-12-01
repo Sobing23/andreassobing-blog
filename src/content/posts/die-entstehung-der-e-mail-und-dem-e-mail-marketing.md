@@ -39,6 +39,6 @@ In den 90er Jahren wurde das Internet für die breite Masse zugänglich und der 
 
 Als weitere Artikel zum Thema E-Mail Marketing empfehle ich dir:
 
-[5 Fehler die man bei der E-Mail Zustellung vermeiden sollte](/funf-fehler-die-man-bei-der-e-mail-zustellung-vermeiden-sollte/)
+[5 Fehler die man bei der E-Mail Zustellung vermeiden sollte](/zustellbarkeit-deiner-mails-verbessern/)
 
 [Geburtagskampagnen für dein E-Mail Marketing](/geburtstagskampagnen-fuer-dein-e-mail-marketing/)

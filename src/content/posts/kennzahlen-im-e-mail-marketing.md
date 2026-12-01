@@ -1,71 +1,95 @@
 ---
-title: "Kennzahlen im E-Mail Marketing"
+title: "Kennzahlen im E-Mail-Marketing: Öffnungsrate, Klickrate, Bounces und was heute zählt"
+seoTitle: "E-Mail-Marketing Kennzahlen: Formeln und Richtwerte"
 slug: "kennzahlen-im-e-mail-marketing"
 date: 2022-11-08T15:54:53
-updated: 2026-10-10T12:00:00
-description: "Aber was bedeuten diese ganzen Zahlen? Dies sind die sogenannten Key Performance Indicators (KPI). Dies sind die allgemeinen Kennzahlen, die sich auf den Erfolg und die Leistung der Mailings beziehen."
+updated: 2026-12-02T13:00:00
+description: "Die wichtigsten Kennzahlen im E-Mail-Marketing mit Formeln: Zustellrate, Öffnungsrate, Klickrate, Click-to-Open-Rate, Abmelde- und Bouncerate, warum die Öffnungsrate seit 2021 an Aussagekraft verloren hat und wie du die Werte verbesserst."
 image: "/wp-content/uploads/2022/11/kpi-gf983ba35c_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/bd1d0b331cbf46619b40d3f26a0d2720"
 tags:
   - "E-Mail-Marketing"
+  - "Kennzahlen"
+  - "Öffnungsrate"
 wpId: 4091
 ---
 
-Bei allen E-Mail Tools hast du eine Reporting Möglichkeit, also verschiedene Ansichten zum Versand und Empfang der Mails. Aber was bedeuten diese ganzen Zahlen? Dies sind die sogenannten Key Performance Indicators (KPI). Dies sind die allgemeinen Kennzahlen, die sich auf den Erfolg und die Leistung der Mailings beziehen. Aber nur wenn du die Kennzahlen kennst, kannst du diese interpretieren und daraus Handlungen und „Learnings“ ableiten. Alle Kennzahlen stehen in direkter Relation zueinander und können, um den Erfolg eines Mailings oder die Qualität eines Verteilers zu messen, nicht unabhängig voneinander betrachtet werden.
-
-Die KPIs im E-Mail-Marketing sind auf zwei Ebenen zu finden, dem Verteiler und der einzelnen Kampagne. Auf Kampagnenebene kannst du die Effektivität deines Contents und das Design des Templates. Dank der A/B Test für einzelne Elemente wie dem CTA oder der Betreffzeile kann die Reichweite und die Konvertierungen erhöht werden. Dadurch werden auch besonders gut funktionierende Elemente und Mailings festgestellt was man auf zukünftige Kampagnen anwenden kann.
-
-Die Kennzahlen auf der Verteilerebene liefern Erkenntnisse über die Qualität der Liste (Kontakte) und das Engagement der Empfänger. Inaktive Nutzer können reaktiviert werden durch spezielle Kampagnen. Zusätzlich können es Loyalty Kampagnen (Bonus, Kundenprogramm) für spezielle Segmente sind. Abschließend wird durch diese Infos auch die Sender Reputation verbessert.
+Jedes E-Mail-Werkzeug liefert nach dem Versand einen Bericht voller Zahlen. Wertvoll werden sie erst, wenn du weißt, was sie messen, wie sie zusammenhängen und welche du heute noch ernst nehmen kannst. Dieser Artikel erklärt die wichtigsten Kennzahlen mit Formeln, zeigt, warum die Öffnungsrate seit 2021 an Bedeutung verloren hat, und sagt zu jeder Kennzahl, wie du sie verbesserst.
 
 <div class="video" data-provider="youtube" data-id="gcNG2SpWuGQ"></div>
 
-### **Öffnungsrate**
+## Zwei Ebenen: Kampagne und Verteiler
 
-Gibt Ausschluss wie viele Empfänger dein Mailing geöffnet gemessen an der Gesamtanzahl der Empfänger.
+Kennzahlen lassen sich auf zwei Ebenen lesen. **Auf Kampagnenebene** zeigen sie, wie gut Inhalt, Betreff und Gestaltung einer einzelnen Mail funktioniert haben. Hier helfen A/B-Tests, etwa für den Betreff oder den Button. **Auf Verteilerebene** zeigen sie, wie gesund deine Liste ist: Wie viele Adressen sind ungültig, wie viele Empfänger reagieren seit Monaten nicht mehr? Daraus folgen Reaktivierungskampagnen oder eine [Bereinigung des Verteilers](/zustellbarkeit-deiner-mails-verbessern/). Beides wirkt sich auf deine Absenderreputation aus.
 
-Hierbei wird  zwischen eindeutigen Öffnungen (Unique, Öffnung pro Empfänger) und Gesamtöffnungen unterschieden. Die Gesamtöffnungen geben alle Öffnungen an, auch wenn Ihr Kontakt Ihr Mailing mehrmals geöffnet hat. Dies wird häufig auch in den E-Mail Tools aufgeschlüsselt.
+## Die Kennzahlen im Überblick
 
-Öffnungsrate (%) = Eindeutige Öffnungen : (Anzahl der Empfänger – Bounces) \* 100
+| Kennzahl | Formel | Was sie zeigt |
+| --- | --- | --- |
+| Zustellrate | zugestellte Mails ÷ versendete Mails × 100 | wie viele Mails überhaupt angekommen sind |
+| Bouncerate | Bounces ÷ versendete Mails × 100 | wie viele Mails nicht zugestellt werden konnten |
+| Öffnungsrate | eindeutige Öffnungen ÷ zugestellte Mails × 100 | wie viele Empfänger die Mail geöffnet haben, mit Einschränkungen |
+| Klickrate (CTR) | eindeutige Klicks ÷ zugestellte Mails × 100 | wie viele Empfänger auf einen Link geklickt haben |
+| Click-to-Open-Rate (CTOR) | eindeutige Klicks ÷ eindeutige Öffnungen × 100 | wie überzeugend der Inhalt für die war, die geöffnet haben |
+| Abmelderate | Abmeldungen ÷ zugestellte Mails × 100 | wie viele Empfänger nichts mehr bekommen wollen |
+| Konversionsrate | Käufe oder Ziele ÷ zugestellte Mails × 100 | was am Ende herauskommt |
 
-Erfolgsformel: Überprüfung und Optimierung der Betreffzeile (A/B-Test) sowie dem Versandzeitpunkt und der Sendefrequenz für die einzelnen Segmente.
+„Eindeutig“ heißt: jeder Empfänger zählt einmal, auch wenn er mehrfach öffnet oder klickt. Viele Werkzeuge zeigen beide Werte, eindeutig und gesamt. Den Unterschied zwischen CTR und CTOR erklärt der Artikel [CTR vs. CTOR](/ctr-vs-cto-im-e-mail-marketing/), die Arten von Bounces der Artikel [Hard Bounces und Soft Bounces](/hard-bounces-und-soft-bounces/).
 
-### **Klickrate**
+## Warum die Öffnungsrate heute wenig aussagt
 
-Gibt an wie viele Empfänger (der Gesamtmasse) auf einen Link im Mailing geklickt haben. Wie schon bei der Öffnungsrate können hier auch wieder entweder eindeutige, also unique Klicks, oder Mehrfachklicks gezählt werden.
+<div class="video" data-provider="youtube" data-id="nAXI5lIk2DA"></div>
 
-### **Erfolgsformel**
+Mit iOS 15 hat Apple 2021 die Mail Privacy Protection eingeführt. Ist sie aktiviert, lädt Apple Mail Bilder und Zählpixel vorab herunter, unabhängig davon, ob jemand die Mail liest. Die Mail zählt dann als geöffnet. Zusätzlich wird die IP-Adresse verschleiert, sodass sich auch der Standort nicht mehr bestimmen lässt.
 
-Optimierung des CTA, dies können auch Erkenntnisse aus A/B Test und früheren Kampagnen sein. Du kannst auch die Text-/Bildsprache optimieren. Segmentierung an verschiedene Gruppen mit relevanten Inhalten. Umfragen versenden zu den Angeboten und Verbesserungsvorschlägen. Spannende Teaser Texte als Vorschau einbauen um die Klickrate zu erhöhen.
+Die Folgen:
 
-**Klickrate** (%) = Klicks : (Anzahl der Empfänger – Bounces) \* 100
+- **Öffnungsraten steigen künstlich** und sind mit Werten von vor 2021 nicht vergleichbar.
+- **A/B-Tests über Öffnungen** sind unzuverlässig, Betreffzeilen solltest du an Klicks messen.
+- **Nichtöffner-Segmente** sind unvollständig, weil Apple-Nutzer fast immer als Öffner gelten.
+- **Live-Countdowns und Inhalte, die beim Öffnen geladen werden,** können falsche Werte zeigen. Nenne das Enddatum einer Aktion deshalb immer auch im Text.
 
-Die Click-Through-Rate (CTR) gibt an, wie viele Empfänger, die den Newsletter geöffnet haben, direkt geklickt haben. Der Unterschied zwischen der Klickrate und Click-Through-Rate ist simpel: Bei der Klickrate wird auch berücksichtigt, dass ein Kontakt mehr als einmal auf einen Link klicken kann.
+Schon vorher war die Öffnungsrate unsicher, weil manche Programme Bilder erst nach Freigabe durch den Nutzer laden. Für Entscheidungen solltest du dich deshalb auf Klicks, Konversionen und Umsatz stützen. Prüfe, ob diese Werte sauber erfasst werden, bevor du sie zum Maßstab machst.
 
-### **Abmelderate**
+## Richtwerte aus meiner Erfahrung
 
-Gibt an wie viele Empfänger sich vom Erhalt weiterer Mailings abgemeldet haben. Laut DSGVO muss jedes Mailing zwingend einen Abmeldelink enthalten.
+Aus verschiedenen Unternehmen und Kampagnen habe ich für allgemeine Newsletter ohne besondere Segmentierung diese Bereiche gesehen:
 
-**Abmelderate** (%) = Abmeldungen : (Anzahl der Empfänger – Bounces) \* 100
+| Kennzahl | Bereich |
+| --- | --- |
+| Öffnungsrate | 12 bis 25 % |
+| Klickrate | 1,5 bis 3 % |
+| Abmelderate | 0,05 bis 0,3 % |
+| Hard Bounces | 0,3 bis 0,6 % |
 
-Erfolgsformel: Optimierung der Versandhäufigkeit und des Versandzeitpunkts. Zusätzlich die [Landingpage](/landing-page-aufbau-beispiele-checkliste/) für die Abmeldung überarbeiten beispielsweise durch ein Opt-Over. Dies ist ein Hinweis für andere Kanäle wie Facebook, YouTube oder Instagram sein wo Empfänger ebenfalls Infos erhalten.
+Die Öffnungsraten stammen aus der Zeit vor der Mail Privacy Protection und liegen heute meist höher, ohne dass mehr gelesen wird. Segmentierte Mails erreichen deutlich bessere Werte. Viel wichtiger als jeder Branchenwert ist ohnehin der Vergleich mit deinen eigenen früheren Kampagnen.
 
-### **Zustellrate**
+## So verbesserst du die Werte
 
-Die Zustellrate gibt prozentual an, wie viele Empfänger dein Mailing auch tatsächlich erhalten haben. Weitere Informationen zur Erhöhung der Zustellrate erfährst du unter dem Punkt „Zustellbarkeit“.
+**Zustellrate und Bounces:** saubere Anmeldung per Double-Opt-in, ungültige Adressen sofort entfernen, inaktive Empfänger regelmäßig reaktivieren oder aussortieren. Mehr im Artikel [Zustellbarkeit verbessern](/zustellbarkeit-deiner-mails-verbessern/).
 
-### **Bounces/Bouncerate**
+**Öffnungen, gemessen an Klicks:**
 
-Gibt an bei wie vielen Empfängern das Mailing nicht zugestellt werden konnte?
+- Betreffzeile kurz halten und die wichtigste Botschaft an den Anfang stellen. Auf dem Smartphone ist oft nur der Anfang sichtbar.
+- Einen konkreten Vorteil nennen, Zahlen helfen: „30 % auf alle Laufschuhe, nur bis Sonntag“.
+- Absender passend wählen: Firma für den Newsletter, eine Person für eine persönliche Mail.
+- Den Vorschautext nutzen, der nach dem Betreff angezeigt wird.
+- Versandzeiten testen statt Studien zu folgen. Was für andere gilt, muss für deine Empfänger nicht gelten. Du kannst sie auch fragen, wann sie den Newsletter lesen möchten.
+- Pausieren, wenn es nichts zu sagen gibt. Häufigkeit folgt dem Inhalt, nicht dem Kalender.
 
-Die Bounce Rate sind die Zustellungen, welche  aus unterschiedlichen Gründen fehlgeschlagen sind. Die Kennzahl hat großen Einfluss auf die Zustellbarkeit von Mailings. Es wird hier zwischen Hard Bounces und Soft Bounces unterschieden. Auf diese gehe ich zu einem späteren Zeitpunkt gesondert ein.
+Mehr dazu im Artikel [Die Betreffzeile](/die-betreffzeile-fuer-dein-e-mail-marketing/).
 
-Bounce Rate (%) = Bounces : Anzahl der Empfänger \* 100
+**Klicks:** ein klarer Button mit einer konkreten Handlung, relevante Inhalte je Segment, Texte, die neugierig auf die Zielseite machen. Siehe [23 Tipps für eine bessere Klickrate](/23-tipps-um-deine-e-mail-klickrate-zu-verbessern/).
 
-Kommen wir zu meiner Erfahrung der einzelnen Kennzahlen aus verschiedenen Unternehmen und Mailngs sowie Kampagnen. Die Öffnungsrate eines Newsletters liegt zwischen 12-25%. Die Klickrate liegt zwischen 1,5 und 3%. Die Abmelderate liegt im Bereich von 0,05 und 0,3%. Alleine deswegen musst du deinen Verteiler ausbauen. Die Hard Bounces liegen zwischen 0,3 und 0,6%. Diese Raten beziehen sich meist auf allgemeine Mailings an keine speziellen Segmente. Teste einmal eine Segmentierung und du wirst direkt weit bessere Zahlen erzielen.
+**Abmeldungen:** Versandhäufigkeit prüfen und auf der Abmeldeseite Alternativen anbieten, etwa weniger Mails oder nur bestimmte Themen. Seit Februar 2024 verlangt Google von Massenversendern zudem eine gut sichtbare Abmeldung per Klick. Gründe für Abmeldungen beschreibt der Artikel [12 Gründe für Abmeldungen](/12-gruende-fuer-abmeldungen-und-wie-du-diese-verhindern-kannst/).
 
-Weißt du bereits was [Hard Bounces und Soft Bounces](/hard-bounces-und-soft-bounces/) sind?
+## Was ich davon halte
 
-## Aktualisierung Oktober 2026
+Kennzahlen sind im E-Mail-Marketing leicht zu haben und leicht falsch zu lesen. Die Öffnungsrate war jahrelang die wichtigste Zahl in jedem Bericht. Heute würde ich sie nur noch als groben Hinweis auf die Zustellung nutzen, nicht als Erfolgsmaß.
 
-Seit iOS 15 im Jahr 2021 bietet Apple die Mail Privacy Protection an. Sie lädt Bilder und Zählpixel vorab herunter, sodass eine Mail als geöffnet zählt, auch wenn sie niemand gelesen hat. Die Öffnungsrate ist dadurch künstlich erhöht und nur noch eingeschränkt aussagekräftig ([MarTech](https://martech.org/study-finds-ios-15-is-inflating-email-open-rates/)). Zudem verlangt Google seit Februar 2024 von Massenversendern eine gut sichtbare Abmeldung per Klick in werblichen Mails ([Google](https://support.google.com/a/answer/81126?hl=de)).
+Mein Rat ist, die Kennzahlen vom Ende her zu lesen: Was hat die Mail an Käufen, Anmeldungen oder Anfragen gebracht? Dann zurück zu den Klicks: Wo sind die Leser ausgestiegen? Und erst danach zu Betreff und Zustellung. Wer anders herum anfängt, optimiert oft an einer Zahl, die am Ergebnis nichts ändert.
+
+Weitere Artikel findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
+
+*Quellen: [MarTech: iOS 15 is inflating email open rates](https://martech.org/study-finds-ios-15-is-inflating-email-open-rates/); [Google: Richtlinien für E-Mail-Absender](https://support.google.com/a/answer/81126?hl=de). Dieser Artikel fasst drei frühere Beiträge des Blogs zu Kennzahlen und zur Öffnungsrate zusammen.*

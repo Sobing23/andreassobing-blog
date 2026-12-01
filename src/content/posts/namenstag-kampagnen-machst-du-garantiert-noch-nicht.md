@@ -34,4 +34,4 @@ Die Kampagnen wird zu einem Zeitpunkt X das erste Mal an alle vorhandenen Kunden
 
 Die Kampagne selber sollte nicht jedes Jahr an die gleichen Empfänger gehen, denn dann verliert diese schnell ihren Überraschungseffekt. Vielleicht pausiert du ein Jahr zwischendurch für die Personen, welche sie schon erhalten haben. Du solltest auch darüber nachdenken, wenn du die Kampagne mehrere Jahre laufen willst, dass diese ein neues Layout bekommt und vielleicht die Inhalte umgestellt werden.
 
-Weißt du bereits wie du am [Valentinstag deinen Warenkorb erhöhen kannst](/wie-du-den-warenkorb-am-valentinstag-erhoehen-kannst/)?
+Weißt du bereits wie du am [Valentinstag deinen Warenkorb erhöhen kannst](/e-mail-kampagnen-zu-weihnachten/)?

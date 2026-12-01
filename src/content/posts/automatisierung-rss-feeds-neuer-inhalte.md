@@ -33,7 +33,7 @@ Ich habe diese Möglichkeit ausprobiert und gute Ergebnisse erzielt. Man kann au
 
 Ein ähnliches Verfahren nutzt ja auch Gmail in seinen E-Mail Posteingängen. Hier werden allerdings die Inhalte aufgrund der Präferenzen der Empfänger sowie der empfangenden Mailinhalte ausgespielt.
 
-Lerne auch alles über die Themen [Kampagnen und Automatisierungen](/kampagnen-und-automatisierungen/). Hier ist anfangs ein hoher Zeitaufwand nötig. Dafür sparst du im Laufe der Zeit an Arbeitsschritten.
+Lerne auch alles über die Themen [Kampagnen und Automatisierungen](/mehrstufige-e-mail-kampagnen/). Hier ist anfangs ein hoher Zeitaufwand nötig. Dafür sparst du im Laufe der Zeit an Arbeitsschritten.
 
 ## Ergänzung Oktober 2026
 

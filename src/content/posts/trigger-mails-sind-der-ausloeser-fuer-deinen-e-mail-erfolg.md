@@ -1,73 +1,97 @@
 ---
-title: "Trigger-Mails sind der Auslöser für deinen E-Mail Erfolg"
+title: "Trigger-Mails: Auslöser, Beispiele und Einrichtung Schritt für Schritt"
+seoTitle: "Trigger-Mails: Auslöser, Beispiele und Einrichtung"
 slug: "trigger-mails-sind-der-ausloeser-fuer-deinen-e-mail-erfolg"
 date: 2022-09-23T10:29:32
-updated: 2022-09-23T11:09:31
-description: "Trigger-Mails sind hochpersonalisierte Mails, die zu einem bestimmten Anlass oder Event automatisiert versendet werden."
+updated: 2026-12-02T11:00:00
+description: "Was Trigger-Mails sind, welche zeit- und aktionsbezogenen Auslöser es gibt, negative Trigger wie abgelaufene Gutscheine, ein Steckbrief für jede Mail und typische Fehler bei der Einrichtung."
 image: "/wp-content/uploads/2022/09/macro-g13d3fa887_640.jpg"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/cf66fdb662334bf09c8282a50fcb67de"
 tags:
   - "E-Mail-Marketing"
   - "Kampagnen"
+  - "Automatisierung"
 wpId: 3947
 ---
 
-Kommen wir zu meinen absoluten Lieblings Mailings. Dies sind die sogenannten Trigger-Mails. Diese sind hochpersonalisierte Mails, die zu einem bestimmten Anlass oder Event automatisiert versendet werden. Die Inhalte sind speziell auf dieses Ereignis ausgerichtet. Der Versand wird durch ein bestimmtes Ereignis „getriggert“, das heißt ausgelöst.  Dabei wird der Versandzeitpunkt pro Empfänger individuell bestimmt. Die größte Stärke von Trigger-Mails ist ihre Relevanz.
+Trigger-Mails sind meine Lieblingsmailings. Sie werden automatisch verschickt, sobald ein bestimmtes Ereignis eintritt, und ihr Inhalt ist genau auf dieses Ereignis zugeschnitten. Anders als beim Newsletter entscheidet nicht der Versandplan über den Zeitpunkt, sondern das Verhalten oder die Daten des einzelnen Empfängers. Ihre größte Stärke ist die Relevanz: Die Mail kommt in dem Moment, in dem das Thema für den Empfänger ohnehin aktuell ist.
 
-Durch die Automatisierung sparst du Zeit, Personalaufwand und dadurch Kosten. Trigger-Mailings besitzen ein gutes Kosten-Nutzen-Verhältnis, da diese meist nur einmal angelegt werden und der Versand automatisiert erfolgt. Ich würde dir aber schon empfehlen eine Übersicht aller Trigger-Mailings und deren Auslöser zu erstellen. Diese kontrollierst du dann von Zeit zu Zeit und passt diese gegebenenfalls an.
-
-Zusätzlich generierst du durch die relevanten Inhalte zum richtigen Zeitpunkt mehr Umsatz. Im Vergleich sind das 34% mehr Umsatz und 53% mehr Konvertierungen (Conversions). Die Öffnungs- und Klickraten sind um ein Vielfaches höher als bei einem allgemeinen Newsletter. Die Öffnungsrate lag bei mir insgesamt immer zwischen 40% und 50%. Zudem können Trigger Mails den individuellen Dialog zwischen Unternehmen und Kunde auch nach längerer Pause wiederherstellen.
-
-Achte allerdings darauf, dass die Empfänger nicht zu viele Mailings erhalten. Dies ist ein sogenanntes Marketing Pressure, in dem du Mailings priorisierst und festlegst wie viele Mails der Empfänger am Tag, in der Woche oder im Monat erhält. Auf diesen Punkt gehe ich zu einem späteren Zeitpunkt noch einmal genauer ein.
+Bei mir lagen die Öffnungsraten von Trigger-Mails deutlich über denen des allgemeinen Newsletters, meist zwischen 40 und 50 Prozent. Das war allerdings vor 2021. Seit Apples Mail Privacy Protection sind Öffnungsraten kaum noch vergleichbar, Klicks und Käufe sind die verlässlicheren Kennzahlen.
 
 <div class="video" data-provider="youtube" data-id="rpNZh8wXrv0"></div>
 
-Zusätzlich können Informationen aus dem Shop-System durch eine Anbindung in das Mail-Tool integriert werden. Mit der Anreicherung der Profile ergeben sich weitere Möglichkeiten für Trigger-Mailings. Die einzelnen Anlässe müssen in der Datenbank deines E-Mail-Marketing-Systems in Verbindung zum einzelnen Empfänger gespeichert sein. Bei vielen E-Mail Tools sind die Funktionen für das Versenden von Trigger Mailings bereits vorhanden.
+## Zeitbezogene und aktionsbezogene Auslöser
 
-## Die Vorteile von Trigger-Mails
+| Art | Auslöser | Beispiele |
+| --- | --- | --- |
+| Zeitbezogen | ein Datum oder eine Frist, unabhängig vom Verhalten | Geburtstag, Jahrestag der Anmeldung oder des ersten Kaufs, saisonale Anlässe, ablaufende Frist |
+| Aktionsbezogen | eine Handlung des Empfängers | Anmeldung, Download, Kauf, Warenkorbabbruch, Klick auf einen bestimmten Link, erreichte Umsatzschwelle |
+| Negativ | etwas, das nicht passiert ist oder schlecht lief | Gutschein nicht eingelöst, lange kein Login, schlechte Bewertung |
 
-- Hohe Relevanz
-- Intensiver Kundenkontakt
-- Wertschätzung
-- Umsatzsteigerung
-- Kosteneinsparung
+Die einfachste Form ist der Autoresponder, etwa die Bestätigung, dass eine Kundenanfrage eingegangen ist. Geburtstags- und Jubiläumsmails sind die Klassiker unter den zeitbezogenen Triggern. Für den Geburtstag brauchst du das Datum, und es lohnt sich, bei der Abfrage dazuzuschreiben, wofür du es nutzt: um den Kunden an seinem Tag zu überraschen. Mehrere Trigger-Mails hintereinander ergeben eine Mailstrecke, die im Artikel [E-Mail-Automatisierung](/mehrstufige-e-mail-kampagnen/) beschrieben ist.
 
-Es gibt verschiedene Anlässe für Trigger-Mails. Dies können ein Geburtstag, eine Newsletter Anmeldung, ein Warenkorbabbruch oder die Verfügbarkeit eines bestimmten Produkts sein. Die Mailings können eine einzelne aber auch mehrstufige Kampagnen sein. Bei mehrstufigen Kampagnen nennt man die darauffolgenden E-Mails Follow Up Mails.
+<div class="video" data-provider="youtube" data-id="WllOvYK_tZk"></div>
 
-## Erfolgsfaktoren für deine Trigger-Mails
+## Trigger entlang der Kundenbeziehung
 
-- Aussagekräftige Betreffzeile
-- Zielgruppengerechte Inhalte und Sprache
-- Corporate Identity für das Design
-- Rechtskonforme Einwilligung des Empfängers
-- Gültiges Impressum inklusive Abmeldelink
-- Klare Erkennbarkeit des Absenders (Absender-Adresse)
+| Phase | Ziel | Typische Trigger-Mails |
+| --- | --- | --- |
+| Interessent und Neukunde | Vertrauen aufbauen, ersten Kauf auslösen | Willkommensstrecke, Eröffnungsangebot, kurze Umfrage zu Interessen |
+| Bestandskunde | Beziehung vertiefen | Tipps nach dem Kauf, passendes Zubehör, Treueangebote, Jubiläum |
+| Inaktiver Kunde | zurückgewinnen | Reaktivierung, Hinweis auf Neues, Frage nach dem Grund der Pause |
 
-Es gibt zwei Arten von Trigger-Mails
+Gerade am Anfang einer Beziehung ist die Aufmerksamkeit am höchsten. Wie die erste Mail aussehen sollte, beschreibt der Artikel [Effektive Willkommens-E-Mails](/so-gestaltest-du-effektive-willkommens-e-mails/).
 
-**Zeitbezogene Trigger-Mails**: Diese Mails haben einen zeitlichen Auslöser. Die Daten für den Trigger können fix sein (konkreter Zeitpunkt) wie ein Geburtstag oder ein Jahrestag (Jubiläum), aber auch saisonale Anlässe wie Ostern oder Weihnachten. Ebenfalls kann eine abgelaufene Frist als Auslöser dienen für Erinnerungsmailings oder Kampagnen für die Reaktivierung. Die Auslösung eines Ereignis hängt nicht von der Kundenaktivität ab.
+## Negative Trigger
 
-**Aktionsbezogene Trigger-Mails**: Diese Mails werden durch die Handlung des Nutzers ausgelöst. Als Auslöser könnten der Download eines Artikels oder die Anmeldung zum Newsletter sein. Allerdings kann auch die Öffnung eines Mailings oder das Klicken eines bestimmten Links einen Trigger darstellen. Außerdem kann ein bestimmter Score sowie das Erreichen einer Marke wie Anzahl der Bestellungen oder die Umsatzhöhe als Aktion gelten. Für die Auslösung eines Ereignis muss der Nutzer aktiv werden oder aktiv geworden sein.
+Trigger lassen sich auch umdrehen: Auslöser ist dann etwas, das nicht passiert ist. Zwei Beispiele:
 
-Es gibt drei Lebenszyklus-Phasen. Hier gilt es die jeweiligen Kunden passend anzusprechen:
+**Gutschein nicht eingelöst.** Ein Gutschein läuft in wenigen Tagen ab und wurde noch nicht genutzt. Die Mail erinnert freundlich an das Ablaufdatum und zeigt, wofür er sich eignet. Nach dem Ablauf endet die Strecke. Wer Gutscheine automatisch verlängert, nimmt der Frist ihre Wirkung.
 
-**Interessent oder Neukunde**: Speziell in den ersten acht Wochen kannst du 20 Prozent mehr Öffnungen im Gegensatz zum Gesamtverteiler erzielen. Daher solltest du gerade am Anfang die Versandfrequenz etwas höher gestalten. Kampagnen für dieses Segment können Eröffnungsangebote, Willkommensserien oder Umfragen sein.
+**Schlechte Bewertung.** Jemand gibt in einer Zufriedenheitsumfrage eine niedrige Note. In diese Mail gehört keine Werbung. Bedanke dich für die Offenheit, frage konkret nach und biete einen direkten Kontakt zum Kundenservice an, am besten über eine Adresse, die von Menschen gelesen wird. Ein automatischer Rabatt bei jeder Beschwerde ist dagegen ein Fehler: Kunden lernen, dass sich Kritik lohnt, und das eigentliche Problem bleibt ungelöst.
 
-**Bestandskunde**: Das Ziel ist die Vertiefung der Kundenbeziehung. Dies können Treueangebote oder andere zielgruppenspezifische Angebote sein.
+<div class="video" data-provider="youtube" data-id="8PxRUeaAmA0"></div>
 
-**Inaktiver Kunde**: Hier gilt es den Kunden zum Kauf zu motivieren. Spezielle Anreize können Reaktivierungskampagnen oder Angebote sein.
+## Ein Steckbrief für jede Mail
 
-Bei optimal eingesetzten Trigger-Mails nimmt der Empfänger die Nachricht mit größtmöglicher Aufmerksamkeit wahr. Die zusätzliche Personalisierung der Inhalte fördert zudem beim Leser das Interesse. Versuche kundenzentriert zu denken und stell den Kunden sowie seine Bedürfnisse in den Mittelpunkt
+Damit Trigger-Mails auf Dauer zuverlässig laufen, braucht jede einen kurzen Steckbrief:
 
-## Wie startest du am besten?
+| Feld | Beispiel Kundenjubiläum |
+| --- | --- |
+| Auslöser und Datenfeld | Datum des ersten Kaufs jährt sich |
+| Bedingung für den Versand | gültige Einwilligung |
+| Wartezeit | keine, Versand am Jahrestag |
+| Ausstieg | Abmeldung |
+| Fallback bei fehlenden Daten | Anrede „Hallo“ statt leerem Platzhalter |
+| Verantwortlich | CRM-Team |
+| Letzte Prüfung | jedes Quartal |
 
-- Definiere den Auslöser und welche Art von Trigger Mail du versenden willst?
-- Erstelle die Mail für die Kampagne.
-- Versuche möglichst viel zu personalisieren neben der Anrede und dem Betreff.
-- Erstelle dein Segment der Zielgruppe aus deiner Datenbank
-- Lege den Auslöser in deinem E-Mail Tool fest
-- Überprüfe wiederkehrend den Inhalt deiner Kampagne und passe diesen an
-- Schau dir regelmäßig die Kennzahlen im Reporting für das Trigger-Mailing an
+## Einrichtung Schritt für Schritt
 
-Weißt du wie die [E-Mail entstanden ist](/die-entstehung-der-e-mail-und-dem-e-mail-marketing/)?
+1. **Ereignis wählen.** Nimm eines, das in deinem System sauber erfasst wird. Ist das Datenfeld bei allen Kunden gefüllt und im richtigen Format?
+2. **Bedarf klären.** Was braucht der Empfänger in diesem Moment: eine Erinnerung, eine Hilfe oder ein Angebot?
+3. **Verzögerung festlegen.** Nicht jede Mail muss sofort kommen.
+4. **Ausschlüsse setzen.** Wer inzwischen gekauft hat, bekommt keine Warenkorb-Erinnerung mehr. Kunden mit offener Reklamation bekommen keine Werbung.
+5. **Inhalte dynamisch gestalten.** Platzhalter für Anrede, Produkte oder Datum, jeweils mit einem Fallback.
+6. **Testen.** Lege Testkontakte an, die den Auslöser erfüllen, und prüfe Versand und Darstellung in mehreren E-Mail-Programmen. Viele Werkzeuge bieten dafür eine Vorschau für verschiedene Postfächer.
+7. **Klein anfangen.** Eine einfache Geburtstagsmail mit persönlicher Anrede ist ein besserer Start als eine komplexe Strecke, die nie fertig wird.
+8. **Regelmäßig prüfen.** Preise, Links und Produkte ändern sich, und nach einem Systemwechsel werden Mails manchmal unbemerkt nicht mehr ausgelöst.
+
+<div class="video" data-provider="youtube" data-id="WEkgD79KcXE"></div>
+
+## Worauf du achten musst
+
+- **Werbedruck begrenzen.** Lege fest, wie viele Mails ein Empfänger pro Tag, Woche und Monat höchstens erhält, und welche Trigger Vorrang haben.
+- **Recht beachten.** Für werbliche Trigger-Mails gelten dieselben Regeln wie für jeden Newsletter: Einwilligung, Impressum, Abmeldelink und ein klar erkennbarer Absender. Das ist keine Rechtsberatung.
+- **Gestaltung vereinheitlichen.** Trigger-Mails sollten im Design der Marke erscheinen, damit Empfänger den Absender sofort erkennen.
+
+## Was ich davon halte
+
+Trigger-Mails haben das beste Verhältnis von Aufwand und Wirkung im E-Mail-Marketing. Sie werden einmal angelegt und laufen dann für jeden Empfänger zum passenden Zeitpunkt. Viele Shop-Systeme liefern die nötigen Daten schon mit, und die meisten E-Mail-Werkzeuge haben die Funktion eingebaut.
+
+Die Kehrseite ist, dass sie im Hintergrund laufen und deshalb vergessen werden. Der Steckbrief mit Verantwortlichem und Prüfdatum klingt bürokratisch, ist aber das einfachste Mittel gegen veraltete Gutscheine, tote Links und Anreden wie „Hallo ,“.
+
+Weitere Artikel findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
+
+*Dieser Artikel fasst vier frühere Beiträge des Blogs zu Trigger-Mails zusammen. Ein frühes Whitepaper zum Thema mit 17 Anlässen hatte René Kulka beim E-Mail-Dienstleister optivo veröffentlicht, der heute zu Optimizely gehört.*

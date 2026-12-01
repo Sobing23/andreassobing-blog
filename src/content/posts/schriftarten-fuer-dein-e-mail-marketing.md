@@ -32,7 +32,7 @@ Weitere spannende Einblicke bieten folgende Links:
 
 Ein weiterer spannender Artikel dreht sich um die E-Mail Kennzahlen, genauer gesagt die sogenannte [Bounce Rate](/kennst-du-die-bounce-rate/). Kennst du diese bereits und weißt du warum diese so wichtig für deinen E-Mail Versand ist? Lerne auch den Unterschied zwischen Hard Bounces und Soft Bounces kennen.
 
-Zusätzlich gibt es noch einen Artikel zum Thema E-Mail Versand, genauer gesagt der Zustellbarkeit als Empfehlung. SIeh dir an, wie deine [E-Mails garantiert immer ankommen](/so-kommen-deine-e-mails-bei-den-e-mail-clients-garantiert-an/).
+Zusätzlich gibt es noch einen Artikel zum Thema E-Mail Versand, genauer gesagt der Zustellbarkeit als Empfehlung. SIeh dir an, wie deine [E-Mails garantiert immer ankommen](/zustellbarkeit-deiner-mails-verbessern/).
 
 Und als letzte Empfehlung habe ich etwas zum Thema Ideen und Kreativität. Es geht um das Thema [Scribble](/ein-scribble-sagt-mehr-als-tausend-worte/). Hast du diesen Begriff schon einmal gehört und kannst damit etwas anfangen? Kleiner Tipp: Es geht um das Thema Zeichnen und das dies mit etwas Übung wirklich jeder kann.
 

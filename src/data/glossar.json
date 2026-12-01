@@ -1680,8 +1680,8 @@
   "definition": "Eine dedizierte IP-Adresse wird im E-Mail-Marketing nur für deine eigenen Kampagnen genutzt, während Shared IPs von mehreren Kunden eines Anbieters gemeinsam verwendet werden. Weil die Reputation der versendenden IP-Adresse über die Zustellbarkeit entscheidet, hängt sie so nicht von den Kampagnen anderer Absender ab.",
   "artikel": [
    {
-    "slug": "warum-sich-eine-dedizierte-ip-adresse-fuer-dein-e-mail-marketing-lohnen-kann",
-    "titel": "Warum sich eine dedizierte IP-Adresse für dein E-Mail-Marketing lohnen kann"
+    "slug": "zustellbarkeit-deiner-mails-verbessern",
+    "titel": "E-Mail-Zustellbarkeit verbessern: SPF, DKIM, DMARC, Reputation und Postfachanbieter"
    }
   ],
   "anker": "dedizierte-ip-adresse",
@@ -3544,8 +3544,8 @@
   "definition": "Mail Privacy Protection ist eine Datenschutzfunktion von Apple, die verhindert, dass über Zählpixel bestimmt werden kann, ob und wann eine E-Mail geöffnet wurde. Dazu werden die Grafiken direkt nach dem Versand heruntergeladen und nicht erst beim Öffnen, zusätzlich wird die IP-Adresse maskiert. Dadurch verliert die Öffnungsrate als Kennzahl an Aussagekraft.",
   "artikel": [
    {
-    "slug": "warum-nicht-nur-die-oeffnungsrate-betrachtet-werden-sollte",
-    "titel": "Warum nicht nur die Öffnungsrate betrachtet werden sollte?"
+    "slug": "kennzahlen-im-e-mail-marketing",
+    "titel": "Kennzahlen im E-Mail-Marketing: Öffnungsrate, Klickrate, Bounces und was heute zählt"
    }
   ],
   "anker": "mail-privacy-protection",
@@ -3957,7 +3957,7 @@
   "artikel": [
    {
     "slug": "mehrstufige-e-mail-kampagnen",
-    "titel": "Mehrstufige E-Mail Kampagnen"
+    "titel": "E-Mail-Automatisierung: Mailstrecken vor, während und nach dem Kauf"
    }
   ],
   "anker": "mehrstufige-e-mail-kampagne",
@@ -4224,8 +4224,8 @@
   "definition": "Negative Trigger sind Auslöser für Trigger-Mails, die auf negativen Ereignissen beruhen. Beispiele sind ein nicht eingelöster Gutschein, eine lange Abwesenheit im Online-Shop oder eine schlechte Bewertung. Die daraus entstehenden Kampagnen sind meist Reaktivierungskampagnen.",
   "artikel": [
    {
-    "slug": "negative-trigger-im-e-mail-marketing",
-    "titel": "Negative Trigger im E-Mail Marketing"
+    "slug": "trigger-mails-sind-der-ausloeser-fuer-deinen-e-mail-erfolg",
+    "titel": "Trigger-Mails: Auslöser, Beispiele und Einrichtung Schritt für Schritt"
    }
   ],
   "anker": "negativer-trigger",
@@ -4344,8 +4344,8 @@
   "definition": "Open Time Marketing ist eine Marketingstrategie, bei der Inhalte in Echtzeit genau in dem Moment an den Empfänger geliefert werden, in dem er die Nachricht öffnet. Statt einer statischen Nachricht wird eine dynamische Nachricht versendet, deren Inhalt sich zum Beispiel in einer E-Mail je nach Öffnungszeitpunkt ändert.",
   "artikel": [
    {
-    "slug": "open-time-marketing-der-schluessel-zu-personalisierter-kundenansprache",
-    "titel": "Open Time Marketing: Der Schlüssel zu personalisierter Kundenansprache"
+    "slug": "e-mail-marketing-auf-dem-naechsten-level-wie-ich-den-selligent-e-mail-marketing-award-gewonnen-habe",
+    "titel": "Selligent Award und Versandzeit: Zwei datengetriebene E-Mail-Kampagnen für Brille24"
    }
   ],
   "anker": "open-time-marketing",
@@ -6448,8 +6448,8 @@
     "titel": "Transaktions-E-Mails: Was sie sind und wie du sie richtig nutzt"
    },
    {
-    "slug": "kampagnen-und-automatisierungen",
-    "titel": "Kampagnen und Automatisierungen"
+    "slug": "mehrstufige-e-mail-kampagnen",
+    "titel": "E-Mail-Automatisierung: Mailstrecken vor, während und nach dem Kauf"
    }
   ],
   "anker": "transaktions-e-mail",
@@ -6472,16 +6472,12 @@
   "definition": "Trigger-Mails werden automatisch auf Basis eines Auslösers (Trigger) versendet und enthalten eher langlebige Inhalte. Der Empfang setzt eine Zustimmung per Double-Opt-in voraus, die jederzeit widerrufen werden kann. Weil sie auf Informationen über den Kunden und sein Verhalten beruhen, gelten sie als die effektivsten Mails.",
   "artikel": [
    {
-    "slug": "kampagnen-und-automatisierungen",
-    "titel": "Kampagnen und Automatisierungen"
+    "slug": "mehrstufige-e-mail-kampagnen",
+    "titel": "E-Mail-Automatisierung: Mailstrecken vor, während und nach dem Kauf"
    },
    {
     "slug": "trigger-mails-sind-der-ausloeser-fuer-deinen-e-mail-erfolg",
-    "titel": "Trigger-Mails sind der Auslöser für deinen E-Mail Erfolg"
-   },
-   {
-    "slug": "vorgehen-automatisierte-triggermails",
-    "titel": "Vorgehen Automatisierte Triggermails"
+    "titel": "Trigger-Mails: Auslöser, Beispiele und Einrichtung Schritt für Schritt"
    }
   ],
   "anker": "trigger-mail",
@@ -7109,7 +7105,7 @@
   "artikel": [
    {
     "slug": "zustellbarkeit-deiner-mails-verbessern",
-    "titel": "Zustellbarkeit deiner Mails verbessern"
+    "titel": "E-Mail-Zustellbarkeit verbessern: SPF, DKIM, DMARC, Reputation und Postfachanbieter"
    }
   ],
   "anker": "zustellbarkeit",

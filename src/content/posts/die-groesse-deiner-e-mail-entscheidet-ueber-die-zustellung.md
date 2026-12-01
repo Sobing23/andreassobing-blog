@@ -30,4 +30,4 @@ Große Einsparungen erzielst du bei der Gestaltung deiner HTML Mail. Du wirst si
 
 Dies kannst du umgehen indem du die Texte im Editor oder Notepad zuerst kopierst und dann ohne Formatierungen in deinen HTML Code.  Als  letztes solltest du Leerzeilen und Zeilenumbrüche reduzieren und alle überflüssigen entfernen.
 
-Lerne [weitere Gründe für die Nichtzustellbarkeit](/funf-fehler-die-man-bei-der-e-mail-zustellung-vermeiden-sollte/) kennen
+Lerne [weitere Gründe für die Nichtzustellbarkeit](/zustellbarkeit-deiner-mails-verbessern/) kennen
