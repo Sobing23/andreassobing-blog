@@ -52,7 +52,7 @@ Ob du eine Gute-Nacht-Geschichte über Roboter und Liebe erzählen möchtest, Hi
 
 Das neue Modell revolutioniert die Art und Weise, wie wir mit künstlicher Intelligenz interagieren. Durch die neuen Funktionen und die einfache Integration wird es zu einem unverzichtbaren Werkzeug in deinem digitalen Werkzeugkasten. Nutze die kommenden Wochen, um dich mit den Live-Demos vertraut zu machen.
 
-Sieh dir auch folgenden Beitrag an: [Einleitungen leicht gemacht mit ChatGPT](/einleitungen-leicht-gemacht-mit-chatgpt/)
+Sieh dir auch folgenden Beitrag an: [Einleitungen leicht gemacht mit ChatGPT](/perfekte-strukturierung-mit-chatgpt/)
 
 Schau auch gerne  einmal auf meinen [Youtube Kanal](https://www.youtube.com/@andreassobing) vorbei.
 

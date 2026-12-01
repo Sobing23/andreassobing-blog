@@ -59,7 +59,11 @@ Ein frühes und gut dokumentiertes Beispiel ist Nutella Unica. Für eine limitie
 6. **Regeln aufschreiben.** Eine kurze Richtlinie, welche Werkzeuge für welche Zwecke erlaubt sind und was gekennzeichnet wird, verhindert Wildwuchs.
 7. **Das Team schulen.** Die EU-KI-Verordnung verlangt von Unternehmen, die KI einsetzen, die KI-Kompetenz ihrer Beschäftigten zu fördern. Auch ohne diese Pflicht ist es der wichtigste Hebel: Ein Werkzeug ist nur so gut wie die Person, die es bedient.
 
-Wie du die Anweisungen an Sprachmodelle verbesserst, beschreiben die Artikel im Handbuch-Kapitel [KI im Marketing](/thema/ki/), etwa [Was beim Prompten wichtig ist](/chatgpt-worauf-muss-man-bei-prompts-achten/). Für Recherche mit KI eignet sich die [STORM-Methode](/storm-methode-ki-recherche/).
+Ein einfacher Einstieg ist, einem Sprachmodell bewusst eine Rolle zu geben: als Reiseführer, als Marketingberater, als Gegenspieler in einer Debatte oder als kritischer Leser eines Entwurfs. Die Rolle verändert Perspektive und Tonfall der Antworten. Gerade die Rolle des Kritikers ist im Marketing nützlich, weil sie Schwachstellen in Argumenten und Texten sichtbar macht.
+
+<div class="video" data-provider="youtube" data-id="8P4JVaPpWXM"></div>
+
+Wie du die Anweisungen an Sprachmodelle verbesserst, beschreiben die Artikel im Handbuch-Kapitel [KI im Marketing](/thema/ki/), etwa [Gute Prompts schreiben](/chatgpt-worauf-muss-man-bei-prompts-achten/). Für Recherche mit KI eignet sich die [STORM-Methode](/storm-methode-ki-recherche/).
 
 ## Risiken und Grenzen
 
@@ -78,4 +82,4 @@ Die Zahlen von McKinsey zeigen genau diese Lücke: Fast alle nutzen KI, aber nur
 
 Und ein Punkt, den ich für unterschätzt halte: Die Werbeplattformen optimieren auf das, was du ihnen als Erfolg meldest. Je mehr Entscheidungen die KI übernimmt, desto wichtiger wird es, dass diese Meldung stimmt.
 
-*Quellen: [Bitkom: Erstmals nutzt die Mehrheit der Unternehmen KI](https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-die-Mehrheit-der-Unternehmen-KI) (14. September 2026); [McKinsey: The state of AI in 2026, On the road to ROI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) (25. August 2026); [Google: AI Max for Search campaigns expands globally](https://blog.google/products/ads-commerce/google-ai-max-expands-globally/) (10. September 2025); [Dezeen: Algorithm designs seven million different jars of Nutella](https://www.dezeen.com/2017/06/01/algorithm-seven-million-different-jars-nutella-packaging-design/); [Future of Privacy Forum: AI Act Implementation Timeline](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus). Dieser Artikel fasst zwei frühere Beiträge des Blogs zu KI im Marketing zusammen.*
+*Quellen: [Bitkom: Erstmals nutzt die Mehrheit der Unternehmen KI](https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-die-Mehrheit-der-Unternehmen-KI) (14. September 2026); [McKinsey: The state of AI in 2026, On the road to ROI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) (25. August 2026); [Google: AI Max for Search campaigns expands globally](https://blog.google/products/ads-commerce/google-ai-max-expands-globally/) (10. September 2025); [Dezeen: Algorithm designs seven million different jars of Nutella](https://www.dezeen.com/2017/06/01/algorithm-seven-million-different-jars-nutella-packaging-design/); [Future of Privacy Forum: AI Act Implementation Timeline](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus). Dieser Artikel fasst drei frühere Beiträge des Blogs zu KI im Marketing zusammen.*

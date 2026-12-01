@@ -1,44 +1,91 @@
 ---
-title: "ChatGPT: Worauf muss man bei Prompts achten"
+title: "Gute Prompts schreiben: Aufbau, Promptarten und Beispiele für das Marketing"
+seoTitle: "Gute Prompts schreiben: Aufbau, Arten und Beispiele"
 slug: "chatgpt-worauf-muss-man-bei-prompts-achten"
 date: 2024-02-05T14:26:41
-updated: 2024-02-05T16:31:51
-description: "ChatGPT: Worauf muss man bei Prompts achten. Stell dir vor, du könntest deine Marketingstrategie mit einem Tool revolutionieren."
+updated: 2026-12-02T19:00:00
+description: "Worauf es bei Prompts für ChatGPT und andere Sprachmodelle ankommt: die Bausteine eines guten Prompts, Frage-, Informations- und Aufgabenprompts, Beispiele im Prompt, eine Vorlage für Marketingaufgaben und typische Fehler."
 image: "/wp-content/uploads/2024/02/CHATGPT1.png"
 category: "ki-tools"
 vgwort: "https://vg01.met.vgwort.de/na/20639498c85a4979a7eb8cdebb64ef99"
+tags:
+  - "ChatGPT"
+  - "Prompting"
+  - "Künstliche Intelligenz"
 wpId: 6114
 ---
 
-ChatGPT: Worauf muss man bei Prompts achten. Stell dir vor, du könntest deine Marketingstrategie mit einem Tool revolutionieren, das nicht nur intelligent, sondern auch vielseitig einsetzbar ist. Genau das bietet Chat GPT. In diesem Artikel erfährst du, wie du Chat GPT effektiv für deine Marketingziele einsetzen kannst, von der Erstellung von Inhalten bis hin zur Zielgruppenanalyse.
-
-## Was ist Chat GPT?
-
-[Chat GPT](/wie-man-chatgpt-trainiert-um-deinen-schreibstil-zu-imitieren/) ist ein fortschrittliches KI-Tool, das auf Texterstellung und Informationsverarbeitung spezialisiert ist. Es kann dir helfen, Inhalte zu generieren, Fragen zu beantworten und komplexe Daten zu analysieren.
-
-## Video zu ChatGPT: Worauf muss man bei Prompts achten
+Ein Prompt ist die Anweisung, die du einem Sprachmodell wie ChatGPT, Claude oder Gemini gibst. Die Qualität der Antwort hängt stark davon ab, wie klar diese Anweisung ist. Ein vager Prompt liefert allgemeine Antworten, ein guter Prompt liefert etwas, mit dem du weiterarbeiten kannst. Dieser Artikel zeigt, aus welchen Bausteinen ein guter Prompt besteht, welche Arten es gibt und wie eine Vorlage für Marketingaufgaben aussieht.
 
 <div class="video" data-provider="youtube" data-id="xA0hjYKMWTo"></div>
 
-## Die Bedeutung von präzisen Prompts
+## Die Bausteine eines guten Prompts
 
-Prompts sind Anweisungen oder Fragen, die du an Chat GPT stellst. Sie sind entscheidend für die Qualität der Ergebnisse. Ein gut formulierter Prompt liefert klare und relevante Antworten, während ein vager Prompt zu ungenauen oder irrelevanten Informationen führen kann.
+| Baustein | Frage | Beispiel |
+| --- | --- | --- |
+| Rolle | Aus welcher Sicht soll das Modell antworten? | „Du bist Texterin für einen Onlineshop für Outdoorbekleidung.“ |
+| Aufgabe | Was genau soll herauskommen? | „Schreibe drei Betreffzeilen für den Newsletter zur Herbstkollektion.“ |
+| Kontext | Was muss das Modell wissen? | Zielgruppe, Tonalität, Angebot, was bisher funktioniert hat |
+| Beispiele | Wie sieht ein gutes Ergebnis aus? | zwei Betreffzeilen, die früher gut geklickt wurden |
+| Format | In welcher Form? | „Als Tabelle mit Betreff und Vorschautext, jeweils höchstens 50 Zeichen.“ |
+| Grenzen | Was soll vermieden werden? | „Keine Ausrufezeichen, keine Superlative.“ |
 
-## Tipps für effektive Prompts
+Nicht jeder Prompt braucht alle sechs Bausteine. Aber fast jeder schlechte Prompt lässt einen davon weg, meist den Kontext oder das Format.
 
-1. **Klarheit und Präzision:** Formuliere deine Prompts klar und präzise. Je genauer deine Anfrage, desto besser das Ergebnis.
-2. **Spezifität:** Sei spezifisch in deinen Anfragen. Definiere den Kontext und die Erwartungen genau.
-3. **Relevanz:** Stelle sicher, dass dein Prompt für das gewünschte Ergebnis relevant ist. Der Auslöser, Kontext und die Erwartungen sollten auf das gewünschte Thema oder Problem ausgerichtet sein.
-4. **Einfachheit:** Halte den Prompt einfach und verständlich, um Missverständnisse zu vermeiden.
-5. **Kreativität:** Sei kreativ in deinen Fragen, um spannende und originelle Antworten zu erhalten.
-6. **Geduld:** Chat GPT benötigt manchmal Zeit, um die beste Antwort zu generieren. Sei geduldig und gib dem System Zeit zu arbeiten.
-7. **Feedback:** Wenn du nicht zufrieden mit der Antwort bist, gib Feedback und passe den Prompt an, um bessere Ergebnisse zu erzielen.
+## Drei Arten von Prompts
 
-## Erweiterte Nutzungsmöglichkeiten
+<div class="video" data-provider="youtube" data-id="O-7sOMs741E"></div>
 
-- **Browser Extensions:** Es gibt Browser-Erweiterungen, die Chat GPT direkten Zugang zum Internet ermöglichen, was den Prozess der Informationsbeschaffung vereinfacht.
-- **Zusammenfassung spezifischer Themen:** Du kannst Chat GPT bitten, Informationen zu einem bestimmten Thema innerhalb eines Artikels zusammenzufassen.
+1. **Frageprompts** verlangen eine konkrete Antwort: „Welche Kennzahlen sind für einen Newsletter mit 5.000 Empfängern am aussagekräftigsten?“ Bei Faktenfragen gilt: Antworten prüfen, Sprachmodelle formulieren auch Falsches überzeugend.
+2. **Informationsprompts** liefern Kontext, den das Modell im weiteren Gespräch berücksichtigen soll: „Wir sind ein Familienunternehmen mit drei Läden, unsere Kunden sind überwiegend über 50.“
+3. **Aufgabenprompts** geben eine Handlungsanweisung: „Fasse diesen Bericht in fünf Punkten für die Geschäftsführung zusammen.“
 
-## Fazit
+In der Praxis kombinierst du die drei: Erst Kontext, dann die Aufgabe, dann bei Bedarf Fragen, um das Ergebnis zu verbessern.
 
-Die effektive Nutzung von Chat GPT kann deine Marketingstrategie erheblich verbessern. Durch die Anwendung der oben genannten Tipps kannst du präzise und relevante Informationen erhalten, die deine Inhalte bereichern und deine Zielgruppe ansprechen. Nutze Chat GPT, um deine Marketingziele effizient und kreativ zu erreichen.
+## Was die Anbieter selbst empfehlen
+
+Der Leitfaden von OpenAI für Entwickler nennt einige Grundsätze, die auch im normalen Chat helfen:
+
+- **Beispiele mitgeben.** Ein paar unterschiedliche Beispiele für Eingabe und gewünschtes Ergebnis zeigen dem Modell das Muster besser als jede Beschreibung.
+- **Relevanten Kontext liefern.** Eigene Unterlagen, Daten oder frühere Texte in den Prompt geben, statt auf das Allgemeinwissen des Modells zu hoffen.
+- **Abschnitte klar trennen.** Überschriften, Listen oder Markierungen machen deutlich, wo die Anweisung endet und das Material beginnt.
+- **Je nach Modell unterschiedlich anweisen.** Klassische Modelle profitieren von genauen Schritt-für-Schritt-Anweisungen, sogenannte Reasoning-Modelle eher von einem klaren Ziel, den Weg suchen sie selbst.
+
+## Eine Vorlage für Marketingaufgaben
+
+```
+Rolle: Du bist [Funktion] für [Unternehmen, Branche].
+Ziel: Ich brauche [Ergebnis] für [Zweck].
+Zielgruppe: [wer, was ist ihr wichtig]
+Material: [Text, Daten oder Stichpunkte einfügen]
+Beispiele für gute Ergebnisse: [ein oder zwei Beispiele]
+Format: [Länge, Struktur, Tabelle oder Fließtext]
+Vermeide: [Floskeln, bestimmte Wörter, Tonalität]
+Frage nach, wenn dir Informationen fehlen.
+```
+
+Der letzte Satz ist oft der wertvollste. Er bringt das Modell dazu, Lücken anzusprechen, statt sie mit Annahmen zu füllen.
+
+## Iterieren statt neu anfangen
+
+Das erste Ergebnis ist selten das beste. Statt einen neuen Prompt zu schreiben, lohnt es sich, im selben Gespräch nachzusteuern: „Kürzer“, „sachlicher“, „die zweite Variante, aber mit Preis im Betreff“. Ein bewährter Ansatz ist auch, das Modell selbst nach Verbesserungen am Prompt zu fragen oder es zuerst eine Gliederung erstellen zu lassen, bevor es den Text schreibt. Mehr dazu in den Artikeln [Strukturieren mit ChatGPT](/perfekte-strukturierung-mit-chatgpt/) und [Ideenfindung mit ChatGPT](/kreative-ideenfindung-mit-chat-gpt/).
+
+<div class="video" data-provider="youtube" data-id="YGnJg--GJ2E"></div>
+
+## Typische Fehler
+
+- **Zu allgemein.** „Schreib einen Blogartikel über Marketing“ liefert Durchschnitt.
+- **Kein Material.** Wer keine eigenen Informationen mitgibt, bekommt allgemeines Wissen zurück, im schlimmsten Fall erfundene Fakten.
+- **Fakten ungeprüft übernehmen.** Zahlen, Zitate und Quellen aus einem Sprachmodell müssen immer an der Originalquelle geprüft werden.
+- **Vertrauliches eingeben.** Kundendaten und interne Unterlagen gehören nur in Werkzeuge, deren Bedingungen das erlauben.
+- **Den einen Superprompt suchen.** Es gibt keinen Prompt, der alle anderen übertrifft. Es gibt nur Prompts, die zur Aufgabe passen.
+
+## Was ich davon halte
+
+Prompts werden oft wie Zaubersprüche behandelt, die man sammeln und kopieren kann. Ich halte das für einen Irrweg. Ein guter Prompt ist im Kern ein gutes Briefing: Er sagt, wer was für wen in welcher Form braucht, und gibt das nötige Material mit. Wer gute Briefings für Agenturen oder Kollegen schreiben kann, schreibt auch gute Prompts.
+
+Mit jeder neuen Modellgeneration werden die Modelle toleranter gegenüber unklaren Anweisungen. Den Kontext und das eigene Material kann ihnen aber niemand abnehmen. Darin liegt der eigentliche Unterschied zwischen einem mittelmäßigen und einem brauchbaren Ergebnis.
+
+Weitere Artikel findest du im Handbuch-Kapitel [KI im Marketing](/thema/ki/).
+
+*Quellen: [OpenAI: Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering). Dieser Artikel fasst drei frühere Beiträge des Blogs zu Prompts zusammen.*

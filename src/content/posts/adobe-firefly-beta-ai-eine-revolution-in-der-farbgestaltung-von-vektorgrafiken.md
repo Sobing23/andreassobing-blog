@@ -17,7 +17,7 @@ Zunächst einmal, was ist eine SVG-Datei? SVG steht für Scalable Vector Graphic
 
 <div class="video" data-provider="youtube" data-id="r2HYUh7_u74"></div>
 
-Vector Recoloring in [Adobe Firefly](/mit-adobe-firefly-text-to-image-perfektionieren/) ermöglicht es dir, die Farben in deinen SVG-Dateien schnell und einfach zu ändern. Du kannst eine SVG-Datei hochladen und dann verschiedene Farbvarianten generieren. Du kannst sogar die Farben mischen, um eine ganz neue Farbpalette zu erstellen. Es ist super einfach und schnell, und du kannst die Ergebnisse sofort sehen.
+Vector Recoloring in [Adobe Firefly](/adobe-firefly-generative-fill/) ermöglicht es dir, die Farben in deinen SVG-Dateien schnell und einfach zu ändern. Du kannst eine SVG-Datei hochladen und dann verschiedene Farbvarianten generieren. Du kannst sogar die Farben mischen, um eine ganz neue Farbpalette zu erstellen. Es ist super einfach und schnell, und du kannst die Ergebnisse sofort sehen.
 
 Aber das ist noch nicht alles. Du kannst auch "Simple Prompts" verwenden, um die Farben in deiner Grafik zu ändern. Zum Beispiel könntest du "blue and red" eingeben, und Firefly würde deine Grafik in verschiedenen Blau- und Rottönen darstellen. Du kannst sogar Hexadezimalcodes für Farben eingeben, um genau die Farben zu bekommen, die du willst.
 

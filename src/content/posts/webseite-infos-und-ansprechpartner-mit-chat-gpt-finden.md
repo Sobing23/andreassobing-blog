@@ -13,7 +13,7 @@ Stell dir vor, du bist im Vertrieb und suchst nach effizienten Wegen, um potenzi
 
 ## Was ist Chat GPT?
 
-Chat GPT ist ein fortschrittliches KI-Tool, das auf [Texterstellung](/content-outline-mit-chatgpt/) und Informationsrecherche spezialisiert ist. Es kann dir helfen, schnell Informationen über Unternehmen, deren Produkte, Geschäftsführer und Kontaktinformationen zu finden.
+Chat GPT ist ein fortschrittliches KI-Tool, das auf [Texterstellung](/perfekte-strukturierung-mit-chatgpt/) und Informationsrecherche spezialisiert ist. Es kann dir helfen, schnell Informationen über Unternehmen, deren Produkte, Geschäftsführer und Kontaktinformationen zu finden.
 
 ## Video zu ChatGPT Vertriebsstrategie
 

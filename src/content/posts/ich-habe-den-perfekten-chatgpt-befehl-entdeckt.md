@@ -50,4 +50,4 @@ Antwortformat (falls erforderlich): Schreibe es in einen einfachen Absatz oder e
 
 **Perfekte Eingabeaufforderung: "Ich bin ein Softwareentwickler und arbeite an einem Python-Projekt. Kannst du erklären, wie man die Ausnahmebehandlung in Python implementiert? Schreibe es in einem einfachen Absatz oder einer Liste.**"
 
-Sieh dir auch meinen [ChatGPT Artikel zum Thema ChatGPT Prompts erstellen](/der-ultimative-chatgpt-prompt-uebertrifft-alle-anderen/) an.
+Sieh dir auch meinen [ChatGPT Artikel zum Thema ChatGPT Prompts erstellen](/chatgpt-worauf-muss-man-bei-prompts-achten/) an.

@@ -1,60 +1,87 @@
 ---
-title: "Kreative Ideenfindung mit Chat GPT"
+title: "Ideenfindung mit ChatGPT: Themen, Kampagnen und Leitfäden für ein neues Produkt"
+seoTitle: "Ideenfindung mit ChatGPT: Themen und Leitfäden"
 slug: "kreative-ideenfindung-mit-chat-gpt"
 date: 2023-12-01T10:55:08
-updated: 2023-12-01T14:09:40
-description: "In diesem Artikel zeige ich dir, wie du Chat GPT für die Ideenfindung im Bereich Vitaminwasser-Marketing nutzen kannst."
+updated: 2026-12-02T20:00:00
+description: "Wie du mit ChatGPT Ideen für Inhalte, Kampagnen und Ratgeber zu einem Produkt entwickelst, am Beispiel eines Vitaminwassers: Prompts, Auswahl der Ideen, ein Leitfaden als Inhaltsformat und worauf du rechtlich achten musst."
 image: "/wp-content/uploads/2023/11/maxresdefault1.jpg"
 category: "ki-tools"
 vgwort: "https://vg08.met.vgwort.de/na/2694b7c0f8b24256bd86333a9b6dbe67"
+tags:
+  - "ChatGPT"
+  - "Ideenfindung"
+  - "Content-Marketing"
 wpId: 5855
 ---
 
-Stell dir vor, du bist Hersteller eines neuen Vitaminwassers und möchtest dieses Produkt auf dem Markt einführen und bekannt machen. Wie gehst du vor? Hier kommt Chat GPT ins Spiel, ein Tool, das dir hilft, kreative und zielgerichtete Marketingideen zu entwickeln. In diesem Artikel zeige ich dir, wie du Chat GPT für die Ideenfindung im Bereich Vitaminwasser-Marketing nutzen kannst.
-
-## **Was ist Chat GPT?**
-
-[Chat GPT](/was-ist-chatgpt/) ist ein fortschrittliches KI-Tool, das auf Texterstellung und Ideengenerierung spezialisiert ist. Es kann dir helfen, Inhalte zu kreieren, die genau auf dein Produkt und deine Zielgruppe zugeschnitten sind.
-
-## Video zu Kreative Ideenfindung mit Chat GPT
+Leere Seite, neues Produkt, keine Idee: Für diesen Moment sind Sprachmodelle wie ChatGPT gemacht. Sie liefern in Sekunden Dutzende Vorschläge, aus denen du die brauchbaren auswählst. Die Qualität hängt davon ab, wie gut du das Modell fütterst und wie streng du anschließend auswählst. Dieser Artikel zeigt das an einem durchgehenden Beispiel: Ein Hersteller bringt ein neues Vitaminwasser auf den Markt.
 
 <div class="video" data-provider="youtube" data-id="uj3MEm9471I"></div>
 
-## **Ideenfindung mit Chat GPT:**
+## Schritt 1: Ideen sammeln lassen
 
-Stell dir vor, du fragst Chat GPT nach Ideen für Blogbeiträge über Vitaminwasser. Hier sind einige Vorschläge, die Chat GPT generieren könnte:
+Ein erster Prompt kann so aussehen:
 
-1. ### **Die Geschichte des Vitaminwassers:**
+```
+Wir bringen ein Vitaminwasser auf den Markt. Zielgruppe: sportlich
+aktive Menschen zwischen 25 und 40, die auf Zucker achten.
+Schlage 15 Themen für Blogartikel und Social-Media-Beiträge vor.
+Ordne sie nach Phase: Aufmerksamkeit, Interesse, Kaufentscheidung.
+```
 
-   - Schreibe über die Entstehung von Vitaminwasser und seine Entwicklung über die Jahre.
-2. ### **Die Vorteile von Vitaminwasser:**
+Typische Vorschläge sind dann:
 
-   - Untersuche die gesundheitlichen Vorteile von Vitaminwasser im Vergleich zu herkömmlichen Softdrinks.
-3. ### **DIY Vitaminwasser Rezepte:**
+| Phase | Ideen |
+| --- | --- |
+| Aufmerksamkeit | Geschichte des Produkts, Geschmackstests, Rezepte zum Selbermachen |
+| Interesse | Vergleich mit Softdrinks und Sportgetränken, Mythen und Fakten, Inhaltsstoffe erklärt |
+| Kaufentscheidung | Markenvergleich, Erfahrungsberichte, Bezugsquellen |
 
-   - Biete Anleitungen, wie man zu Hause eigenes Vitaminwasser zubereiten kann.
-4. ### **Vitaminwasser und Sport:**
+## Schritt 2: Auswählen und schärfen
 
-   - Erforsche, wie Vitaminwasser Athleten bei der Hydratation und Leistungssteigerung helfen kann.
-5. ### **Die Wissenschaft hinter Vitaminwasser:**
+Die erste Liste ist fast immer zu allgemein. Jetzt beginnt die eigentliche Arbeit:
 
-   - Erkläre die wissenschaftlichen Grundlagen und Umweltaspekte von Vitaminwasser.
-6. ### **Geschmackstests und Vergleiche:**
+1. **Streichen,** was jeder Wettbewerber auch schreiben könnte.
+2. **Nachfragen,** welche Ideen zur eigenen Marke und zu vorhandenem Wissen passen, etwa Interviews mit dem eigenen Lebensmitteltechniker.
+3. **Verfeinern lassen:** „Mach aus Idee 4 drei unterschiedliche Formate: Artikel, kurzes Video, Infografik.“
+4. **Gegenperspektive einholen:** „Was würde ein skeptischer Leser an diesen Themen kritisieren?“
 
-   - Vergleiche verschiedene Marken und Geschmacksrichtungen von Vitaminwasser.
-7. ### **Vitaminwasser und Gewichtsmanagement:**
+Hilfreich sind dabei klassische Kreativitätstechniken, die du dem Modell vorgeben kannst, etwa die [SCAMPER-Methode](/die-scamper-methode-kreativitaet-trifft-strategie/).
 
-   - Erforsche, ob Vitaminwasser zur Gewichtskontrolle beitragen kann.
-8. ### **Mythen und Fakten über Vitaminwasser:**
+## Schritt 3: Ein Leitfaden als Inhaltsformat
 
-   - Kläre verbreitete Mythen auf und stelle die Fakten klar.
+<div class="video" data-provider="youtube" data-id="IGe6cwCAPWM"></div>
 
-## **Tipps für die Nutzung von Chat GPT:**
+Aus den Ideen kann ein umfassender Leitfaden werden, der als Ratgeber auf der Website, als PDF gegen eine Newsletter-Anmeldung oder als Grundlage für viele kleinere Beiträge dient. Eine Gliederung, die ein Modell dafür vorschlagen könnte:
 
-- **Sei spezifisch:** Je genauer deine Anfrage, desto besser die Ergebnisse.
-- **Experimentiere:** Probiere verschiedene Themen und Formate aus.
-- **Personalisiere die Inhalte:** Nutze die Vorschläge als Ausgangspunkt und passe sie an deine Marke an.
+1. Was ist Vitaminwasser, und wie ist es entstanden?
+2. Zutaten und Geschmacksrichtungen
+3. Vergleich mit Wasser, Softdrinks und Sportgetränken
+4. Wann es sinnvoll ist und wann nicht
+5. Nachhaltigkeit: Verpackung und Transport
+6. Selbst gemacht: Rezepte für zu Hause
+7. Fazit und Bezugsquellen
 
-## **Fazit:**
+Wie du eine Gliederung prüfst und ausbaust, beschreibt der Artikel [Texte mit ChatGPT gliedern](/perfekte-strukturierung-mit-chatgpt/). Wie aus einem großen Inhalt viele kleine werden, zeigt das [Wasserfall-Prinzip](/wasserfall-prinzip-macht-mehr-aus-deinem-content/).
 
-Mit Chat GPT kannst du kreative und informative Inhalte für dein Vitaminwasser-Marketing erstellen. Diese Inhalte können das Bewusstsein für dein Produkt steigern und gleichzeitig wertvolle Informationen für deine Zielgruppe bieten. Nutze Chat GPT, um deinem Marketing einen frischen und innovativen Ansatz zu verleihen.
+## Vorsicht bei Gesundheitsversprechen
+
+Gerade bei Lebensmitteln schlagen Sprachmodelle gerne Themen wie „gesundheitliche Vorteile“ oder „Gewichtsmanagement“ vor. In der EU dürfen gesundheitsbezogene Angaben zu Lebensmitteln nur gemacht werden, wenn sie nach der Health-Claims-Verordnung zugelassen sind. Ein Blogartikel über die angebliche Wirkung eines Getränks kann schnell zur unzulässigen Werbung werden. Lass solche Inhalte vor der Veröffentlichung prüfen. Das ist keine Rechtsberatung.
+
+## Typische Fehler
+
+- **Die erste Liste übernehmen.** Sie enthält die naheliegenden Ideen, und die haben alle.
+- **Ohne Zielgruppe fragen.** „Ideen für Vitaminwasser“ liefert andere Vorschläge als „Ideen für Läuferinnen, die auf Zucker achten“.
+- **Fakten nicht prüfen.** Geschichten über die Entstehung eines Produkts oder einer Kategorie erfinden Sprachmodelle gerne dazu.
+- **Nur Texte denken.** Frag ausdrücklich auch nach Formaten wie Video, Umfrage, Aktion oder Kooperation.
+
+## Was ich davon halte
+
+Für die Ideenfindung sind Sprachmodelle ein guter Sparringspartner, aber kein guter Ideengeber. Sie liefern zuverlässig das Erwartbare, und genau das hilft: Wenn man die erwartbaren Ideen gesehen hat, fällt es leichter, sich davon abzusetzen. Die wirklich guten Ideen entstehen meist im zweiten Schritt, wenn eigenes Wissen über Produkt und Kunden dazukommt.
+
+Deshalb mein Rat: Lass das Modell die Breite liefern und konzentriere dich selbst auf die Auswahl. Die Frage „Welche dieser Ideen kann nur unsere Marke umsetzen?“ ist wertvoller als jeder weitere Prompt.
+
+Weitere Artikel findest du im Handbuch-Kapitel [KI im Marketing](/thema/ki/).
+
+*Quellen: [Europäische Kommission: Health Claims](https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims_en). Dieser Artikel fasst zwei frühere Beiträge des Blogs zu Ideenfindung und Leitfäden mit ChatGPT zusammen.*

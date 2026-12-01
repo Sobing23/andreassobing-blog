@@ -1,28 +1,69 @@
 ---
-title: "Adobe Firefly Generative Fill: Ein Guide zur magischen Bildbearbeitung"
-seoTitle: "Adobe Firefly Generative Fill: Bilder mit KI bearbeiten"
+title: "Adobe Firefly: Text zu Bild und Generative Fill für das Marketing"
+seoTitle: "Adobe Firefly: Text zu Bild und Generative Fill"
 slug: "adobe-firefly-generative-fill"
 date: 2023-06-02T10:50:33
-updated: 2023-06-02T10:51:56
-description: "Heute möchte ich euch in die magische Welt der Bildbearbeitung mit Adobe Firefly Generative Fill einführen."
+updated: 2026-12-02T21:00:00
+description: "Was Adobe Firefly kann: Bilder aus Text erzeugen und mit Generative Fill Objekte entfernen oder ergänzen. Dazu Trainingsdaten und kommerzielle Nutzung, Content Credentials, Tipps für Prompts und Grenzen."
 image: "/wp-content/uploads/2023/06/6ce4f8a4d51bbe9c49161.jpg"
 category: "ki-tools"
 vgwort: "https://vg05.met.vgwort.de/na/c8246e1137bc4050a111d587cbc37a9c"
+tags:
+  - "Adobe Firefly"
+  - "Bildbearbeitung"
+  - "Generative KI"
 wpId: 4645
 ---
 
-Heute möchte ich euch in die magische Welt der Bildbearbeitung mit Adobe Firefly Generative Fill einführen. Dieses fantastische Tool befindet sich noch in der Beta-Phase, aber es hat bereits beeindruckende Funktionen, die eure Kreativität auf ein neues Level heben können.
+Adobe Firefly ist die Familie generativer KI-Modelle von Adobe. Sie erzeugt Bilder aus Textbeschreibungen und steckt in Programmen wie Photoshop, etwa in der Funktion Generative Fill, mit der sich Bildteile entfernen, ersetzen oder ergänzen lassen. Ich habe beides schon in der Testphase 2023 ausprobiert. Dieser Artikel zeigt, was Firefly kann, was es von anderen Bildgeneratoren unterscheidet und worauf du im Marketing achten solltest.
 
-Stell dir vor, du könntest Objekte aus einem Bild entfernen oder neue hinzufügen, einfach indem du mit einem Pinsel malst. Ja, du hast richtig gehört! Mit Adobe Firefly Generative Fill ist das möglich. In einem kürzlich veröffentlichten Video demonstriert Andreas Sobing, wie man diese Funktion optimal nutzen kann, von den Grundlagen bis hin zu fortgeschrittenen Techniken.
+## Von der Beta zum Werkzeug im Alltag
+
+Adobe stellte Firefly im Frühjahr 2023 als Beta vor. Im September 2023 kam die kommerzielle Freigabe, zusammen mit Generative Fill in Photoshop. Seitdem ist Firefly fester Bestandteil der Adobe-Programme und als eigene Webanwendung verfügbar.
+
+## Text zu Bild
+
+<div class="video" data-provider="youtube" data-id="sCLKvjwnO3o"></div>
+
+Mit Text to Image beschreibst du ein Motiv, und Firefly erzeugt mehrere Varianten. Stil, Farbe, Licht und Bildausschnitt lassen sich über die Beschreibung und über Einstellungen steuern.
+
+Worauf es dabei ankommt:
+
+- **Klare und genaue Beschreibungen.** Motiv, Umgebung, Licht und Stil benennen. „Kaffeetasse auf Holztisch, Morgenlicht, Nahaufnahme, natürliche Farben“ liefert mehr als „Kaffee“.
+- **Varianten vergleichen.** Mehrere Ergebnisse erzeugen und das beste weiterentwickeln.
+- **Ergebnisse prüfen.** Hände, Schrift und kleine Details sind häufige Fehlerquellen.
+
+## Generative Fill: Bildteile entfernen und ergänzen
 
 <div class="video" data-provider="youtube" data-id="LXBcKzMNArc"></div>
 
-Er beginnt mit der Demonstration, wie man einen Leuchtturm aus einem Bild entfernt. Mit ein paar einfachen Pinselstrichen und einem Klick auf "Entfernen" verschwindet der Leuchtturm, als wäre er nie da gewesen. Aber das ist noch nicht alles. Mit Adobe Firefly Generative Fill kannst du auch neue Elemente zu deinem Bild hinzufügen. Andreas zeigt, wie man eine Skyline, ein Haus und sogar ein Flugzeug hinzufügt. Und das Beste daran? Du kannst die Größe des Pinsels anpassen und verschiedene Versionen deines bearbeiteten Bildes erstellen.
+Generative Fill arbeitet mit einem vorhandenen Bild. Du markierst einen Bereich mit dem Pinsel oder einer Auswahl und lässt ihn füllen:
 
-Jetzt fragst du dich vielleicht: "Klingt das nicht ein bisschen kompliziert?" Keine Sorge! Adobe hat dafür gesorgt, dass diese Funktion benutzerfreundlich ist. Du musst kein Profi sein, um sie zu nutzen. Mit ein wenig Übung wirst du in der Lage sein, beeindruckende Bilder zu erstellen, die deine Zielgruppe begeistern werden.
+- **Entfernen:** Ein störendes Objekt, etwa ein Leuchtturm am Horizont, verschwindet, und der Hintergrund wird passend ergänzt.
+- **Hinzufügen:** In den markierten Bereich wird ein neues Element eingefügt, das du per Text beschreibst.
+- **Erweitern:** Ein Bild wird über den Rand hinaus ergänzt, zum Beispiel um aus einem Hochformat ein Querformat für ein Banner zu machen.
 
-Es ist wichtig zu beachten, dass Adobe Firefly Generative Fill noch in der Beta-Phase ist. Das bedeutet, dass es noch Raum für Verbesserungen gibt. Aber auch in seiner aktuellen Form bietet es beeindruckende Möglichkeiten. Andreas ist begeistert von den Funktionen und freut sich auf zukünftige Updates.
+Gerade das Erweitern spart im Marketing Zeit, weil sich ein Motiv so für verschiedene Formate anpassen lässt, ohne neu zu fotografieren.
 
-Zusammenfassend lässt sich sagen, dass Adobe Firefly Generative Fill ein leistungsstarkes Werkzeug ist, das dir hilft, deine Kreativität in der Bildbearbeitung zu entfesseln. Es ist einfach zu bedienen und bietet eine Vielzahl von Funktionen, die dir helfen, einzigartige und ansprechende Bilder zu erstellen. Also, worauf wartest du noch? Tauche ein in die Welt der Bildbearbeitung mit Adobe Firefly Generative Fill und entdecke, was du mit ein paar Pinselstrichen erreichen kannst!
+## Was Firefly von anderen unterscheidet
 
-Erfahre auch  wie du mit [Adobe Firefyl Text-to-Image](/mit-adobe-firefly-text-to-image-perfektionieren/) deine Bilder zum Leben erweckst.
+Adobe betont, dass die Firefly-Modelle mit Bildern trainiert wurden, an denen Adobe die Rechte hat, etwa aus Adobe Stock, sowie mit gemeinfreien und offen lizenzierten Inhalten. Adobe vermarktet Firefly deshalb als sicher für die kommerzielle Nutzung und bietet Geschäftskunden eine Freistellung bei Ansprüchen wegen geistigen Eigentums an. Außerdem versieht Adobe Firefly-Bilder standardmäßig mit Content Credentials, also Herkunftsangaben, die zeigen, dass und womit ein Bild erzeugt wurde.
+
+Für Unternehmen, die generierte Bilder in Werbung einsetzen wollen, ist das ein echter Unterschied zu Generatoren, deren Trainingsdaten unklar sind. Die rechtliche Prüfung im Einzelfall ersetzt es nicht. Das ist keine Rechtsberatung.
+
+## Grenzen
+
+- **Kreativität aus Daten.** Firefly kombiniert Gelerntes. Eine eigenständige Bildidee muss vom Menschen kommen.
+- **Ähnlichkeiten.** Auch ein Modell mit lizenzierten Daten kann Ergebnisse liefern, die bekannten Motiven oder Marken ähneln. Prüfe vor der Veröffentlichung.
+- **Kennzeichnung.** Nach der EU-KI-Verordnung gelten Transparenzpflichten für künstlich erzeugte Inhalte. Prüfe, was für deine Bilder gilt.
+- **Echte Produkte.** Ein generiertes oder stark verändertes Produktbild, das nicht der Wirklichkeit entspricht, ist irreführend.
+
+## Was ich davon halte
+
+Generative Fill war für mich die überzeugendste KI-Funktion für die praktische Bildarbeit, weil sie eine alltägliche Aufgabe löst: Ein gutes Foto hat einen Fehler oder das falsche Format. Was früher mühsame Retusche war, dauert jetzt Sekunden.
+
+Bei Text zu Bild ist mein Urteil gemischter. Die Ergebnisse sind gut, aber oft austauschbar, weil viele dieselben Werkzeuge mit ähnlichen Beschreibungen nutzen. Für Hintergründe, Platzhalter und Entwürfe ist das hilfreich, für das Motiv, das eine Marke prägen soll, würde ich weiterhin auf eigene Fotos setzen.
+
+Wie Bilder in Newslettern wirken, beschreibt der Artikel [Bilder in E-Mails](/was-ist-das-richtige-bild-text-verhaeltnis-in-e-mails/).
+
+*Quellen: [Computerworld: Adobe generative AI tool Firefly is now generally available](https://www.computerworld.com/article/3706648/adobe-generative-ai-tool-firefly-is-now-generally-available.html); [Adobe: Our approach to generative AI with Firefly](https://www.adobe.com/fireflyapproach). Dieser Artikel fasst zwei frühere Beiträge des Blogs zu Adobe Firefly zusammen.*

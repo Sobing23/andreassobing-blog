@@ -28,7 +28,7 @@ Allerdings gibt es auch ein paar Nachteile. Einer davon ist, dass du in der Vors
 
 Trotz dieser Nachteile empfehle ich dir, Synthesia selbst auszuprobieren. Du kannst dir einen Account erstellen und wenn du mehr testen möchtest, kannst du einen monatlichen Zahlungsplan einrichten und diesen nach 12 Tagen wieder kündigen, wenn du möchtest.
 
-Kennst du bereits [Adobe Firefly](/mit-adobe-firefly-text-to-image-perfektionieren/) und dessen Funktionen? Oder lerne etwas über die [Google KI Bard](/entdecke-die-moeglichkeiten-von-googles-neuer-ki-google-bard/).
+Kennst du bereits [Adobe Firefly](/adobe-firefly-generative-fill/) und dessen Funktionen? Oder lerne etwas über die [Google KI Bard](/entdecke-die-moeglichkeiten-von-googles-neuer-ki-google-bard/).
 
 Tauche ein in die Welt der KI und entdecke, wie [ChatGPT-4 und seine innovativen Plugins](/wie-chatgpt-4-und-seine-plugins-die-welt-veraendern/) unseren Alltag verändern.
 
