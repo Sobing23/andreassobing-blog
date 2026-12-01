@@ -1,45 +1,94 @@
 ---
-title: "Kundenabwanderungsrate - wie man sie berechnet und was sie bedeutet"
-seoTitle: "Kundenabwanderungsrate: Berechnung und Bedeutung"
+title: "Churn Rate: Kundenabwanderung berechnen, verstehen und senken"
+seoTitle: "Churn Rate: Kundenabwanderung berechnen und senken"
 slug: "kundenabwanderungsrate-wie-man-sie-berechnet-und-was-sie-bedeutet"
 date: 2023-03-20T13:08:45
-description: "Die Kundenabwanderungsrate gibt an, wie viele Kunden innerhalb eines bestimmten Zeitraums das Unternehmen verlassen haben."
+updated: 2026-12-03T13:20:00
+description: "Was die Churn Rate ist und wie du sie berechnest: Kunden- und Umsatz-Churn, Net Revenue Retention, monatliche und jährliche Werte, Kohortenanalyse, Ursachen für Kündigungen, Frühwarnzeichen und Maßnahmen gegen Abwanderung."
 image: "/wp-content/uploads/2023/03/lego-gd57ce7229_6402.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/8cb6cfaae1d547c49d78427871631916"
+tags:
+  - "Kennzahlen"
+  - "Kundenbindung"
+  - "Churn"
 wpId: 4326
 ---
 
-Kundenabwanderungsrate oder auch Churn Rate genannt, ist ein wichtiger Indikator für jedes Unternehmen. Sie gibt an, wie viele Kunden innerhalb eines bestimmten Zeitraums (z.B. eines Jahres) das Unternehmen verlassen haben.
+Neue Kunden zu gewinnen kostet Geld. Wenn sie schnell wieder gehen, ist dieses Geld verloren. Die **Kundenabwanderungsrate**, englisch Churn Rate, misst, wie viele Kunden in einem Zeitraum kündigen oder nicht mehr kaufen. Sie ist eine der wichtigsten Kennzahlen für alle Geschäftsmodelle mit wiederkehrenden Umsätzen, von Abonnements über Software bis zu Mobilfunkverträgen. Ihren Ursprung hat sie in der Telekommunikationsbranche, wo der Wechsel von Kunden zwischen Anbietern früh ein großes Thema war.
 
-Eine hohe Churn Rate kann ein Zeichen dafür sein, dass das Unternehmen Schwierigkeiten hat, Kunden langfristig zu binden. Eine niedrige Churn Rate hingegen deutet darauf hin, dass Kunden dem Unternehmen treu bleiben und es schaffen, sie langfristig zu binden.
+## Die Formel
 
-## Herkunft der Kundenabwanderungsrate
+**Churn Rate = verlorene Kunden im Zeitraum ÷ Kunden zu Beginn des Zeitraums × 100**
 
-Der Ursprung der Kundenabwanderungsrate liegt in der Telekommunikationsbranche, in der es wichtig ist, Kunden langfristig zu binden. Heutzutage ist die Churn Rate jedoch in vielen Branchen eine wichtige Kennzahl, da jedes Unternehmen bestrebt ist, seine Kunden langfristig zu binden.
+Beispiel: Ein Anbieter einer Abo-Box hat am 1. März 2.500 Kunden. Im März kündigen 100. Die Churn Rate für März liegt bei 4 Prozent.
 
-## Berechnung der Kundenabwanderungsrate
+Neukunden aus dem März zählen dabei nicht zur Basis, sonst würde die Rate kleiner erscheinen, als sie ist.
 
-Die Churn Rate wird in der Regel berechnet, indem die Anzahl der Kunden, die das Unternehmen innerhalb eines bestimmten Zeitraums verlassen haben, durch die Gesamtzahl der Kunden zu Beginn des Zeitraums dividiert wird. Wenn ein Unternehmen beispielsweise zu Beginn des Jahres 1 000 Kunden hatte und im Laufe des Jahres 200 Kunden verloren hat, beträgt die Churn Rate 20 %.
+## Monatlich und jährlich
 
-Es gibt verschiedene Maßnahmen, die Unternehmen ergreifen können, um die Kundenabwanderung zu verringern. Eine Möglichkeit besteht darin, den Kundenservice zu verbessern, um sicherzustellen, dass die Kunden mit dem Unternehmen zufrieden sind. Ein weiterer Ansatz ist die Kundenbindung durch Anreize wie exklusive Angebote oder Treueprogramme. Auch regelmäßige Kundenbefragungen können dazu beitragen, Schwachstellen im Unternehmen aufzudecken und die Kundenbedürfnisse besser zu verstehen.
+Monatliche Werte lassen sich nicht einfach mit zwölf multiplizieren. Bei 4 Prozent monatlicher Abwanderung bleiben nach einem Jahr nicht 52 Prozent, sondern 0,96 hoch 12, also rund 61 Prozent der ursprünglichen Kunden. Die jährliche Churn Rate liegt damit bei rund 39 Prozent.
 
-## Erfolgreiche Maßnahmen gegen Kundenabwanderung
+Daraus ergibt sich auch die durchschnittliche Kundendauer: **1 ÷ Churn Rate**. Bei 4 Prozent pro Monat bleibt ein Kunde im Schnitt 25 Monate.
 
-**Amazon**: Das Unternehmen bietet seinen Kunden ein Programm namens "Prime" an, das unter anderem kostenlosen Versand und exklusive Angebote umfasst. Dies hat dazu beigetragen, dass die Kunden Amazon treu bleiben.
+![Kundenkennzahlen im Zusammenspiel: CAC 90 Euro, Churn Rate 4 Prozent pro Monat, CLV 300 Euro](/wp-content/uploads/2026/12/kundenkennzahlen-cac-churn-clv.jpg)
 
-**Apple**: Das Unternehmen hat eine starke Markenbindung und schafft es, seine Kunden durch innovative Produkte und ein einzigartiges Kundenerlebnis langfristig an sich zu binden.
+## Kunden-Churn und Umsatz-Churn
 
-**Netflix**: Das Unternehmen bietet seinen Kunden personalisierte Empfehlungen und eine große Auswahl an Filmen und Serien, was dazu beiträgt, dass die Kunden dem Unternehmen treu bleiben.
+Nicht jeder verlorene Kunde ist gleich viel wert. Deshalb wird neben der Zahl der Kunden oft der Umsatz betrachtet:
 
-## Was ist die  Recurring Revenue Churn Rate?
+| Kennzahl | misst | Formel |
+| --- | --- | --- |
+| **Kunden-Churn** | Anteil der Kunden, die gehen | verlorene Kunden ÷ Kunden zu Beginn |
+| **Umsatz-Churn** | Anteil des wiederkehrenden Umsatzes, der durch Kündigungen und Herabstufungen wegfällt | verlorener Umsatz ÷ Umsatz zu Beginn |
+| **Net Revenue Retention** | wie sich der Umsatz einer Kundengruppe entwickelt, einschließlich Erweiterungen | (Umsatz zu Beginn − Verluste + Zusatzumsatz) ÷ Umsatz zu Beginn |
 
-Eine weitere wichtige Art der Churn Rate ist die "Recurring Revenue Churn Rate". Diese bezieht sich auf den Verlust von wiederkehrenden Einnahmen, wie z.B. Abonnementsgebühren oder monatliche Beiträge. Wenn Kunden kündigen oder abspringen, verliert das Unternehmen nicht nur den Kunden selbst, sondern auch die damit verbundenen Einnahmen. Eine hohe Churn Rate kann daher ein ernsthaftes Problem für das Unternehmen darstellen.
+Eine Net Revenue Retention über 100 Prozent bedeutet: Bestehende Kunden kaufen insgesamt mehr dazu, als durch Kündigungen verloren geht. Das Unternehmen wächst dann sogar ohne Neukunden. Mehr zu Geschäftsmodellen mit wiederkehrenden Umsätzen im Artikel [Recurring Revenue](/stabile-umsaetze-mit-recurring-revenue-modellen/).
 
-Eine Möglichkeit, die Abwanderungsrate genauer zu analysieren, besteht darin, die Kunden in verschiedene Kohorten zu unterteilen. Eine Kohorte ist eine Gruppe von Kunden, die einen bestimmten Zeitraum gemeinsam begonnen haben, z.B. alle Kunden, die im Januar ein Produkt gekauft haben. Durch die Analyse der Abwanderungsrate verschiedener Kohorten kann ein Unternehmen feststellen, ob es in der Lage ist, Kunden langfristig zu binden, oder ob es spezifische Faktoren gibt, die dazu führen, dass bestimmte Kundengruppen schneller abwandern als andere.
+## Kohortenanalyse
 
-Es ist auch wichtig zu beachten, dass die Abwanderungsrate von Branche zu Branche variieren kann. Einige Branchen, wie z. B. die Telekommunikationsbranche, weisen aufgrund des Wettbewerbs und des raschen technologischen Fortschritts tendenziell höhere Abwanderungsraten auf. Andere Branchen, wie z. B. der Finanzdienstleistungssektor, weisen tendenziell niedrigere Abwanderungsraten auf, da die Kunden eher dazu neigen, langfristige Beziehungen zu ihren Finanzdienstleistern aufzubauen.
+Eine Durchschnittszahl verdeckt viel. Aufschlussreicher ist es, Kunden nach ihrem Startmonat in Kohorten zu teilen und zu verfolgen, wie viele davon nach einem, drei, sechs und zwölf Monaten noch da sind. So siehst du:
 
-Zusammenfassend lässt sich sagen, dass die Churn Rate ein wichtiger Indikator für jedes Unternehmen ist, um die Abwanderung von Kunden zu messen und zu reduzieren. Durch die Analyse verschiedener Churn Rate Typen, wie z.B. der Recurring Revenue Churn Rate, sowie durch die Einteilung der Kunden in verschiedene Kohorten können Unternehmen besser verstehen, welche Maßnahmen zur Kundenbindung am effektivsten sind und wo Optimierungsbedarf besteht.
+- ob die Abwanderung vor allem in den ersten Wochen passiert, ein Hinweis auf Probleme beim Einstieg
+- ob neuere Kohorten länger bleiben als ältere, also ob Verbesserungen wirken
+- ob bestimmte Kanäle oder Angebote Kunden bringen, die schnell wieder gehen, etwa Rabattaktionen
 
-Kennst du schon die wichtigsten [Kennzahlen für dein E-Mail Marketing](/kennzahlen-im-e-mail-marketing/)?
+## Warum Kunden gehen
+
+| Ursache | Beispiel | mögliche Maßnahme |
+| --- | --- | --- |
+| Erwartung nicht erfüllt | Das Produkt kann weniger als beworben | ehrlichere Kommunikation, besserer Einstieg |
+| kein Nutzen erlebt | Die Software wird nach der Anmeldung kaum genutzt | Begleitung in den ersten Tagen, siehe [Willkommens-E-Mails](/so-gestaltest-du-effektive-willkommens-e-mails/) |
+| schlechter Service | lange Wartezeiten, ungelöste Probleme | Service messen und verbessern, siehe [CSAT und CES](/csat-das-herzstueck-der-kundenzufriedenheit/) |
+| Preis | günstigeres Angebot der Konkurrenz | Wert besser zeigen, Tarif mit kleinerem Umfang |
+| Bedarf entfällt | Projekt beendet, Umzug, Lebensphase | kaum beeinflussbar, Rückkehr erleichtern |
+| unfreiwilliger Churn | abgelaufene Kreditkarte, fehlgeschlagene Lastschrift | Erinnerungen, automatische Wiederholung der Zahlung |
+
+Der letzte Punkt wird oft unterschätzt. Ein Teil der Kündigungen ist gar keine Entscheidung des Kunden, sondern ein Zahlungsproblem.
+
+## Frühwarnzeichen
+
+- sinkende Nutzung oder seltenere Käufe
+- Herabstufung auf einen kleineren Tarif
+- mehrere Beschwerden in kurzer Zeit
+- keine Reaktion mehr auf E-Mails
+- schlechte Werte in Befragungen wie dem [Net Promoter Score](/zufriedenheit-der-kunden-messen-net-promoter-score/)
+
+Wer diese Signale beobachtet, kann eingreifen, bevor die Kündigung kommt. Eine Methode, Kunden nach ihrem Kaufverhalten zu ordnen, ist die [RFM-Analyse](/mit-der-rfm-analyse-steigerst-du-deine-kundenbindung/).
+
+## Typische Fehler
+
+- **Neukunden in die Basis rechnen.** Die Rate wirkt dann niedriger, als sie ist.
+- **Nur den Durchschnitt betrachten.** Ohne Kohorten bleibt unklar, wo das Problem liegt.
+- **Kündigungen erschweren.** Versteckte Kündigungswege verärgern Kunden und sind rechtlich riskant. In Deutschland müssen viele Onlineverträge seit 2022 über einen Kündigungsbutton beendet werden können. Das ist keine Rechtsberatung.
+- **Nur auf Neukunden schauen.** Wachstum mit hoher Abwanderung ist wie Wasser in einen Eimer mit Loch zu gießen.
+
+## Was ich davon halte
+
+Die Churn Rate ist für mich die Kennzahl, die am deutlichsten zeigt, ob ein Angebot wirklich überzeugt. Werbung kann Menschen zum ersten Kauf bringen. Ob sie bleiben, entscheidet das Produkt selbst und der Service drumherum.
+
+Besonders wertvoll finde ich die Kohortenanalyse. Sie zeigt nicht nur, wie viele gehen, sondern wann und welche. Und genau daraus lassen sich Maßnahmen ableiten. Wer stattdessen Kündigungen nur durch Hürden bremst, verschiebt das Problem und beschädigt die eigene Marke.
+
+Wie sich Abwanderung auf den Kundenwert auswirkt, beschreibt der Artikel [Customer Lifetime Value](/customer-lifetime-value-der-wert-deiner-kunden/). Was die Gewinnung neuer Kunden kostet, zeigt der Artikel [Kundenakquisitionskosten](/alles-ueber-kundenakquisitionskosten/). Weitere Artikel findest du im Handbuch-Kapitel [Kunden und CRM](/thema/kunden/).
+
+*Quellen: [§ 312k BGB, Kündigung von Verbraucherverträgen im elektronischen Geschäftsverkehr](https://www.gesetze-im-internet.de/bgb/__312k.html); [David Skok: SaaS Metrics 2.0](https://www.forentrepreneurs.com/saas-metrics-2/).*

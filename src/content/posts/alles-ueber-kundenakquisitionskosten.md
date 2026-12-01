@@ -1,48 +1,91 @@
 ---
-title: "Alles was du über Kundenakquisitionskosten wissen musst"
+title: "Kundenakquisitionskosten (CAC): Berechnung, Richtwerte und Wege zur Senkung"
+seoTitle: "Kundenakquisitionskosten (CAC) berechnen und senken"
 slug: "alles-ueber-kundenakquisitionskosten"
 date: 2023-03-20T13:28:20
-updated: 2023-03-20T14:28:58
-description: "Es ist wichtig, die Kosten für die Gewinnung neuer Kunden im Auge zu behalten. Eine Methode sind die Kundenakquisitionskosten."
+updated: 2026-12-03T13:00:00
+description: "Customer Acquisition Cost erklärt: Formel und welche Kosten hineingehören, ein Rechenbeispiel, CAC nach Kanälen, das Verhältnis zum Customer Lifetime Value und die Amortisationszeit, Wege zur Senkung und typische Rechenfehler."
 image: "/wp-content/uploads/2023/03/mobile-phone-gd075a0c86_6401.png"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/9caa9518d6e846c08797ec0a195ef49d"
+tags:
+  - "Kennzahlen"
+  - "Kundenakquise"
+  - "Marketing-Controlling"
 wpId: 4329
 ---
 
-In der Marketingwelt ist es wichtig, die Kosten für die Gewinnung neuer Kunden im Auge zu behalten. Eine Methode zur Berechnung dieser Kosten sind die Kundenakquisitionskosten (CAC).
+Was kostet es dich, einen neuen Kunden zu gewinnen? Die Antwort darauf liefern die **Kundenakquisitionskosten**, englisch Customer Acquisition Cost, kurz CAC. Sie gehören zu den wichtigsten Kennzahlen im Marketing, weil sie zeigen, ob Wachstum sich rechnet. Für sich allein sagen sie aber wenig. Erst im Vergleich mit dem, was ein Kunde einbringt, werden sie aussagekräftig.
 
-## Begriffserklärung und Erfinder Customer Acquisition Cost (CAC)
+## Die Formel
 
-Der Customer Acquisition Cost (CAC) ist eine Kennzahl, die angibt, wie viel Geld ein Unternehmen ausgeben muss, um einen neuen Kunden zu gewinnen. Sie wurde erstmals von dem Risikokapitalgeber [David Skok](https://twitter.com/bostonvc?lang=de) eingeführt und spielt seitdem eine wichtige Rolle im Marketing.
+**CAC = Kosten für Marketing und Vertrieb in einem Zeitraum ÷ Anzahl der Neukunden im selben Zeitraum**
 
-## Berechnung der Kundenakquisitionskosten
+Welche Kosten hineingehören, ist die eigentliche Frage. Eine vollständige Rechnung umfasst:
 
-Die Berechnung der CAC ist relativ einfach: Man teilt die Gesamtkosten für die Neukundengewinnung durch die Anzahl der neu gewonnenen Kunden. Beispiel: Wenn ein Unternehmen 100.000 € für Marketing- und Vertriebsaktivitäten ausgibt und in diesem Zeitraum 1.000 neue Kunden gewinnt, beträgt der CAC 100 €.
+- Werbeausgaben in allen Kanälen
+- Gehälter im Marketing und im Vertrieb, anteilig für die Neukundengewinnung
+- Werkzeuge wie CRM, E-Mail-Software und Analyse
+- Agenturen, Freelancer und Produktion von Inhalten
+- Provisionen, Rabatte für Neukunden und Kosten für Messen oder Events
 
-## Warum sind die Kundenakquisitionskosten wichtig?
+Wer nur die Werbeausgaben zählt, rechnet sich die Kennzahl schön. Diese engere Größe nennt man oft „bezahlte CAC“. Sie ist nützlich, um Kanäle zu vergleichen, aber nicht, um die Wirtschaftlichkeit des Geschäfts zu beurteilen.
 
-Der CAC ist wichtig, um sicherzustellen, dass die Kosten für die Gewinnung neuer Kunden in einem angemessenen Verhältnis zu den Einnahmen stehen. Ist der CAC zu hoch, kann dies bedeuten, dass das Unternehmen seine Marketing- und Vertriebsstrategien überdenken oder optimieren muss, um effizienter zu arbeiten.
+## Ein Rechenbeispiel
 
-## Wie können die Customer Acquisition Costs (CAC) gesenkt werden?
+Ein Anbieter einer Abo-Box für 30 Euro im Monat gibt in einem Monat 18.000 Euro für Marketing und Vertrieb aus und gewinnt 200 Neukunden. Die CAC liegen bei 90 Euro.
 
-Es gibt verschiedene Möglichkeiten, die CAC zu senken. Zum Beispiel kann man
+![Kundenkennzahlen im Zusammenspiel: CAC 90 Euro, Churn Rate 4 Prozent pro Monat, CLV 300 Euro, Verhältnis 3,3 zu 1, Amortisation in 7,5 Monaten](/wp-content/uploads/2026/12/kundenkennzahlen-cac-churn-clv.jpg)
 
-- Zielgruppen genauer definieren, um effektiver zu werben
-- mehr Inbound-Marketing betreiben, um potenzielle Kunden zu gewinnen
-- bestehende Kunden besser binden, um mehr Weiterempfehlungen zu erhalten
-- Effektive Vertriebskanäle wählen, um Kunden kosteneffizient zu erreichen
+Ob das viel oder wenig ist, zeigt erst der Vergleich mit dem Kundenwert. Bleibt ein Kunde im Schnitt 25 Monate und bringt 12 Euro Deckungsbeitrag pro Monat, liegt sein [Customer Lifetime Value](/customer-lifetime-value-der-wert-deiner-kunden/) bei 300 Euro. Ein Kunde bringt also gut das Dreifache dessen, was er gekostet hat.
 
-## Erfolgreiche Unternehmensbeispiele zur Senkung der Kundenakquisitionskosten
+## CLV zu CAC und Amortisationszeit
 
-Es gibt zahlreiche Unternehmen, die ihre CAC erfolgreich gesenkt haben. So konnte beispielsweise das Unternehmen Dropbox seine CAC durch das "Refer a Friend"-Programm deutlich senken. Das Programm belohnt bestehende Kunden für die Empfehlung neuer Kunden, was zur Senkung der CAC von Dropbox beiträgt.
+Zwei Richtwerte sind besonders im Geschäft mit Abonnements verbreitet. Bekannt gemacht hat sie der Investor David Skok:
 
-Auch Airbnb konnte seine CAC durch eine Kombination aus Inbound-Marketing und effektivem E-Mail-Marketing senken. Das Unternehmen schickte seinen Kunden personalisierte Empfehlungen für Unterkünfte, die auf ihren Vorlieben und früheren Buchungen basierten, was zu einer stärkeren Kundenbindung und letztendlich zu einer niedrigeren CAC führte.
+| Kennzahl | Berechnung | Richtwert |
+| --- | --- | --- |
+| **CLV : CAC** | Kundenwert ÷ Akquisitionskosten | über 3 gilt als gesund |
+| **Amortisationszeit** | CAC ÷ Deckungsbeitrag pro Monat | viele gute Abo-Unternehmen liegen bei 5 bis 7 Monaten, über 12 Monaten wird es schwierig |
 
-## Schlussfolgerung
+Im Beispiel: CLV zu CAC von 3,3 zu 1, Amortisation nach 7,5 Monaten. Skok betont selbst, dass es nur Richtwerte sind. Ein junges Unternehmen kann bewusst höhere CAC in Kauf nehmen, um schnell zu wachsen, braucht dafür aber genug Kapital, weil sich jeder Kunde erst spät auszahlt.
 
-Der CAC ist ein wichtiger Indikator für die Effektivität von Marketing- und Vertriebsstrategien und sollte von jedem Unternehmen im Auge behalten werden. Durch eine gezielte Optimierung der Marketing- und Vertriebsstrategien kann der CAC gesenkt werden, was letztendlich zu einer höheren Effizienz und Rentabilität des Unternehmens führt.
+Ein Verhältnis weit über 5 ist übrigens nicht automatisch gut. Es kann bedeuten, dass zu wenig investiert wird und Wachstum verschenkt wird.
 
-Wie sich die Werbekosten einzelner Kampagnen bewerten lassen, erkläre ich im Artikel zu [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
+## CAC nach Kanälen
 
-Hast du schon einmal etwas von [Moals gehört und wie man diese formuliert](/was-sind-okrs/)?
+Die Gesamtzahl verdeckt oft große Unterschiede. Rechne die CAC deshalb auch je Kanal aus:
+
+| Kanal | Kosten | Neukunden | CAC |
+| --- | --- | --- | --- |
+| Suchanzeigen | 6.000 € | 80 | 75 € |
+| Social-Media-Anzeigen | 7.000 € | 50 | 140 € |
+| Empfehlungsprogramm | 2.000 € | 40 | 50 € |
+| Content und SEO | 3.000 € | 30 | 100 € |
+
+Hinweis: Diese Aufteilung hängt davon ab, wie du Kunden ihren Kanälen zuordnest. Wer nur den letzten Klick zählt, unterschätzt Kanäle wie Content oder Social Media, die früh in der Kaufentscheidung wirken. Mehr dazu im Artikel [Attribution](/attribution-so-kannst-du-den-erfolg-deiner-marketing-kampagnen-messen/). Wie du einzelne Kampagnen bewertest, beschreibt der Artikel [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
+
+## Wege, die CAC zu senken
+
+- **Zielgruppe schärfen.** Werbung für Menschen, die nicht kaufen, ist der teuerste Posten.
+- **Conversion-Rate erhöhen.** Wenn mehr Besucher kaufen, sinken die Kosten pro Kunde, ohne dass das Budget sinkt. Mehr dazu im Artikel [Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).
+- **Empfehlungen fördern.** Ein bekanntes Beispiel ist der Cloudspeicher Dropbox, der Nutzern zusätzlichen Speicherplatz schenkte, wenn sie Freunde einluden.
+- **Eigene Kanäle aufbauen.** Newsletter, Blog und Suchmaschinenoptimierung kosten anfangs Zeit, senken aber langfristig die Kosten pro Kunde.
+- **Vertrieb entlasten.** Gut vorbereitete Leads brauchen weniger Gespräche bis zum Abschluss.
+
+## Typische Rechenfehler
+
+- **Nur Werbeausgaben zählen** und so die tatsächlichen Kosten unterschätzen.
+- **Zeiträume vermischen.** Wer im Dezember wirbt und im Januar Kunden gewinnt, verzerrt beide Monate. Bei langen Kaufentscheidungen helfen gleitende Durchschnitte über mehrere Monate.
+- **Bestandskunden mitzählen,** die nur erneut gekauft haben.
+- **CAC ohne Kundenwert bewerten.** 200 Euro sind für eine Software mit hohem Kundenwert günstig, für ein Abo mit hoher Kündigungsrate ruinös.
+
+## Was ich davon halte
+
+Die CAC sind eine der ehrlichsten Kennzahlen im Marketing, wenn man sie vollständig rechnet. Sie zwingen dazu, Klicks, Reichweite und Leads in das zu übersetzen, was am Ende zählt: zahlende Kunden.
+
+Ich würde sie aber nie allein betrachten. Die eigentliche Steuerungsgröße ist das Verhältnis zum Kundenwert und die Frage, wie schnell sich ein Kunde auszahlt. Wer nur die CAC drückt, gewinnt am Ende oft billige Kunden, die genauso schnell wieder gehen. Deshalb gehören [Churn Rate](/kundenabwanderungsrate-wie-man-sie-berechnet-und-was-sie-bedeutet/) und CLV immer daneben.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Kunden und CRM](/thema/kunden/).
+
+*Quellen: [David Skok: SaaS Metrics 2.0](https://www.forentrepreneurs.com/saas-metrics-2/).*
