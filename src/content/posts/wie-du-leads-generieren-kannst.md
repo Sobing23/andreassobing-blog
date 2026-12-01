@@ -1,82 +1,106 @@
 ---
-title: "Wie du Leads generieren kannst"
+title: "Leads generieren: Kanäle, Leadmagnete und Qualifizierung"
+seoTitle: "Leads generieren: Kanäle, Leadmagnete, Qualifizierung"
 slug: "wie-du-leads-generieren-kannst"
 date: 2023-12-07T18:55:30
-updated: 2023-12-07T19:10:17
-description: "Dein Blog ist ein leistungsstarkes Werkzeug zur Leadgenerierung. Erfahre wie du diesen in eine Quelle für qualifizierte Leads verwandelst."
+updated: 2026-12-03T12:30:00
+description: "Wie du Leads gewinnst und bewertest: was ein Lead ist, Kanäle von Blog bis Events, 20 Ideen für Leadmagnete, Formulare und Datenschutz, Lead Scoring und Qualifizierung mit MQL, SQL und BANT, Kennzahlen und typische Fehler."
 image: "/wp-content/uploads/2023/12/be-unique-4909103_640.jpg"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/ce6ad7e8b09b43ebb5a72f2198a5c018"
+tags:
+  - "Leadgenerierung"
+  - "B2B-Marketing"
+  - "Content-Marketing"
 wpId: 5882
 ---
 
-Dein Blog ist mehr als nur eine Plattform für Inhalte - er ist ein leistungsstarkes Werkzeug zur Leadgenerierung. In diesem Artikel erfährst Du, wie Du Deinen Blog in eine Quelle für qualifizierte Leads verwandelst.
+Ein **Lead** ist ein Kontakt, der Interesse an deinem Angebot gezeigt und dir erlaubt hat, mit ihm in Verbindung zu bleiben, etwa durch die Anmeldung zu einem Newsletter, den Download eines Leitfadens oder eine Anfrage. Leadgenerierung ist die Arbeit, solche Kontakte zu gewinnen. Gerade im B2B, wo Kaufentscheidungen Wochen oder Monate dauern, ist sie der Anfang fast jedes Verkaufs. Dieser Artikel zeigt, über welche Kanäle Leads entstehen, welche Angebote funktionieren und wie du gute von schlechten Leads unterscheidest.
 
-## 1. Verstehe Deine Zielgruppe
+## Die Kanäle
 
-Bevor Du anfängst, stelle sicher, dass Du genau weißt, wer Deine Zielgruppe ist. Was sind ihre Bedürfnisse, Herausforderungen und Interessen? Dein Blog sollte Inhalte bieten, die genau diese Punkte ansprechen.
+| Kanal | wie Leads entstehen | passt besonders |
+| --- | --- | --- |
+| **Blog und SEO** | Leser finden Artikel über die Suche und melden sich für weiterführende Inhalte an | Themen mit Suchvolumen, langfristiger Aufbau |
+| **Newsletter** | Anmeldung auf der Website, oft mit einem Anreiz | fast alle Geschäftsmodelle |
+| **Webinare und Events** | Anmeldung mit Kontaktdaten | erklärungsbedürftige Angebote |
+| **Social Media** | Beiträge führen auf die Website, Lead-Formulare direkt in der Plattform | Reichweite und Bekanntheit |
+| **Bezahlte Anzeigen** | Suchanzeigen für Menschen mit konkretem Bedarf | schnelle Ergebnisse, messbar |
+| **Empfehlungen und Partner** | Kunden und Partner bringen neue Kontakte | hohes Vertrauen, oft beste Qualität |
+| **Messen** | Gespräche am Stand | B2B, Branchen mit starken Fachmessen |
 
-## 2. Erstelle hochwertige Inhalte
+Wie du Inhalte so aufbaust, dass Leser von einem Artikel zum nächsten Schritt kommen, beschreiben die Artikel [Content-Wasserfall](/wasserfall-prinzip-macht-mehr-aus-deinem-content/) und [Landingpage](/landing-page-aufbau-beispiele-checkliste/).
 
-Deine Blogbeiträge sollten informativ, ansprechend und wertvoll sein. Hochwertige Inhalte ziehen Leser an und schaffen Vertrauen, was für die Lead-Generierung unerlässlich ist.
+## Leadmagnete: 20 Ideen
 
-## 3. Nutze Call-to-Actions (CTAs)
+Ein Leadmagnet ist ein Angebot, das so nützlich ist, dass jemand dafür seine Kontaktdaten angibt:
 
-Jeder Blog-Beitrag sollte eine klare Handlungsaufforderung enthalten. Das kann ein Angebot für ein E-Book, ein Webinar oder eine kostenlose Beratung sein. Achte darauf, dass deine CTAs auffällig und für den jeweiligen Beitrag relevant sind.
+1. **E-Book oder Ratgeber** als PDF
+2. **Persönlichkeits- oder Selbsttest,** etwa für Coaches und Berater
+3. **Testzugang** für Software oder Mitgliedschaften
+4. **Arbeitsblatt** zum Ausdrucken und Ausfüllen
+5. **Webinar** mit echtem Wissen statt Verkaufspräsentation
+6. **Infografik** mit gut aufbereiteten Informationen
+7. **Erfahrungsbericht** als Video, PDF oder Audio
+8. **Video-Anleitung** für Software, Produkte oder Alltagsaufgaben
+9. **Vorlage oder Vorlagenset,** etwa eine Tabelle oder ein Lebenslauf
+10. **Mitschrift eines Interviews** mit einer Expertin oder einem Experten
+11. **Leseprobe** eines Buches
+12. **Preisrechner,** der eine Schätzung per E-Mail schickt
+13. **Challenge über sieben Tage** als E-Mail-Serie
+14. **Buchzusammenfassung** eines Fachbuchs
+15. **Checkliste** als Ergänzung zu einem Artikel
+16. **Mini-Kurs** per E-Mail oder Video
+17. **Gewinnspiel,** beworben über soziale Medien
+18. **Fallbeispiele** von Kunden
+19. **Unverbindliches Angebot** zum Herunterladen
+20. **Folien eines Vortrags**
 
-## 4. Gated Content anbieten
+Ein guter Leadmagnet passt zum Artikel oder zur Seite, auf der er angeboten wird, löst ein konkretes Problem und hängt mit deinem Angebot zusammen. Ein allgemeines E-Book über „Erfolg im Marketing“ bringt Kontakte, aber selten die richtigen.
 
-Gated Content wie E-Books, Whitepapers oder Studien, die im Austausch für Kontaktinformationen angeboten werden, sind hervorragende Möglichkeiten zur Leadgenerierung. Verlinke diese Angebote in relevanten Blogbeiträgen.
+## Formulare und Datenschutz
 
-## 5. Optimiere für Suchmaschinen
+- **So wenige Felder wie nötig.** Jedes zusätzliche Feld kostet Anmeldungen. Für einen Newsletter reicht die E-Mail-Adresse.
+- **Klar sagen, was passiert.** Wer einen Leitfaden herunterlädt, muss erkennen, ob er dafür auch Werbung per E-Mail erhält.
+- **Einwilligung nachweisbar machen,** in Deutschland üblicherweise per Double-Opt-in.
+- **Kopplung prüfen.** Ob ein kostenloser Inhalt davon abhängig gemacht werden darf, dass jemand dem Newsletter zustimmt, ist rechtlich umstritten und hängt vom Einzelfall ab. Das ist keine Rechtsberatung.
 
-SEO ist entscheidend, damit dein Blog gefunden wird. Verwende relevante Keywords, optimiere Deine Meta-Beschreibungen und sorge für eine gute User Experience.
+## Qualifizierung: Welche Leads sind gut?
 
-## 6. Nutze soziale Medien
+Nicht jeder Kontakt ist ein potenzieller Kunde. Viele Unternehmen unterscheiden deshalb:
 
-Teile Deine Blogbeiträge in sozialen Netzwerken, um eine größere Reichweite zu erzielen. Interagiere mit Deinem Publikum und rege Diskussionen über Deine Inhalte an.
+| Stufe | Bedeutung | wer zuständig ist |
+| --- | --- | --- |
+| **Lead** | Kontakt mit erstem Interesse | Marketing |
+| **MQL**, Marketing Qualified Lead | passt zur Zielgruppe und zeigt wiederholtes Interesse | Marketing |
+| **SQL**, Sales Qualified Lead | konkreter Bedarf, Vertrieb soll Kontakt aufnehmen | Vertrieb |
+| **Opportunity** | laufendes Verkaufsgespräch mit Chance auf Abschluss | Vertrieb |
 
-## 7. Analysiere Deine Ergebnisse
+Beim **Lead Scoring** werden Punkte vergeben, etwa für die Branche, die Unternehmensgröße, den Besuch der Preisseite oder die Teilnahme an einem Webinar. Ab einer bestimmten Punktzahl wird aus einem Lead ein MQL. Für das Gespräch im Vertrieb ist die Abfrage nach **BANT** verbreitet, ein Schema, das IBM bekannt gemacht hat: Budget, Entscheidungsbefugnis (Authority), Bedarf (Need) und Zeitrahmen (Timing).
 
-Nutze Analysetools, um zu verstehen, welche Inhalte am besten funktionieren. So kannst Du Deine Strategie anpassen und die Leadgenerierung weiter verbessern.
+Wichtig ist, dass Marketing und Vertrieb diese Kriterien gemeinsam festlegen. Sonst liefert das Marketing viele Leads, die der Vertrieb für unbrauchbar hält.
 
-## Schlussfolgerung
+## Kennzahlen
 
-Dein Blog kann ein leistungsstarkes Instrument zur Lead-Generierung sein, wenn Du es strategisch einsetzt. Indem Du wertvolle Inhalte erstellst und effektive CTAs einbaust, kannst Du Deine Leser in qualifizierte Leads verwandeln.
+- **Anzahl Leads** pro Kanal und Leadmagnet
+- **Conversion-Rate** von Besuchern zu Leads auf jeder Seite
+- **Anteil MQL und SQL** an allen Leads
+- **Kosten pro Lead** und vor allem **Kosten pro Kunde**, siehe [Kundenakquisitionskosten](/alles-ueber-kundenakquisitionskosten/)
+- **Abschlussquote** der Leads aus jedem Kanal
 
-### Tabelle für eine schnelle Übersicht
+## Typische Fehler
 
-| Schritt | Beschreibung |
-| --- | --- |
-| **Zielgruppenverständnis** | Kenne Deine Zielgruppe und ihre Bedürfnisse. |
-| **Hochwertige Inhalte** | Erstelle informative und ansprechende Blog-Beiträge. |
-| **Call-to-Actions** | Integriere klare und relevante CTAs in Deine Beiträge. |
-| **Gated Content** | Biete wertvolle Ressourcen im Austausch für Kontaktinformationen an. |
-| **SEO-Optimierung** | Optimiere Deinen Blog für Suchmaschinen. |
-| **Social Media Nutzung** | Teile und fördere Deine Inhalte auf Social Media. |
-| **Analyse** | Nutze Analysetools, um Deine Strategie zu optimieren. |
+- **Menge vor Qualität.** Tausend Downloads ohne Kaufinteresse helfen dem Vertrieb nicht.
+- **Leads liegen lassen.** Ohne schnelle Rückmeldung oder eine passende E-Mail-Strecke kühlt das Interesse ab. Wie wichtig Tempo ist, zeigt der Artikel [Der Wert von sechs Minuten](/der-wert-von-sechs-minuten-wie-du-deinen-kundenkontakt-revolutionieren-kannst/).
+- **Alles hinter ein Formular stellen.** Wer jeden Inhalt sperrt, verliert Leser, Vertrauen und Sichtbarkeit in Suchmaschinen.
+- **Keine Nachverfolgung.** Ohne Auswertung nach Kanal weißt du nicht, wo sich Investitionen lohnen.
 
-## Ideen für Leadmagnete
+## Was ich davon halte
 
-1. **E-Book/Ratgeber**: Ein PDF mit mehreren Seiten und einem ansprechenden Cover.
-2. **Persönlichkeitstest**: Besonders geeignet für Coaches und Berater.
-3. **Demo-Zugang (Free Trial)**: Für Online-Produkte oder Mitgliedschaften.
-4. **Arbeitsblatt**: Zum Ausdrucken und Ausfüllen.
-5. **Webinar**: Vollgepackt mit wertvollen Informationen.
-6. **Infografik**: Visuell attraktiv und verständlich aufbereitete Informationen.
-7. **Erfahrungsbericht (Video, PDF, Audio)**: Berichte über eigene Erfahrungen oder Testimonials.
-8. **Video-Tutorial**: Anleitungen für Software, Produkte oder Alltagshandlungen.
-9. **Vorlage/Vorlagenset**: Zum Beispiel eine Lebenslauf-Vorlage oder eine Excel-Tabelle.
-10. **Script von Audio oder Video**: Zum Beispiel eines Experten-Interviews.
-11. **Leseprobe**: Ein Kapitel eines Buches als PDF.
-12. **Richtpreis-Kalkulator**: Onlineformular zur Preisabschätzung.
-13. **7-Tage-Challenge (E-Mail-Serie)**: Tägliche Impulse per E-Mail.
-14. **Buchzusammenfassung**: Zusammenfassung wichtiger Gedanken aus einem Fachbuch.
-15. **Checkliste**: Ergänzung zu einem Online-Artikel.
-16. **Mini-Kurs (E-Mail-Serie/Videos)**: Kostenlose Einführung in ein Thema.
-17. **Wettbewerb**: Online durchgeführt und auf Social Media beworben.
-18. **Umsetzungsbeispiele**: Zeige, wie Kunden dein Produkt oder deine Dienstleistung nutzen.
-19. **Offerte**: Unverbindliche Angebote als Download.
-20. **Präsentation als Download**: Slides eines gehaltenen Vortrags.
+Leadgenerierung wird oft als Zahlenspiel betrieben: Wer mehr Kontakte sammelt, gewinnt. Für mich ist die bessere Frage, wie viele dieser Kontakte zu Kunden werden. Ein kleiner Verteiler mit genau den richtigen Menschen ist mehr wert als ein großer mit Zufallskontakten.
 
-Weitere Infos findest du bei [Hubspot](https://blog.hubspot.com/marketing/creating-lead-generation-offers-from-blogs) zu diesem Thema. Erfahre auch wie du die [Kaufmotivation deiner Kunden](/wie-du-die-kaufmotivation-deiner-kunden-verstehst-und-nutzt/) verstehst und nutzen kannst.
+Deshalb halte ich die Verbindung zur Demand Generation für wichtig: frei zugängliche Inhalte, die Vertrauen aufbauen, und nur dort ein Formular, wo der Gegenwert wirklich groß ist. Mehr dazu im Artikel [Demand Generation](/die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing/). Und wer neue Kontakte gewinnt, sollte sie gut begrüßen, wie im Artikel [Willkommens-E-Mails](/so-gestaltest-du-effektive-willkommens-e-mails/) beschrieben.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Growth](/thema/growth/).
+
+*Quellen: [HubSpot: Creating lead generation offers from blogs](https://blog.hubspot.com/marketing/creating-lead-generation-offers-from-blogs).*
