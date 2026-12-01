@@ -1,93 +1,97 @@
 ---
-title: "Die SCAMPER Methode - Kreativität trifft Strategie"
+title: "SCAMPER: Die Kreativitätstechnik mit sieben Fragen, mit Beispielen"
+seoTitle: "SCAMPER-Methode: Kreativitätstechnik mit Beispielen"
 slug: "die-scamper-methode-kreativitaet-trifft-strategie"
 date: 2023-08-29T15:12:51
-updated: 2023-08-29T15:32:18
-description: "In einer Welt, in der sich die Marketinglandschaft ständig verändert, ist Kreativität gefragt. Aber was genau ist SCAMPER?"
+updated: 2026-12-03T00:30:00
+description: "Die SCAMPER-Methode erklärt: Herkunft bei Osborn und Eberle, die sieben Fragen mit Leitfragen, ein durchgehendes Beispiel mit einer Grußkarte, Beispiele aus dem Marketing, Ablauf eines Workshops und Grenzen der Technik."
 image: "/wp-content/uploads/2023/08/lightbulb-3104355_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/6420223e9a3b45fc837c528e18f585b1"
+tags:
+  - "Kreativitätstechnik"
+  - "SCAMPER"
+  - "Ideenfindung"
+  - "Innovation"
 wpId: 5237
 ---
 
-In einer Welt, in der sich die Marketinglandschaft ständig verändert, ist Kreativität gefragt. Hier setzt die SCAMPER-Methode an. Aber was genau ist SCAMPER und wie kann es im Marketing eingesetzt werden?
+Neue Ideen entstehen selten aus dem Nichts. Meist wird etwas Bestehendes verändert, kombiniert oder weggelassen. Genau darauf baut **SCAMPER** auf: eine Kreativitätstechnik in Form einer Checkliste mit sieben Fragen, die du auf ein bestehendes Produkt, eine Dienstleistung oder eine Kampagne anwendest. Sie eignet sich besonders, wenn ein Brainstorming ins Stocken gerät.
 
-## Was ist die SCAMPER-Methode?
+## Woher SCAMPER kommt
 
-**SCAMPER** steht für
+Die Grundlage stammt von Alex Osborn, Mitbegründer der Werbeagentur BBDO und Erfinder des Brainstormings. In seinem Buch „Applied Imagination“ von 1953 veröffentlichte er eine Liste von Fragen, mit denen sich Ideen systematisch abwandeln lassen, die sogenannte Osborn-Checkliste. Der amerikanische Pädagoge Bob Eberle ordnete diese Fragen neu und gab ihnen 1971 in seinem Buch „SCAMPER: Games for Imagination Development“ den einprägsamen Namen. Ursprünglich war SCAMPER also ein Werkzeug für die Kreativitätsförderung bei Kindern, bevor es in Unternehmen verbreitet wurde.
 
-- S: Substitute (Ersetzen)
-- C: Combine (Kombinieren)
-- A: Anpassen
-- M: Modifizieren
-- P: Put to another use (Für andere Zwecke verwenden)
-- E: Eliminieren
-- R: Reverse (Umkehren)
+## Die sieben Fragen
 
-## Ursprung und Erfinder
+![SCAMPER](/wp-content/uploads/2017/10/img_6773.jpg)
 
-Die SCAMPER-Methode wurde von [Bob Eberle](https://de.wikipedia.org/wiki/SCAMPER) entwickelt und basiert auf der Arbeit von Alex Osborn, Mitbegründer der Werbeagentur BBDO.
+| Buchstabe | Englisch | Deutsch | Leitfragen |
+| --- | --- | --- | --- |
+| **S** | Substitute | Ersetzen | Welche Teile, Materialien, Personen oder Abläufe lassen sich ersetzen? |
+| **C** | Combine | Kombinieren | Was lässt sich mit anderen Produkten, Funktionen oder Services verbinden? |
+| **A** | Adapt | Anpassen | Welche Idee aus einem anderen Bereich lässt sich übernehmen? |
+| **M** | Modify, Magnify | Verändern, vergrößern | Was lässt sich größer, kleiner, stärker betonen oder in Form, Farbe oder Klang ändern? |
+| **P** | Put to another use | Anders verwenden | Für welche anderen Zwecke oder Zielgruppen ist es nützlich? |
+| **E** | Eliminate | Weglassen | Was lässt sich vereinfachen, verkleinern oder ganz streichen? |
+| **R** | Reverse, Rearrange | Umkehren, neu anordnen | Was passiert, wenn du die Reihenfolge änderst oder etwas auf den Kopf stellst? |
 
-## Einsatz der SCAMPER-Methode im Marketing
+Das M wird in der Literatur unterschiedlich gedeutet, als „Modify“ oder als „Magnify“. In der Praxis ist das egal: Gemeint ist jede Veränderung von Größe, Form oder Eigenschaften. Eine erweiterte Fassung mit zusätzlichen Fragen ist unter dem Namen SCAMMPERR bekannt.
 
-### Substitute: Austauschen für frischen Wind
+## Ein Beispiel: die Grußkarte
 
-Im Marketing kann das Ersetzen von Elementen einer Kampagne oder eines Produkts neue Perspektiven eröffnen.
+Ausgangspunkt ist eine einfache weiße Grußkarte im Format DIN lang aus Papier. Mit SCAMPER entstehen daraus zum Beispiel diese Ideen:
 
-#### Beispiel aus der Praxis
+| Frage | Idee |
+| --- | --- |
+| Ersetzen | Holz statt Papier, Farbverläufe statt Weiß |
+| Kombinieren | eine Geldscheinklammer in die Karte integrieren |
+| Anpassen | einen Soundchip einbauen, der ein Geburtstagslied spielt |
+| Vergrößern | eine Karte im Format eines Riesenschecks für Preisübergaben |
+| Anders verwenden | die Karte als Hülle für Geschenkgutscheine anbieten |
+| Weglassen | ein kleines Format, das sich an einen Blumenstrauß hängen lässt |
+| Umkehren | Text nach außen, Grafik nach innen |
 
-Statt eines herkömmlichen Newsletters könnte eine interaktive E-Mail mit eingebetteten Videos und Umfragen versendet werden.
+Nicht jede Idee ist gut. Das ist auch nicht das Ziel. SCAMPER erzeugt in kurzer Zeit viele Varianten, aus denen du anschließend die brauchbaren auswählst.
 
-### Kombinieren: Synergien schaffen
+## SCAMPER im Marketing
 
-Die Kombination verschiedener Marketingstrategien oder -kanäle führt oft zu besseren Ergebnissen.
+Die Fragen funktionieren nicht nur für Produkte, sondern auch für Kampagnen, Inhalte und Prozesse:
 
-#### Beispiel aus der Praxis
+- **Ersetzen:** statt eines klassischen Newsletters eine Serie kurzer Videos per E-Mail.
+- **Kombinieren:** Social-Media-Anzeigen mit Beiträgen von Creatorn verbinden, die das Produkt bereits nutzen.
+- **Anpassen:** Ein Outdoor-Händler übernimmt die Idee eines Reparaturservice aus der Fahrradbranche.
+- **Verändern:** die Startseite auf eine einzige Botschaft reduzieren und diese stark betonen.
+- **Anders verwenden:** Ein Projektmanagement-Tool für Konzerne wird in vereinfachter Form für Selbstständige angeboten.
+- **Weglassen:** Kanäle streichen, die kaum Ergebnisse bringen, und das Budget auf die besten konzentrieren.
+- **Umkehren:** Statt selbst Inhalte zu produzieren, eine Plattform schaffen, auf der Kunden ihre Erfahrungen teilen.
 
-Du könntest Social Media Advertising mit Influencer Marketing kombinieren, um eine größere Reichweite zu erzielen.
+## So läuft ein SCAMPER-Workshop ab
 
-### Adapt: Anpassung an den Markt
+1. **Gegenstand festlegen.** Ein konkretes Produkt, eine Kampagne oder ein Prozess. Je genauer, desto besser.
+2. **Problem formulieren.** Was soll besser werden: mehr Kunden, weniger Kosten, eine neue Zielgruppe?
+3. **Fragen nacheinander durchgehen.** Pro Buchstabe einige Minuten, alle Ideen notieren, noch nichts bewerten.
+4. **Ideen sammeln und gruppieren.** Ähnliche Vorschläge zusammenfassen.
+5. **Bewerten.** Etwa nach Nutzen für Kunden und Aufwand für die Umsetzung.
+6. **Die besten Ideen testen.** Ein kleiner Versuch sagt mehr als jede Diskussion. Wie das geht, beschreibt der Artikel [Experimentierkultur](/die-kultur-des-experimentierens/).
 
-Die Anforderungen des Marktes ändern sich ständig. Die Anpassung der Strategien kann entscheidend sein.
+Sprachmodelle können dabei helfen, zu jeder Frage schnell weitere Varianten zu erzeugen. Wie du das nutzt, zeigt der Artikel [Ideenfindung mit ChatGPT](/kreative-ideenfindung-mit-chat-gpt/).
 
-#### Beispiel aus der Praxis
+## Stärken und Grenzen
 
-Angenommen, du verkaufst Outdoor-Ausrüstung. Wenn du deine Produkte auf nachhaltige Materialien umstellst, kannst du eine neue Zielgruppe ansprechen.
+| Stärken | Grenzen |
+| --- | --- |
+| leicht zu lernen, keine Vorbereitung nötig | setzt etwas Bestehendes voraus, für völlig Neues weniger geeignet |
+| hilft, wenn ein Brainstorming stockt | erzeugt viele Ideen, aber keine Bewertung |
+| funktioniert allein und im Team | führt eher zu Verbesserungen als zu radikal neuen Ansätzen |
+| auf Produkte, Services und Prozesse anwendbar | ohne klares Problem verliert man sich in Spielereien |
 
-### Modifizieren: Veränderungen für bessere Ergebnisse
+## Was ich davon halte
 
-Kleine Veränderungen haben oft große Auswirkungen.
+SCAMPER ist für mich eine der praktischsten Kreativitätstechniken, gerade weil sie so einfach ist. Die sieben Fragen zwingen dazu, ein bekanntes Produkt aus Blickwinkeln zu betrachten, die man sonst übersieht. Besonders unterschätzt wird die Frage nach dem Weglassen. Viele Verbesserungen entstehen nicht durch neue Funktionen, sondern durch das Streichen von Überflüssigem.
 
-#### Beispiel aus der Praxis
+Wer allerdings eine völlig neue Geschäftsidee sucht, ist mit SCAMPER schlecht beraten. Die Technik verändert Bestehendes. Für die Suche nach neuen Problemen und Bedürfnissen eignen sich Ansätze wie [Design Thinking](/wie-funktioniert-design-thinking/) besser.
 
-Eine einfache Änderung der Farbe des "Jetzt kaufen"-Buttons auf deiner Website könnte die Konversionsrate deutlich erhöhen.
+Weitere Methoden findest du im Handbuch-Kapitel [Strategie](/thema/strategie/).
 
-### Anderer Nutzung zuführen: Neue Verwendungsmöglichkeiten finden
-
-Manchmal kann ein Produkt oder eine Dienstleistung für einen ganz anderen Zweck nützlich sein.
-
-#### Beispiel aus der Praxis
-
-Ein Softwareunternehmen, das ursprünglich Projektmanagement-Tools für große Unternehmen entwickelt hat, könnte eine vereinfachte Version für kleine Unternehmen oder Freiberufler anbieten.
-
-### Eliminieren: Weniger ist mehr
-
-Das Weglassen unnötiger Elemente kann oft zu einer klareren und effektiveren Strategie führen.
-
-#### Beispiel aus der Praxis
-
-Durch die Eliminierung weniger effektiver Marketingkanäle können mehr Ressourcen in die Kanäle investiert werden, die die besten Ergebnisse liefern.
-
-### Umgekehrt: In neuen Bahnen denken
-
-Die Umkehrung von Prozessen oder Strategien kann zu innovativen Lösungen führen.
-
-#### Beispiel aus der Praxis
-
-Statt Kunden durch Werbung zu gewinnen, könnte man eine Community-Plattform schaffen, auf der Kunden selbst Inhalte erstellen und teilen.
-
-### Fazit: SCAMPER als vielseitiges Marketinginstrument
-
-Die SCAMPER-Methode bietet eine strukturierte, aber flexible Herangehensweise an kreative Herausforderungen im Marketing. Sie ermöglicht es, bestehende Produkte, Dienstleistungen oder Strategien aus verschiedenen Blickwinkeln zu betrachten und innovative Lösungen zu finden.
-
-Sieh  dir ebenfalls das [S.C.O.R.E Modell](/das-s-c-o-r-e-modell-fuer-effektive-problemloesung/) an und erfahre, wie es dir helfen kann bei deiner Planung.
+*Quellen: Alex F. Osborn, „Applied Imagination“, 1953; Bob Eberle, „SCAMPER: Games for Imagination Development“, 1971; [Wikipedia: SCAMPER](https://de.wikipedia.org/wiki/SCAMPER). Grafik: [CC0 Creative Commons](https://creativecommons.org/publicdomain/zero/1.0/deed.de), Pixabay, TeroVesalainen. Dieser Artikel fasst zwei frühere Beiträge des Blogs zu SCAMPER zusammen.*

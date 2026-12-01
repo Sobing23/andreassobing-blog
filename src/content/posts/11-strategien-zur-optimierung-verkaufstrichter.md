@@ -38,7 +38,7 @@ Wenn du Anzeigen in irgendeiner Phase deines Conversion-Funnels schaltest, ist S
 
 Zusammenfassend lässt sich sagen, dass Social Proof in jeder Phase des E-Commerce-Verkaufstrichters eine wichtige Rolle spielt. Es hilft, die Glaubwürdigkeit deines Online-Shops zu erhöhen und die Besucher deiner Website zu überzeugen, den nächsten Schritt zu machen und ein Produkt zu kaufen oder sich für einen Newsletter anzumelden.
 
-Im nächsten Abschnitt werden wir die letzte Phase des [Demand-Gen](/demand-gen-dein-leitfaden-zur-nachfragesteigerung-im-marketing/)-Funnels betrachten: die "Conversion"-Phase. Bleib dran!
+Im nächsten Abschnitt werden wir die letzte Phase des [Demand-Gen](/die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing/)-Funnels betrachten: die "Conversion"-Phase. Bleib dran!
 
 Die Reise durch den [Demand-Gen](/die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing/)-Trichter geht weiter und wir sind nun an einem entscheidenden Punkt angelangt: der Kasse. Hier entscheidet sich, ob deine Besucher zu treuen Kunden werden oder ob du sie für immer verlierst. Eine gut gestaltete Checkout-Seite mit vielfältigen Zahlungsmöglichkeiten und überzeugenden Call-to-Actions ist für E-Commerce-Shops unerlässlich. Aber es gibt noch mehr zu tun, um die Besucher in dieser Phase zu beeinflussen.
 

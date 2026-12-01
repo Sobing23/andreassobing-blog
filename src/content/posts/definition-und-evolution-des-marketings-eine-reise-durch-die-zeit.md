@@ -39,4 +39,4 @@ Ob du ein angehender Student der Betriebswirtschaftslehre bist oder einfach nur 
 
 Betrachte Marketing nicht nur als eine Reihe von Taktiken oder Strategien, sondern als eine Philosophie, eine Denkweise, die den Kunden in den Mittelpunkt stellt. Es geht nicht nur darum, was du verkaufen willst, sondern auch darum, was deine Kunden brauchen und wollen. Und indem du diese Bedürfnisse und Wünsche erfüllst, kannst du nicht nur dein Geschäft voranbringen, sondern auch echten Wert für deine Kunden schaffen.
 
-Kennst du auch das [Human-centered-Design](/human-centered-design-produkte-die-den-kundenbeduerfnissen-entsprechen/) und wie es dir helfen kann?
+Kennst du auch das [Human-centered-Design](/wie-funktioniert-design-thinking/) und wie es dir helfen kann?

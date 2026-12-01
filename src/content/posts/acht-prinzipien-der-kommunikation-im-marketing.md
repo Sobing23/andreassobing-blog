@@ -67,7 +67,7 @@ Dieses Prinzip sehe ich am kritischsten, dazu mehr im Fazit. Die psychologischen
 
 Die Nielsen Norman Group hat schon 1997 gezeigt, dass Menschen Webtexte überfliegen statt sie Wort für Wort zu lesen, und das zuletzt 2022 erneut bestätigt. Kurze Sätze, kurze Absätze und aussagekräftige Zwischenüberschriften helfen dabei.
 
-Kürze heißt aber nicht, wichtige Information wegzulassen. Ein Text ist knapp, wenn kein Wort überflüssig ist, nicht wenn er möglichst wenige Wörter hat. Praktische Regeln dafür findest du in [Die drei Grundregeln der Lesbarkeit](/die-drei-grundregeln-der-lesbarkeit/).
+Kürze heißt aber nicht, wichtige Information wegzulassen. Ein Text ist knapp, wenn kein Wort überflüssig ist, nicht wenn er möglichst wenige Wörter hat. Praktische Regeln dafür findest du in [Die drei Grundregeln der Lesbarkeit](/wie-schreibe-ich-bessere-texte/).
 
 ### 6. Korrektheit: Fehler kosten Vertrauen
 

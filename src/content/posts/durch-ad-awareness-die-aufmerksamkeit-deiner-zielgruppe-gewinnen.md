@@ -24,7 +24,7 @@ Ad Recall ist der Anteil der Menschen, die sich nach einiger Zeit noch an eine A
 
 **Werbeerinnerung = Personen, die sich an die Anzeige erinnern ÷ Personen, die die Anzeige gesehen haben**
 
-Wichtig ist der Nenner. Es zählen nur Menschen, die tatsächlich Kontakt mit der Werbung hatten. Klicks und Conversions messen dagegen etwas anderes, nämlich Handlungen. Eine Anzeige kann gut erinnert werden, ohne dass jemand klickt, und umgekehrt. Für den Weg von der Anzeige zur Handlung lohnt sich eher ein Blick auf [Attribution](/attribution-so-kannst-du-den-erfolg-deiner-marketing-kampagnen-messen/) und auf die [User Experience nach dem Klick](/warum-eine-gute-user-experience-zu-mehr-conversions-fuehrt/).
+Wichtig ist der Nenner. Es zählen nur Menschen, die tatsächlich Kontakt mit der Werbung hatten. Klicks und Conversions messen dagegen etwas anderes, nämlich Handlungen. Eine Anzeige kann gut erinnert werden, ohne dass jemand klickt, und umgekehrt. Für den Weg von der Anzeige zur Handlung lohnt sich eher ein Blick auf [Attribution](/attribution-so-kannst-du-den-erfolg-deiner-marketing-kampagnen-messen/) und auf die [User Experience nach dem Klick](/user-experience-ux-warum-sie-so-wichtig-ist/).
 
 ## Ad Awareness ist nicht Brand Awareness
 

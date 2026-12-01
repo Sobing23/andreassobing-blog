@@ -86,7 +86,7 @@ Diese Datenschutzzusagen macht DeepL ausdrücklich für Write Pro. Bevor du vert
 
 Ein Beispiel: Eine Marketingmanagerin hat eine Produktankündigung geschrieben, die mit langen Schachtelsätzen beginnt. Mit dem Stil „Einfach“ schlägt DeepL Write kürzere Sätze vor. Den Ton stellt sie auf „Enthusiastisch“, prüft aber jede Änderung, damit der Text nicht übertrieben wirkt.
 
-Wenn du tiefer einsteigen willst, wie gute Texte entstehen, helfen dir die [drei Grundregeln der Lesbarkeit](/die-drei-grundregeln-der-lesbarkeit/) und mein Artikel [Wie schreibe ich bessere Texte](/wie-schreibe-ich-bessere-texte/).
+Wenn du tiefer einsteigen willst, wie gute Texte entstehen, helfen dir die [drei Grundregeln der Lesbarkeit](/wie-schreibe-ich-bessere-texte/) und mein Artikel [Wie schreibe ich bessere Texte](/wie-schreibe-ich-bessere-texte/).
 
 ## Was ich davon halte
 

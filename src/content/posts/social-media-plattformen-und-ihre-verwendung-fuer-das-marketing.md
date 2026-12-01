@@ -108,7 +108,7 @@ Social Media Plattformen sind heute unverzichtbare Werkzeuge im Marketingmix von
 
 Durch den gezielten Einsatz von Facebook, Instagram, Twitter, LinkedIn und YouTube können Unternehmen nicht nur ihre Produkte und Dienstleistungen bewerben, sondern auch wertvolle Einblicke in das Verhalten und die Vorlieben ihrer Kunden gewinnen. Diese Informationen sind von unschätzbarem Wert, um langfristig erfolgreich im Markt zu agieren.
 
-Sieh dir auch diesen Beitrag von mir an: [Steve Jobs und das Prinzip der Konzentration: Weniger ist mehr](/steve-jobs-und-das-prinzip-der-konzentration-weniger-ist-mehr/)
+Sieh dir auch diesen Beitrag von mir an: [Steve Jobs und das Prinzip der Konzentration: Weniger ist mehr](/steve-jobs-ein-visionaer-und-sein-reality-distortion-field/)
 
 ## Aktualisierung Oktober 2026
 

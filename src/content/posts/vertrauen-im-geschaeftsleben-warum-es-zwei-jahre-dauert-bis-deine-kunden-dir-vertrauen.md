@@ -33,4 +33,4 @@ Vertrauen aufzubauen ist ein langfristiger Prozess, aber eine Investition, die s
 
 Twitter heißt seit dem 24. Juli 2023 X. Die im Artikel genannten Twitter-Feeds laufen heute also über die Plattform X ([onlinemarketing.de](https://onlinemarketing.de/social-media-marketing/neues-twitter-logo-x)).
 
-Die Überlegungen haben ihren Ursprung in diesem Artikle von [Entrepreneur](https://www.entrepreneur.com/growing-a-business/how-long-before-your-customers-trust-you-two-years/237579). Lerne auch wie du in [5 Schritten eine erfolgreiche Marke aufbaust](/wie-du-in-5-schritten-eine-erfolgreiche-marke-aufbaust/).
+Die Überlegungen haben ihren Ursprung in diesem Artikle von [Entrepreneur](https://www.entrepreneur.com/growing-a-business/how-long-before-your-customers-trust-you-two-years/237579). Lerne auch wie du in [5 Schritten eine erfolgreiche Marke aufbaust](/branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie/).

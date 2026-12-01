@@ -105,4 +105,4 @@ Wie Hemingway selbst sagte:
 | **Vorteile** | Emotionaler Realismus, Zeitlosigkeit |
 | **Kritik** | Zu reduktiv, setzt aktive Leser voraus |
 
-Folgender Beitrag von mir könnte auch interessant für dich sein: [Human-Centered Design: Produkte, die den Kundenbedürfnissen entsprechen](/human-centered-design-produkte-die-den-kundenbeduerfnissen-entsprechen/)
+Folgender Beitrag von mir könnte auch interessant für dich sein: [Human-Centered Design: Produkte, die den Kundenbedürfnissen entsprechen](/wie-funktioniert-design-thinking/)

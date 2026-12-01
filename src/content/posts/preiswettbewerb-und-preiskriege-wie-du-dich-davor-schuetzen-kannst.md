@@ -38,7 +38,7 @@ Es gibt einige Dinge, die du tun kannst, um dich vor Preiskriegen zu schützen:
 
 Preiswettbewerb kann eine wirksame Strategie sein, um Marktanteile zu gewinnen. Es ist jedoch wichtig, sich vor Preiskriegen zu schützen. Wenn du deine Zielgruppe verstehst, Mehrwert bietest und flexibel bist, kannst du dich besser vor Preiskriegen schützen.
 
-Lerne ebenfalls wie du [in 5 Schritten eine Marke aufbaust](/wie-du-in-5-schritten-eine-erfolgreiche-marke-aufbaust/).
+Lerne ebenfalls wie du [in 5 Schritten eine Marke aufbaust](/branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie/).
 
 ### Tabelle zur Zusammenfassung
 

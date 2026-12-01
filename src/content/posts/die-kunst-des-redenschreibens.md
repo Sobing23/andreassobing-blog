@@ -36,4 +36,4 @@ In einer Welt, in der jeder beschäftigt ist und die Aufmerksamkeitsspanne kurz 
 
 Jeder hat seinen eigenen Stil, und das gilt auch für das Schreiben von Reden. Manche Menschen fühlen sich wohler, wenn sie ihre Rede Wort für Wort aufschreiben, während andere lieber mit Stichpunkten oder Karteikarten arbeiten. Finde heraus, was für dich am besten funktioniert und zögere nicht, verschiedene Formate auszuprobieren.
 
-Ich habe auch einmal [10 Tipps für eine bessere Präsentation](/10-tipps-fuer-eine-unvergessliche-praesentation/) zusammen gestellt.
+Ich habe auch einmal [10 Tipps für eine bessere Präsentation](/zehn-tipps-fuer-deine-praesentation-im-stil-der-ted-talks/) zusammen gestellt.

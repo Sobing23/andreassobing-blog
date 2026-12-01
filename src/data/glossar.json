@@ -609,7 +609,7 @@
   "artikel": [
    {
     "slug": "angebot-und-nachfrage",
-    "titel": "Angebot und Nachfrage: Grundlagen der Marktwirtschaft erklärt"
+    "titel": "Angebot, Nachfrage und Marktgleichgewicht einfach erklärt"
    }
   ],
   "anker": "angebot-und-nachfrage",
@@ -1304,8 +1304,8 @@
   "definition": "Content-Recycling ist eine Methode, bei der bestehende Inhalte wiederverwendet und in verschiedenen Formaten und Kanälen verbreitet werden. Ziel ist es, den Wert deines Contents zu maximieren und mehr Reichweite zu erzielen, ohne ständig neuen Content erstellen zu müssen.",
   "artikel": [
    {
-    "slug": "content-recycling-so-nutzt-du-deinen-content-optimal-aus",
-    "titel": "Content-Recycling: So nutzt du deinen Content optimal aus"
+    "slug": "wasserfall-prinzip-macht-mehr-aus-deinem-content",
+    "titel": "Content-Wasserfall und Content-Recycling: Mehr aus deinen Inhalten machen"
    }
   ],
   "anker": "content-recycling",
@@ -1317,7 +1317,7 @@
   "artikel": [
    {
     "slug": "wasserfall-prinzip-macht-mehr-aus-deinem-content",
-    "titel": "Wasserfall-Prinzip macht mehr aus deinem Content"
+    "titel": "Content-Wasserfall und Content-Recycling: Mehr aus deinen Inhalten machen"
    }
   ],
   "anker": "content-wasserfall-prinzip",
@@ -1684,8 +1684,8 @@
   "definition": "Eine Marketingstrategie, die darauf abzielt, Bewusstsein und Interesse potenzieller Kunden für ein Produkt oder eine Dienstleistung zu wecken. Sie ist ein mehrstufiger Prozess: Zielgruppe identifizieren, passende Inhalte erstellen und über verschiedene Kanäle verbreiten, um Leads und schließlich Verkäufe zu erzeugen.",
   "artikel": [
    {
-    "slug": "demand-gen-dein-leitfaden-zur-nachfragesteigerung-im-marketing",
-    "titel": "Demand Gen: Dein Leitfaden zur Nachfragesteigerung im Marketing"
+    "slug": "die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing",
+    "titel": "Demand Generation: Nachfrage schaffen statt nur Leads sammeln"
    }
   ],
   "anker": "demand-generation",
@@ -1780,8 +1780,8 @@
   "definition": "D2C beschreibt ein Geschäftsmodell, bei dem Hersteller ihre Produkte direkt an den Endverbraucher verkaufen, ohne Zwischenhändler wie Einzelhändler, Großhändler oder Marktplätze von Drittanbietern. Typische Kanäle sind eigene Online-Shops, Social-Media-Plattformen oder Pop-up-Stores.",
   "artikel": [
    {
-    "slug": "direkt-zum-kunden-das-erfolgsrezept-von-direct-to-consumer-d2c",
-    "titel": "Direkt zum Kunden: Das Erfolgsrezept von Direct-to-Consumer (D2C)"
+    "slug": "direktvertrieb-vs-indirekter-vertrieb-welcher-vertriebsweg-ist-der-richtige-fuer-dich",
+    "titel": "Direktvertrieb, indirekter Vertrieb und D2C: Welcher Vertriebsweg passt zu dir?"
    }
   ],
   "anker": "direct-to-consumer",
@@ -1805,7 +1805,7 @@
   "artikel": [
    {
     "slug": "direktvertrieb-vs-indirekter-vertrieb-welcher-vertriebsweg-ist-der-richtige-fuer-dich",
-    "titel": "Direktvertrieb vs. Indirekter Vertrieb: Welcher Vertriebsweg ist der richtige für dich?"
+    "titel": "Direktvertrieb, indirekter Vertrieb und D2C: Welcher Vertriebsweg passt zu dir?"
    }
   ],
   "anker": "direktvertrieb",
@@ -2253,7 +2253,7 @@
   "artikel": [
    {
     "slug": "die-psychologie-der-farben",
-    "titel": "Die Psychologie der Farben"
+    "titel": "Farbpsychologie im Marketing: Wie Farben auf Marken und Buttons wirken"
    }
   ],
   "anker": "farbpsychologie",
@@ -2800,8 +2800,8 @@
   "definition": "Human-Centered Design, auch nutzerzentriertes Design genannt, ist ein kreativer Ansatz zur Lösung von Problemen, der bei den Menschen beginnt, für die gestaltet wird. Ziel sind Produkte oder Dienstleistungen, die genau auf die Bedürfnisse der Nutzer zugeschnitten sind. Der Prozess lässt sich in die Phasen Beobachten, Ideen entwickeln und Testen unterteilen.",
   "artikel": [
    {
-    "slug": "human-centered-design-produkte-die-den-kundenbeduerfnissen-entsprechen",
-    "titel": "Human-Centered Design: Produkte, die den Kundenbedürfnissen entsprechen"
+    "slug": "wie-funktioniert-design-thinking",
+    "titel": "Wie funktioniert Design Thinking?"
    }
   ],
   "anker": "human-centered-design",
@@ -3912,8 +3912,8 @@
   "definition": "Das Marktgleichgewicht ist der Zustand eines Marktes, in dem die angebotene Menge genau der nachgefragten Menge entspricht. Es liegt im Schnittpunkt von Angebot und Nachfrage und bestimmt Gleichgewichtspreis und Gleichgewichtsmenge. Weicht ein Markt davon ab, spricht man von Ungleichgewicht, etwa einem Nachfrageüberschuss.",
   "artikel": [
    {
-    "slug": "marktgleichgewicht-das-fundament-der-marktwirtschaft",
-    "titel": "Marktgleichgewicht: Das Fundament der Marktwirtschaft"
+    "slug": "angebot-und-nachfrage",
+    "titel": "Angebot, Nachfrage und Marktgleichgewicht einfach erklärt"
    }
   ],
   "anker": "marktgleichgewicht",
@@ -4920,8 +4920,8 @@
   "definition": "Produktdifferenzierung ist eine Strategie, bei der ein Produkt gezielt von Wettbewerbsprodukten abgegrenzt wird, um Kunden einen einzigartigen Mehrwert zu bieten. Das kann über Design, Qualität, Funktionen oder Markenimage geschehen. Eine starke Differenzierung hilft, höhere Preise durchzusetzen und die Kundenbindung zu stärken.",
   "artikel": [
    {
-    "slug": "produkt-differenzierung-strategien-beispiele-vorteile",
-    "titel": "Produkt-Differenzierung: Strategien, Beispiele & Vorteile"
+    "slug": "produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren",
+    "titel": "Positionierung und Differenzierung: So hebt sich dein Produkt vom Wettbewerb ab"
    }
   ],
   "anker": "produktdifferenzierung",
@@ -4997,7 +4997,7 @@
   "artikel": [
    {
     "slug": "produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren",
-    "titel": "Produkt-Positionierung: Strategien, Beispiele und Erfolgsfaktoren"
+    "titel": "Positionierung und Differenzierung: So hebt sich dein Produkt vom Wettbewerb ab"
    }
   ],
   "anker": "produktpositionierung",
@@ -5237,7 +5237,7 @@
   "artikel": [
    {
     "slug": "steve-jobs-ein-visionaer-und-sein-reality-distortion-field",
-    "titel": "Steve Jobs - Ein Visionär und sein Reality Distortion Field"
+    "titel": "Steve Jobs: Reality Distortion Field und das Prinzip der Konzentration"
    }
   ],
   "anker": "reality-distortion-field",
@@ -5536,8 +5536,8 @@
   "definition": "SCAMPER ist eine Kreativitätstechnik in Form einer Checkliste, mit der sich aus bestehenden Produkten oder Dienstleistungen neue entwickeln lassen. Der Name setzt sich aus den Anfangsbuchstaben der Fragerichtungen zusammen, darunter Substitute (Ersetze), Combine (Kombiniere), Adapt (Passe an) und Eliminate. Die Checkliste entspricht der Osborn-Checkliste, ergänzt um den Eintrag Eliminate.",
   "artikel": [
    {
-    "slug": "kreativitaetstechnik-scamper",
-    "titel": "Kreativitätstechnik SCAMPER"
+    "slug": "die-scamper-methode-kreativitaet-trifft-strategie",
+    "titel": "SCAMPER: Die Kreativitätstechnik mit sieben Fragen, mit Beispielen"
    }
   ],
   "anker": "scamper",
@@ -5549,7 +5549,7 @@
   "artikel": [
    {
     "slug": "die-scamper-methode-kreativitaet-trifft-strategie",
-    "titel": "Die SCAMPER Methode - Kreativität trifft Strategie"
+    "titel": "SCAMPER: Die Kreativitätstechnik mit sieben Fragen, mit Beispielen"
    }
   ],
   "anker": "scamper-methode",
@@ -6549,7 +6549,7 @@
   "artikel": [
    {
     "slug": "user-experience-ux-warum-sie-so-wichtig-ist",
-    "titel": "User Experience (UX) – Warum sie so wichtig ist"
+    "titel": "User Experience (UX): Was sie ausmacht und wie sie zu mehr Conversions führt"
    }
   ],
   "anker": "user-experience",
@@ -6664,12 +6664,8 @@
   "definition": "Die Van-Westendorp-Methode ermittelt mit relativ geringem Aufwand Zahlungsbereitschaft und Preissensibilität von Kunden. Befragte geben an, welchen Preis sie als zu billig, günstig, teuer oder zu teuer empfinden, und die Ergebnisse werden in einem Liniendiagramm dargestellt. Ziel ist eine für Kunden akzeptable Preisspanne mit Kennwerten wie Indifferenzpreis und optimalem Preis.",
   "artikel": [
    {
-    "slug": "mit-der-van-westendorp-methode-die-zahlungsbereitschaft-ermitteln",
-    "titel": "Mit der Van-Westendorp-Methode die Zahlungsbereitschaft ermitteln"
-   },
-   {
     "slug": "van-westendorp-price-sensitivity-meter-nutzen",
-    "titel": "Van Westendorp Price Sensitivity Meter nutzen"
+    "titel": "Van Westendorp Price Sensitivity Meter: Zahlungsbereitschaft mit vier Fragen ermitteln"
    }
   ],
   "anker": "van-westendorp-methode",

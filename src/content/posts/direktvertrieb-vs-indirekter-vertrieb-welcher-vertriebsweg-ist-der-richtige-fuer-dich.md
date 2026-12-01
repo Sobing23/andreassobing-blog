@@ -1,66 +1,95 @@
 ---
-title: "Direktvertrieb vs. Indirekter Vertrieb: Welcher Vertriebsweg ist der richtige für dich?"
-seoTitle: "Direktvertrieb vs. indirekter Vertrieb im Vergleich"
+title: "Direktvertrieb, indirekter Vertrieb und D2C: Welcher Vertriebsweg passt zu dir?"
+seoTitle: "Direktvertrieb vs. indirekter Vertrieb und D2C"
 slug: "direktvertrieb-vs-indirekter-vertrieb-welcher-vertriebsweg-ist-der-richtige-fuer-dich"
 date: 2024-01-16T13:15:25
-updated: 2024-01-16T13:16:10
-description: "Unternehmen können Produkte direkt oder über Zwischenhändler verkaufen. Direktvertrieb vs. Indirekter Vertrieb haben ihre Vor- und Nachteile."
+updated: 2026-12-03T02:15:00
+description: "Direkter und indirekter Vertrieb im Vergleich: Formen, Vor- und Nachteile, Direct-to-Consumer als moderne Form des Direktvertriebs mit Beispiel, Mischformen und Kanalkonflikte, Entscheidungskriterien und typische Fehler."
 image: "/wp-content/uploads/2024/01/call-3613071_6401.png"
 category: "marketing"
 vgwort: "https://vg01.met.vgwort.de/na/0104fa42c2f6430d8686a6c56412232b"
+tags:
+  - "Vertrieb"
+  - "D2C"
+  - "E-Commerce"
 wpId: 6047
 ---
 
-Unternehmen können ihre Produkte direkt oder über Zwischenhändler an die Verbraucher verkaufen. Beide Vertriebswege (Direktvertrieb vs. Indirekter Vertrieb) haben ihre Vor- und Nachteile.
+Ein gutes Produkt allein verkauft sich nicht. Es muss auch den Weg zum Kunden finden. Grundsätzlich gibt es zwei Möglichkeiten: Du verkaufst **direkt** an deine Kunden, oder du verkaufst über **Zwischenhändler**, die das für dich übernehmen. Mit dem Onlinehandel ist eine dritte Variante wichtig geworden, die eigentlich eine Form des Direktvertriebs ist: **Direct-to-Consumer**, kurz D2C. Dieser Artikel vergleicht die Wege und hilft dir bei der Entscheidung.
 
-## Direkter Vertrieb
+## Direktvertrieb
 
-Beim Direktvertrieb verkauft ein Unternehmen seine Produkte oder Dienstleistungen direkt an die Verbraucher. Dies kann über verschiedene Kanäle erfolgen:
+Beim Direktvertrieb verkauft das Unternehmen ohne Zwischenstufe an seine Kunden. Typische Formen:
 
-1. Direkter Kontakt: Das Unternehmen wendet sich direkt an die Verbraucher, z. B. per Telefon, E-Mail oder persönlichen Besuch.
-2. Online-Verkauf: Das Unternehmen verkauft seine Produkte oder Dienstleistungen über einen Online-Shop.
-3. Direktvertrieb: Das Unternehmen verkauft seine Produkte oder Dienstleistungen über eigene Vertriebsmitarbeiter.
+- **eigener Außendienst** oder Vertrieb im Innendienst per Telefon und Videocall
+- **eigener Onlineshop**
+- **eigene Ladengeschäfte**
+- **Verkauf auf Messen, Märkten oder bei Veranstaltungen**
+- **persönlicher Verkauf** bei Kunden zu Hause, etwa auf Verkaufspartys
 
-### Vorteile des Direktvertriebs
-
-- Direkte Kundenbeziehung: Das Unternehmen hat eine direkte Beziehung zu seinen Kundinnen und Kunden. Dadurch kann das Unternehmen die Bedürfnisse und Wünsche seiner Kunden besser verstehen und darauf eingehen.
-- Hohe Kundenbindung: Durch die direkte Beziehung zum Kunden kann das Unternehmen eine hohe Kundenbindung aufbauen.
-- Hohe Flexibilität: Das Unternehmen hat eine hohe Flexibilität bei der Gestaltung der Vertriebsstrategie.
-
-### Nachteile des Direktvertriebs
-
-- Hohe Kosten: Der Direktvertrieb ist häufig mit hohen Kosten verbunden, z.B. für die Rekrutierung und Schulung von Vertriebsmitarbeitern oder für die Entwicklung von Online-Shops.
-- Hoher Zeitaufwand: Der Direktvertrieb erfordert einen hohen Zeitaufwand, z.B. für die Betreuung der Kunden oder die Bearbeitung von Bestellungen.
+| Vorteile | Nachteile |
+| --- | --- |
+| direkter Kontakt und Wissen über die Kunden | hohe Kosten für Personal, Shop, Logistik und Service |
+| volle Kontrolle über Preis, Auftritt und Beratung | langsamer Aufbau von Reichweite |
+| keine Marge für Händler | Verantwortung für Versand, Rückgaben und Zahlungsausfälle |
+| eigene Kundendaten für Marketing und Produktentwicklung | Kunden müssen dich aktiv finden |
 
 ## Indirekter Vertrieb
 
-Beim indirekten Vertrieb verkauft ein Unternehmen seine Produkte oder Dienstleistungen über Zwischenhändler. Diese können sein
+Beim indirekten Vertrieb übernehmen andere den Verkauf an die Endkunden. Dazu gehören:
 
-1. Großhändler: Großhändler kaufen Produkte in großen Mengen von Herstellern und verkaufen sie an Einzelhändler oder andere Unternehmen.
-2. Einzelhändler: Einzelhändler verkaufen Produkte an Konsumenten.
-3. Zwischenhändler: Zwischenhändler vermitteln zwischen Herstellern und Käufern.
+- **Großhandel,** der in großen Mengen einkauft und an Händler weiterverkauft
+- **Einzelhandel,** stationär oder online
+- **Onlinemarktplätze,** auf denen der Marktplatz selbst als Händler auftritt
+- **Handelsvertreter und Vertriebspartner,** die gegen Provision vermitteln
+- **Franchise-Systeme**
 
-### Vorteile des indirekten Vertriebs
+| Vorteile | Nachteile |
+| --- | --- |
+| schnelle Reichweite über bestehende Kanäle | Händlermarge senkt den eigenen Erlös |
+| geringerer eigener Aufwand für Verkauf und Logistik | wenig Kontakt zu den Endkunden und kaum Daten |
+| Händler bringen Vertrauen und Beratung ein | weniger Kontrolle über Preis und Präsentation |
+| Kosten fallen oft erst mit dem Verkauf an | Abhängigkeit von wenigen großen Händlern |
 
-- Niedrigere Kosten: Der indirekte Vertrieb ist häufig mit niedrigeren Kosten verbunden als der direkte Vertrieb, da das Unternehmen die Vertriebskosten auf die Absatzmittler abwälzen kann.
-- Geringerer Zeitaufwand: Der indirekte Vertrieb erfordert einen geringeren Zeitaufwand für das Unternehmen, da die Zwischenhändler die Kundenbetreuung übernehmen.
+## Direct-to-Consumer: Direktvertrieb im Onlinezeitalter
 
-### Nachteile des indirekten Vertriebs
+D2C beschreibt Marken, die ihre Produkte über eigene Onlinekanäle direkt an Endverbraucher verkaufen, statt über den Handel. Möglich wurde das durch Onlineshops, soziale Netzwerke als Werbekanal und Logistikdienstleister, die Lagerung und Versand übernehmen.
 
-- Geringere Kundenbindung: Das Unternehmen hat eine geringere Kundenbindung, da die Kundenbeziehung über den Absatzmittler läuft.
-- Weniger Flexibilität: Das Unternehmen hat weniger Flexibilität bei der Gestaltung der Vertriebsstrategie, da es an die Vorgaben der Absatzmittler gebunden ist.
+Ein bekanntes Beispiel ist der amerikanische Brillenanbieter Warby Parker. Er startete 2010 als reines Onlineunternehmen und bot an, mehrere Brillengestelle kostenlos zu Hause anzuprobieren. Damit löste er ein zentrales Problem des Onlinekaufs von Brillen: Man kann sie im Netz nicht aufsetzen. Später eröffnete das Unternehmen auch eigene Geschäfte.
 
-## Welcher Vertriebsweg ist der richtige?
+Das Beispiel zeigt zwei typische Merkmale von D2C: Die Marke kontrolliert das gesamte Kundenerlebnis, und viele D2C-Marken ergänzen ihre Onlinekanäle später um eigene Läden oder den Handel, weil reine Onlinewerbung teuer werden kann.
 
-Die Wahl des richtigen Vertriebskanals hängt von verschiedenen Faktoren ab, wie z. B:
+## Mischformen und Kanalkonflikte
 
-- Art des Produkts oder der Dienstleistung: Einige Produkte oder Dienstleistungen, z. B. komplexe Produkte oder Dienstleistungen, die Beratung oder Vorführungen erfordern, sind besser für den Direktvertrieb geeignet. Andere Produkte oder Dienstleistungen, z.B. Massenprodukte, eignen sich besser für den indirekten Vertrieb.
-- Zielgruppe: Der Vertriebsweg sollte auf die Zielgruppe abgestimmt sein. So eignet sich der Direktvertrieb für Zielgruppen, die online aktiv sind oder eine persönliche Beratung wünschen. Der indirekte Vertrieb eignet sich für Zielgruppen, die in Geschäften einkaufen oder einen schnellen und einfachen Kaufprozess wünschen.
-- Kosten: Der Vertriebsweg sollte zu den finanziellen Möglichkeiten des Unternehmens passen. Der direkte Vertrieb ist oft mit höheren Kosten verbunden als der indirekte Vertrieb.
-  Zeitaufwand: Der Vertriebsweg sollte zu den zeitlichen Möglichkeiten des Unternehmens passen. Der direkte Vertrieb erfordert einen höheren Zeitaufwand als der indirekte Vertrieb.
+In der Praxis nutzen die meisten Unternehmen mehrere Wege gleichzeitig. Ein Hersteller von Sportbekleidung verkauft zum Beispiel über den Sportfachhandel, große Marktplätze und den eigenen Onlineshop.
 
-## Fazit
+Das bringt Reichweite, aber auch **Kanalkonflikte**: Händler sehen es nicht gern, wenn der Hersteller im eigenen Shop günstiger verkauft. Typische Lösungen sind einheitliche Preisempfehlungen, exklusive Produkte für einzelne Kanäle oder eine klare Aufgabenteilung, etwa Beratung im Handel und Nachkauf im eigenen Shop. Bei Absprachen zu Preisen mit Händlern ist Vorsicht geboten, denn feste Weiterverkaufspreise sind kartellrechtlich in der Regel unzulässig. Das ist keine Rechtsberatung.
 
-Sowohl der direkte als auch der indirekte Vertrieb haben ihre Vor- und Nachteile. Die Wahl des richtigen Vertriebsweges hängt von verschiedenen Faktoren ab, die das Unternehmen individuell prüfen sollte.
+## Welcher Weg passt?
 
-Kennst du bereits das Thema [Evergreen Content](/evergreen-content/) und warum diese der Dauerbrenner für dien Marketing sind?
+| Kriterium | spricht eher für direkt | spricht eher für indirekt |
+| --- | --- | --- |
+| Produkt | erklärungsbedürftig, individuell, hochpreisig | einfach, standardisiert, Massenware |
+| Zielgruppe | klein und gut erreichbar, etwa im B2B | groß und breit gestreut |
+| Marke | Erlebnis und Beratung sind Teil des Angebots | Kunden suchen das Produkt im Handel |
+| Budget | Mittel für Marketing, Shop und Service vorhanden | wenig Kapital, schnelle Reichweite nötig |
+| Daten | Kundendaten sind für das Geschäft zentral | Kundendaten sind weniger wichtig |
+
+Wer direkt an Verbraucher verkauft, übernimmt auch rechtliche Pflichten, etwa Informationspflichten im Onlineshop und das Widerrufsrecht bei Fernabsatzverträgen. Lass dich dazu fachlich beraten. Das ist keine Rechtsberatung.
+
+## Typische Fehler
+
+- **Die Kosten des Direktvertriebs unterschätzen.** Die eingesparte Händlermarge fließt oft vollständig in Werbung, Versand und Retouren.
+- **Händler verärgern,** indem der eigene Shop sie ohne Absprache unterbietet.
+- **Sich von einem Kanal abhängig machen,** etwa von einem einzigen Marktplatz oder Großkunden.
+- **Kundendaten nicht nutzen.** Wer direkt verkauft, aber nichts aus den Daten lernt, verschenkt den größten Vorteil.
+
+## Was ich davon halte
+
+Die Frage „direkt oder indirekt“ stellt sich heute selten als Entweder-oder. Für die meisten Unternehmen ist eine Mischung richtig, bei der jeder Kanal eine klare Aufgabe hat. Entscheidend ist, die Kanäle bewusst zu steuern, statt sie nebeneinander wachsen zu lassen.
+
+Den Wert des direkten Kundenkontakts halte ich für unterschätzt. Selbst wer überwiegend über den Handel verkauft, sollte einen eigenen Weg zu seinen Kunden haben, und sei es nur ein Newsletter oder ein Service für Ersatzteile. Ohne ihn weißt du kaum, wer deine Produkte kauft und warum.
+
+Wie Vertrieb in den gesamten Marketing-Mix passt, beschreibt der Artikel [Marketing-Mix](/marketing-mix-einfach-erklaert/). Wie wiederkehrende Umsätze im Direktgeschäft entstehen, zeigt der Artikel [Recurring Revenue](/stabile-umsaetze-mit-recurring-revenue-modellen/).
+
+*Quellen: [CNBC: Warby Parker, once online-only, sees hundreds more stores](https://www.cnbc.com/2022/10/21/warby-parker-once-online-only-eyewear-sees-hundreds-of-more-stores.html); [Wikipedia: Warby Parker](https://en.wikipedia.org/wiki/Warby_Parker). Dieser Artikel fasst zwei frühere Beiträge des Blogs zu Direktvertrieb und Direct-to-Consumer zusammen.*

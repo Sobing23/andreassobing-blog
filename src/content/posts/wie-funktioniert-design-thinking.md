@@ -2,7 +2,8 @@
 title: "Wie funktioniert Design Thinking?"
 slug: "wie-funktioniert-design-thinking"
 date: 2019-04-02T00:11:30
-updated: 2019-04-15T23:01:29
+seoTitle: "Design Thinking: Prozess, Teams und Human-Centered Design"
+updated: 2026-12-03T01:00:00
 description: "Die Methode geht weit über die klassischen Design-Disziplinen hinaus. Design Thinking hilft dabei, mehr Ideen in kürzerer Zeit zu erforschen."
 image: "/wp-content/uploads/2026/11/titel/wie-funktioniert-design-thinking.jpg"
 category: "arbeitsweisen"
@@ -17,7 +18,7 @@ wpId: 2105
 
 Der Ansatz vom Design Thinking ist es Probleme zu lösen und vor allem neue Ideen zu entwickeln. Hierbei gilt es sich in die Rolle des Nutzers zu begeben um Lösungen zu finden. Die Methode geht weit über die klassischen Design-Disziplinen hinaus. Design Thinking hilft dabei, mehr Ideen in kürzerer Zeit zu erforschen.
 
-Entwickler der Methode sind Terry Winogard, Larry Leifer und David Kelley der Gründer der Design- und Innovationsagentur [IDEO](wmfapp://host/wiki/IDEO).
+Entwickler der Methode sind Terry Winograd, Larry Leifer und David Kelley, der Gründer der Design- und Innovationsagentur [IDEO](https://de.wikipedia.org/wiki/IDEO).
 
 Beim Design Thinking können die Probleme besser gelöst werden, wenn Menschen aus verschiedenen Bereichen in einem kreativen Umfeld zusammenarbeiten. Die Fragen berücksichtigen die Bedürfnisse und Motivationen der Nutzer. Diese gehen weit über das reine Aussehen des Produktes hinaus. Die erstellten Konzepte werden mehrmals überprüft.
 
@@ -73,7 +74,7 @@ Auch die räumlichen Gegebenheiten sind ausschlaggebend für den Kreativprozess 
 
 ### Tipps für erfolgreiches Design Thinking
 
-Die Empfehlungen stammen von Tim Brown aus dem Harvard Business Review.
+Die Empfehlungen stammen von Tim Brown, dem damaligen Chef von IDEO, aus seinem Artikel „Design Thinking“ in der Harvard Business Review vom Juni 2008.
 
 #### Beginne mit dem Anfang
 
@@ -103,6 +104,24 @@ Durch entsprechende Einstellungen und Training wird die Basis für Design Thinki
 
 Sorge dafür, dass der Design-Prozess voll durchlaufen wird. Dadurch können bessere Entscheidungen getroffen und positive Langzeiteffekte erzielt.
 
+## Design Thinking und Human-Centered Design
+
+Eng verwandt ist das **Human-Centered Design**, auf Deutsch menschzentrierte oder nutzerzentrierte Gestaltung. Gemeint ist ein Vorgehen, bei dem die Bedürfnisse, Fähigkeiten und der Alltag der späteren Nutzer von Anfang an im Mittelpunkt stehen. Geprägt hat den Begriff unter anderem der Kognitionswissenschaftler Donald Norman, bekannt durch sein Buch „The Design of Everyday Things“. Für interaktive Systeme ist das Vorgehen in der Norm ISO 9241-210 beschrieben.
+
+| | Human-Centered Design | Design Thinking |
+| --- | --- | --- |
+| Herkunft | Gestaltung und Gebrauchstauglichkeit von Produkten und Software | Innovationsmethode aus Designpraxis und Lehre, etwa an der Stanford d.school und am HPI |
+| Schwerpunkt | Produkte so gestalten, dass sie für Menschen gut nutzbar sind | neue Lösungen für unklare Probleme finden, auch für Services und Geschäftsmodelle |
+| typische Methoden | Beobachtung, Interviews, Nutzertests, Prototypen | dieselben, ergänzt um Workshops, multidisziplinäre Teams und feste Phasen |
+
+In der Praxis überschneiden sich beide stark. Design Thinking lässt sich als ein Weg verstehen, die Haltung des Human-Centered Design in Teams und Unternehmen zu verankern. Ein Beispiel: Ein Team will eine App für Menschen entwickeln, die mit dem Laufen anfangen. Statt mit einer Funktionsliste zu starten, begleitet es einige Einsteiger beim Training, fragt nach ihren Problemen und testet früh einfache Klickmodelle. Erst danach wird entschieden, welche Funktionen die App wirklich braucht.
+
+## Was ich davon halte
+
+Design Thinking ist dann stark, wenn ein Problem noch unklar ist und ein Team bereit ist, seine Annahmen über Kunden zu überprüfen. Die eigentliche Leistung der Methode sind nicht die Haftnotizen und Workshops, sondern der frühe Kontakt mit echten Nutzern und das Testen einfacher Prototypen.
+
+Kritisch sehe ich Design Thinking als Ritual: ein Workshop mit bunten Zetteln, danach geht alles weiter wie vorher. Wer nicht mit Nutzern spricht und keine Prototypen testet, macht kein Design Thinking, sondern ein Brainstorming mit anderem Namen. Für die Verbesserung bestehender Produkte reicht oft eine einfachere Technik wie [SCAMPER](/die-scamper-methode-kreativitaet-trifft-strategie/). Wie gute Nutzererlebnisse entstehen, beschreibt der Artikel [User Experience](/user-experience-ux-warum-sie-so-wichtig-ist/).
+
 ### Auf die Ohren
 
 Doch wie funktioniert Design Thinking eigentlich in der Praxis? [Erfahre mehr in der fünften Folge des HPI-Podcasts Neuland.](https://podcast.hpi.de/?name=2019-03-05_neuland_ep05.mp3)
@@ -110,3 +129,5 @@ Doch wie funktioniert Design Thinking eigentlich in der Praxis? [Erfahre mehr in
 Grafik 1: CC0 Creative Commons pixabay Epicantus
 Grafik 2: CC0 Creative Commons Wikimedia Deutschland e. V.
 Grafik 3: [Hasso-Plattner-Institut: Was ist Design Thinking](https://hpi-academy.de/design-thinking/was-ist-design-thinking.html)
+
+*Quellen: Tim Brown, „Design Thinking“, Harvard Business Review, Juni 2008; Donald A. Norman, „The Design of Everyday Things“; ISO 9241-210, Ergonomie der Mensch-System-Interaktion: Menschzentrierte Gestaltung interaktiver Systeme. Dieser Artikel enthält Inhalte eines früheren Beitrags des Blogs zu Human-Centered Design.*

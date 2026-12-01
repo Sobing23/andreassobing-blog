@@ -34,7 +34,7 @@ Ein guter PO muss über eine Reihe von Fähigkeiten und Eigenschaften verfügen.
 
 Es gibt verschiedene Arten von POs, je nach Art der Organisation und des Projekts. In der internen Produktentwicklung ist der PO normalerweise ein Mitglied der Benutzergruppe, die das System verwenden wird. Bei der Projektentwicklung, bei der ein Unternehmen die gesamte Software im Auftrag einzelner Kunden entwickelt, kommt der PO im besten Fall aus dem Kundenunternehmen.
 
-Der [Demand-Gen-Funnel](/demand-gen-dein-leitfaden-zur-nachfragesteigerung-im-marketing/) ist ein wichtiger Aspekt der Arbeit eines PO. Er ist in verschiedene Stufen unterteilt, je nachdem, wo sich der potenzielle Kunde auf seiner Customer Journey befindet. Für jede Stufe gibt es verschiedene Strategien, die den Prozess beschleunigen und die Interessenten weiter nach unten im Trichter bringen. Beispiele sind Inbound Marketing, Content Marketing, Lead Nurturing oder Social Media Marketing.
+Der [Demand-Gen-Funnel](/die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing/) ist ein wichtiger Aspekt der Arbeit eines PO. Er ist in verschiedene Stufen unterteilt, je nachdem, wo sich der potenzielle Kunde auf seiner Customer Journey befindet. Für jede Stufe gibt es verschiedene Strategien, die den Prozess beschleunigen und die Interessenten weiter nach unten im Trichter bringen. Beispiele sind Inbound Marketing, Content Marketing, Lead Nurturing oder Social Media Marketing.
 
 Zusammenfassend lässt sich sagen, dass ein guter Product Owner mit einem Bruchteil der hier dargestellten Fähigkeiten einen sehr hohen Mehrwert für sein Unternehmen schaffen kann. Die einzige unabdingbare Voraussetzung ist, dass er die Autorität und damit das explizite Vertrauen seiner Stakeholder genießt.
 

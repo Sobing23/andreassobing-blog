@@ -28,4 +28,4 @@ In der Welt des Marketings gibt es viele Versprechungen und Behauptungen, mit de
 
 Nun, da wir die verschiedenen Arten von Marketingaussagen verstanden haben, lasst uns darüber nachdenken, wie wir sie in unseren eigenen Marketingstrategien anwenden können.
 
-Lerne auch mehr über Steve Jobs und sein [Reality Distortion Field](/steve-jobs-ein-visionaer-und-sein-reality-distortion-field/) sowie über seinen [Fokus auf das Wesentliche](/steve-jobs-und-das-prinzip-der-konzentration-weniger-ist-mehr/).
+Lerne auch mehr über Steve Jobs und sein [Reality Distortion Field](/steve-jobs-ein-visionaer-und-sein-reality-distortion-field/) sowie über seinen [Fokus auf das Wesentliche](/steve-jobs-ein-visionaer-und-sein-reality-distortion-field/).

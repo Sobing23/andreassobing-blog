@@ -1,84 +1,94 @@
 ---
-title: "Van Westendorp Price Sensitivity Meter nutzen"
+title: "Van Westendorp Price Sensitivity Meter: Zahlungsbereitschaft mit vier Fragen ermitteln"
+seoTitle: "Van Westendorp: Zahlungsbereitschaft ermitteln"
 slug: "van-westendorp-price-sensitivity-meter-nutzen"
 date: 2026-03-18T13:58:18
-description: "Optimiere deine Preisstrategie effektiv. Nutze das Van Westendorp Price Sensitivity Meter für die perfekte Preisfindung."
+updated: 2026-12-02T23:30:00
+description: "So funktioniert das Van Westendorp Price Sensitivity Meter: die vier Fragen, die vier Preispunkte und die akzeptable Preisspanne, ein Beispiel mit Diagramm, die Erweiterung um Kaufabsicht sowie Stärken und Grenzen der Methode."
 image: "/wp-content/uploads/2026/03/lalmch-silver-767778_6401.jpg"
 category: "marketing"
 vgwort: "https://vg09.met.vgwort.de/na/1ffcb98eef2b434b8c88ad10b78322b6"
+tags:
+  - "Preisfindung"
+  - "Marktforschung"
+  - "Zahlungsbereitschaft"
 wpId: 7069
 ---
 
-Das **Van Westendorp Price Sensitivity Meter** hilft dir bei der perfekten Preisfindung. Du erfährst hier, wie du die Zahlungsbereitschaft deiner Kunden exakt misst. Optimiere so deine Gewinne und vermeide teure Preisfehler.
+Welchen Preis sind Kunden bereit zu zahlen? Für neue Produkte gibt es darauf oft keine Daten aus der Vergangenheit. Eine einfache Methode, um eine erste Antwort zu bekommen, ist das **Van Westendorp Price Sensitivity Meter**, kurz PSM. Es fragt nicht nach einem einzigen Preis, sondern nach den Grenzen, in denen ein Preis für Kunden glaubwürdig ist. Heraus kommt eine akzeptable Preisspanne und ein Preispunkt mit dem geringsten Kaufwiderstand.
 
-## Wer erfand das Van Westendorp Price Sensitivity Meter?
+## Woher die Methode kommt
 
-Der niederländische Ökonom Peter van Westendorp entwickelte diese Methode. Das war im Jahr 1976. Er suchte einen Weg, Preise kundenorientiert zu gestalten. Damals war die Marktforschung oft starr und ungenau. Van Westendorp wollte die echte Preiswahrnehmung der Käufer verstehen. Sein Modell revolutionierte die Preisstrategie vieler Unternehmen. Heute nutzen Studenten der BWL und Marketer sein Modell weltweit. Es ist ein Standardwerkzeug für die Produktentwicklung geworden.
+Der niederländische Ökonom Peter van Westendorp stellte die Methode 1976 auf dem Kongress der ESOMAR vor, des europäischen Verbands der Markt- und Meinungsforschung. Seine Grundidee: Kunden können einen Preis kaum direkt nennen, aber sie haben ein recht klares Gefühl dafür, wann ein Preis verdächtig niedrig oder abschreckend hoch ist.
 
-## Preisfindung: Wie funktioniert die Methode genau?
+## Die vier Fragen
 
-Die Methode basiert auf einer sehr einfachen Befragung. Du stellst deinen potenziellen Kunden genau vier Fragen. Diese Fragen zielen auf das subjektive Preisempfinden ab. Das menschliche Gehirn verarbeitet Preise stark emotional. Daher ist direktes Fragen hier sehr aufschlussreich. Du lässt die Teilnehmer die Preise selbst eintragen. Es gibt keine vorgegebenen Antwortmöglichkeiten.
+Befragt werden Menschen aus der Zielgruppe, nachdem sie das Produkt oder eine Beschreibung gesehen haben. Sie beantworten vier Fragen, jeweils mit einem Betrag:
 
-Hier sind die vier zentralen Fragen für deine Umfrage:
+| Frage | Kurzform |
+| --- | --- |
+| Ab welchem Preis wäre das Produkt so billig, dass du an der Qualität zweifeln würdest? | zu billig |
+| Ab welchem Preis wäre es ein gutes Angebot, ein günstiger Kauf für das Geld? | günstig |
+| Ab welchem Preis wird es teuer, du würdest aber noch über einen Kauf nachdenken? | teuer |
+| Ab welchem Preis wäre es so teuer, dass du es nicht mehr kaufen würdest? | zu teuer |
 
-- Ab welchem Preis ist das Produkt zu billig? (Qualität wird angezweifelt)
-- Ab wann empfindest du es als günstig? (Ein echtes Schnäppchen)
-- Welcher Preis wirkt teuer, ist aber noch kaufbar? (Man überlegt kurz)
-- Ab welchem Betrag ist es definitiv zu teuer? (Kauf ist ausgeschlossen)
+Die Reihenfolge der Antworten muss in sich stimmig sein: Der Betrag für „zu billig“ muss unter dem für „günstig“ liegen, dieser unter „teuer“ und dieser unter „zu teuer“. Antworten, die das nicht erfüllen, werden in der Auswertung meist aussortiert.
 
-## Zahlungsbereitschaft berechnen: Die vier Schnittpunkte
+## Die Auswertung: vier Kurven, vier Preispunkte
 
-Du trägst die gesammelten Antworten in ein Liniendiagramm ein. Dafür nutzt du die kumulierten Häufigkeiten. "Kumuliert" bedeutet einfach, dass du die Prozentwerte aufsummierst. So entstehen vier Linien in deinem Koordinatensystem. Wo sich diese Linien schneiden, findest du wichtige Preispunkte. Ein klassisches Kopieren einer mathematischen Formel entfällt hier. Du liest die Werte einfach an den Schnittpunkten ab.
+Für jeden möglichen Preis wird berechnet, welcher Anteil der Befragten ihn als zu billig, günstig, teuer oder zu teuer empfindet. Die Kurven für „zu billig“ und „günstig“ fallen mit steigendem Preis, die Kurven für „teuer“ und „zu teuer“ steigen. Wo sie sich schneiden, liegen die vier Preispunkte:
 
-Diese vier Punkte bestimmen deine Preisstrategie:
+![Diagramm: Van-Westendorp-Kurven mit den Preispunkten PMC, OPP, IPP und PME und der akzeptablen Preisspanne](/wp-content/uploads/2026/12/van-westendorp-preiskurven.jpg)
 
-1. **OPP (Optimaler Preispunkt):** Die Linien "zu billig" und "zu teuer" schneiden sich. Hier ist der Widerstand der Kunden am geringsten.
-2. **IPP (Indifferenzpreis):** Die Linien "teuer" und "günstig" kreuzen sich. Das ist ein normaler, völlig unauffälliger Preis.
-3. **PMC (Untergrenze):** "Zu billig" schneidet "günstig". Darunter zerstörst du das Vertrauen in deine Qualität.
-4. **PME (Obergrenze):** "Zu teuer" kreuzt "teuer". Ein Preis darüber kostet dich zu viele Käufer.
-
-## Preisstrategie: Wie nutzt du die Daten richtig?
-
-Der Bereich zwischen der Untergrenze und der Obergrenze ist enorm wichtig. Fachleute nennen ihn die akzeptable Preisspanne. Jeder Preis in diesem Rahmen ist für Kunden vorstellbar. Du wählst den finalen Preis anhand deiner konkreten Geschäftsziele.
-
-Willst du schnell Marktanteile in deiner Nische gewinnen? Dann wähle einen Preis nah an der Untergrenze (PMC). Willst du dich als exklusive Premium-Marke positionieren? Dann orientiere dich eher an der Obergrenze (PME). Das Modell gibt dir die Grenzen vor. Die strategische Entscheidung triffst am Ende du selbst.
-
-## Marktforschung im Marketing: Deine echten Vorteile
-
-Dieses Modell bietet dir in der Praxis enorme Vorteile. Du verstehst deine Zielgruppe viel besser. Du triffst Entscheidungen auf Basis von echten Kundendaten. Das bloße Raten bei der Preisgestaltung hat ein Ende.
-
-Deine Vorteile auf einen Blick:
-
-- Du vermeidest Preise, die Kunden sofort abschrecken.
-- Du erkennst die wahre Wertwahrnehmung deines Angebots.
-- Du sicherst dir maximale Margen ohne großes Risiko.
-- Du startest neue Produkte mit deutlich mehr Sicherheit.
-
-Ein Beispiel aus der Praxis zeigt die starke Wirkung. Stell dir vor, du verkaufst eine neue Software. Du denkst, 50 Euro sind ein fairer Preis. Die Umfrage zeigt aber etwas völlig anderes. Der optimale Preis liegt laut den Kunden bei 70 Euro. Du hättest also viel Geld auf dem Tisch liegen lassen. Das zeigt, wie wertvoll dieses Instrument für Marketer ist.
-
-## Welche Grenzen hat das Modell in der Praxis?
-
-Kein wirtschaftliches Modell ist absolut perfekt. Das gilt auch für diese Methode aus den Niederlanden. Ein Nachteil ist die fehlende Konkurrenzbetrachtung. Die Kunden bewerten dein Produkt in der Umfrage meist isoliert. Sie vergleichen es nicht direkt mit den Alternativen am Markt.
-
-Zudem basiert das Ergebnis auf reinen Aussagen der Befragten. Was Menschen in Umfragen sagen und was sie tun, weicht oft ab. In der VWL nennt man das den Unterschied zwischen geäußerter und offenbarter Präferenz. Du solltest die Ergebnisse daher immer kritisch prüfen. Kombiniere das Modell am besten mit echten Markttests. A/B-Testing ist hier eine hervorragende Ergänzung für dich.
-
-## Optimaler Preis: Wann ist der Einsatz sinnvoll?
-
-Für komplett neue Produkte ist das Tool absolut genial. Du hast noch keine historischen Verkaufsdaten zur Verfügung. Du musst den Markt von Grund auf neu verstehen. Hier liefert dir die Befragung ein erstes, klares Bild. Du tust dich schwer, den Wert von Innovationen zu schätzen. Die Kunden helfen dir bei dieser schwierigen Aufgabe.
-
-Auch bei Relaunches von bestehenden Marken hilft es sehr. Du überprüfst, ob sich die Wahrnehmung der Käufer geändert hat. Vielleicht kannst du nach einem großen Update mehr verlangen. Die Zahlungsbereitschaft verändert sich im Laufe der Zeit. Inflation und Trends beeinflussen das Empfinden deiner Zielgruppe stark. Regelmäßige Befragungen halten dein Wissen auf dem neuesten Stand.
-
-Das **Van Westendorp Price Sensitivity Meter** ist also kein verstaubtes Konzept. Es ist ein hochaktuelles Werkzeug für deinen beruflichen Alltag. Es verbindet Psychologie mit harter Betriebswirtschaftslehre. Nutze es, um den wahren Wert deiner Arbeit messbar zu machen.
-
-## Zusammenfassung der Kernpunkte
-
-| **Begriff** | **Bedeutung** | **Nutzen für dich** |
+| Preispunkt | Schnittpunkt | Bedeutung |
 | --- | --- | --- |
-| **OPP** | Optimaler Preispunkt | Zeigt den Preis mit dem geringsten Kaufwiderstand. |
-| **IPP** | Indifferenzpreis | Definiert den gefühlten Normalpreis des Produkts. |
-| **PMC** | Untergrenze der Spanne | Schützt vor Preisen, die billig und minderwertig wirken. |
-| **PME** | Obergrenze der Spanne | Verhindert Preise, die Käufer sofort massenhaft abschrecken. |
-| **Spanne** | Akzeptabler Preisbereich | Gibt dir den sicheren Spielraum für deine Strategie. |
+| **PMC**, Point of Marginal Cheapness | „zu billig“ und „teuer“ | Untergrenze: Darunter zweifeln zu viele an der Qualität |
+| **OPP**, Optimal Price Point | „zu billig“ und „zu teuer“ | Gleich viele finden den Preis zu billig wie zu teuer, der Kaufwiderstand ist am geringsten |
+| **IPP**, Indifference Price Point | „günstig“ und „teuer“ | Gleich viele finden den Preis günstig wie teuer, oft der gefühlte Normalpreis im Markt |
+| **PME**, Point of Marginal Expensiveness | „zu teuer“ und „günstig“ | Obergrenze: Darüber steigt die Ablehnung stark an |
 
- 
-Hier auch einmal ein [Artikel](https://themaykin.com/blog/a-complete-guide-to-van-westendorp-how-to-graph-it-in-excel) wie du es in Excel abbilden kannst. Sieh dir auch diesen Beitrag von mir an: [Sunk Cost Fallacy: Erkennen & vermeiden](/sunk-cost-fallacy-erkennen-vermeiden/)
+Der Bereich zwischen PMC und PME ist die **akzeptable Preisspanne**. In der Literatur und in Software finden sich leicht abweichende Varianten, bei denen statt „teuer“ und „günstig“ die umgekehrten Kurven „nicht teuer“ und „nicht günstig“ verwendet werden. Wichtig ist, dass du eine Variante wählst und dabei bleibst.
+
+## Ein Beispiel
+
+Ein Hersteller will einen neuen Smoothie einführen und befragt Kunden im Zielmarkt. Im Diagramm oben, das mit ausgedachten Beispieldaten erstellt ist, ergibt sich:
+
+- akzeptable Preisspanne von 2,63 Euro bis 3,62 Euro
+- optimaler Preispunkt bei 3,03 Euro
+- Indifferenzpreis bei 3,15 Euro
+
+Wie der Hersteller den Preis innerhalb der Spanne festlegt, hängt von seiner Strategie ab. Will er schnell Marktanteile gewinnen, wählt er einen Preis im unteren Bereich. Will er sich als hochwertige Marke positionieren, geht er eher Richtung Obergrenze. Die Methode liefert die Leitplanken, die Entscheidung trifft das Unternehmen.
+
+## Die Erweiterung um die Kaufabsicht
+
+D. Newton, J. Miller und P. Smith haben die Methode 1993 erweitert. In der sogenannten NMS-Erweiterung werden zusätzlich zwei Fragen zur Kaufwahrscheinlichkeit gestellt, beim Preis für „günstig“ und beim Preis für „teuer“. Damit lässt sich abschätzen, wie viele Befragte zu welchem Preis tatsächlich kaufen würden und bei welchem Preis der Umsatz am höchsten wäre. Das ist näher an der eigentlichen Frage jedes Unternehmens als ein Punkt mit geringstem Widerstand.
+
+## So setzt du die Methode um
+
+1. **Produkt klar beschreiben.** Die Befragten müssen wissen, was sie bewerten: Leistung, Menge, Ausstattung.
+2. **Die richtigen Menschen fragen.** Nur Personen aus der Zielgruppe, sonst misst du die Preisvorstellung von Menschen, die ohnehin nicht kaufen.
+3. **Genug Antworten sammeln.** Mit wenigen Dutzend Antworten schwanken die Schnittpunkte stark. Plane eher mit einigen Hundert.
+4. **Unstimmige Antworten bereinigen.** Antworten, bei denen die Reihenfolge der vier Beträge nicht passt, aussortieren.
+5. **Kurven und Schnittpunkte berechnen.** Das geht in einer Tabellenkalkulation oder mit Statistiksoftware, für R gibt es etwa das Paket pricesensitivitymeter.
+6. **Ergebnis mit Kosten und Wettbewerb abgleichen.** Ein Preis in der Spanne, der deine Kosten nicht deckt, hilft nicht.
+
+## Stärken und Grenzen
+
+| Stärken | Grenzen |
+| --- | --- |
+| einfach zu verstehen und schnell umzusetzen | Befragte bewerten das Produkt meist ohne Vergleich mit Wettbewerbern |
+| funktioniert ohne Verkaufsdaten, also auch für neue Produkte | Aussagen in Umfragen und echtes Kaufverhalten weichen voneinander ab |
+| liefert eine Spanne statt eines einzelnen Wertes | Befragte orientieren sich an Preisen, die sie kennen, wirklich neue Kategorien sind schwer zu bewerten |
+| gut wiederholbar, etwa nach einem Relaunch | ohne NMS-Erweiterung keine Aussage über Absatz und Umsatz |
+
+Wer genauer wissen will, wie Kunden zwischen Angeboten mit verschiedenen Preisen und Eigenschaften wählen, braucht aufwendigere Verfahren wie die Conjoint-Analyse oder echte Preistests im Markt.
+
+## Was ich davon halte
+
+Das Van Westendorp Price Sensitivity Meter ist für mich vor allem ein Werkzeug gegen grobe Fehler. Es zeigt dir, ob dein geplanter Preis im Bereich dessen liegt, was Kunden für glaubwürdig halten, oder weit daneben. Gerade bei neuen Produkten, für die es noch keine Zahlen gibt, ist das viel wert.
+
+Einen exakten optimalen Preis würde ich daraus nicht ableiten. Dafür sind die Annahmen zu stark: Menschen beantworten Preisfragen in Umfragen anders, als sie im Laden entscheiden, und den Wettbewerb blendet die Methode weitgehend aus. Ich würde sie als ersten Schritt nutzen und den gewählten Preis danach im Markt testen.
+
+Mehr zu Preisen findest du in den Artikeln [Preisstrategien und Preisbestimmung](/preisstrategien-und-preisbestimmung/), [Value-based Pricing](/nutze-den-wert-deiner-produkte-durch-value-based-pricing/) und [Preispsychologie](/preispsychologie-wie-preise-unsere-kaufentscheidungen-beeinflussen/).
+
+*Quellen: Peter van Westendorp, „NSS-Price Sensitivity Meter (PSM): A new approach to study consumer perception of price“, Proceedings of the ESOMAR Congress, 1976; D. Newton, J. Miller und P. Smith, „A market acceptance extension to traditional price sensitivity measurement“, Proceedings of the AMA Advanced Research Techniques Forum, 1993; [Wikipedia: Van Westendorp's Price Sensitivity Meter](https://en.wikipedia.org/wiki/Van_Westendorp%27s_Price_Sensitivity_Meter); [CRAN: pricesensitivitymeter](https://cran.r-project.org/package=pricesensitivitymeter). Dieser Artikel fasst zwei frühere Beiträge des Blogs zur Van-Westendorp-Methode zusammen.*

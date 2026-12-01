@@ -131,13 +131,11 @@
         "titel": "Grundlagen des Brandings",
         "text": "Was eine Marke ausmacht, warum Branding sich lohnt und wie du eine Marke aufbaust.",
         "artikel": [
-          "das-a-und-o-des-brandings",
+          "branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie",
           "die-4-groessten-vorteile-des-branding-fuer-deine-marke",
           "branding-warum-eine-marke-alleine-nicht-reicht",
           "die-macht-der-zielgerichteten-markenbildung-warum-sie-so-wichtig-ist",
           "was-erfolgreiche-marken-auszeichnet-4-erfolgsfaktoren-fuer-starkes-branding",
-          "wie-du-in-5-schritten-eine-erfolgreiche-marke-aufbaust",
-          "branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie",
           "markenmanagement-fuer-deine-markenbildung",
           "minimal-viable-brand-als-effektive-markenstrategie",
           "7-fragen-fuer-dein-rebranding",
@@ -184,7 +182,6 @@
           "marktpositionierung-erfolg-planen",
           "internationale-marktpositionierung-dein-wegweiser-zum-globalen-erfolg",
           "produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren",
-          "produkt-differenzierung-strategien-beispiele-vorteile",
           "uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben",
           "kuckucksmarken-und-das-spiel-mit-der-wahrnehmung-wie-foreign-branding-funktioniert"
         ]
@@ -204,7 +201,7 @@
         "artikel": [
           "visual-styleguide-ein-unverzichtbares-werkzeug-fuer-konsistentes-branding",
           "verpackungsdesign-wie-du-mit-dem-richtigen-design-deine-produkte-in-den-koepfen-deiner-kunden-verankerst",
-          "farblehre",
+          "die-psychologie-der-farben",
           "wie-du-den-richtigen-ton-fuer-deine-marke-findest",
           "was-du-ueber-die-message-map-wissen-musst",
           "silence-is-the-new-pr-wann-schweigen-wirkt"
@@ -673,7 +670,7 @@
           "die-kunst-der-geschaeftsstrategie",
           "welche-business-strategien-helfen-dir",
           "maximiere-deinen-marktimpact-warum-fokus-den-unterschied-macht",
-          "steve-jobs-und-das-prinzip-der-konzentration-weniger-ist-mehr",
+          "steve-jobs-ein-visionaer-und-sein-reality-distortion-field",
           "engpasskonzentrierte-strategien-im-marketing",
           "single-product-strategy-vorteile-und-risiken",
           "constraint-advantage-dein-schluessel-zum-wettbewerbsvorteil",
@@ -892,7 +889,6 @@
         "text": "Wie Preise entstehen, wie Nachfrage reagiert und wie Menschen Nutzen bewerten.",
         "artikel": [
           "angebot-und-nachfrage",
-          "marktgleichgewicht-das-fundament-der-marktwirtschaft",
           "grenznutzen-einfach-erklaert",
           "das-giffen-paradoxon-eine-unerwartete-wendung-der-nachfrage",
           "homogenitaet-bedeutung-beispiele-und-anwendung",
@@ -1093,7 +1089,6 @@
         "titel": "Zahlungsbereitschaft ermitteln",
         "text": "Wie du herausfindest, was deine Kunden zu zahlen bereit sind.",
         "artikel": [
-          "mit-der-van-westendorp-methode-die-zahlungsbereitschaft-ermitteln",
           "van-westendorp-price-sensitivity-meter-nutzen"
         ]
       },
@@ -1153,7 +1148,6 @@
           "der-schluessel-zum-erfolgreichen-digitalen-marketing-content-creation",
           "wie-man-grossartigen-content-schreibt",
           "evergreen-content",
-          "content-recycling-so-nutzt-du-deinen-content-optimal-aus",
           "wasserfall-prinzip-macht-mehr-aus-deinem-content",
           "redaktionsplan-blogartikel-planen",
           "dein-ultimativer-guide-zu-content-marketing-kpis",
@@ -1170,7 +1164,6 @@
           "wie-schreibe-ich-bessere-texte",
           "acht-prinzipien-der-kommunikation-im-marketing",
           "14-kategorien-fuer-perfekte-ueberschriften",
-          "die-drei-grundregeln-der-lesbarkeit",
           "die-4-felder-der-umgekehrten-pyramide",
           "ernest-hemingway-und-die-eisberg-theorie-einfachheit-mit-tiefe",
           "blogposts-wie-ein-profi-schreiben-tipps-von-seth-godin",
@@ -1238,7 +1231,6 @@
           "website-design-die-wichtigsten-prinzipien-fuer-eine-erfolgreiche-webseite",
           "dont-make-me-think-so-gestaltest-du-deine-seite-benutzerfreundlicher",
           "user-experience-ux-warum-sie-so-wichtig-ist",
-          "warum-eine-gute-user-experience-zu-mehr-conversions-fuehrt",
           "ux-writing-fuer-eine-bessere-nutzererfahrung",
           "ux-writing-in-zahlen-fuer-mehr-erfolg",
           "teslers-gesetz-komplexitaet-im-ux-design",
@@ -1303,14 +1295,12 @@
         "titel": "Leads, Vertrieb und E-Commerce",
         "text": "Nachfrage erzeugen, Leads gewinnen und die passenden Vertriebswege wählen.",
         "artikel": [
-          "demand-gen-dein-leitfaden-zur-nachfragesteigerung-im-marketing",
           "die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing",
           "wie-du-leads-generieren-kannst",
           "11-strategien-zur-optimierung-verkaufstrichter",
           "effektive-vertriebsplanung-und-steuerung-im-marketing",
           "direktvertrieb-vs-indirekter-vertrieb-welcher-vertriebsweg-ist-der-richtige-fuer-dich",
           "multi-channel-vertrieb-im-marketing",
-          "direkt-zum-kunden-das-erfolgsrezept-von-direct-to-consumer-d2c",
           "direktmarketing-und-online-marketing",
           "e-commerce-marketingstrategien",
           "bopis-prinzip-die-zukunft-des-einzelhandels",
@@ -1448,8 +1438,7 @@
         "artikel": [
           "neuromarketing-2-0-ein-umfassender-leitfaden",
           "neurorhetorik-dein-schweizer-taschenmesser-fuer-effektive-websites",
-          "die-psychologie-der-farben",
-          "rot-gegen-gruen-welche-schaltflaechenfarbe-ist-der-gewinner"
+          "die-psychologie-der-farben"
         ]
       },
       {
@@ -1533,7 +1522,6 @@
           "wie-funktioniert-design-thinking",
           "double-diamond-erst-das-richtige-problem",
           "mit-dem-google-design-sprint-in-5-tagen-zum-prototyp",
-          "human-centered-design-produkte-die-den-kundenbeduerfnissen-entsprechen",
           "walking-skeleton-ein-effektives-werkzeug-fuer-agile-produktentwicklung",
           "produktvision-erstellen-im-team",
           "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
@@ -1608,7 +1596,6 @@
         "titel": "Kreativität und Problemlösung",
         "text": "Techniken, mit denen du auf neue Ideen kommst und Probleme strukturiert löst.",
         "artikel": [
-          "kreativitaetstechnik-scamper",
           "die-scamper-methode-kreativitaet-trifft-strategie",
           "kreativ-dank-der-6-huete-methode",
           "osborn-checkliste",
@@ -1658,9 +1645,7 @@
         "titel": "Präsentieren und Reden",
         "text": "Vorträge, Präsentationen und Reden, die im Gedächtnis bleiben.",
         "artikel": [
-          "10-tipps-fuer-eine-unvergessliche-praesentation",
           "zehn-tipps-fuer-deine-praesentation-im-stil-der-ted-talks",
-          "erfolgreiche-vortraege-halten",
           "effektive-selbstpraesentation",
           "die-kunst-des-redenschreibens"
         ]

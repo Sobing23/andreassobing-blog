@@ -95,7 +95,7 @@ Wie eine [Landing Page](/landing-page-aufbau-beispiele-checkliste/) grundsätzli
 
 - **Alternativtexte für alle Bilder.** Sie werden vorgelesen und erscheinen auch, wenn Bilder blockiert sind. Wie du sie schreibst, steht im Artikel zu [Alt-Texten im E-Mail-Marketing](/warum-alt-texte-wichtig-fuer-dein-e-mail-marketing-sind/).
 - **Keine Mail, die nur aus einem Bild besteht.** Text gehört als Text in die Mail.
-- **Ausreichend große Schrift, linksbündig, genug Zeilenabstand.** Als Faustregel gelten mindestens 16 Pixel. Die Grundlagen stehen in den [drei Grundregeln der Lesbarkeit](/die-drei-grundregeln-der-lesbarkeit/).
+- **Ausreichend große Schrift, linksbündig, genug Zeilenabstand.** Als Faustregel gelten mindestens 16 Pixel. Die Grundlagen stehen in den [drei Grundregeln der Lesbarkeit](/wie-schreibe-ich-bessere-texte/).
 - **Ein klarer Betreff und ein Vorschautext,** der sagt, worum es geht.
 - **Buttons groß genug für den Daumen** und mit eindeutiger Beschriftung.
 

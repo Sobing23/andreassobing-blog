@@ -49,4 +49,4 @@ Die Implementierung von OKRs erfordert Sorgfalt und Engagement. Aber wenn sie ri
 | **Zweck** | Messung der aktuellen Leistung gegenüber festgelegten Standards. | Setzen von ambitionierten und messbaren Zielen für die Zukunft. |
 | **Beispiel** | Erhöhung des Net Promoter Score um zwei Punkte. | Schaffung eines unvergesslichen Kundenerlebnisses. |
 
-Inspiriert hat mich der [Artikel](https://quantive.com/resources/articles/okr-mistakes) auf Quantive. Lerne auch die drei [Grundregeln zur Lesbarkeit](/die-drei-grundregeln-der-lesbarkeit/) kennen.
+Inspiriert hat mich der [Artikel](https://quantive.com/resources/articles/okr-mistakes) auf Quantive. Lerne auch die drei [Grundregeln zur Lesbarkeit](/wie-schreibe-ich-bessere-texte/) kennen.
