@@ -62,6 +62,6 @@ Beantworte die Fragen 1 bis 4 deshalb auch für dein eigenes Team. Wenn OKRs bei
 
 Die fünf Fragen lassen sich in einer halben Stunde beantworten, und sie zeigen schnell, wo es hakt. Mein Tipp: Stell sie dir am Ende jedes Quartals, am besten zusammen mit deinem Führungsteam. Schreibt die Antworten auf, dann seht ihr nach einem Jahr, ob sich etwas verbessert hat.
 
-Wenn die Antworten ernüchternd ausfallen, hilft oft ein Blick auf [die 20 häufigsten Fehler bei OKRs](/die-20-haeufigsten-fehler-bei-okrs-und-wie-man-sie-vermeidet/) oder auf das [evolutionäre OKR-Reifemodell](/das-evolutionaere-okr-reifemodell/). Alle Artikel zum Thema findest du im Handbuch-Kapitel [OKR](/thema/okr/).
+Wenn die Antworten ernüchternd ausfallen, hilft oft ein Blick auf [die 20 häufigsten Fehler bei OKRs](/die-20-haeufigsten-fehler-bei-okrs-und-wie-man-sie-vermeidet/) oder auf das [evolutionäre OKR-Reifemodell](/mit-evolutionaeren-okrs-arbeiten-ein-umfassender-leitfaden/). Alle Artikel zum Thema findest du im Handbuch-Kapitel [OKR](/thema/okr/).
 
 *Quelle: [Agile Strategies: Is your OKR program delivering? Five questions leaders should ask about their OKRs](https://agile-strategies.com/is-your-okr-program-delivering-five-questions-leaders-should-ask-about-their-okrs/)*

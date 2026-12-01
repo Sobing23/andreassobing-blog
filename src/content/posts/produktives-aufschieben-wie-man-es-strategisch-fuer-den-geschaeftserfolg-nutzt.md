@@ -64,4 +64,4 @@ Diese Beispiele und Informationen helfen zu verstehen, wie produktives Aufschieb
 
 Produktives Aufschieben kann eine wirkungsvolle Strategie sein, um Ressourcen effizient zu nutzen und die Produktivität zu steigern. Durch kluges Priorisieren und das richtige Timing kann dieses Vorgehen zum Erfolg beitragen und gleichzeitig helfen, Burnout und ineffektive Geschäftspraktiken zu vermeiden.
 
-Für mehr Informationen und eine tiefere Betrachtung des Themas besuche den [Originalartikel von Jason Cohen](https://longform.asmartbear.com/procrastinate/). Sieh dir auch meinen Beitrag aus zum folgenden Thema: [Wie man OKRs erfolgreich in 4 effektiven Schritten implementiert](/wie-man-okrs-erfolgreich-in-4-effektiven-schritten-implementiert/)
+Für mehr Informationen und eine tiefere Betrachtung des Themas besuche den [Originalartikel von Jason Cohen](https://longform.asmartbear.com/procrastinate/). Sieh dir auch meinen Beitrag aus zum folgenden Thema: [Wie man OKRs erfolgreich in 4 effektiven Schritten implementiert](/okr-erfolgreich-einfuehren/)

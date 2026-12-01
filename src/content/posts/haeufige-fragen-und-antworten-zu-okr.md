@@ -1,69 +1,115 @@
 ---
-title: "Häufige Fragen und Antworten zu OKR"
+title: "OKR: Häufige Fragen und Antworten"
+seoTitle: "OKR FAQ: Häufige Fragen und Antworten zu OKRs"
 slug: "haeufige-fragen-und-antworten-zu-okr"
 date: 2022-09-30T13:16:13
-updated: 2022-09-30T13:21:14
-description: "Was sind häufige Fragen und Antworten zu OKR? Ich habe hier einmal einige Fragen und deren Antworten aufgelistet."
+updated: 2026-12-01T23:00:00
+description: "Antworten auf die häufigsten Fragen zu OKR: wie viele Ziele, Quartal oder Jahr, Tagesgeschäft, Bewertung, KPIs, Zeitaufwand, Einführung und wer sich kümmert."
 image: "/wp-content/uploads/2022/09/questions-g094219c92_6401.png"
 category: "strategie"
 vgwort: "https://vg09.met.vgwort.de/na/d062aa635a3f4914bc8df52b90dcee22"
 tags:
   - "OKR"
+  - "Ziele"
 wpId: 3980
 ---
 
-Was sind häufige Fragen und Antworten zu OKR? Ich habe hier einmal einige Fragen und deren Antworten aufgelistet. Diese werden bei der Einführung oder der Arbeit immer wieder gestellt.
+Bei der Einführung von OKR und in den ersten Zyklen tauchen immer wieder dieselben Fragen auf. Hier stehen die häufigsten mit kurzen Antworten und Verweisen auf die Artikel, die das jeweilige Thema vertiefen. Wenn du ganz neu einsteigst, beginne mit dem Grundlagenartikel [Was sind OKRs?](/was-sind-okrs/).
 
-## Müssen es immer fünf Ziele sein?
+## Grundlagen
 
-Dies ist eine Häufige Frage und Antwort zu OKR. Nein es können auch weniger sein, aber nicht mehr. Die Maximalzahl sind fünf Ziele (Objectives) mit jeweils vier Kennzahlen (Key Results) je Abteilung. Diese Limitierung erzeugt Prioritäten und legt damit den richtigen Fokus fest.
+### Was ist der Unterschied zwischen OKRs und normalen Zielen?
 
-## Sind metrische Ziele auch im Objective erlaubt?
+Ein normales Ziel lautet oft „Umsatz um 20 Prozent steigern“. Ein OKR trennt zwei Dinge: das Objective, das qualitativ beschreibt, wohin es gehen soll, und die Key Results, die messbar machen, ob man dort ankommt. Dazu kommen kurze Zyklen, Transparenz für alle und regelmäßige Überprüfung.
 
-Dies sollte vermieden werden. Das Objective beschreibt einen erreichbaren Zustand, welcher in der Zukunft liegt. Dieses sollte keine Überschrift darstellen. Bei Zielen, die nicht innerhalb der drei Monate erreicht werden können, müssen diese in Teilbereiche zerlegt werden. Aber Vorsicht Umsatzziele werden häufig verwendet sind aber kein gutes OKR Ziel. Daher sollten es Ziele sein, welche helfen diesen Umsatz zu erreichen.
+### Woher kommt die Methode?
 
-## Erfolgt eine Trennung zwischen OKR und dem Tagesgeschäft?
+Die Wurzeln liegen im Management by Objectives von Peter Drucker. Andy Grove entwickelte daraus bei Intel die OKRs, John Doerr brachte sie 1999 zu Google und beschrieb sie 2018 in seinem Buch „Measure What Matters“.
 
-Dies ist eine Häufige Frage und Antwort zu OKR. Hier erfolgt keine Trennung. Das Tagesgeschäft ist ein großer Teil der verfügbaren Zeit. Dies sind häufig wiederkehrende Aufgaben. Daher sollte das Tagesgeschäft Beachtung finden. Hier kann man sich fragen wie diese Aufgaben optimiert werden können. Dies könnten neben der Automatisierung und Digitalisierung auch die Verbesserung der Schnittstellen sein.
+### Wie formuliert man ein OKR?
 
-## Haben Abteilungen ihre eigenen Ziele?
+Eine bewährte Formel lautet: Wir werden [Objective] erreichen, gemessen an [Key Results]. Das Objective ist qualitativ, die Key Results sind messbar. Ausführlich mit Beispielen im Artikel [OKRs schreiben](/effektive-okrs-schreiben/).
 
-Jede Abteilung und damit auch jeder Mitarbeiter hat eigenen Ziele. Allerdings kann es aber natürlich Abhängigkeiten von anderen Abteilungen geben. Sinnvoll ist es bei den Zielen Faktoren wie Reduzierung von Rückfragen, Bearbeitungszeiten oder Eskalationen zu formulieren.
+## Anzahl und Zeitraum
 
-## Wie erfolgt am besten die Integration in den Alltag?
+### Wie viele Objectives und Key Results sind sinnvoll?
 
-Die OKR sind täglich visuell gegenwärtig und damit abbildbar. Die Themen werden regelmäßig in Runden wie das „Weekly“ besprochen. Dadurch wird konkret an den Zielen und Meilensteinen gearbeitet.
+Googles Leitfaden empfiehlt drei bis fünf Objectives mit jeweils etwa drei Key Results. Weniger ist erlaubt und am Anfang sogar ratsam. Mehr verwässert den Fokus, denn die Begrenzung ist gerade der Sinn der Sache.
 
-## Was passiert nach dem Abschluss eines OKR Quartals?
+### Dürfen Zahlen im Objective stehen?
 
-Im Review werden die zu erreichenden Ziele mit einem Zielerreichungsgrad bewertet. Hierbei gelten die Kennzahlen mit einer Erreichung über 70% als erreicht und können als erledigt betrachtet werden. Bei geringerem Zielerreichungsgrad müssen die Gründe für die Nichterreichung besprochen werden. Es geht darum die Verbesserungspotentiale zu finden. Danach muss bewertet werden, ob die noch offenen Ziele weiterverfolgt werden sollen.
+Besser nicht. Das Objective beschreibt einen Zustand, die Zahlen gehören in die Key Results. Auch reine Umsatzziele sind schwache Objectives. Besser ist ein Ziel, das beschreibt, was sich ändern muss, damit der Umsatz steigt.
 
-## Was ist, wenn ein Ziel länger als drei Monate ist?
+### Gelten OKRs für ein Quartal oder ein Jahr?
 
-Manche Ziele lassen sich nicht innerhalb von drei Monaten abbilden. Ist das Ziel ein „Evergreen“, dessen Verbesserung immer gut und richtig wäre, müssen die Kerntreiber identifiziert werden und anhand diesen die Ziele formulieren. Ein Beispiel wäre hier die Kundenzufriedenheit, dann zerlegt man diese in Teilbereiche wie Produkt- oder Servicequalität. Man muss auch schauen, ob manche Objectives nicht eher ein Projekt sind. Dies ist eine Zusammenfassung mehrerer Ziele. Auch hier muss eine Zerlegung in die Teilbereiche erfolgen.
+Beides kommt vor. Verbreitet ist eine Kombination: Auf Unternehmensebene gibt es Jahresziele, die Teams arbeiten mit Quartals-OKRs. So bleibt die Richtung stabil, und die Teams können trotzdem schnell auf Veränderungen reagieren.
 
-## Wie erreicht man seine OKRs, wenn man sich noch um das Tagesgeschäft kümmern muss?
+### Was ist mit Zielen, die länger als drei Monate brauchen?
 
-Es darf keine parallelen System zu OKR geben. Und das Tagesgeschäft macht zeitlich einen großen Teil der Arbeit für die Abteilung oder einzelne Person aus. Daher muss das Tagesgeschäft zwangsläufig in die Formulierung der Ziele mit aufgenommen werden. Daraus ergibt sich, dass alles was man sich vornimmt zu tun, abgebildet worden ist und alles andere nicht gemacht wird.
+Zerlege sie. Wenn ein Ziel immer gilt, etwa eine hohe Kundenzufriedenheit, suche die Treiber dahinter, zum Beispiel Produktqualität oder Servicequalität, und setze dort für ein Quartal an. Wenn ein Objective eigentlich ein Projekt ist, beschreibe das Ergebnis, das in diesem Quartal erreicht sein soll.
 
-## Ist OKR nicht viel zeitintensiver?
+## Arbeit und Alltag
 
-Anfangs trifft dies zu. Aber die regelmäßigen Meeting sowie die abschließenden Bewertungen kosten natürlich Zeit. Allerdings spart man langfristig auch Zeit ein. Dies passiert durch die vorausschauende Planung. Dadurch werden Arbeitsschritte und Aufgaben klarer. Zusätzlich wird durch die Arbeit an Prozessen (Optimierung) wie dem Tagesgeschäft, auch Zeit eingespart. Zusätzlich nutzt man Synergieeffekte und Abteilungen arbeiten gemeinsam an Prozessen und Zielen.
+### Gehört das Tagesgeschäft in die OKRs?
 
-## Wie lange dauert die Einführung?
+Nicht als Ganzes. Laufende Aufgaben, die einfach funktionieren müssen, werden besser mit Kennzahlen überwacht. OKRs sind für das, was sich verändern soll. Das Tagesgeschäft kann aber durchaus Thema eines OKR werden, wenn es verbessert werden soll, etwa durch weniger Rückfragen, kürzere Bearbeitungszeiten oder Automatisierung. Wichtig ist, bei der Planung ehrlich zu berücksichtigen, wie viel Zeit das Tagesgeschäft bindet. Sonst sind die OKRs von Anfang an überladen.
 
-Dies hängt von der Größe des Unternehmens und der Kultur ab. In der Regel dauert es drei Quartale um OKR komplett in allen Bereichen einzuführen. Dies gilt auch für das Verständnis und der Arbeit mit der OKR Methode.
+### Wie passen OKRs und KPIs zusammen?
 
-## Wer kümmert sich intern um die Umsetzung?
+KPIs zeigen, ob das Geschäft gesund läuft. OKRs zeigen, wo es sich verändern soll. Ein KPI, der aus dem Ruder läuft, kann zum Anlass für ein OKR werden. Mehr dazu im Artikel [OKR: KPIs vs. Metriken](/okr-kpis-vs-metriken/).
 
-Es wird ein Hauptverantwortlicher benötigt um den Prozess im Unternehmen voranzutreiben und zu überwachen. Dies ist der OKR Champion oder auch Master genannt.
+### Haben Abteilungen und Teams eigene OKRs?
 
-## Wann werden erste Ergebnisse sichtbar nach der Einführung?
+Ja. Sie leiten ihre OKRs aus den Unternehmenszielen ab und stimmen sie mit anderen Teams ab, um Abhängigkeiten früh zu sehen. Ob jede einzelne Person eigene OKRs braucht, ist umstritten. Für den Anfang reichen Team-OKRs.
 
-Meist sind diese direkt von Anfang an sichtbar. Dies erfolgt schon bei der Diskussion zur Ertsellung der ersten Ziele.
+### Wie bleiben OKRs im Alltag präsent?
 
-## Wie formuliert man OKRs?
+Durch Sichtbarkeit und feste Termine. Die OKRs sollten für alle einsehbar sein, und im wöchentlichen Weekly besprechen die Teams Fortschritt, Zuversicht und Hindernisse.
 
-Diese lassen sich am besten mit der Formel von John Doerr formulieren: “We will [ Objective] as measured by [set of Key Results].”, also "Wir werden [ Ziel], gemessen an [Reihe von Schlüsselergebnissen]". Die Ziele müssen immer qualitativ und die Kennzahlen quantitative Maßnahmen darstellen.
+### Ist OKR nicht sehr zeitaufwendig?
 
-Lerne die [Grundlagen von OKR](/was-sind-okrs/) sowie die Methode kennen. Erfahre wie eine [erfolgreiche Einführung](/okr-erfolgreich-einfuehren/) klappt. Sieh dir doch auch einmal den [Blog](https://murakamy.com/blog) von Murakamy an.
+Am Anfang schon. Planning, Weeklys, Reviews und Retrospektiven kosten Zeit. Auf Dauer spart die Methode aber auch Zeit, weil weniger an Dingen gearbeitet wird, die nicht zu den wichtigsten Zielen beitragen, und weil Abstimmungen zwischen Teams früher stattfinden.
+
+## Bewertung
+
+### Wie werden OKRs am Ende bewertet?
+
+Google bewertet jedes Key Result auf einer Skala von 0,0 bis 1,0 und bildet daraus den Wert für das Objective. Bei ambitionierten Zielen gelten 0,6 bis 0,7 als gutes Ergebnis. Danach bespricht das Team, warum einzelne Ergebnisse verfehlt wurden, und entscheidet, ob ein Ziel im nächsten Zyklus weiterverfolgt wird.
+
+### Gilt ein OKR mit 70 Prozent als erreicht?
+
+Nur bei ambitionierten OKRs. Verbindliche OKRs, die erreicht werden müssen, etwa ein fester Starttermin, erwarten 100 Prozent. Wer beide Arten nicht trennt, bekommt Streit bei jeder Bewertung.
+
+### Werden OKRs für die Leistungsbeurteilung genutzt?
+
+Besser nicht direkt. Googles Leitfaden betont, dass OKRs nicht gleichbedeutend mit der Bewertung von Mitarbeitenden sind. Wer Boni an die Zielerreichung knüpft, bekommt vorsichtige Ziele. Mehr dazu im Artikel [OKRs und Leistungsbeurteilung](/okrs-und-leistungsbeurteilung/).
+
+## Einführung
+
+### Wie lange dauert die Einführung?
+
+Das hängt von Größe und Kultur des Unternehmens ab. Rechne mit drei bis vier Monaten Vorbereitung und etwa drei Quartalen, bis alle Bereiche mit OKRs arbeiten und die Methode verstanden ist. Ein Fahrplan steht im Artikel [OKR einführen](/okr-erfolgreich-einfuehren/).
+
+### Wer kümmert sich um die Umsetzung?
+
+Eine Person als OKR-Champion oder OKR-Master. Sie verantwortet den Prozess, moderiert die Termine und hilft beim Formulieren. Für die Inhalte bleiben die Teams verantwortlich.
+
+### Wann sieht man erste Ergebnisse?
+
+Oft schon beim ersten Planning. Die Diskussion darüber, was wirklich wichtig ist und woran man Erfolg erkennt, schafft Klarheit, noch bevor die erste Zahl gemessen wird.
+
+### Brauchen wir eine OKR-Software?
+
+Am Anfang nicht. Eine geteilte Tabelle reicht. Software lohnt sich meist erst, wenn viele Teams beteiligt sind. Siehe [OKR-Tabellen vs. Software](/okr-tabellen-vs-software/).
+
+### Gibt es Varianten von OKR?
+
+Ja. Ein Beispiel sind [evolutionäre OKRs](/mit-evolutionaeren-okrs-arbeiten-ein-umfassender-leitfaden/) für Organisationen, deren Erfolg an schwer beeinflussbaren Ergebnissen hängt, etwa Gesundheit oder Bildung. Vergleiche mit anderen Zielsystemen findest du unter [OKR vs. 4DX](/okr-vs-4dx-welches-framework-passt-zu-deinem-unternehmen/) und [OKRs vs. Balanced Scorecard](/okrs-vs-balanced-scorecard/).
+
+## Was ich davon halte
+
+Die meisten dieser Fragen haben eine Gemeinsamkeit: Sie zeigen, wie schnell OKR mit klassischen Zielvereinbarungen vermischt wird. Ob das Tagesgeschäft hineingehört, ob 70 Prozent reichen, ob Boni daran hängen. Meine Antwort ist fast immer dieselbe: OKRs sind für Veränderung da, nicht für die vollständige Abbildung aller Arbeit. Wer das im Blick behält, beantwortet die meisten Detailfragen von selbst.
+
+Weitere Artikel zum Thema findest du im Handbuch-Kapitel [OKR](/thema/okr/).
+
+*Quellen: [Google re:Work: Set goals with OKRs](https://rework.withgoogle.com/intl/en/guides/set-goals-with-okrs); [What Matters: OKR meaning, definition and examples](https://www.whatmatters.com/faqs/okr-meaning-definition-example); [Red Currant Collective: OKR FAQ](https://redcurrantco.com/thinkydoers/okr-faq). Dieser Artikel fasst zwei frühere Fragen-und-Antworten-Beiträge des Blogs zusammen.*

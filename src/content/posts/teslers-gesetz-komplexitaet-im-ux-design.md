@@ -174,5 +174,5 @@ Die beste UX fühlt sich leicht an, weil dein Team Lasten intern trägt. Teslers
 | Business | Weniger Reibung, mehr Umsatz | Kürzere Flows, klare CTAs | Umsatz pro Besucher |
 
  
-Sieh dir auch diesne Beitrag von mir an: [Wie man OKRs erfolgreich in 4 effektiven Schritten implementiert](/wie-man-okrs-erfolgreich-in-4-effektiven-schritten-implementiert/)
+Sieh dir auch diesne Beitrag von mir an: [Wie man OKRs erfolgreich in 4 effektiven Schritten implementiert](/okr-erfolgreich-einfuehren/)
 Inspiriert hat mich folgender Artikel: [Tesler’s Law: Shift Complexity to Simplify UX](https://www.nngroup.com/videos/teslers-law/)

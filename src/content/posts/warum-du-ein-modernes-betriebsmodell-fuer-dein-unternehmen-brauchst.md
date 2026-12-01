@@ -1,10 +1,10 @@
 ---
-title: "Das moderne Betriebsmodell: Warum dein Unternehmen es braucht (OKR)"
-seoTitle: "Modernes Betriebsmodell mit OKR: Aufbau und Einführung"
+title: "Operating Model und modernes Betriebsmodell: Aufbau, Komponenten und die Rolle von OKRs"
+seoTitle: "Operating Model: Definition, Komponenten und OKR"
 slug: "warum-du-ein-modernes-betriebsmodell-fuer-dein-unternehmen-brauchst"
 date: 2023-12-14T14:35:33
-updated: 2026-10-20T12:00:00
-description: "Das moderne Betriebsmodell erklärt: warum es entstanden ist, seine fünf Komponenten, die Rolle von OKRs, die Vorteile und wie du es schrittweise einführst."
+updated: 2026-12-01T23:45:00
+description: "Was ein Operating Model ist, wie du das eigene Betriebsmodell in fünf Schritten beschreibst und was das moderne Betriebsmodell mit OKRs ändert: Komponenten, Vorteile, Einführung."
 image: "/wp-content/uploads/2023/12/clockwork-2953852_6401.jpg"
 category: "strategie"
 vgwort: "https://vg01.met.vgwort.de/na/00cfc37089024a2dbca216912cca99d9"
@@ -15,10 +15,33 @@ Um in einer sich schnell verändernden Welt wettbewerbsfähig zu bleiben, müsse
 
 In diesem Artikel erfährst du,
 
+- was ein Operating Model überhaupt ist und wie du deins beschreibst
 - was das moderne Betriebsmodell ist und aus welchen Komponenten es besteht
 - warum es entstanden ist
 - welche Vorteile es bietet
 - wie du es in deinem Unternehmen einführst
+
+## Was ist ein Operating Model?
+
+Ein Operating Model, auf Deutsch Betriebsmodell, beschreibt, wie ein Unternehmen arbeitet, um seine Strategie umzusetzen. Es legt fest:
+
+- die **Organisationsstruktur**: Bereiche, Abteilungen, Teams
+- die **wichtigsten Prozesse**: wie aus Aufträgen, Ideen oder Anfragen Ergebnisse werden
+- die **Rollen und Verantwortlichkeiten**: wer entscheidet, wer liefert, wer informiert wird
+- die **Systeme und Werkzeuge**, die diese Arbeit unterstützen
+- die **Führungsprinzipien und die Kultur**: Werte, Entscheidungswege, Verhalten
+
+Kurz gesagt zeigt ein Betriebsmodell, wer was im Unternehmen macht und wie die Bereiche zusammenarbeiten. Ein klares Betriebsmodell schafft Klarheit über Zuständigkeiten, vermeidet Doppelarbeit, erleichtert die Einarbeitung neuer Beschäftigter und ist die Grundlage für Verbesserungen.
+
+## Das eigene Betriebsmodell beschreiben
+
+Viele Unternehmen haben ein Betriebsmodell, ohne es je aufgeschrieben zu haben. Fünf Schritte helfen, es sichtbar zu machen:
+
+1. **Struktur dokumentieren.** Erstelle ein Organigramm oder eine Tabelle mit allen Bereichen und Teams und beschreibe kurz ihre Aufgaben.
+2. **Schlüsselprozesse benennen.** Welche wiederkehrenden Abläufe sind besonders kritisch, etwa Vertrieb, Produktentwicklung oder Kundenservice? Halte sie als einfache Ablaufdiagramme fest.
+3. **Rollen klären.** Lege für jeden Prozess fest, wer welche Rolle hat. Achte besonders auf die Übergaben zwischen Bereichen, dort entstehen die meisten Reibungsverluste.
+4. **Werkzeuge zuordnen.** Welche Software und Systeme unterstützen welchen Prozess, und wer ist dafür verantwortlich?
+5. **Bekannt machen.** Ein Betriebsmodell, das nur in einer Präsentation steht, wirkt nicht. Alle sollten es kennen und verstehen.
 
 ## Was ist das moderne Betriebsmodell?
 
@@ -37,7 +60,7 @@ Das Modell besteht aus fünf Komponenten, die aufeinander aufbauen:
 
 1. Das Ziel definieren: [Mission](/mission-vs-vision-der-wegweiser-fuer-dein-unternehmen/), kulturelle Werte, [Vision](/mission-vs-vision-der-wegweiser-fuer-dein-unternehmen/) und Strategie festlegen.
 2. Das Geschäft verändern: Ausrichtung schaffen mit strategischen Zielen und OKRs.
-3. Das Geschäft führen: Die Entwicklung des Geschäfts mit [OKRs](/wie-okrs-bei-der-erreichung-von-esg-zielen-helfen-koennen/) und [KPIs](/dein-ultimativer-guide-zu-content-marketing-kpis/) beobachten.
+3. Das Geschäft führen: Die Entwicklung des Geschäfts mit [OKRs](/was-sind-okrs/) und [KPIs](/okr-kpis-vs-metriken/) beobachten.
 4. Arbeiten: Organisationsarchitektur, Kultur, Systeme und Verfahren so gestalten, dass sie die Menschen zur Arbeit befähigen.
 5. Bewerten und anpassen: Bedrohungen und Chancen erkennen, navigieren, optimieren und anpassen.
 
@@ -107,4 +130,6 @@ Die Einführung erfordert Veränderungen auf verschiedenen Ebenen. Folgende Schr
 
 Das moderne Betriebsmodell ist kein theoretisches Konzept, sondern ein praktischer Ansatz für die heutige Geschäftswelt. Es verbindet Strategie, Ziele, Arbeitsweise und Datenanalyse zu einem Kreislauf. So verbessert es die Strategieumsetzung, steigert Produktivität und Anpassungsfähigkeit und schafft die Grundlage, um auch künftig wettbewerbsfähig zu bleiben.
 
-Sieh dir auch meinen anderen Blogpost zum Thema [Operating Model](/mit-dem-operating-model-organisierst-du-dein-unternehmen-richtig-okr/) an. Weitere Informationen findest du auf der Seite von [Quantive](https://quantive.com/resources/articles/why-use-the-modern-operating-model).
+Wie Strategie, OKRs und Betriebsmodell über alle Ebenen zusammenhängen, zeigt der Artikel zum [Connected Strategic Stack](/der-connected-strategic-stack/).
+
+*Quellen: [Quantive: Why use the Modern Operating Model](https://quantive.com/resources/articles/why-use-the-modern-operating-model); [Quantive: Operating model](https://quantive.com/resources/articles/operating-model). Dieser Artikel fasst zwei frühere Beiträge des Blogs zum Betriebsmodell zusammen.*

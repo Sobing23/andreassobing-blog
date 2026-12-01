@@ -13,6 +13,14 @@ const redirects = {
   '/cookie-richtlinie-eu': '/datenschutz/',
   '/author/sobing': '/',
   '/category/unkategorisiert': '/archiv/',
+  // Runde 4 Zusammenführung (Dezember 2026)
+  '/wie-du-gewinnbringende-okrs-schreibst': '/effektive-okrs-schreiben/',
+  '/nuetzliche-okrs-wie-du-ziele-und-schluesselergebnisse-effektiv-einsetzt': '/effektive-okrs-schreiben/',
+  '/wie-man-okrs-erfolgreich-in-4-effektiven-schritten-implementiert': '/okr-erfolgreich-einfuehren/',
+  '/weitere-fragen-und-antworten-zu-okrs': '/haeufige-fragen-und-antworten-zu-okr/',
+  '/das-evolutionaere-okr-reifemodell': '/mit-evolutionaeren-okrs-arbeiten-ein-umfassender-leitfaden/',
+  '/mit-dem-operating-model-organisierst-du-dein-unternehmen-richtig-okr': '/warum-du-ein-modernes-betriebsmodell-fuer-dein-unternehmen-brauchst/',
+  '/ki-marketing-ein-tiefer-einblick': '/kuenstliche-intelligenz-fuer-dein-marketing/',
   // Runde 3 Zusammenführung (Dezember 2026)
   '/was-sind-denn-wirklich-okrs': '/was-sind-okrs/',
   '/ein-umfassender-okr-leitfaden': '/was-sind-okrs/',
