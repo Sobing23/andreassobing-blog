@@ -30,7 +30,7 @@ Weitere spannende Einblicke bieten folgende Links:
 <https://kinsta.com/blog/best-fonts-for-email/>
 <https://emaildesign.beefree.io/email-fonts-best-practices/>
 
-Ein weiterer spannender Artikel dreht sich um die E-Mail Kennzahlen, genauer gesagt die sogenannte [Bounce Rate](/kennst-du-die-bounce-rate/). Kennst du diese bereits und weißt du warum diese so wichtig für deinen E-Mail Versand ist? Lerne auch den Unterschied zwischen Hard Bounces und Soft Bounces kennen.
+Ein weiterer spannender Artikel dreht sich um die E-Mail Kennzahlen, genauer gesagt die sogenannte [Bounce Rate](/hard-bounces-und-soft-bounces/). Kennst du diese bereits und weißt du warum diese so wichtig für deinen E-Mail Versand ist? Lerne auch den Unterschied zwischen Hard Bounces und Soft Bounces kennen.
 
 Zusätzlich gibt es noch einen Artikel zum Thema E-Mail Versand, genauer gesagt der Zustellbarkeit als Empfehlung. SIeh dir an, wie deine [E-Mails garantiert immer ankommen](/zustellbarkeit-deiner-mails-verbessern/).
 

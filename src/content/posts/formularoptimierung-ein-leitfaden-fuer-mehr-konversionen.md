@@ -51,7 +51,7 @@ Fachjargon und komplizierte Ausdrücke haben in deinem Formular nichts zu suchen
 
 Die Reihenfolge deiner Formularfelder sollte logisch und intuitiv sein. Beginne mit den einfachen Fragen und gehe dann zu den komplexeren über. So führst du deine Kunden Schritt für Schritt durch das Formular und machst es ihnen leicht, die gewünschte Aktion auszuführen.
 
-Sieh dir auch an, wie du durch dein [Anmeldeformular mehr Leads generieren](/mit-der-gestaltung-des-anmeldeformulars-mehr-leads-erhalten/) kannst.
+Sieh dir auch an, wie du durch dein [Anmeldeformular mehr Leads generieren](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/) kannst.
 Gute Artikel zum Thema findest du auch beim [Blog von Konversionskraft](https://www.konversionskraft.de/checklisten/formular-optimierung.html)
 
 Wie Formulare in die Conversion-Rate-Optimierung insgesamt passen, zeigt der [Überblick zur Conversion-Rate-Optimierung](/conversion-rate-optimierung-cro-ueberblick/).

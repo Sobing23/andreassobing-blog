@@ -42,4 +42,4 @@ Wie jedes Analyseinstrument hat auch die Kohortenanalyse ihre Vor- und Nachteile
 
 Sie ist unverzichtbar für das Verständnis des Kundenverhaltens und des Kundenlebenszyklus. Die Berechnung der Kohorten ist einfach und liefert schnell wichtige Erkenntnisse. Dennoch bleibt die Kohortenanalyse eine rein deskriptive Analyse. Wenn du individuelles Kundenverhalten nicht nur verstehen, sondern auch vorhersagen möchtest, ist die Kohortenanalyse die richtige Wahl.
 
-Kennst du ach die [Bounce Rate im E-Mail Marketing](/kennst-du-die-bounce-rate/) und wie man diese ermittelt?
+Kennst du ach die [Bounce Rate im E-Mail Marketing](/hard-bounces-und-soft-bounces/) und wie man diese ermittelt?

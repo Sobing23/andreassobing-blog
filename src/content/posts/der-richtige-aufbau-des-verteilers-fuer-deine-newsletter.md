@@ -3,8 +3,8 @@ title: "Newsletter-Verteiler aufbauen: Anmeldewege, Anreize und Double-Opt-in"
 seoTitle: "Newsletter-Verteiler aufbauen: Anmeldung und Double-Opt-in"
 slug: "der-richtige-aufbau-des-verteilers-fuer-deine-newsletter"
 date: 2022-09-19T12:38:32
-updated: 2026-11-11T18:00:00
-description: "So baust du deinen Newsletter-Verteiler auf: wirksame Anmeldewege auf der Website, passende Anreize und ein Double-Opt-in, das DSGVO und UWG standhält."
+updated: 2026-12-02T15:00:00
+description: "So baust du deinen Newsletter-Verteiler auf: Anmeldewege auf der Website, ein Formular ohne Hürden, Lead Ads, passende Anreize und ein Double-Opt-in, das DSGVO und UWG standhält."
 image: "/wp-content/uploads/2022/09/handyman-g957e305d0_640.jpg"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/a581019a993a495ab19a3ae1eccd4549"
@@ -18,7 +18,7 @@ wpId: 3899
 
 Der Aufbau des Verteilers ist ein Grundpfeiler im E-Mail-Marketing. Ein Verteiler schrumpft ständig: Empfänger melden sich ab, werden inaktiv oder wechseln ihre Adresse, die dann nicht mehr zustellbar ist. Du kannst dir das wie einen Trichter vorstellen, der unten immer etwas verliert. Wer oben nicht laufend neue Empfänger nachfüllt, verliert Reichweite.
 
-In diesem Artikel geht es um drei Dinge: wo du die Anmeldung auf deiner Website platzierst, was du für eine Adresse anbietest und wie die Anmeldung rechtlich sauber abläuft.
+In diesem Artikel geht es darum, wo du die Anmeldung auf deiner Website platzierst, wie das Formular aussehen sollte, wie du über Anzeigen neue Empfänger gewinnst, was du für eine Adresse anbietest und wie die Anmeldung rechtlich sauber abläuft.
 
 ## Zwei Fragen vor dem ersten Formular
 
@@ -51,6 +51,21 @@ Beim Overlay lohnt ein Blick auf Google: Im SEO-Leitfaden rät Google, aufdringl
 
 <div class="video" data-provider="youtube" data-id="5IQcVSHnwLY"></div>
 
+## Das Anmeldeformular
+
+<div class="video" data-provider="youtube" data-id="Jpt1T05kurk"></div>
+
+Je weniger ein Formular abfragt, desto mehr Menschen füllen es aus. Pflicht ist nur die E-Mail-Adresse, alles andere sollte freiwillig sein und einen erkennbaren Zweck haben. Ein kurzer Formular-Check zeigt die größten Hürden:
+
+1. **Felder zählen.** Frag bei jedem Feld, wofür du die Angabe in den nächsten Wochen wirklich nutzt. Was keinen Zweck hat, fliegt raus oder wird freiwillig.
+2. **Erklären.** Ein Satz neben dem Formular sagt, was der Empfänger bekommt, wie oft und dass du die Daten nicht weitergibst.
+3. **Mobil ausfüllen.** Öffnet sich die passende Tastatur? Ist der Button ohne Scrollen erreichbar? Stehen die Beschriftungen über den Feldern statt nur als Platzhalter darin?
+4. **Fehler provozieren.** Gib eine falsche Adresse ein. Bleibt die Eingabe erhalten, und ist die Fehlermeldung verständlich?
+5. **Button testen.** Statt „Anmelden“ funktioniert oft ein Text, der den Nutzen nennt, etwa „Tipps erhalten“ oder „10 Euro sichern“. Auch die Farbe lässt sich per A/B-Test prüfen. Gute Erfahrungen habe ich mit einer Komplementärfarbe zur Farbe der Website gemacht.
+6. **Bestätigungsseite prüfen.** Nach dem Absenden muss klar sein, dass jetzt eine Bestätigungsmail kommt und wo sie zu finden ist, notfalls im Spamordner. Ein bloßes „Danke“ kostet bestätigte Anmeldungen.
+
+Ändere bei Tests immer nur eine Sache. Wer Felder, Text und Farbe gleichzeitig ändert, weiß nicht, was gewirkt hat.
+
 ## Die Newsletter-Landingpage
 
 Neben den Formularen sollte es eine eigene Seite für den Newsletter geben. Sie ist das Ziel, wenn du in Social Media, in deiner E-Mail-Signatur oder in einer Anzeige auf den Newsletter hinweist. Auf diese Seite gehören:
@@ -62,7 +77,7 @@ Neben den Formularen sollte es eine eigene Seite für den Newsletter geben. Sie 
 - der Hinweis, dass der Newsletter kostenlos ist und jederzeit abbestellt werden kann
 - ein Link auf die Datenschutzerklärung
 
-Wie du das Formular selbst gestaltest, also Felder, Button und Texte, findest du im Artikel zur [Gestaltung des Anmeldeformulars](/mit-der-gestaltung-des-anmeldeformulars-mehr-leads-erhalten/).
+Wie du das Formular selbst gestaltest, also Felder, Button und Texte, findest du im Artikel zur Gestaltung des Anmeldeformulars.
 
 ## Anreize: Was du für die Adresse anbietest
 
@@ -82,6 +97,21 @@ Am häufigsten findest du den Gutschein. Er hat Vor- und Nachteile. Einige melde
 [Whitepaper](https://media.haufe.de/medialounge/artikel/im-detail-wie-unterstuetzen-whitepaper-die-lead-generierung) sind spannend, wenn du über Inhalte überzeugen willst. Du bist dann im Content-Marketing unterwegs und lieferst echten Mehrwert. Ideen dazu findest du im Artikel über [Lead-Magneten](/wie-du-unwiderstehliche-lead-magneten-fuer-dein-marketing-erstellst/). Für einen Onlineshop ist der Gutschein für den nächsten Kauf trotzdem ein guter Startpunkt.
 
 Konzentriere dich in der Kommunikation auf ein Angebot. Mehrere Anreize gleichzeitig machen die Botschaft unklar. Welches Angebot am besten funktioniert, findest du mit einem [A/B-Test](/glossar/#a-b-test) heraus. Miss dabei nicht nur die Zahl der Anmeldungen, sondern auch, wie viele der neuen Empfänger nach einigen Wochen noch öffnen, klicken und kaufen.
+
+## Neue Empfänger über Lead Ads
+
+<div class="video" data-provider="youtube" data-id="mJkvz9rpVUY"></div>
+
+Neben der eigenen Website kannst du Anmeldungen über bezahlte Anzeigen gewinnen. Bei den meisten Plattformen heißen sie Lead Ads: Das Formular öffnet sich direkt in der Anzeige, oft mit vorausgefüllten Feldern. Angeboten werden sie unter anderem von Meta, LinkedIn, TikTok und Google.
+
+1. **Plattform wählen.** Für B2B passt meist LinkedIn, für Endkunden eher Meta oder TikTok. Entscheidend ist, wo deine Zielgruppe aktiv ist.
+2. **Formular kurz halten.** E-Mail-Adresse und höchstens der Vorname.
+3. **Einwilligung sauber formulieren.** Beschreibe, was der Empfänger bekommt, und verlinke die Datenschutzerklärung.
+4. **Double-Opt-in sofort auslösen.** Verbinde die Plattform per Schnittstelle oder Integrationsdienst mit deinem E-Mail-Werkzeug. Werden Leads erst Tage später per CSV importiert, erinnert sich kaum jemand an die Anmeldung. Die Bestätigungsquote sinkt, die Beschwerden steigen.
+5. **Quelle speichern.** Ein Feld für Plattform und Kampagne zeigt später, welche Quelle aktive Leser bringt.
+6. **Richtig rechnen.** Maßgeblich sind die Kosten pro bestätigter Anmeldung, nicht pro eingegangenem Lead.
+
+Mit Custom Audiences kannst du bestehende Kunden gezielt ansprechen oder ausschließen. Ein Angebot, das nichts mit dem Newsletter zu tun hat, etwa ein reines Gewinnspiel, bringt dagegen Empfänger, die sich schnell wieder abmelden.
 
 ## Double-Opt-in: So läuft die Anmeldung rechtssicher
 
@@ -103,6 +133,15 @@ Eine Ausnahme gibt es für Bestandskunden. Nach § 7 Abs. 3 UWG darfst du ohne E
 
 ![Ablauf des Double-Opt-in in fünf Schritten: Anmeldung, Protokoll, neutrale Bestätigungsmail, Klick auf den Link, Willkommensmail, mit den Daten, die du als Nachweis speicherst](/wp-content/uploads/2026/11/verteiler-double-opt-in.jpg)
 
+<div class="video" data-provider="youtube" data-id="9HOy7UzhxOc"></div>
+
+Transaktionsmails wie Bestell- oder Versandbestätigungen dienen der Vertragserfüllung und brauchen für ihren eigentlichen Zweck keine Einwilligung. Sie sollten dann aber auch rein informativ bleiben. Ob eine Frage nach der Zufriedenheit als Werbung gilt, ist nicht eindeutig geklärt. Schicke sie zumindest nicht an Empfänger, die Werbung widersprochen haben, und halte sie kurz.
+
+<div class="video" data-provider="youtube" data-id="itmPDASjhlk"></div>
+
+Zum Datenschutz gehören auch die Werkzeuge. Erstelle eine Übersicht aller Dienste, die mit den Adressen arbeiten, vom E-Mail-Werkzeug bis zum Formular-Plugin, und prüfe, ob für jeden ein Vertrag zur Auftragsverarbeitung vorliegt. Bei Anbietern außerhalb der EU ist zusätzlich zu klären, auf welcher Grundlage Daten übermittelt werden. Gibt es in deinem Unternehmen einen Datenschutzbeauftragten, gehört er in diese Prüfung.
+
+
 ## Was ich davon halte
 
 Der Verteiler ist das wertvollste Asset im E-Mail-Marketing, weil er dir gehört und nicht einer Plattform. Trotzdem lohnt es sich nicht, ihn um jeden Preis zu vergrößern. Ein paar Punkte, die ich kritisch sehe:
@@ -113,6 +152,8 @@ Der Verteiler ist das wertvollste Asset im E-Mail-Marketing, weil er dir gehört
 - Pflege den Verteiler genauso konsequent, wie du ihn aufbaust. Inaktive Empfänger schaden der Zustellbarkeit. Wie du vorgehst, liest du im Artikel zur [Bereinigung des Verteilers](/bereinigung-des-verteilers/).
 
 Dieser Artikel ersetzt keine Rechtsberatung. Lass deine Formulare und Texte im Zweifel von einem Anwalt prüfen.
+
+*Dieser Artikel fasst inzwischen fünf frühere Beiträge des Blogs zu Anmeldung, Formular, Lead Ads, Double-Opt-in und Datenschutz zusammen.*
 
 Wie du aus Anmeldungen gezielt Leads machst, liest du im Beitrag [Leads durch die Newsletter-Anmeldung generieren](/leads-durch-die-newsletter-anmeldung-generieren/). Alle Artikel zum Thema findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
 

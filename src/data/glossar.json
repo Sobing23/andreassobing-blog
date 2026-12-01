@@ -309,7 +309,7 @@
   "artikel": [
    {
     "slug": "12-gruende-fuer-abmeldungen-und-wie-du-diese-verhindern-kannst",
-    "titel": "12 Gründe für Abmeldungen und wie du diese verhindern kannst"
+    "titel": "Newsletter-Abmeldungen: 12 Gründe, Pflichten und wie du Abmeldungen senkst"
    }
   ],
   "anker": "abmelderate",
@@ -868,8 +868,8 @@
   "definition": "Die Bounce Rate ist eine Kennzahl im E-Mail-Marketing, die den Anteil der nicht zustellbaren E-Mails an allen verschickten Newslettern angibt. Sie berechnet sich als nicht zugestellte geteilt durch versendete Newsletter mal 100. Eine hohe Bounce Rate ist einer der Faktoren, nach denen Spamfilter E-Mails als Spam einordnen.",
   "artikel": [
    {
-    "slug": "kennst-du-die-bounce-rate",
-    "titel": "Kennst du die Bounce Rate?"
+    "slug": "hard-bounces-und-soft-bounces",
+    "titel": "Hard Bounces, Soft Bounces und Bounce Rate: Ursachen, Richtwerte und Bounce Management"
    }
   ],
   "anker": "bounce-rate",
@@ -1884,8 +1884,8 @@
   "definition": "Beim Double-Opt-in-Verfahren meldet sich ein Interessent über ein Formular für den Newsletter an und erhält anschließend eine E-Mail mit einem Bestätigungslink. Erst wenn er diesen aktiv anklickt, ist er angemeldet und darf werblich angeschrieben werden. So wird verhindert, dass Dritte fremde E-Mail-Adressen eintragen.",
   "artikel": [
    {
-    "slug": "was-du-ueber-das-double-opt-in-verfahren-wissen-musst",
-    "titel": "Was du über das Double Opt-in Verfahren wissen musst"
+    "slug": "der-richtige-aufbau-des-verteilers-fuer-deine-newsletter",
+    "titel": "Newsletter-Verteiler aufbauen: Anmeldewege, Anreize und Double-Opt-in"
    }
   ],
   "anker": "double-opt-in",
@@ -2661,7 +2661,7 @@
   "artikel": [
    {
     "slug": "hard-bounces-und-soft-bounces",
-    "titel": "Hard Bounces und Soft Bounces"
+    "titel": "Hard Bounces, Soft Bounces und Bounce Rate: Ursachen, Richtwerte und Bounce Management"
    }
   ],
   "anker": "hard-bounce",
@@ -5929,7 +5929,7 @@
   "artikel": [
    {
     "slug": "hard-bounces-und-soft-bounces",
-    "titel": "Hard Bounces und Soft Bounces"
+    "titel": "Hard Bounces, Soft Bounces und Bounce Rate: Ursachen, Richtwerte und Bounce Management"
    }
   ],
   "anker": "soft-bounce",

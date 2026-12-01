@@ -1,49 +1,75 @@
 ---
-title: "Hard Bounces und Soft Bounces"
+title: "Hard Bounces, Soft Bounces und Bounce Rate: Ursachen, Richtwerte und Bounce Management"
+seoTitle: "Hard Bounce, Soft Bounce und Bounce Rate erklärt"
 slug: "hard-bounces-und-soft-bounces"
 date: 2022-10-17T10:54:13
-description: "Für die Zustellbarkeit spielen Hard Bounces und Soft Bounces eine große Rolle. Bounces kommen bei jedem Mailversand vor."
+updated: 2026-12-02T17:30:00
+description: "Was Hard Bounces, Soft Bounces und Block Bounces sind, wie du die Bounce Rate berechnest, ab wann sie kritisch ist und wie ein einfaches Bounce Management aussieht, mit Rechenbeispiel und typischen Fehlern."
 image: "/wp-content/uploads/2022/10/mailbox-460515_12801.jpg"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/e5e49481398a4439b99e4efb832c0581"
+tags:
+  - "E-Mail-Marketing"
+  - "Bounces"
+  - "Zustellbarkeit"
 wpId: 4034
 ---
 
-Für die Zustellbarkeit spielen Hard Bounces und Soft Bounces eine große Rolle. Bounces sowohl Hard-Bounces und Soft-Bounces kommen bei jedem Mailversand vor. Wichtig ist nur diese zu identifizieren und  wie wir damit verfahren.
+Bounces kommen bei jedem Versand vor. Ein Bounce ist eine Mail, die nicht zugestellt werden konnte. Der Server des Empfängers schickt dann eine Fehlermeldung zurück, eine sogenannte Bounce Message oder Non Delivery Notification, mit dem Grund. Entscheidend ist nicht, ob es Bounces gibt, sondern wie du mit ihnen umgehst. Denn viele Bounces sind für die Postfachanbieter ein Zeichen für eine schlecht gepflegte Liste und verschlechtern deine Zustellbarkeit.
 
-Wird eine E-Mail nicht an einen E-Mail Server zugestellt, dann bezeichnet man dies als Bounce. Dabei gibt der Server eine Rückantwort mit dem Grund. Diese Fehlermeldung wird auch als „Bounce Message” oder „Non Delivery Notification” bezeichnet. Allerdings arbeiten die verschiedenen Internet Service Provider (ISP) mit ihren eigenen Bewertungssystemen und Definitionen.
+<div class="video" data-provider="youtube" data-id="UenHrQFngjM"></div>
 
-Bei den Hard Bounces liegt ein dauerhaftes Problem für die Zustellung vor. Die Soft-Bounces sind temporäre Problem. Mit der Zeit können sich aber zu Hard Bounces entwickeln. Beide werden zur Bounce Rate hinzugezählt. Dies ist eine weitere Kennzahl in deinem E-Mail Marketing.
+## Drei Arten von Bounces
 
-Bei vielen E-Mail Tools ist eine Verwaltung der Bounces möglich bzw. die Hard Bounces werden automatisch aus der Empfängerliste gelöscht. Zusätzlich werden Berichte erstellt und die E-Mail Adressen werden angegeben für die Bounces. Ebenfalls gibt es meistens Reportings Tools für die Zustellung. Dort wird dann auch die Bounce Rate angegeben und wie sich die Hard-Bounces und Soft-Bounces aufteilen.
+| Art | Problem | Typische Ursachen | Was du tust |
+| --- | --- | --- | --- |
+| Hard Bounce | dauerhaft | Adresse existiert nicht, Tippfehler, Domain gibt es nicht | Adresse sofort sperren und nie wieder anschreiben |
+| Soft Bounce | vorübergehend | Postfach voll, Mail zu groß, Server kurzzeitig nicht erreichbar | beobachten, nach mehreren Fehlversuchen pausieren |
+| Block Bounce | Absender abgelehnt | Mail als Spam eingestuft, IP-Adresse auf einer Sperrliste | Ursache klären, mit dem E-Mail-Werkzeug oder dem Anbieter Kontakt aufnehmen |
 
-**<div class="video" data-provider="youtube" data-id="UenHrQFngjM"></div>**
+Die Postfachanbieter bewerten Fehler unterschiedlich und verwenden teils eigene Codes. Die meisten E-Mail-Werkzeuge übersetzen das in die Kategorien hart und weich und sperren Hard Bounces automatisch. Prüfe diese Einstellung trotzdem einmal.
 
-**HARD BOUNCES**
+## Die Bounce Rate berechnen
 
-Bei den Hard Bounces gibt es ein dauerhaftes Problem warum eine Mail nicht zugestellt werden kann. Diese Adressen sollten automatisch aus deinem Verteiler entfernt werden. Am besten sollen diese in einer Extra Datenbank aufgeführt werden. Diese solltest du dir von Zeit zu Zeit anschauen was Fehler sein könnten. Der Klassiker ist eine fehlerhafte E-Mail Adresse. Vielleicht hat der Empfänger das @ Zeichen in der Adresse vergessen. Daher ist es wichtig dass du die Angabe der Mailadresse bei der Newsletter Anmeldung verifizierst.
+<div class="video" data-provider="youtube" data-id="SNQ73-3rYuQ"></div>
 
-Sehen wir uns einmal Gründe für Hard Bounces an
+**Bounce Rate = nicht zugestellte Mails ÷ versendete Mails × 100**
 
-- E-Mail-Adresse ist ungültig (z.B. aufgrund eines Tippfehlers),
-- E-Mail-Adresse existiert nicht,
-- Der E-Mail-Server des Empfängers hat die Zustellung vollständig blockiert.
+Beispiel: Du versendest 10.000 Mails, 150 kommen als nicht zustellbar zurück. Die Bounce Rate liegt bei 1,5 Prozent.
 
-**SOFT BOUNCES**
+Eine gewisse Bounce Rate ist normal. Liegt sie über etwa 2 Prozent, solltest du dir die Liste und ihre Quellen genauer ansehen. Bei Hard Bounces lagen meine Werte in gut gepflegten Verteilern zwischen 0,3 und 0,6 Prozent. Wichtiger als ein einzelner Wert ist der Verlauf: Ein plötzlicher Anstieg zeigt fast immer ein Problem mit einer Quelle oder einem Import.
 
-Die Soft-Bounces hingegen sind ein temporäres Zustellproblem. Die Soft-Bounces werden auch in Kampagnen Reportings ausgegeben. Diese werden aber nicht direkt aus dem Verteiler gelöscht. Die Soft-Bounces sollten besser in einem anderen Verteiler aufgenommen werden. Sollten diese Mailadressen dann bei weiteren Versendungen wieder Soft-Bounces verursachen, werden die Adressen wie Hard -Bounces behandelt. Soft Bounces machen in der Regel den geringeren Anteil der Bounces aus.
+Die Bounce Rate ist nicht zu verwechseln mit der Absprungrate einer Website, die im Englischen ebenfalls Bounce Rate heißt.
 
-In der Praxis habe ich die Soft Bounces nach 4 Versendungen als Hard-Bounce behandelt. Allerdings habe ich auch sehr gute Erfahrung damit gemacht die Adressen dann einfach für eine längere Zeit (6 Monate) aus dem Verteiler zu nehmen und diese einmalig dann noch einmal beschicken. Häufig ist nämlich einfach das Postfach des Empfängers voll. Und in der Zeit wurde entweder das Postfach aufgeräumt oder der Mailanbieter hat den Speicher für seine Nutzer erweitert.
+## Bounce Management in fünf Schritten
 
-Sehen wir uns einmal Gründe für Soft Bounces an
+1. **Bounces trennen.** Hard, Soft und Block Bounces getrennt auswerten.
+2. **Hard Bounces sofort sperren.** Am besten in einer eigenen Liste, die du ab und zu auf erkennbare Tippfehler prüfst.
+3. **Regel für Soft Bounces festlegen.** Zum Beispiel: nach vier Fehlversuchen in Folge wie ein Hard Bounce behandeln. Gute Erfahrungen habe ich auch damit gemacht, solche Adressen für etwa sechs Monate zu pausieren und dann einmal erneut anzuschreiben. Oft war einfach das Postfach voll und ist inzwischen aufgeräumt.
+4. **Ursache suchen.** Aus welcher Quelle stammen die Bounces? Häufen sie sich bei einem bestimmten Formular, fehlt dort vielleicht eine Prüfung auf Tippfehler wie ein fehlendes @ oder gmial.com.
+5. **Warnungen einrichten.** Viele Werkzeuge melden sich, wenn eine Kennzahl einen Schwellenwert überschreitet.
 
-- Mailbox des Empfängers ist voll
-- E-Mail ist zu groß für das Postfach
-- Server ist zeitweilig nicht erreichbar
-- E-Mail ist im Spam-Filter hängengeblieben
+## So senkst du die Bounce Rate
 
-Die Gründe für die Bounces und die Zustellbarkeit solltest du nach jeder Versendung dir ansehen. Zusätzlich kannst du Alerts (Benachrichtigungen) einstellen sobald bestimmte kritische Kennzahlen erreicht werden.
+- Anmeldung per Double-Opt-in, damit nur bestätigte Adressen in den Verteiler kommen, siehe [Verteiler aufbauen](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/)
+- keine gekauften Adressen
+- inaktive Empfänger reaktivieren oder entfernen
+- regelmäßig versenden, damit Adressen nicht unbemerkt veralten
+- Mails schlank halten, ohne riesige Bilder oder Anhänge
+- auf eine saubere technische Einrichtung achten, siehe [Zustellbarkeit verbessern](/zustellbarkeit-deiner-mails-verbessern/)
 
-Zusätzlich solltest du auch einmal den Begriff „Block Bounce“ gehört haben. Dieser liegt vor, wenn deine Newsletter vom Empfangsserver als Spam eingestuft werden oder deine IP-Adresse  auf die Blacklist des Empfängers gesetzt wurdest. Dadurch werden alle zukünftigen Newsletter vom Mail-Server abgelehnt. Sollten diese bei dir vorliegen, kontaktiere deinen E-Mail Tool Anbieter bzw. direkt den Mail-Provider. Häufig handelt es sich um ein Missverständnis und die Blockierung kann schnell wieder aufgehoben werden. Block Bounces müssen unbedingt verhindert werden.
+## Typische Fehler
 
-Erfahre mehr über den [richtigen Aufbau deines Mailverteilers](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/)
+- **Alte Listen ungeprüft importieren.** Viele Adressen sind längst aufgegeben. Ein einziger Versand kann die Reputation spürbar belasten.
+- **Bounces zählen, aber nicht bereinigen.** Wer immer wieder dieselben ungültigen Adressen anschreibt, zeigt den Anbietern eine schlecht gepflegte Liste.
+- **Block Bounces ignorieren.** Wenn ein Anbieter alle Mails ablehnt, betrifft das schnell einen großen Teil des Verteilers. Oft lässt sich eine Sperre schnell klären, wenn man sich darum kümmert.
+
+## Was ich davon halte
+
+Bounces sind die langweiligste Kennzahl im E-Mail-Marketing und gleichzeitig eine der folgenreichsten. Niemand schaut gerne in Fehlerberichte, aber eine hohe Bounce Rate schadet allen Mails, auch denen an gültige Adressen.
+
+Mein Rat ist, Bounces wie ein Frühwarnsystem zu behandeln. Ein Anstieg sagt dir, dass mit einer Quelle, einem Formular oder einem Import etwas nicht stimmt, lange bevor die Klickraten sinken. Wer das nach jedem Versand kurz prüft, erspart sich später die mühsame Reparatur der Reputation.
+
+Die übrigen Kennzahlen erklärt der Artikel [Kennzahlen im E-Mail-Marketing](/kennzahlen-im-e-mail-marketing/).
+
+*Dieser Artikel fasst zwei frühere Beiträge des Blogs zu Bounces und zur Bounce Rate zusammen.*

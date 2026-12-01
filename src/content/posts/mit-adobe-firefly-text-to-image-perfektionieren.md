@@ -29,4 +29,4 @@ Auch Adobe hat in den letzten Jahren verstärkt in die Entwicklung von KI-Techno
 - **Urheberrechte**: Bei der Verwendung der Text-to-Image-Technologie ist es wichtig, die Urheberrechte der generierten Bilder zu beachten. Stellen Sie sicher, dass Sie berechtigt sind, die Bilder zu verwenden, und vermeiden Sie mögliche Urheberrechtsverletzungen.
 - **Menschliche Kreativität und Kontrolle**: Obwohl die Text to Image-Technologie eine nützliche und effiziente Methode zur Erstellung von Bildern ist, kann sie die menschliche Kreativität nicht vollständig ersetzen. Es ist wichtig, dass die generierten Bilder von kreativen Fachleuten überwacht und optimiert werden, um sicherzustellen, dass sie den gewünschten ästhetischen und inhaltlichen Anforderungen entsprechen.
 
-Finde heraus wie du die [optimalen Bilder für deine E-Mails](/optimale-bilder-fuer-deine-e-mails/) erhältst
+Finde heraus wie du die [optimalen Bilder für deine E-Mails](/was-ist-das-richtige-bild-text-verhaeltnis-in-e-mails/) erhältst

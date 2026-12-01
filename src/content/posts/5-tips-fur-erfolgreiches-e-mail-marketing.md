@@ -50,7 +50,7 @@ Für Marketingprofis heißt das: Die Zustellbarkeit ist kein reines IT-Thema meh
 
 Der Tipp von 2010, einen Abmeldelink in jede Mail zu setzen, ist heute Mindeststandard. Nach § 7 Abs. 2 Nr. 3 lit. c UWG ist Werbung unzulässig, wenn es keine gültige Adresse gibt, an die der Empfänger seinen Widerspruch richten kann, ohne dass mehr als die Übermittlungskosten nach den Basistarifen entstehen. Google verlangt von großen Absendern für Marketingmails zusätzlich eine Abmeldung mit einem Klick und einen sichtbaren Abmeldelink im Text der Mail.
 
-Eine schwer auffindbare Abmeldung rächt sich. Wer den Link nicht findet, klickt eher auf „Spam melden“. Und Spambeschwerden zählen direkt in die Spamrate, die Google begrenzt. Mach die Abmeldung deshalb leicht und biete eine Alternative an, etwa weniger Mails oder nur bestimmte Themen. Warum sich Empfänger abmelden und was du dagegen tun kannst, steht im Artikel über die [Abmeldung vom Newsletter](/abmeldung-vom-newsletter/).
+Eine schwer auffindbare Abmeldung rächt sich. Wer den Link nicht findet, klickt eher auf „Spam melden“. Und Spambeschwerden zählen direkt in die Spamrate, die Google begrenzt. Mach die Abmeldung deshalb leicht und biete eine Alternative an, etwa weniger Mails oder nur bestimmte Themen. Warum sich Empfänger abmelden und was du dagegen tun kannst, steht im Artikel über die [Abmeldung vom Newsletter](/12-gruende-fuer-abmeldungen-und-wie-du-diese-verhindern-kannst/).
 
 ## 4. Relevanz statt Masse
 

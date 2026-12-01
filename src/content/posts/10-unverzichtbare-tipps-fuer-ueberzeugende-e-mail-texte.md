@@ -77,4 +77,4 @@ Durch das Schreiben klarer, handlungsorientierter und personalisierter Betreffze
 | **Liebenswürdigkeit** | Zeige die Persönlichkeit Deiner Marke. |
 | **CTA** | Verwende handlungsorientierte Sprache in Deinem CTA. |
 
-Weitere Infos findest du bei [Hubspot](https://blog.hubspot.com/blog/tabid/6307/bid/32606/the-9-must-have-components-of-compelling-email-copy.aspx).Kennst du auch meine [10 Tipps für bessere E-Mail Konversionen](/10-tipps-fuer-bessere-e-mail-konversionen/)?
+Weitere Infos findest du bei [Hubspot](https://blog.hubspot.com/blog/tabid/6307/bid/32606/the-9-must-have-components-of-compelling-email-copy.aspx).Kennst du auch meine [10 Tipps für bessere E-Mail Konversionen](/23-tipps-um-deine-e-mail-klickrate-zu-verbessern/)?

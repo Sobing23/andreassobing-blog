@@ -114,7 +114,7 @@ Mit den 12 vorgestellten Ideen kannst du deine Signatur optimieren und so deine 
 | 12 | Videos | Verlinkung zum Imagefilm o.ä. |
 
  
-Finde auch heraus wie du [optimal Bilder in deinen E-Mails](/optimale-bilder-fuer-deine-e-mails/) nutzen kannst. Viele interessante Artikel findest du auch bei [Hubspot](https://blog.hubspot.com/topic-learning-path/email-marketing).
+Finde auch heraus wie du [optimal Bilder in deinen E-Mails](/was-ist-das-richtige-bild-text-verhaeltnis-in-e-mails/) nutzen kannst. Viele interessante Artikel findest du auch bei [Hubspot](https://blog.hubspot.com/topic-learning-path/email-marketing).
 
 ## Aktualisierung Oktober 2026
 

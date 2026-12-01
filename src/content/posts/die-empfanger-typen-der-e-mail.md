@@ -37,7 +37,7 @@ Auch die Ablader sind sehr auf Ordnung in Ihrem Postfach bedacht. Für werbliche
 
 ### Wochenende erfolgreichster Versandpunkt für E-Mails
 
-### [Optimale Bilder für deine E-Mails](/optimale-bilder-fuer-deine-e-mails/)
+### [Optimale Bilder für deine E-Mails](/was-ist-das-richtige-bild-text-verhaeltnis-in-e-mails/)
 
 ## Ergänzung Oktober 2026
 

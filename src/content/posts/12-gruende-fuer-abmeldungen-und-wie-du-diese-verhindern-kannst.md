@@ -1,50 +1,91 @@
 ---
-title: "12 Gründe für Abmeldungen und wie du diese verhindern kannst"
+title: "Newsletter-Abmeldungen: 12 Gründe, Pflichten und wie du Abmeldungen senkst"
+seoTitle: "Newsletter-Abmeldungen: Gründe, Pflichten, Gegenmittel"
 slug: "12-gruende-fuer-abmeldungen-und-wie-du-diese-verhindern-kannst"
 date: 2022-08-19T16:56:00
-updated: 2022-08-30T12:03:06
-description: "Wie kannst du Newsletter Abmeldungen verhindern? Es gibt 12 Gründe für Abmeldungen. Als Richtwert gelten 0,2 – 0,5% des Gesamtverteilers."
+updated: 2026-12-02T18:30:00
+description: "Warum sich Empfänger vom Newsletter abmelden, was bei der Abmeldung rechtlich und technisch Pflicht ist, wie eine gute Abmeldeseite mit Präferenzen aussieht und wie du deinen Abmeldeprozess prüfst."
 image: "/wp-content/uploads/2022/08/Screenshot1.jpg"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/54a10d58682e42c9b395fce2ec516cda"
 tags:
   - "E-Mail-Marketing"
+  - "Abmelderate"
+  - "Newsletter"
 wpId: 3674
 ---
 
-Die Abmelderate (Unsubscribe Rate) ist eine wichtige Kennzahl. Diese solltest du im Auge behalten. Bezogen auf einem einzelnen Newsletter sagt die Abmelderate viel über die Qualität, also den Inhalt, aus. Zusätzlich ist die Abmelderate wichtig für die Entwicklung des Verteilers. Denke hier wieder an den Trichter. E-Mail Tools geben hier als Richtwert zwischen 0,2 – 0,5% des Gesamtverteilers an Abmeldungen je Kampagne an. Dies ist aber von Branche zu Branche unterschiedlich und hängt neben dem Inhalt auch mit der Häufigkeit der Versendungen zusammen. Wie du [Leads mit deinen Newslettern](/leads-durch-die-newsletter-anmeldung-generieren/) generierst, habe ich dir ja bereits gezeigt.
+Abmeldungen gehören zum E-Mail-Marketing dazu. Jeder Verteiler verliert laufend Empfänger, und wer oben nicht nachfüllt, schrumpft. Die Abmelderate sagt bei einer einzelnen Kampagne viel über deren Inhalt und Häufigkeit aus, über die Zeit viel über die Gesundheit des Verteilers. Dieser Artikel zeigt, warum sich Menschen abmelden, was bei der Abmeldung Pflicht ist und wie du Abmeldungen senkst, ohne sie zu erschweren.
 
-In jeder Mail muss es eine Möglichkeit für den Empfänger geben, sich vom Newsletter abzumelden. Dies gilt natürlich nicht für sogenannte Transaktionsmails wie die Bestell- oder Versandbestätigung. Zusätzlich sollte der Kunde sich noch in seinem Kundenkonto vom Newsletter abmelden können.
+## Die Abmelderate
 
-Aber es gibt einige Methoden wie du einen Abmeldung abwenden kannst oder den Empfänger zumindest nicht komplett zu verlieren. Ich empfehle Dir aber nicht den Abmeldegrund zu erfragen. Die meisten geben eh nichts an oder die oberste Antwort. Ich konnte aus diesen Abmeldungen nie wirklich Erkenntnisse ziehen. Und du solltest die Abmeldung nicht zusätzlich für den Empfänger erschweren, also die Abmeldemöglichkeit verstecken. Auch ein Versand einer weiteren E-Mail mit der Abmeldebestätigung ist nicht ratsam.
+**Abmelderate = Abmeldungen ÷ zugestellte Mails × 100**
+
+E-Mail-Werkzeuge nennen oft Richtwerte von wenigen Zehntelprozent je Kampagne. In meinen Verteilern lag sie meist zwischen 0,05 und 0,3 Prozent. Der Wert hängt stark von Branche, Inhalt und Versandhäufigkeit ab. Wichtiger als der Vergleich mit anderen ist der Vergleich mit deinen eigenen Kampagnen: Welche Mail hat auffällig viele Abmeldungen ausgelöst?
+
+## 12 Gründe für Abmeldungen
 
 <div class="video" data-provider="youtube" data-id="r8nr70udnPQ"></div>
 
-## Wie helfen Präferenzmöglichkeiten?
+| Grund | Was du tun kannst |
+| --- | --- |
+| 1. zu viele oder zu wenige Mails | Häufigkeit testen und wählbar machen |
+| 2. uninteressante Inhalte | Inhalte nach Segmenten unterscheiden |
+| 3. veränderte Bedürfnisse oder Interessen | Interessen regelmäßig abfragen |
+| 4. Mails landen im Spam | Zustellbarkeit prüfen |
+| 5. volles Postfach | weniger, dafür bessere Mails |
+| 6. wenig ansprechende Gestaltung | Gestaltung überarbeiten und testen |
+| 7. schlechte Darstellung auf dem Smartphone | für mobile Geräte gestalten |
+| 8. dieselben Inhalte auf allen Kanälen | dem Newsletter einen eigenen Mehrwert geben |
+| 9. zu viel Werbung | Nutzen und Inhalte statt reiner Angebote |
+| 10. immer gleiche Inhalte | Abwechslung und neue Formate |
+| 11. keine Zeit zum Lesen | kürzer schreiben |
+| 12. nie selbst angemeldet | Double-Opt-in, keine gekauften Adressen |
 
-Was laut meiner Erfahrung sehr gut funktioniert, sind Präferenzmöglichkeiten. Der Empfänger kann auswählen ob er nur noch bestimmte Themen (z.B. Rabatte) oder nur noch zu einer bestimmten Häufigkeit (1x im Monat) erhält. Somit hast du den Empfänger nicht komplett verloren. Bei der Themenauswahl gewinnst du auch noch neue Erkenntnisse über den Empfänger.
-Zusätzlich hast du die Möglichkeit eine [Landingpage](/landing-page-aufbau-beispiele-checkliste/) für die Newsletterabmeldung zu erstellen. Das bedeutet, sobald der Empfänger zum Beispiel im Newsletter auf die Abmeldung klickt, landet er auf dieser Seite.
+Hilfe zu den einzelnen Punkten bieten die Artikel zur [Segmentierung](/segmentierung-vorgehen-und-vorteile/), zur [Zustellbarkeit](/zustellbarkeit-deiner-mails-verbessern/) und zum [Verteileraufbau](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/).
 
-## Folgende Inhalte helfen gegen Abmeldungen:
+## Was bei der Abmeldung Pflicht ist
 
-• Auswahl der Präferenzen (Themen und Versandhäufigkeit)
-• Emotionales Abmeldebild sowie Text (Wir werden dich vermissen)
-• Vorteilskommunikation (Durch die Abmeldung erhältst du nicht mehr die besten Rabatte)
-• Opt over (Verweis auf Social Media Kanäle um im Kontakt zu bleiben)
-• Möglichkeit Re Subscribe ( Meld dich doch gleich wieder an)
-• Nach Klick auf den Abmeldebutton eine Bestätigungsmeldung der Abmeldung (Video/Bild) -> Hier kannst du besonders kreativ sein
+<div class="video" data-provider="youtube" data-id="pw7EMvP0SVE"></div>
 
-## Gründe für die Newsletter Abmeldungen
+- **Ein Abmeldelink in jeder werblichen Mail,** meist am Ende, gut auffindbar. Transaktionsmails wie Bestell- oder Versandbestätigungen sind davon ausgenommen.
+- **Ein Hinweis schon bei der Erhebung der Adresse,** dass die Abmeldung jederzeit möglich ist, etwa bei der Registrierung oder im Bestellprozess.
+- **Andere Wege berücksichtigen.** Abmeldungen per Antwortmail, Telefon oder über den Kundenservice müssen genauso umgesetzt werden.
+- **Nach dem Widerspruch keine Werbung mehr.** Abgemeldete Empfänger kommen auf eine Sperrliste. Mails an Menschen, die widersprochen haben, sind ein häufiger Grund für Abmahnungen. Dauert die Umsetzung technisch einige Tage, sollte die Abmeldeseite darauf hinweisen.
+- **Impressum und Datenschutz** gehören als Links in jedes Template.
+- **Abmeldung per Klick.** Google verlangt seit Februar 2024 von Absendern, die mehr als 5.000 Mails pro Tag an Gmail-Konten schicken, dass Marketing-Mails eine Abmeldung mit einem Klick unterstützen, technisch über die Header List-Unsubscribe und List-Unsubscribe-Post. Prüfe, ob dein E-Mail-Werkzeug sie mitschickt.
 
-1. Die Versandfrequenz ist zu hoch oder zu niedrig
-2. Die Inhalte sind uninteressant
-3. Bedürfnisse oder Interessen haben sich geändert
-4. Die E-Mails landen im Spam
-5. Das Postfach ist zu voll
-6. Kein ansprechendes E-Mail-Design
-7. Fehlerhafte Darstellung auf mobilen Endgeräten
-8. Wiederholungen innerhalb der Kommunikationskanäle
-9. Die Newsletter enthalten zu viel Werbung
-10. Gleichbleibende Newsletter-Inhalte
-11. Empfänger haben keine Zeit, die Mails zu lesen
-12. Empfänger haben sich nicht zum Newsletter angemeldet
+Das ist keine Rechtsberatung. Lass deine Texte und Prozesse im Zweifel prüfen.
+
+## Die Abmeldeseite: Alternativen statt Hürden
+
+Eine Abmeldung darf nicht erschwert werden: kein Login, kein Passwort, kein versteckter Link. Auf der Seite, auf der der Klick landet, kannst du aber Alternativen anbieten. Was sich bewährt hat:
+
+- **Präferenzen statt Abmeldung.** Nur bestimmte Themen, etwa Rabatte, oder seltener, etwa einmal im Monat. So verlierst du den Empfänger nicht ganz und erfährst nebenbei, was ihn interessiert. Das funktioniert nach meiner Erfahrung sehr gut.
+- **Ein freundlicher Ton** mit Bild und Text, etwa „Schade, dass du gehst“.
+- **Ein Hinweis auf andere Kanäle,** etwa Social Media, um in Kontakt zu bleiben.
+- **Eine einfache Möglichkeit, sich wieder anzumelden,** falls der Klick ein Versehen war.
+- **Eine kreative Bestätigung** nach dem Abmelden, zum Beispiel ein kurzes Video oder Bild.
+
+Die vollständige Abmeldung muss trotzdem genauso einfach möglich bleiben wie die Alternativen.
+
+Zwei Dinge rate ich ab: Den Abmeldegrund abzufragen bringt meist wenig, weil die meisten nichts oder die oberste Antwort angeben. Und eine zusätzliche Bestätigungsmail nach der Abmeldung ist unnötig, eine Bestätigung auf der Seite reicht.
+
+## Den Abmeldeprozess prüfen
+
+1. **Link finden.** Eine aktuelle Mail auf dem Smartphone öffnen: Ist der Abmeldelink ohne Suchen erkennbar?
+2. **Abmelden.** Mit einer Testadresse durchklicken. Geht es ohne Hürden?
+3. **Wirkung prüfen.** Ist die Testadresse aus allen Verteilern und Automatisierungen ausgeschlossen?
+4. **Andere Kanäle testen.** Kommt eine Abmeldung per Antwortmail im System an?
+
+Typische Fehler sind Abmeldungen, die nur für eine von mehreren Listen gelten, und Automatisierungen, die abgemeldete Kontakte weiter anschreiben.
+
+## Was ich davon halte
+
+Abmeldungen sind kein Feind. Ein Empfänger, der sich abmeldet, ist besser als einer, der die Mails ungelesen löscht oder als Spam markiert. Problematisch werden sie erst, wenn eine einzelne Kampagne auffällig viele auslöst. Dann lohnt der Blick auf Inhalt, Häufigkeit und Zielgruppe dieser Mail.
+
+Den größten Hebel sehe ich in den Präferenzen. Viele Menschen wollen nicht gar nichts mehr hören, sondern weniger oder anderes. Wer diese Wahl anbietet, hält einen Teil von ihnen und lernt dabei etwas über ihre Interessen.
+
+Weitere Artikel findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
+
+*Quellen: [Google: Richtlinien für E-Mail-Absender](https://support.google.com/a/answer/81126?hl=de). Dieser Artikel fasst zwei frühere Beiträge des Blogs zu Abmeldungen zusammen.*

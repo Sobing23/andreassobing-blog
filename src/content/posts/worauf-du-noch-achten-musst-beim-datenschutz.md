@@ -23,7 +23,7 @@ Du musst ebenfalls bei verwendeten Gutscheinen auf deren Konditionen hinweisen w
 
 Einen sehr ausführlichen Leitfaden zum Datenschutz im E-Mail Marketing findest du hier: <https://www.it-recht-kanzlei.de/rechtssichere-e-mail-werbung.html>
 
-Finde zusätzlich heraus wie du trotz [DSGVO im E-Mail Marketing](/trotz-dsgvo-im-e-mail-marketing-wachsen/) wachsen kannst. Natürlich verlangsamen einige Regeln des Datenschutz das Wachstum. Aber du kannst dir diese auch zum Vorteil machen und dadurch die Höhe der Empfänger erhöhen.
+Finde zusätzlich heraus wie du trotz [DSGVO im E-Mail Marketing](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/) wachsen kannst. Natürlich verlangsamen einige Regeln des Datenschutz das Wachstum. Aber du kannst dir diese auch zum Vorteil machen und dadurch die Höhe der Empfänger erhöhen.
 
 ## Ergänzung Oktober 2026
 

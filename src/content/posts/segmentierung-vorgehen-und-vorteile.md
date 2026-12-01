@@ -3,7 +3,7 @@ title: "Segmentierung im E-Mail-Marketing: Daten, Vorgehen und Vorteile"
 seoTitle: "Segmentierung im E-Mail-Marketing: Daten und Vorgehen"
 slug: "segmentierung-vorgehen-und-vorteile"
 date: 2022-11-17T00:14:23
-updated: 2026-11-11T18:00:00
+updated: 2026-12-02T15:30:00
 description: "Welche Daten du für die Segmentierung im E-Mail-Marketing nutzt, was segmentierte Kampagnen bringen und wie du in fünf Schritten ein erstes Segment testest."
 image: "/wp-content/uploads/2022/11/bald-gebe84b538_640.jpg"
 category: "email-marketing"
@@ -60,6 +60,36 @@ Ein Hinweis zu Öffnungen: Seit 2021 lädt Apple Mail bei aktiviertem Datenschut
 
 Beim Kaufverhalten kannst du unterschiedlich fein werden: Kauf eines beliebigen Produkts, Kauf aus einer Kategorie, Kauf einer bestimmten Marke oder Kauf eines bestimmten Artikels. Je feiner, desto relevanter der Inhalt, aber desto kleiner das Segment.
 
+## Vorher: Daten sichten und aufbereiten
+
+<div class="video" data-provider="youtube" data-id="_XEHHraCi0Y"></div>
+
+Segmente sind nur so gut wie die Daten dahinter. Fehlerhafte Daten führen zu falschen Anreden, unpassenden Empfehlungen und Empfängern im falschen Segment. Am Anfang steht deshalb eine Dateninventur: Kundendaten entstehen im Unternehmen an vielen Stellen, im Shop, im Newsletter-Formular, im Kundenservice, auf Messen. Lege für jede Quelle eine Zeile an:
+
+| Spalte | Inhalt |
+| --- | --- |
+| Quelle | Onlineshop, Formular, Kundenservice, Messe, Gewinnspiel |
+| Felder | welche Angaben vorliegen, etwa Name, Anrede, Kaufhistorie |
+| Einwilligung | ob eine Werbeeinwilligung vorliegt, mit Datum und Wortlaut |
+| Aktualität | wann die Daten zuletzt aktualisiert wurden |
+| System | in welchem Programm die Daten liegen |
+| Verantwortung | wer die Quelle pflegt |
+
+Markiere danach, welche Quellen du für den Newsletter nutzen darfst. Adressen aus Serviceanfragen enthalten zum Beispiel oft keine Werbeeinwilligung und gehören deshalb nicht ohne Weiteres in den Verteiler, auch wenn sie technisch vorhanden sind. Lege außerdem fest, welches System die führende Datenquelle ist. Sonst meldet sich ein Kunde in einem System ab und bekommt aus dem anderen weiter Mails.
+
+<div class="video" data-provider="youtube" data-id="_CN2RvNED2s"></div>
+
+Danach bereitest du die Daten auf:
+
+1. **Sicherung anlegen.** Den Originalexport aufheben, bevor du etwas änderst.
+2. **Vereinheitlichen.** Adressen in Kleinbuchstaben, Leerzeichen am Anfang und Ende entfernen.
+3. **Dubletten finden.** Doppelte Einträge markieren und festlegen, welcher Datensatz gewinnt, etwa der zuletzt aktualisierte.
+4. **Tippfehler markieren.** Fehlende @-Zeichen, Zeichendreher oder Domains wie gmial.com zunächst nur kennzeichnen. Eine automatische Korrektur kann aus einer falschen eine gültige, aber fremde Adresse machen, und dann erreicht deine Mail jemanden ohne Einwilligung.
+5. **Rollenadressen kennzeichnen.** Adressen wie info@ landen oft bei mehreren Personen.
+6. **In einer Datei arbeiten** und das Ergebnis einmal in das führende System zurückspielen.
+
+Lade deine Adressdatenbank nicht zur Prüfung bei unbekannten Onlinediensten hoch. Das ist ein Datenschutzproblem. Vom Schätzen des Alters anhand des Vornamens rate ich ab, weil viele alte Vornamen wieder beliebt sind.
+
 ## In fünf Schritten zum ersten Segment
 
 ![Ablauf der Segmentierung in fünf Schritten: Ziel, Daten, Segment, Botschaft und Test gegen eine Kontrollgruppe, mit typischen Datenquellen wie Shop, E-Mail, Technik, Profil und Präferenzen](/wp-content/uploads/2026/11/segmentierung-ablauf.jpg)
@@ -86,6 +116,8 @@ Segmentierung ist einer der verlässlichsten Hebel im E-Mail-Marketing, wird abe
 Ich würde immer beim Kaufverhalten anfangen und Demografie nur ergänzend nutzen. Wer seine wertvollsten Kunden kennt, etwa über eine [RFM-Analyse](/mit-der-rfm-analyse-steigerst-du-deine-kundenbindung/), hat sofort ein sinnvolles erstes Segment. Der nächste Schritt ist dann die [Personalisierung](/e-mail-personalisierung-wie-du-deine-kunden-wirklich-erreichst/) innerhalb der Segmente.
 
 Lass die Segmentierung weg, wenn dein Verteiler sehr klein ist oder du nur ein einziges Angebot hast. Dann ist ein guter Newsletter für alle besser als drei mittelmäßige Varianten. Wie Segmentierung über das E-Mail-Marketing hinaus funktioniert, zeigt der Artikel zu [Kundensegmentierung und Zielgruppenbildung](/kundensegmentierung-und-zielgruppenbildung/).
+
+*Dieser Artikel fasst drei frühere Beiträge des Blogs zu Daten und Segmentierung zusammen.*
 
 Mehr zu Verteilern, Automatisierung und Kennzahlen findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
 

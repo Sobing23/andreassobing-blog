@@ -359,7 +359,6 @@
           "wie-man-einen-cta-button-erstellt-der-die-conversions-steigert",
           "die-empfanger-typen-der-e-mail",
           "bitte-keine-no-reply-adressen",
-          "effektive-cold-e-mails-wie-du-antworten-von-beschaeftigten-erhaeltst",
           "9-tipps-fuer-e-mail-antworten-beschaeftigter-leute",
           "e-mail-marketing-hacks-verdopple-deine-antwortraten",
           "12-tipps-fuer-eine-bessere-e-mail-signatur"
@@ -369,7 +368,6 @@
         "titel": "Tools und Anbieter",
         "text": "Welches Versandtool passt und auf welche Mail-Anbieter du achten solltest.",
         "artikel": [
-          "das-richtige-e-mail-tool-finden",
           "email-marketing-anbieter-vergleich",
           "zustellbarkeit-deiner-mails-verbessern",
           "die-ultimativen-gpts-fuer-e-mail-marketing",
@@ -380,14 +378,11 @@
         "titel": "Verteiler aufbauen und pflegen",
         "text": "Wie du neue Empfänger gewinnst, deine Daten nutzt und Abmeldungen senkst.",
         "artikel": [
-          "welche-daten-besitzt-du-fuer-deine-verteilerliste",
-          "wie-kannst-du-die-vorhandenen-daten-aufbereiten",
+          "segmentierung-vorgehen-und-vorteile",
           "der-richtige-aufbau-des-verteilers-fuer-deine-newsletter",
-          "mit-der-gestaltung-des-anmeldeformulars-mehr-leads-erhalten",
           "leads-durch-die-newsletter-anmeldung-generieren",
           "wie-du-unwiderstehliche-lead-magneten-fuer-dein-marketing-erstellst",
           "wie-du-deine-bestehenden-leads-fuer-dein-e-mail-marketing-nutzt",
-          "externe-quellen-fuer-neue-anmeldungen",
           "extern-neue-adressen-generieren-fuer-deinen-e-mail-verteiler",
           "warum-der-kauf-von-e-mail-listen-immer-eine-schlechte-idee-ist",
           "12-gruende-fuer-abmeldungen-und-wie-du-diese-verhindern-kannst",
@@ -451,10 +446,9 @@
         "artikel": [
           "mobile-ansicht-optimieren",
           "mobile-first-fuer-dein-e-mail-marketing",
-          "optimale-bilder-fuer-deine-e-mails",
+          "was-ist-das-richtige-bild-text-verhaeltnis-in-e-mails",
           "stop-keine-blockierten-bilder",
           "warum-alt-texte-wichtig-fuer-dein-e-mail-marketing-sind",
-          "was-ist-das-richtige-bild-text-verhaeltnis-in-e-mails",
           "schriftarten-fuer-dein-e-mail-marketing",
           "text-mail-vs-html-mail",
           "wie-sieht-der-aufbau-des-newsletter-aus"
@@ -464,11 +458,10 @@
         "titel": "Datenschutz",
         "text": "Einwilligung, Double Opt-in, Abmeldung und Tracking im Rahmen der DSGVO.",
         "artikel": [
-          "was-du-ueber-das-double-opt-in-verfahren-wissen-musst",
-          "abmeldung-vom-newsletter",
+          "der-richtige-aufbau-des-verteilers-fuer-deine-newsletter",
+          "12-gruende-fuer-abmeldungen-und-wie-du-diese-verhindern-kannst",
           "richtig-daten-sammeln-beim-e-mail-tracking",
-          "worauf-du-noch-achten-musst-beim-datenschutz",
-          "trotz-dsgvo-im-e-mail-marketing-wachsen"
+          "worauf-du-noch-achten-musst-beim-datenschutz"
         ]
       },
       {
@@ -477,7 +470,6 @@
         "artikel": [
           "zustellbarkeit-deiner-mails-verbessern",
           "hard-bounces-und-soft-bounces",
-          "kennst-du-die-bounce-rate",
           "kein-spam-fuer-deine-mails",
           "allergische-reaktion-des-outlook-spamfilters",
           "die-groesse-deiner-e-mail-entscheidet-ueber-die-zustellung",
@@ -502,7 +494,6 @@
           "utm-parameter-kampagnen-tracking",
           "23-tipps-um-deine-e-mail-klickrate-zu-verbessern",
           "ctr-vs-cto-im-e-mail-marketing",
-          "10-tipps-fuer-bessere-e-mail-konversionen",
           "e-mail-tracking-mit-google-analytics",
           "a-b-test-im-e-mail-marketing"
         ]

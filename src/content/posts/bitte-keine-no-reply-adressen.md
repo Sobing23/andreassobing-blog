@@ -21,7 +21,7 @@ Deine Mailings sollten als Absenderadresse immer eine E-Mail Adresse für den Ku
 
 Aber die wichtigste Botschaft ist dass du für deine Kunden da und ansprechbar bist bei Fragen oder Problemen. Dadurch kannst du dich auch von vielen anderen Versendern abgrenzen. Achte drauf dass die Mailadresse erreichbar ist und die Prozesse dahinter definiert sind. Neben der Kundenfrustration kann sich deine Zustellbarkeitsrate verschlechtern und die Absender Reputation leidet. Betrachte die E-Mail-Anfragen deiner Empfänger als wertvolles Feedback. Diese liefern dir wertvolle Informationen für die Zielgruppen.
 
-Erfahre wie du trotz der [DSGVO im E-Mail Marketing](/trotz-dsgvo-im-e-mail-marketing-wachsen/) wachsen kannst. Es gibt leider viele rechtliche Vorschriften für den Mailversand und wie du deine Adressen generierst. Die Verordnung wirkt in den meisten Fällen wie ein Bremsklotz. Aber du kannst diese auch zu deinem Vorteil für dein E-Mail Marketing nutzen.
+Erfahre wie du trotz der [DSGVO im E-Mail Marketing](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/) wachsen kannst. Es gibt leider viele rechtliche Vorschriften für den Mailversand und wie du deine Adressen generierst. Die Verordnung wirkt in den meisten Fällen wie ein Bremsklotz. Aber du kannst diese auch zu deinem Vorteil für dein E-Mail Marketing nutzen.
 
 ## Ergänzung Oktober 2026
 

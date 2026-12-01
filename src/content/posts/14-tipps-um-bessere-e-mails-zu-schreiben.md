@@ -53,4 +53,4 @@ Effektive E-Mail-Kommunikation ist entscheidend für Deinen beruflichen Erfolg. 
 | **E-Mails planen** | Wähle den besten Zeitpunkt zum Senden. |
 | **Rechtschreibprüfung** | Führe eine endgültige Rechtschreib- und Grammatikprüfung durch. |
 
-Mit diesen Tipps bist Du bestens gerüstet, um Deine E-Mail-Kommunikation zu verbessern und effektiver zu gestalten. Sieh dir auch meine [10 Tipps für bessere E-Mail Konversionen](/10-tipps-fuer-bessere-e-mail-konversionen/) an.
+Mit diesen Tipps bist Du bestens gerüstet, um Deine E-Mail-Kommunikation zu verbessern und effektiver zu gestalten. Sieh dir auch meine [10 Tipps für bessere E-Mail Konversionen](/23-tipps-um-deine-e-mail-klickrate-zu-verbessern/) an.
