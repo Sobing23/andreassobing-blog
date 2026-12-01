@@ -43,7 +43,6 @@ Laut einer Studie von "Consumer Insights" sind Kunden, die sich während des Kau
 
 > "Menschen kaufen nicht, was du tust, sondern warum du es tust". - Simon Sinek
 
-"Verkaufen ist keine Geschäftsstrategie, sondern eine menschliche Erfahrung. - Mark Roberge
 
 ## Fazit
 

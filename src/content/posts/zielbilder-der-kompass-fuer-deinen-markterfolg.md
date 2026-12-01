@@ -51,10 +51,6 @@ Eine Studie des "Marketing Excellence Institute" zeigt, dass Unternehmen, die mi
 | Effizienz | Du sparst Zeit und Ressourcen, da du fokussiert arbeitest. |
 | Erfolg | Ein klares Zielbild erhöht die Wahrscheinlichkeit von Erfolg. |
 
-## Zitate
-
-"Ein Zielbild ist wie ein Leuchtturm, der uns sicher durch den Sturm des Marktes führt." - Prof. Dr. Markus Bergmann, Marketing-Experte
-
 ## Fazit
 
 Der Aufbau und die Pflege eines Zielbildes ist einer der Schlüssel zum Erfolg im Marketing. Es schafft Klarheit, Orientierung und Motivation. Wer noch keines hat, sollte heute damit beginnen und seinem Unternehmen die Richtung geben, die es verdient.

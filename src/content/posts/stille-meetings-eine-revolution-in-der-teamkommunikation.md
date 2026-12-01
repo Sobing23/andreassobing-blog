@@ -39,10 +39,6 @@ Ein Silent Meeting ist eine geplante Besprechung, bei der die Kommunikation haup
 
 Laut einer Studie von Modern Workspaces. "The Silent Revolution: How Quiet Meetings are Changing Workplaces." 2023 berichteten **68%** der befragten Unternehmen, die Silent Meetings eingeführt haben, von einer verbesserten Effizienz der Meetings und **72%** stellten eine erhöhte Mitarbeiterzufriedenheit fest.
 
-## Zitate
-
-> "In einem Silent Meeting hat jeder eine Stimme, nicht nur der Lauteste im Raum". - Alex Forester, Geschäftsführer von InnovateTech
-
 ## Was ist zu beachten?
 
 - Vorbereitung: Jeder sollte vorbereitet in die Sitzung gehen, um die Zeit effizient zu nutzen.

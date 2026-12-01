@@ -37,12 +37,6 @@ Obwohl das Konzept so alt ist wie die Menschheit selbst, wurde es erst in den 19
 
 Laut einer Studie von Market Dynamics. "Psychological Selling Techniques." 2021 führte der Hinweis **"Nur noch wenige Artikel verfügbar"** zu einer **Steigerung der Verkaufsrate um 28%**.
 
-## Zitate
-
-> "Knappheit verändert den Wert. Nicht nur den Wert eines Objekts, sondern auch den Wert einer Gelegenheit." - Seth Godin
-
-"Die wahre Knappheit in unserer Gesellschaft ist nicht der Mangel an Gütern, sondern der Mangel an Zeit." - Robert Cialdini
-
 ## Fazit
 
 Das Prinzip der Knappheit ist mehr als ein Verkaufstrick. Es ist ein tief verwurzeltes menschliches Gefühl, das bei richtiger Anwendung Wunder für deine Verkaufszahlen bewirken kann. Vergiss aber nie, ethisch zu handeln und die Technologie verantwortungsvoll einzusetzen.
