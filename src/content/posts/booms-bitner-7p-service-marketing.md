@@ -309,3 +309,5 @@ Bitner, M. J. (1992): Servicescapes: The Impact of Physical Surroundings on Cust
 Zeithaml, V. A., Bitner, M. J., Gremler, D. D.: Services Marketing.  
 Kotler, P., Keller, K. L.: Marketing Management.  
 Lovelock, C., Wirtz, J.: Services Marketing.
+
+Einen Überblick über alle Modelle des Marketing-Mix gibt der Artikel [Marketing-Mix einfach erklärt](/marketing-mix-einfach-erklaert/).

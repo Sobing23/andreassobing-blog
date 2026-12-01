@@ -2201,7 +2201,7 @@
   "artikel": [
    {
     "slug": "mit-evolutionaeren-okrs-arbeiten-ein-umfassender-leitfaden",
-    "titel": "Mit Evolutionären OKRs arbeiten: Ein umfassender Leitfaden"
+    "titel": "Evolutionäre OKRs: Ansatz, Reifemodell und Selbstbewertung"
    }
   ],
   "anker": "evolutionare-okrs",
@@ -3305,11 +3305,11 @@
  },
  {
   "begriff": "Kundensegmentierung",
-  "definition": "Kundensegmentierung ist der Prozess, bei dem ein Unternehmen seine Kundenbasis in kleinere Gruppen mit ähnlichen Merkmalen unterteilt. Diese Merkmale können demografisch, geografisch oder verhaltensbezogen sein. So lassen sich Marketingbotschaften gezielter abstimmen und Budgets effizienter einsetzen.",
+  "definition": "Kundensegmentierung teilt einen Markt oder Kundenstamm in Gruppen mit ähnlichen Merkmalen oder Bedürfnissen, etwa nach geografischen, demografischen, psychografischen oder verhaltensbezogenen Kriterien. Aus den Segmenten werden anschließend Zielgruppen ausgewählt.",
   "artikel": [
    {
     "slug": "kundensegmentierung-und-zielgruppenbildung",
-    "titel": "Kundensegmentierung und Zielgruppenbildung"
+    "titel": "Kundensegmentierung und Zielgruppenbildung: Kriterien, Methoden und Vorgehen"
    }
   ],
   "anker": "kundensegmentierung",
@@ -3805,11 +3805,11 @@
  },
  {
   "begriff": "Marketing-Mix (4Ps)",
-  "definition": "Der Marketing-Mix ist ein Werkzeug, das Unternehmen hilft, die passende Marketingstrategie für ein Produkt oder eine Dienstleistung zu entwickeln. Er wird in die 4Ps unterteilt: Product (Produkt), Price (Preis), Place (Vertrieb) und Promotion (Werbung). Diese Bestandteile müssen wie Zutaten eines Rezepts richtig kombiniert werden.",
+  "definition": "Der Marketing-Mix ist die Kombination der Marketinginstrumente, mit denen ein Unternehmen sein Angebot gestaltet. Das bekannteste Modell sind die 4Ps nach McCarthy (1960): Produkt, Preis, Vertrieb (Place) und Kommunikation (Promotion). Erweiterungen sind die 7Ps für Dienstleistungen und die 4Cs aus Kundensicht.",
   "artikel": [
    {
     "slug": "marketing-mix-einfach-erklaert",
-    "titel": "Marketing Mix einfach erklärt"
+    "titel": "Marketing-Mix einfach erklärt: 4Ps, 7Ps und 4Cs mit Beispiel"
    },
    {
     "slug": "die-4ps-des-marketings-ein-umfassender-leitfaden-fuer-einsteiger",
@@ -4081,7 +4081,7 @@
   "artikel": [
    {
     "slug": "warum-du-ein-modernes-betriebsmodell-fuer-dein-unternehmen-brauchst",
-    "titel": "Das moderne Betriebsmodell: Warum dein Unternehmen es braucht (OKR)"
+    "titel": "Operating Model und modernes Betriebsmodell: Aufbau, Komponenten und die Rolle von OKRs"
    }
   ],
   "anker": "modernes-betriebsmodell",

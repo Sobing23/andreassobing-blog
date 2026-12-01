@@ -232,3 +232,5 @@ Philip Kotler & Kevin Lane Keller: Marketing Management.
 Malcolm McDonald & Ian Dunbar: Market Segmentation.  
 A. Ries & J. Trout: Positioning: The Battle for Your Mind.  
 Zeithaml, Bitner, Gremler: Services Marketing (für Beweisführung in Services).
+
+Die Kriterien und Methoden für den ersten Schritt vertieft der Artikel [Kundensegmentierung und Zielgruppenbildung](/kundensegmentierung-und-zielgruppenbildung/), die Umsetzung in Produkt, Preis, Vertrieb und Kommunikation der Artikel [Marketing-Mix einfach erklärt](/marketing-mix-einfach-erklaert/).

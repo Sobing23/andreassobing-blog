@@ -86,6 +86,8 @@ Mehr Ideen, wie du aus bestehenden Kunden mehr Umsatz holst, findest du im Artik
 - **Grobe Klassen**: Drei Gruppen sind manchmal zu wenig. Manche Unternehmen ergänzen eine Klasse D.
 - **Kurzfristiges Denken**: Wer nur A-Kunden pflegt, vernachlässigt leicht den Aufbau neuer Kundengruppen.
 
+Welche weiteren Methoden es gibt und wie du daraus Zielgruppen ableitest, beschreibt der Artikel [Kundensegmentierung und Zielgruppenbildung](/kundensegmentierung-und-zielgruppenbildung/).
+
 ## Was ich davon halte
 
 Die ABC-Analyse ist schnell gemacht und liefert fast immer eine Erkenntnis. Als erster Schritt ist sie ideal, als einzige Grundlage für Entscheidungen reicht sie nicht.

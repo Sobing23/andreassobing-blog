@@ -58,3 +58,5 @@ Laut einer Studie von "Marketing Insights" sind Unternehmen, die das 4C-Modell a
 ## Schlussfolgerung
 
 Es hilft Dir, den Kunden in den Mittelpunkt zu stellen und Deine Marketingstrategie entsprechend auszurichten. Wenn Du das nächste Mal eine Marketingentscheidung triffst, denke an die 4Cs und frage Dich, wie Du den größten Wert für Deine Kunden schaffen kannst.
+
+Wie die 4Cs neben den 4Ps und 7Ps einzuordnen sind, zeigt der Artikel [Marketing-Mix einfach erklärt](/marketing-mix-einfach-erklaert/).
