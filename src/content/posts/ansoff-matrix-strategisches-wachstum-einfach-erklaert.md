@@ -1,154 +1,118 @@
 ---
-title: "Ansoff-Matrix: Strategisches Wachstum einfach erklärt"
+title: "Ansoff-Matrix: Die vier Wachstumsstrategien einfach erklärt"
+seoTitle: "Ansoff-Matrix: Vier Wachstumsstrategien mit Beispielen"
 slug: "ansoff-matrix-strategisches-wachstum-einfach-erklaert"
 date: 2025-06-04T16:15:31
-description: "Lerne die Ansoff-Matrix und ihre vier Wachstumsstrategien kennen – praxisnah, verständlich und direkt anwendbar."
+updated: 2026-12-03T16:30:00
+description: "Die Ansoff-Matrix erklärt: Herkunft bei Igor Ansoff 1957, die vier Strategien Marktdurchdringung, Produktentwicklung, Marktentwicklung und Diversifikation mit Maßnahmen und Risiken, ein durchgehendes Beispiel, Anwendung in fünf Schritten, Vergleich mit BCG-Matrix und Grenzen."
 image: "/wp-content/uploads/2025/06/ansoff_matrix_compressed1.jpg"
 category: "strategie"
 vgwort: "https://vg09.met.vgwort.de/na/fcdb3fae8fce47a8ab6f5b5240bade5b"
+tags:
+  - "Strategie"
+  - "Wachstum"
+  - "Marketingplanung"
 wpId: 6744
 ---
 
-Lerne die Ansoff-Matrix und ihre vier Wachstumsstrategien kennen. Ideal für BWL-Studierende und Marketingstrategen – praxisnah, verständlich und direkt anwendbar.
+Wie soll ein Unternehmen wachsen: mit mehr Umsatz bei bestehenden Kunden, mit neuen Produkten, in neuen Märkten oder mit etwas völlig Neuem? Die **Ansoff-Matrix**, auch Produkt-Markt-Matrix genannt, ordnet diese Möglichkeiten in vier Felder und zeigt, wie stark das Risiko mit jedem Schritt ins Neue steigt. Sie gehört zu den bekanntesten Werkzeugen der strategischen Planung, weil sie mit zwei einfachen Fragen auskommt.
 
-## Einleitung
+## Woher die Matrix kommt
 
-Wie wächst ein Unternehmen strategisch sinnvoll? Die **Ansoff-Matrix** gibt darauf eine klare Antwort. Sie zählt zu den bekanntesten Tools der strategischen Marketingplanung. In diesem Beitrag erfährst du, was die Ansoff-Matrix ist, wie du sie anwendest und welche Chancen und Risiken ihre vier Wachstumsstrategien mit sich bringen. Egal ob für Hausarbeiten, Präsentationen oder berufliche Projekte – mit diesem Wissen bist du bestens aufgestellt.
+Entwickelt hat sie Igor Ansoff, ein in Russland geborener amerikanischer Mathematiker und Wirtschaftswissenschaftler, der als einer der Begründer des strategischen Managements gilt. Er stellte sie 1957 in seinem Artikel „Strategies for Diversification“ in der Harvard Business Review vor.
 
-## Was ist die Ansoff-Matrix?
+## Die vier Strategien
 
-Die **Ansoff-Matrix**, auch **Produkt-Markt-Matrix** genannt, wurde 1957 von **Igor Ansoff**, einem russisch-amerikanischen Mathematiker und Wirtschaftswissenschaftler, entwickelt. Sie zeigt auf, **wie ein Unternehmen durch Kombination von Produkten und Märkten wachsen kann**.
-
-Die Matrix bietet vier verschiedene Wachstumsstrategien:
-
-|  | Bestehende Produkte | Neue Produkte |
+| | bestehende Produkte | neue Produkte |
 | --- | --- | --- |
-| **Bestehende Märkte** | Marktdurchdringung | Produktentwicklung |
-| **Neue Märkte** | Marktentwicklung | Diversifikation |
+| **bestehende Märkte** | Marktdurchdringung | Produktentwicklung |
+| **neue Märkte** | Marktentwicklung | Diversifikation |
 
-## 
+Das Risiko steigt von links oben nach rechts unten: Bei der Marktdurchdringung kennst du Produkt und Kunden, bei der Diversifikation keins von beiden.
 
-## Die vier Strategien der Ansoff-Matrix im Überblick
+### 1. Marktdurchdringung: mehr vom Gleichen
 
-### 1. **Marktdurchdringung** – Mehr vom Gleichen
+Bestehende Produkte werden in bestehenden Märkten stärker verkauft.
 
-**Definition:**  
-Die Marktdurchdringung zielt darauf ab, den Absatz bestehender Produkte in bestehenden Märkten zu erhöhen.
+- **Maßnahmen:** Preisaktionen, mehr Werbung, häufigere Nutzung anregen, Kunden der Konkurrenz gewinnen, Kundenbindung stärken
+- **Beispiel:** Ein Supermarkt bietet 3-für-2-Aktionen an, um mehr von einem bestehenden Produkt zu verkaufen.
+- **Vorteile:** geringes Risiko, vorhandenes Wissen und vorhandene Ressourcen, schnelle Ergebnisse
+- **Risiken:** gesättigte Märkte, Preiskämpfe mit der Konkurrenz
 
-**Typische Maßnahmen:**
+### 2. Produktentwicklung: Neues für bekannte Kunden
 
-- Steigerung der Marktanteile durch Preisaktionen
-- Intensivere Werbung
-- Erhöhung der Nutzungshäufigkeit
-- Gewinnung von Kunden der Konkurrenz
+Neue Produkte oder Leistungen werden für bestehende Kunden entwickelt.
 
-**Beispiel:**  
-Ein Supermarkt bietet 3-für-2-Aktionen an, um mehr von einem bestehenden Produkt zu verkaufen.
+- **Maßnahmen:** neue Varianten, technische Weiterentwicklungen, ergänzende Dienstleistungen wie Apps oder Abonnements
+- **Beispiel:** Ein Automobilhersteller bietet zusätzlich eine eigene Ladeinfrastruktur für E-Fahrzeuge an.
+- **Vorteile:** höhere Kundenbindung, mehr Umsatz pro Kunde
+- **Risiken:** hoher Entwicklungsaufwand, Flops bei neuen Produkten
 
-**Vorteile:**
+### 3. Marktentwicklung: bekannte Produkte, neue Märkte
 
-- Geringes Risiko
-- Bestehende Ressourcen und Kenntnisse nutzbar
-- Schnelle Ergebnisse möglich
+Bestehende Produkte werden neuen Kunden angeboten, etwa in anderen Ländern, Regionen oder Zielgruppen.
 
-**Risiken:**
+- **Maßnahmen:** Internationalisierung, neue Zielgruppen wie Senioren oder Studierende, neue Anwendungsbereiche, neue Vertriebswege
+- **Beispiel:** Ein deutsches Startup bietet seine erfolgreiche App auch in anderen Ländern an.
+- **Vorteile:** neue Umsatzquellen bei vorhandener Produktkompetenz
+- **Risiken:** kulturelle Unterschiede, andere Kundenbedürfnisse, rechtliche und logistische Hürden
 
-- Markt ist möglicherweise schon gesättigt
-- Starke Konkurrenz
+### 4. Diversifikation: alles neu
 
-### 2. **Produktentwicklung** – Neues für bekannte Kunden
+Neue Produkte in neuen Märkten. Sie ist die riskanteste Strategie, kann aber neue Standbeine schaffen.
 
-**Definition:**  
-Hierbei werden neue Produkte für bestehende Märkte entwickelt. Das Ziel ist es, bestehende Kunden mit erweiterten Angeboten zu binden.
+| Art | bedeutet | Beispiel |
+| --- | --- | --- |
+| **horizontal** | neues Produkt in einem verwandten Bereich | ein Fernsehhersteller baut Smartphones |
+| **vertikal** | vor- oder nachgelagerte Stufen der Wertschöpfung | ein Hersteller eröffnet eigene Läden |
+| **lateral** | kein Zusammenhang mit dem bisherigen Geschäft | ein Energiekonzern steigt ins Gesundheitswesen ein |
 
-**Typische Maßnahmen:**
+Ein bekanntes Beispiel ist Amazon: Das Unternehmen begann als Onlinebuchhandel und bietet heute mit Amazon Web Services Rechenleistung und Speicher für andere Unternehmen an.
 
-- Einführung neuer Produktvarianten
-- Technologische Weiterentwicklungen
-- Ergänzende Dienstleistungen (z. B. Apps oder Abos)
+## Ein Beispiel durch alle vier Felder
 
-**Beispiel:**  
-Ein Automobilhersteller bietet zusätzlich eine eigene Ladeinfrastruktur für E-Fahrzeuge an.
+Eine regionale Bäckerei mit fünf Filialen prüft, wie sie wachsen kann:
 
-**Vorteile:**
+| Feld | Option |
+| --- | --- |
+| Marktdurchdringung | Stempelkarte, Frühstücksangebot in allen Filialen, längere Öffnungszeiten |
+| Produktentwicklung | glutenfreie Linie, belegte Brötchen für die Mittagspause, Torten auf Bestellung |
+| Marktentwicklung | Belieferung von Kantinen und Hotels, eine Filiale in der Nachbarstadt |
+| Diversifikation | Backkurse und eigene Kochbücher |
 
-- Höhere Kundenbindung
-- Erweiterung des Umsatzpotenzials je Kunde
+Die Matrix sagt nicht, welche Option die richtige ist. Sie sorgt dafür, dass alle Richtungen auf den Tisch kommen und das Risiko jeder Option bewusst wird.
 
-**Risiken:**
+## So wendest du die Matrix an
 
-- Hoher Entwicklungsaufwand
-- Gefahr von Flops bei Neuprodukten
+1. **Ausgangslage klären.** Wo steht das Unternehmen? Eine [SWOT-Analyse](/swot-analyse-dein-werkzeug-zur-strategischen-unternehmensplanung/) hilft dabei.
+2. **Optionen sammeln,** für jedes Feld mindestens zwei.
+3. **Bewerten:** Marktpotenzial, Aufwand, Risiko, Passung zu den eigenen Stärken.
+4. **Entscheiden und priorisieren.** Meist ist eine Kombination sinnvoll, etwa Marktdurchdringung als Basis und eine Produktentwicklung als Wachstumsprojekt.
+5. **Klein testen.** Neue Produkte oder Märkte erst mit geringem Einsatz ausprobieren, bevor viel investiert wird. Wie das geht, beschreibt der Artikel [Lean Canvas](/mit-lean-canvas-schnell-deine-geschaeftsideen-testen/).
 
-### 3. **Marktentwicklung** – Alte Produkte, neue Märkte
-
-**Definition:**  
-Diese Strategie beinhaltet das Angebot bestehender Produkte in neuen Märkten. Das können neue Länder, Regionen oder Zielgruppen sein.
-
-**Typische Maßnahmen:**
-
-- Expansion in internationale Märkte
-- Erschließung neuer Zielgruppen (z. B. Senioren, Studierende)
-- Neue Anwendungsbereiche erschließen
-
-**Beispiel:**  
-Ein deutsches Startup verkauft seine erfolgreiche App nun auch auf dem asiatischen Markt.
-
-**Vorteile:**
-
-- Neue Umsatzquellen
-- Nutzung vorhandener Produktkompetenz
-
-**Risiken:**
-
-- Kulturelle Barrieren
-- Unterschiedliche Kundenbedürfnisse
-- Logistische Herausforderungen
-
-### 4. **Diversifikation** – Alles neu
-
-**Definition:**  
-Bei der Diversifikation werden neue Produkte in neuen Märkten eingeführt. Sie ist die risikoreichste, aber auch potenziell lukrativste Strategie.
-
-**Arten der Diversifikation:**
-
-1. **Horizontal:** Neues Produkt, verwandte Branche (z. B. TV-Hersteller produziert Smartphones)
-2. **Vertikal:** Erweiterung der Wertschöpfung (z. B. Hersteller eröffnet eigene Läden)
-3. **Lateral:** Völlig neuer Markt, keine Verbindung zum Kerngeschäft (z. B. Energiekonzern steigt ins Gesundheitswesen ein)
-
-**Beispiel:**  
-Amazon begann mit Büchern und bietet heute Cloud-Services (AWS) an.
-
-**Vorteile:**
-
-- Neue Chancen auf Wachstum
-- Risikostreuung
-
-**Risiken:**
-
-- Fehlendes Know-how
-- Hoher Kapitaleinsatz
-- Misserfolgsrisiko bei beiden Komponenten: Produkt und Markt
-
-## Anwendungsbereiche der Ansoff-Matrix
-
-Die Matrix eignet sich besonders für:
-
-- **Strategieentwicklung** in Startups und etablierten Unternehmen
-- **Marketing- und Wachstumsplanung** in BWL-Projekten
-- **Businesspläne** für Finanzierungsrunden oder Förderanträge
-- **Präsentationen im Consulting und Management**
-
-**Tipp:**  
-Verwende die Matrix in Verbindung mit der **SWOT-Analyse**, um besser einschätzen zu können, welche Strategie zur aktuellen Unternehmenslage passt.
-
-## Ansoff-Matrix vs. BCG-Matrix – Was ist der Unterschied?
+## Ansoff-Matrix und BCG-Matrix
 
 | Aspekt | Ansoff-Matrix | BCG-Matrix |
 | --- | --- | --- |
-| Zielsetzung | Wachstum durch neue Märkte/Produkte | Portfolioanalyse bestehender Produkte |
-| Fokus | Strategische Richtung | Ressourcenallokation |
-| Dimensionen | Produkt & Markt | Marktanteil & Marktwachstum |
-| Anwendung | Zukunftsplanung | Statusbewertung |
+| Frage | Wohin soll das Unternehmen wachsen? | Wie stehen unsere bestehenden Produkte da? |
+| Dimensionen | Produkt und Markt, jeweils bestehend oder neu | Marktanteil und Marktwachstum |
+| Blick | Zukunft | Gegenwart |
+| Ergebnis | Wachstumsrichtung | Verteilung der Ressourcen im Portfolio |
 
-Sieh dir diesen Beitrag von mir an: [Angebot und Nachfrage: Grundlagen der Marktwirtschaft erklärt](/angebot-und-nachfrage/)
+Beide ergänzen sich: Die BCG-Matrix zeigt, welche Produkte Geld liefern, die Ansoff-Matrix, wohin dieses Geld fließen könnte.
+
+## Grenzen
+
+- **Grobe Einteilung.** Zwischen bestehend und neu gibt es viele Abstufungen. Ein leicht verändertes Produkt für eine benachbarte Zielgruppe passt in kein Feld eindeutig.
+- **Keine Bewertung.** Die Matrix strukturiert Optionen, beantwortet aber nicht, welche sich lohnt.
+- **Wettbewerb fehlt.** Was Konkurrenten tun, kommt in der Matrix nicht vor. Dafür braucht es eine [Wettbewerbsanalyse](/wettbewerbsanalyse-strategien-methoden-und-beispiele/).
+
+## Was ich davon halte
+
+Die Ansoff-Matrix ist nicht neu und nicht kompliziert, und genau das macht sie wertvoll. In vielen Strategiediskussionen springen Teams sofort zu spannenden neuen Ideen. Die Matrix erinnert daran, dass Marktdurchdringung oft der günstigste und sicherste Weg zu Wachstum ist und dass Diversifikation das höchste Risiko trägt.
+
+Ich würde sie vor allem als Werkzeug für Workshops nutzen: Sie bringt alle Optionen strukturiert auf den Tisch und macht das Risiko jeder Richtung sichtbar. Die eigentliche Entscheidung braucht dann Zahlen, Tests und ein klares Bild der eigenen Stärken.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Strategie](/thema/strategie/).
+
+*Quellen: H. Igor Ansoff, „Strategies for Diversification“, Harvard Business Review, September/Oktober 1957.*
