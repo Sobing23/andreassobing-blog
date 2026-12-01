@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2024/04/mountain-7921253_6401.png"
 category: "arbeitsweisen"
 vgwort: "https://vg08.met.vgwort.de/na/2574ea08affe4462bd4ffb21f222d672"
 wpId: 6328
+noindex: true
 ---
 
 In der schnelllebigen Geschäftswelt wird oft erwartet, dass alles sofort erledigt wird. Jason Cohen zeigt jedoch, dass das gezielte Aufschieben bestimmter Aufgaben strategisch sinnvoll sein kann, insbesondere in kleinen Unternehmen, in denen die Ressourcen begrenzt sind.

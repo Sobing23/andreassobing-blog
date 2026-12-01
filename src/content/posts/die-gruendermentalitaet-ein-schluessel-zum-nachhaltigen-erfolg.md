@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/09/workstation-405768_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/475437c98c05481b992bff59c8be1b45"
 wpId: 5462
+noindex: true
 ---
 
 Wenn der visionäre Gründer eines Unternehmens weiterzieht, kann dies bei den Zurückgebliebenen unweigerlich Besorgnis auslösen - die Gründermentalität. Ein Kunde von frog drückte kürzlich eine Sorge aus, die viele reife Unternehmen nach dem Ausscheiden ihres Gründers haben. Es handelt sich um ein außerordentlich erfolgreiches Multi-Milliarden-Dollar-Unternehmen, das jahrelang profitabel gewachsen ist. Dennoch haben sie in letzter Zeit Chancen auf ihrem Markt verpasst - große Chancen.

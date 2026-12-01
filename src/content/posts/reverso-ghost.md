@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/42911c0dc0444723a02ece5494e77e6e"
 tags:
   - "Kreativitätstechniken"
 wpId: 1424
+noindex: true
 ---
 
 [![Zitat von Seth Godin: Waiting for perfect is never as smart as making progress](/wp-content/uploads/2017/11/img_6912.jpg)](/wp-content/uploads/2017/11/img_6912.jpg)

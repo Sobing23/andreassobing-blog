@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/09/pianist-2225226_6402.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/a1577c5ec13a497aab140d2112181e1f"
 wpId: 5293
+noindex: true
 ---
 
 Du hast also eine tolle Content-Marketing-Strategie entwickelt und bist bereit, die Welt zu erobern. Aber wie kannst du sicher sein, dass deine Bemühungen Früchte tragen? Hier kommen die Content-Marketing-KPIs ins Spiel. Sie sind deine besten Freunde, wenn es darum geht, den Erfolg deiner Marketingkampagnen zu messen und zu analysieren.

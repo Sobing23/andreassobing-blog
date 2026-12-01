@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/05/beautiful-nature-3010848_640.jpg"
 category: "psychologie"
 vgwort: "https://vg05.met.vgwort.de/na/5388a3616e474d2ea43fa9c145f94b9f"
 wpId: 4543
+noindex: true
 ---
 
 Kognitive Leichtigkeit bezieht sich darauf, wie leicht oder schwer es für unser Gehirn ist, Informationen zu verarbeiten. Leicht zu verarbeitende Informationen führen zu einer höheren Akzeptanz und werden als vertrauenswürdiger wahrgenommen. Im Marketing kann kognitive Leichtigkeit genutzt werden, um Botschaften effektiver zu gestalten und das Verhalten von Kunden zu beeinflussen.

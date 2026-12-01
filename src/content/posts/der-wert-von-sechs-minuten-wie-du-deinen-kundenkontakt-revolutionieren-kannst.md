@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2023/09/dice-689617_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/5c732154634a43768e95ae95b9aa082f"
 wpId: 5431
+noindex: true
 ---
 
 Hast Du Dich schon einmal gefragt, wie viel Zeit Dir wirklich bleibt, um bei Deinen Kunden einen bleibenden Eindruck zu hinterlassen? Es sind nur sechs Minuten. In diesem Blogbeitrag tauchen wir ein in die Welt des Kundenkontakts und warum diese kurze Zeitspanne so entscheidend ist. Wir stützen uns dabei auf Erkenntnisse der Website [frog](https://www.frog.co/designmind/six-minutes-to-make-customer-contact).

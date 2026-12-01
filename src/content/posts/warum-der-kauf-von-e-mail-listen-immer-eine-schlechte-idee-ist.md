@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/12/online-3307293_640.jpg"
 category: "email-marketing"
 vgwort: "https://vg08.met.vgwort.de/na/ed97ada14f354b0abea8808fe3d33f87"
 wpId: 5874
+noindex: true
 ---
 
 E-Mail-Adressen schnell und am besten günstig? Viele Marketingfachleute kennen diese Situation. Doch der Kauf von E-Mail-Listen kann mehr Schaden als Nutzen anrichten.

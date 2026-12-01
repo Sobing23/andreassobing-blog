@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/03/construction-g4e0c4f845_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/0cbccd0ff9b94b3ab51cf9004ccae155"
 wpId: 4398
+noindex: true
 ---
 
 HIPE steht für High Impact, Probability, and Effort und ist ein Rahmenwerk, das Unternehmen bei der Priorisierung von Projekten unterstützt. Es handelt sich um einen einfachen, aber leistungsstarken Ansatz, der Unternehmen dabei hilft, fundierte Entscheidungen darüber zu treffen, welche Projekte durchgeführt werden sollten, um den größten Nutzen zu erzielen.

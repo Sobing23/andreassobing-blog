@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/11/analysis-1841158_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/9fc3a3608185450ba6f6735cb29a6137"
 wpId: 5763
+noindex: true
 ---
 
 OKR: KPIs vs Metriken: Stell dir vor, du könntest den Erfolg deines Unternehmens messen und steuern. Key Performance Indicators (KPIs) machen genau das möglich. In diesem Artikel erfährst Du alles über KPIs, warum sie wichtig sind und wie sie sich von einfachen Metriken unterscheiden.

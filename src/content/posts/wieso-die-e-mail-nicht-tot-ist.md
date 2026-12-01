@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/a92bf78dcbf646bdbe78595a586b0ccf"
 tags:
   - "E-Mail-Marketing"
 wpId: 4102
+noindex: true
 ---
 
 Wieso die E-Mail nicht tot ist. Es ist ähnlich wie bei der Schallplatte oder alten Konsolen und deren Spiele. Die E-Mail liegt weiterhin voll im Trend und wird rege genutzt. Was die Reichweite angeht ist die gute alte E-Mail unübertroffen.

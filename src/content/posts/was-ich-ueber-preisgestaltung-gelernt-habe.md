@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/07/doors-1767562_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/807eb4f74f854d1b831f834348a98ca2"
 wpId: 5018
+noindex: true
 ---
 
 Hast du schon einmal darüber nachgedacht, wie du deine Preise festlegst?  Es geht um eine einfache Preisgestaltung, die nicht nur die Einnahmen steigert, sondern auch die Kunden glücklich macht.

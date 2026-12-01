@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/09/lost-places-1510592_6401.jpg"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/fa5dc2676fca40cfa040143be3fa4f9c"
 wpId: 5351
+noindex: true
 ---
 
 In diesem Artikel werfen wir einen Blick auf die Bill Aulets Perspektive, einem Experten auf dem Gebiet des Unternehmertums. Sein Rat könnte genau das sein, was du brauchst, um den nächsten Schritt zu wagen.

@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/11/question-mark-463497_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg08.met.vgwort.de/na/1768404a76a148bc8f55b8b60f1f8581"
 wpId: 5848
+noindex: true
 ---
 
 Häufigsten Fragen und Antworten E-Mail-Marketing: Hast Du Dich schon einmal gefragt, ob Du eine Mailingliste kaufen solltest? Oder wie oft Du Deine Abonnenten anschreiben darfst, ohne sie zu nerven? In diesem Artikel beantworte ich die zehn häufigsten Fragen zum Thema E-Mail-Marketing.

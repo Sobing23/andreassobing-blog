@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/10/mobile-1087845_640.jpg"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/76993ed6ae9f4109aa86af50d25b2fa5"
 wpId: 5590
+noindex: true
 ---
 
 Marketing ist weit mehr als nur Werbung und Verkauf. In diesem Artikel wirst du die verschiedenen Marketing Bereiche kennenlernen.

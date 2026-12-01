@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/10/compass-1753659_6402.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/d2b408a9106747f28547a18515c1d9ff"
 wpId: 5685
+noindex: true
 ---
 
 Ich möchte eine Methode vorstellen, die in Japan entwickelt wurde, um Unternehmen zu helfen, ihre langfristigen Ziele zu erreichen: Hoshin Kanri. Aber was genau verbirgt sich dahinter und wie kann es auch deinem Unternehmen helfen?

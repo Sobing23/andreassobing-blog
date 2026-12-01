@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/06/man-2562325_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/c23568a4ae2f46cfae8b10498cf2fbf9"
 wpId: 4837
+noindex: true
 ---
 
 Sicher hast du schon einmal gehört, dass Statistiken in der Marktforschung eine wichtige Rolle spielen. Aber was bedeutet das eigentlich und wie kannst du Statistiken in deiner eigenen Forschung einsetzen? In diesem Artikel beantworten wir diese Fragen und geben dir einige praktische Beispiele.

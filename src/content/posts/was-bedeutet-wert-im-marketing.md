@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/09/production-2612056_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/3bb5c58ec9384477bf8bd261a444e2a8"
 wpId: 5448
+noindex: true
 ---
 
 Wenn es um Marketing geht, wird oft der Begriff "Wert" ins Spiel gebracht. Aber was genau ist damit gemeint? David J. Carr taucht in seinem [Artikel](https://djc1805.medium.com/what-value-do-you-create-marketings-3-types-of-value-7b5f40cad756) "What Value do you Create? Marketing’s 3 Types of Value" tief in dieses Thema ein und bietet Einblicke in die verschiedenen Arten von Wert im Marketing.

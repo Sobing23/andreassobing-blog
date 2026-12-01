@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/09/rice-plantation-1822444_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/5e4cb264218e4725bd39765e1ab6fc0d"
 wpId: 5304
+noindex: true
 ---
 
 Heute möchte ich dir zeigen, wie du ein effektives Marketingsystem für dein Unternehmen aufbauen kannst. Dabei stütze ich mich auf die Erkenntnisse der [Growth Method](https://growthmethod.com/marketing-system/), einer Plattform, die sich intensiv mit diesem Thema auseinandersetzt.

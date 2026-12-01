@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2026/11/titel/innovationen-vs-copycats.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/5236a261a560451b9a3d6552f9ce1deb"
 wpId: 674
+noindex: true
 ---
 
 ![](http://ecx.images-amazon.com/images/I/41zQQtmku%2BL._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA300_SH20_OU03_.jpg "Copycat ")

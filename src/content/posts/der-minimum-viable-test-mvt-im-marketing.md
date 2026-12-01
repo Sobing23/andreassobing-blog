@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/09/analysis-2030261_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/fdd41c37631846e793f157eb99bc594e"
 wpId: 5390
+noindex: true
 ---
 
 Hast du schon einmal vom Begriff Minimum Viable Test im Zusammenhang mit schlanken und agilen Methoden gehört? Lass mich dir alles darüber erzählen und warum er für moderne Marketingteams so wichtig ist.

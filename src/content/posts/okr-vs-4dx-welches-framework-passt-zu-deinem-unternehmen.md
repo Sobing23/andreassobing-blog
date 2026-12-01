@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/11/computer-3174729_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/81d2fe151d464c4ea24e831b267eb33d"
 wpId: 5807
+noindex: true
 ---
 
 In der Managementwelt gibt es zahlreiche Frameworks zur Zielerreichung. Zwei der beliebtesten sind OKRs (Objectives and Key Results) und 4DX (4 Disciplines of Execution). Aber welches ist das richtige für dein Unternehmen?

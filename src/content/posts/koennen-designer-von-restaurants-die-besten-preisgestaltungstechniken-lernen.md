@@ -11,6 +11,7 @@ vgwort: "https://vg06.met.vgwort.de/na/db6e6de3f55740a8b5b5581706547e07"
 tags:
   - "Design Thinking"
 wpId: 4492
+noindex: true
 ---
 
 Schauen wir uns an, wie Speisekarten gestaltet sind, um einige großartige Preisgestaltungstechniken zu entdecken.

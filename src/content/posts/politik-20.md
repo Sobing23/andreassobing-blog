@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2026/11/titel/politik-20.jpg"
 category: "marketing"
 vgwort: "https://vg09.met.vgwort.de/na/937aa0e3439f49818766a99ff41671a2"
 wpId: 180
+noindex: true
 ---
 
 [Barack Obama](http://de.wikipedia.org/wiki/Barack_Obama "Barack Obama Definition") hat es im US Wahlkampf vorgemacht wie das Internet als Marketing - und Entscheidungswerkzeug funktionieren kann. Die deutschen Politiker wollen im Superwahljahr 2009 auch ein Stück vom Kuchen. Die Parteien werden aktiver im Netz.

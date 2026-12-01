@@ -10,6 +10,7 @@ vgwort: "https://vg05.met.vgwort.de/na/7da0e7c354534bb2bcb6f164e306b2f4"
 tags:
   - "ChatGPT"
 wpId: 4570
+noindex: true
 ---
 
 Du hast sicherlich schon von Künstlicher Intelligenz (KI) gehört, aber hast du auch von ChatGPT-4 gehört? Es ist eine KI, die die Art und Weise, wie wir mit Technologie interagieren, revolutioniert. In diesem Artikel werden wir uns einige der spannenden Plugins ansehen, die ChatGPT-4 bietet.

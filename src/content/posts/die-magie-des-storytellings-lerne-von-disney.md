@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/07/mickey-mouse-7230486_6402.png"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/f23a0f0c5eb343bf9b75b67bead16ea9"
 wpId: 4959
+noindex: true
 ---
 
 Hast du dich schon einmal gefragt, warum Disney-Filme so fesselnd sind? Es liegt an der meisterhaften Anwendung der Storytelling-Formel. In diesem Blogbeitrag werden wir uns diese Formel genauer ansehen und herausfinden, wie du sie für dein Marketing nutzen kannst.

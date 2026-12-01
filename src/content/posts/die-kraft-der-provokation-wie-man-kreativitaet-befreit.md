@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/09/man-1505227_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/3ff30473d1d04b9eaaa428a920c4ed23"
 wpId: 5428
+noindex: true
 ---
 
 Heute möchte ich über ein faszinierendes Thema sprechen, das in der modernen Geschäftswelt immer mehr an Bedeutung gewinnt: die Kraft der Provokation, um Kreativität freizusetzen. Dieses Konzept wurde in einer Session auf der SXSW 2023 von Anthony Pannozzo, dem Direktor von [frog](https://www.frog.co/designmind/the-power-of-provocation-liberating-creativity) für Nordamerika, vorgestellt. Lassen Sie uns gemeinsam in dieses spannende Thema eintauchen!

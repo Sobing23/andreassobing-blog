@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/07/rock-1771916_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/6e6528e26ec6486f952c2d06aa20684e"
 wpId: 5010
+noindex: true
 ---
 
 Kundenbeschwerden sind unvermeidlich, auch wenn das Unternehmen noch so gut organisiert ist. Es ist nicht das Vorhandensein von Beschwerden, das ein Unternehmen ausmacht, sondern die Art und Weise, wie damit umgegangen wird. Richtig gehandhabt, können Beschwerden eine unschätzbare Chance sein, dein Unternehmen zu verbessern und die Kundenbindung zu stärken.

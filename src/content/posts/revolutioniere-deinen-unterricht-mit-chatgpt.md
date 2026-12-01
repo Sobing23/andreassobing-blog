@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/06/Chatgpt1.png"
 category: "ki-tools"
 vgwort: "https://vg05.met.vgwort.de/na/b7d2156c734e4c9fa5190496c47d860c"
 wpId: 4786
+noindex: true
 ---
 
 In der heutigen digitalen Welt gibt es viele Tools, die Lehrern helfen können, ihren Unterricht effizienter und innovativer zu gestalten. Eines dieser Tools ist ChatGPT, ein künstlicher Intelligenz-basierter Textgenerator, der in der Lage ist, menschenähnliche Texte zu erstellen. Aber wusstest du, dass du ChatGPT auch in deinem Unterricht nutzen kannst? In diesem Beitrag werde ich dir erklären, wie.

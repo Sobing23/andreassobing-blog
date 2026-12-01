@@ -12,6 +12,7 @@ tags:
   - "E-Mail-Marketing"
   - "Kampagnen"
 wpId: 3826
+noindex: true
 ---
 
 Neben dem Merkzettel wird auch der Begriff Wunschliste oder Wunschzettel häufig verwendet. Eine weitere sehr spannende Kampagne sind die Merkzettelkampagnen. Hiermit habe ich sehr gute Erfolge erzielt. Der Merkzettel ist schon ziemlich nah am Kauf. Hierbei markiert der Nutzer Produkte auf deiner Webseite und diese landen dadurch auf dem Merkzettel. Den Merkzettel kann dieser jederzeit in seinem Account sehen. Viele verbinden mit der Merkzettelfunktionalität die Registrierung eines Kundenkontos.

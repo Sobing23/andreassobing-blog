@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2025/06/first_principle_thinking1.png"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/d6b6850662a54aef8dfefd42456c7b12"
 wpId: 6780
+noindex: true
 ---
 
 Lerne, was First Principle Thinking bedeutet und wie du komplexe Probleme einfacher lösen kannst. Verändere dein Denken nachhaltig!

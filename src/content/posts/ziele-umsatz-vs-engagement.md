@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/94aa34e77344461db2bc09dd11c6b133"
 tags:
   - "Unternehmensstrategie"
 wpId: 4142
+noindex: true
 ---
 
 Welche Ziele verfolgst du mit deinen Mailkampagnen? Es gibt unterschiedliche Ziele, welche verfolgt werden können. Nehmen wir einmal die Ziele Erhöhung des Umsatz bzw. Erhöhung des Engagements als Beispiel. Wichtig ist hier allerdings, das noch weitere Informationen zu den Kundendaten vorliegen.

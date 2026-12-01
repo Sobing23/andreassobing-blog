@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2022/11/pencil-g86eac06ad_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg06.met.vgwort.de/na/59f9f2b49f7043f09633e22f23389caa"
 wpId: 4107
+noindex: true
 ---
 
 Bereinigung des Verteilers : Du hast ja bereits gelernt, dass der Verteiler über den Erfolg im E-Mail Marketing entscheidet. Diesen gilt es zu pflegen und konstant auszubauen. Ein leider großer Faktor im Verteiler sind die inaktiven Empfänger. Hier beziehe ich mich nur auf den Punkt Inaktivität auf die Newsletteraktivitäten wie den Zeitpunkt der letzten Öffnung der Mail. Auf andere Fälle wie Nichtzustellbarkeit und deren Gründe gehe ich zu einem späteren Zeitpunkt ein.

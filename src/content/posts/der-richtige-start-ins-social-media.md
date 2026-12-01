@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/5d92cdb048484306ae6365f440ff1bbd"
 tags:
   - "Social Media"
 wpId: 494
+noindex: true
 ---
 
 Social-Media wird heute immer wichtiger. Durch meist kostengünstige Nutzung ist es auch leicht zugänglich für die unterschiedlichen Unternehmen. Social Media stärkt in erster Linie (Kundenbeziehungen und nicht zwingend den Cashflow. Daher ist es zu kurzfristig um  auf einen ROI zu schielen.Der Mensch steht bei Social Media im Mittelpunkt. Es sind Dialoge und keine Monologe gefragt. Hier sind ein paar Tipps für den Start ins Social Media.

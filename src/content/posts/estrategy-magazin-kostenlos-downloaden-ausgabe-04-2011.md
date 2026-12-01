@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2026/11/titel/estrategy-magazin-kostenlos-downloaden
 category: "fundstuecke"
 vgwort: "https://vg06.met.vgwort.de/na/28245a62391e4dd580fb829028f28559"
 wpId: 646
+noindex: true
 ---
 
 Heute gibt es den kostenlosen Download des [eStrategy Magazins](http://www.estrategy-magazin.de/news.html "eStrategy Magazin Homepage") - Ausgabe 04 / 2011. Hier müsst Euch lediglich kostenlos registrieren. [Hier geht es zum Download](http://www.estrategy-magazin.de/aktuelle-ausgabe.html "Download eStrategy Magazin 04 / 2011")

@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/11/arrow-2886223_6401.jpg"
 category: "strategie"
 vgwort: "https://vg09.met.vgwort.de/na/04fa5e1cf03e4f2fad2ef4e4308c990e"
 wpId: 5757
+noindex: true
 ---
 
 Schlanke Wachstumsstrategien mit OKRs: Stell Dir vor, Du könntest Dein Unternehmen schlanker, effizienter und zielorientierter machen. Das ist kein unerreichbarer Traum - mit OKRs (Objectives and Key Results) kannst Du genau das erreichen. In diesem Artikel erfährst Du, wie OKRs Dein Wachstum auf eine neue Ebene heben können.

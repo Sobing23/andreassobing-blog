@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/09/man-593372_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/5d981d43cc194de0a16cbaddeea0ec45"
 wpId: 5381
+noindex: true
 ---
 
 Bist du im Marketing tätig und auf der Suche nach neuen Ansätzen? Dann solltest du von BRICE gehört haben. Aber was genau verbirgt sich dahinter? Und wie kannst du es effektiv in deinem Unternehmen einsetzen? In diesem Artikel nehmen wir BRICE unter die Lupe.

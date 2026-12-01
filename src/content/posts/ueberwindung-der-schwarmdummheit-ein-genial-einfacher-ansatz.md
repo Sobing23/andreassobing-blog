@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/07/fish-1656504_6401.jpg"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/efc07be95a25434790f706d28ab84d6d"
 wpId: 4906
+noindex: true
 ---
 
 Hast du schon einmal etwas von "Schwarmdummheit" gehört? Es ist ein Begriff, der von dem Mathematiker, Autor und ehemaligen CTO von IBM Deutschland, [Gunter Dueck](https://www.gunterdueck.de), geprägt wurde.

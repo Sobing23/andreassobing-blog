@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/10/camera-7876172_6401.png"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/f77c39eb79064402a91ec9dab3098791"
 wpId: 5640
+noindex: true
 ---
 
 Du fragst dich vielleicht: "Was sind eigentlich diese Micro-Moments, von denen alle sprechen?" Keine Sorge, du bist hier genau richtig. In diesem Artikel lernst du alles über Micro-Moments im Marketing: ihre Definition, ihren Ursprung, wie sie funktionieren und wie du sie in deinem Marketing nutzen kannst. Also, lass uns eintauchen!

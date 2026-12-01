@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2024/11/DALL·E-2024-11-20-16.32.41-Ein-stilisiertes
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/85a53e9db4c74b97a4a2937b19b85f38"
 wpId: 6611
+noindex: true
 ---
 
 Forschungsdesign und Datenquellen sind zentrale Elemente jeder wissenschaftlichen Arbeit. Ohne ein durchdachtes Design und passende Daten bleibt der Erkenntnisgewinn begrenzt. Doch wie wählst du das richtige Design aus, und welche Datenquellen sind relevant für deine Forschung?

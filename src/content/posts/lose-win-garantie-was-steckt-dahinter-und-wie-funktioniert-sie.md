@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2025/03/DALL·E-2025-03-12-10.53.19-A-minimalist-and
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/0e42233dfd8a430fa60d5b6f87331451"
 wpId: 6710
+noindex: true
 ---
 
 Erfahre, was eine Lose-Win-Garantie ist, wie sie funktioniert und welche Vor- und Nachteile sie für Unternehmen und Kunden hat.

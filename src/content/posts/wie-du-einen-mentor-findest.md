@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/07/yoda-667955_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/99a942895ac84781bc18157697ff6c33"
 wpId: 5021
+noindex: true
 ---
 
 Ein guter Mentor kann dir helfen, deine Ziele zu klären, Hindernisse zu überwinden und neue Perspektiven zu entdecken. Doch wie findest du den richtigen Mentor? Hier sind einige Tipps, die dir dabei helfen können.

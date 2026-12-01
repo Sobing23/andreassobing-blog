@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2022/12/envelope-g2c57cb3cf_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg06.met.vgwort.de/na/253920c14476444cb5ca122aefb74009"
 wpId: 4223
+noindex: true
 ---
 
 Hier einmal ein ganz spezieller Aufruf an dich. Bitte verwende in deinen Mail keine No Repy oder Do-not-Reply Adressen. No-Reply Mails können nämlich vom Abonnent nicht beantwortet werden. In vielen Mails, speziell Transaktionsmails oder informellen Mail, begegnet  man diesen Adressen. Diese sind nutzlos und nicht wirklich kundenfreundlich.

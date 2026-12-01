@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/10/meeting-594091_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/c7a346439f6940faa2f020eb669a9d86"
 wpId: 5656
+noindex: true
 ---
 
 Wie kann sichergestellt werden, dass alle Teammitglieder, unabhängig von ihrem Standort, auf das gleiche Ziel hinarbeiten? Die Antwort könnte in den OKRs (Objectives and Key Results) und Ausrichtung für hybride Teams liegen. Lassen Sie uns tiefer in dieses Thema eintauchen. Wie Du Dein Hybrid-Team mit OKRs ausrichtest.

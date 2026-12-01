@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/07/apple-1282241_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/96ad3ac304474d9ba4379c62a1c6e3f6"
 wpId: 4975
+noindex: true
 ---
 
 Im Scrum Framework ist der Product Owner (PO) eine der drei Rollen und hat eine entscheidende Bedeutung. Der PO hat die Aufgabe, den Wert der Arbeit der Entwicklungsteams zu maximieren. Er ist die einzige Person, die entscheiden kann, woran gearbeitet wird. Diese Entscheidungsgewalt ist es, die diese Rolle auszeichnet.

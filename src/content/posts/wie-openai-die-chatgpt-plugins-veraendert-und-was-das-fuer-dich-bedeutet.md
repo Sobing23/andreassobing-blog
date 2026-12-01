@@ -11,6 +11,7 @@ vgwort: "https://vg01.met.vgwort.de/na/26b215676e7247478caf29b9abd2a0e3"
 tags:
   - "ChatGPT"
 wpId: 6219
+noindex: true
 ---
 
 Stell dir vor, du wachst eines Morgens auf und erfährst, dass sich die Welt der künstlichen Intelligenz (KI) über Nacht verändert hat. Genau das ist passiert, als OpenAI ankündigte, die ChatGPT Plugins einzustellen. In diesem Artikel tauchen wir tiefer in das Thema ein und entdecken gemeinsam, was diese Änderung für Nutzer und Entwickler bedeutet.

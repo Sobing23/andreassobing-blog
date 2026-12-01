@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/11/icon-1379260_6401.png"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/2cade1bd70024c728fde550ea83fd105"
 wpId: 5717
+noindex: true
 ---
 
 Sicher hast Du schon einmal von Content Marketing gehört. Aber kennst du auch das Content-Marketing-Modell? Es ist der Wegweiser für alle, die sich im Dschungel der digitalen Inhalte nicht verirren wollen. In diesem Artikel tauchen wir tief in das Thema ein.

@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/04/laptop-g1c02e9198_6401.png"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/4b3d308b51f948e0a7a0edb1c182fe52"
 wpId: 4434
+noindex: true
 ---
 
 Customer Experience (CX) bezieht sich auf die gesamte Erfahrung, die ein Kunde mit deinem Unternehmen macht - von der ersten Kontaktaufnahme bis zum Kauf und darüber hinaus. Eine gute CX sorgt dafür, dass sich Kunden wertgeschätzt und gut betreut fühlen. Eine schlechte CX hingegen kann dazu führen, dass Kunden unzufrieden sind und dein Unternehmen schnell wieder verlassen.

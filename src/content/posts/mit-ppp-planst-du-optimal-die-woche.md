@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2026/11/titel/mit-ppp-planst-du-optimal-die-woche.jp
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/09222bdbe0234f2cab3d2e4909cf7557"
 wpId: 2247
+noindex: true
 ---
 
 ![Mann betrachtet eine Wand voller Skizzen, Entwürfe und Notizen](/wp-content/uploads/2019/08/img_7087.jpg)

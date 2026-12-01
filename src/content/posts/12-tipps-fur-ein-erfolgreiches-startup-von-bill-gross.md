@@ -9,6 +9,7 @@ vgwort: "https://vg06.met.vgwort.de/na/96144d42b69e4493866ee462eabb1a18"
 tags:
   - "LeWeb"
 wpId: 635
+noindex: true
 ---
 
 [Auf Basicthinking habe ich heute folgenden Beitrag über die LeWeb 2011 in Paris gefunden welchen ich gerne kurz anschneiden möchte.](http://www.basicthinking.de/blog/2011/12/08/bill-gross-12-tipps-fur-ein-erfolgreiches-startup-oder-jede-andere-leidenschaft/ "Basic Thinking Bill Gross")

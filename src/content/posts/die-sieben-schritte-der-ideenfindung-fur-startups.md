@@ -11,6 +11,7 @@ tags:
   - "Kreativitätstechniken"
   - "Startups"
 wpId: 756
+noindex: true
 ---
 
 Wie findet man die besten [Ideen](http://de.wikipedia.org/wiki/Kreativit%C3%A4tstechniken "Kreativitätstechniken Wikipedia")? Die sieben Schritte der Ideenfindung für Startups. Welcher Prozess ist dafür notwendig? Nicht nur in Startups ist der Weg zur richtigen Idee ein steiniger. Dank der  folgenden Schritte  lassen sich Ideen und Produkt- oder Service-Innovationen zielorientiert organisieren. Zusammengestellt von Starting-up

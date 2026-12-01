@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/02/chatbot-g45328a494_6401.png"
 category: "ki-tools"
 vgwort: "https://vg06.met.vgwort.de/na/1dec7312b9ff42dca5a40fcedd967b5c"
 wpId: 4268
+noindex: true
 ---
 
 Unter Conversational Commerce versteht man den Einsatz von Chatbots und KI-Technologien, um den Einkaufsprozess für Kunden einfacher und bequemer zu gestalten. Dies kann über verschiedene Kanäle wie Messaging-Apps, Sprachassistenten oder E-Commerce-Websites erfolgen.

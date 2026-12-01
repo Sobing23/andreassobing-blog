@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/06/bull-frog-2525989_640.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/669f8807662f4b3184c6df0d1981608c"
 wpId: 4667
+noindex: true
 ---
 
 Vielleicht hast du schon einmal von PRINCE2 gehört, einem führenden Ansatz für Projektmanagement. Aber weißt du wirklich, was es bedeutet und wie du es in deinem Unternehmen oder in deinen Projekten anwenden kannst? Keine Sorge, in diesem Blogbeitrag gehen wir näher auf das Thema ein.

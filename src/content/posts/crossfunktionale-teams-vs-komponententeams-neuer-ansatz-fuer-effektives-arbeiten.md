@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/07/lumber-84678_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/8a3e49f2a5384dada1b6a7e99c0f6292"
 wpId: 4972
+noindex: true
 ---
 
 In der heutigen Geschäftswelt ist Agilität der Schlüssel zum Erfolg. Unternehmen, die sich schnell an Veränderungen anpassen können, haben einen entscheidenden Vorteil. Eine Methode, diese Agilität zu erreichen, ist der Einsatz von crossfunktionalen Teams. Doch was genau sind crossfunktionale Teams und wie unterscheiden sie sich von traditionellen Komponententeams? Werfen wir einen genaueren Blick darauf.

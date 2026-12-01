@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2022/12/technology-g1291d78cd_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg06.met.vgwort.de/na/8756102f9c404929914aaeccabe9c9d1"
 wpId: 4213
+noindex: true
 ---
 
 Automatisierung RSS Feeds neuer Inhalte: Vielleicht kennst du noch RSS Feeds um neue Inhalte und Informationen von Seiten zu erhalten. Die Funktion kannst du auch für deinen Newsletter nutzen um automatisch Content an einen Verteiler zu schicken. Diese nennt man RSS-Mailings.

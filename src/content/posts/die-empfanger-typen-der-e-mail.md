@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/04976a272eb9413face4c77042833add"
 tags:
   - "E-Mail-Marketing"
 wpId: 682
+noindex: true
 ---
 
 Kara Trivunovic von *StrongMail* hat einmal die Empfänger Typen der E-Mail-Konsumenten beschrieben. Diese haben jeweils eine ganz bestimmte Art abgerufene E-Mails zu bearbeiten.[Frank Rix vom Dialogue1 Blog](http://www.dialogue1.de/blog/index.php?/archives/224-Typologie-der-E-Mail-Empfaenger.html "Dialogue1 Blog Typologie der E-Mail Empfänger") hat seine Erfahrungen einfließen lassen. Er empfiehlt  gleichermaßen auf eine wirkungsvolle Betreffzeile, eine verlockenden Handlungsaufforderung sowie auf eine stetige Versandfrequenz zu achten.

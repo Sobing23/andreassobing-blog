@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2023/09/compass-5261062_6402.jpg"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/28b5fd4d66df45899c25009ab474bd20"
 wpId: 5434
+noindex: true
 ---
 
 Was bedeutet es, in diesem neuen Zeitalter eine kreative Führung zu vermitteln? In diesem Blogbeitrag stellen wir die wichtigsten Ergebnisse einer Expertenrunde vor, die sich genau mit dieser Frage beschäftigt hat.

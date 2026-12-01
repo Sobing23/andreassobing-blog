@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/09/tv-5571609_6401.jpg"
 category: "marke"
 vgwort: "https://vg08.met.vgwort.de/na/b0cac23546a94395a52befc17f8b1098"
 wpId: 5455
+noindex: true
 ---
 
 Heute möchte ich über die Macht einer starken Marke sprechen und darüber, wie sie ein Unternehmen von einem unbekannten Start-up zu einem weltweit anerkannten Giganten machen kann. Das Netflix Branding.

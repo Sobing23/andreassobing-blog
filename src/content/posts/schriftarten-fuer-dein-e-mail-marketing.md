@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/01/sutterlin-g0af5fc25b_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg06.met.vgwort.de/na/7ec96c2f834f4bbbb59fb445a25bba98"
 wpId: 4233
+noindex: true
 ---
 
 Schriftarten für dein E-Mail-Marketing: Viele E-Mails Clients wie Outlook unterstützen nur einige Schriftarten für die Darstellung in E-Mails. Diese nennen sich Web Safe Fonts.

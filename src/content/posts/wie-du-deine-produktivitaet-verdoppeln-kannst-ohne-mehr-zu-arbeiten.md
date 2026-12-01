@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2024/04/clock-4496464_6401.png"
 category: "arbeitsweisen"
 vgwort: "https://vg08.met.vgwort.de/na/ca3dd674a7584149a034630e6ea3f6dc"
 wpId: 6331
+noindex: true
 ---
 
 In unserer hektischen Arbeitswelt suchen wir ständig nach Wegen, unsere Produktivität zu steigern. Jason Cohen bietet eine faszinierende Perspektive: Nicht härter, sondern smarter arbeiten.

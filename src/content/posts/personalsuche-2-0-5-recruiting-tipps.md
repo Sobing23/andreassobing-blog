@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/828dde9284784cada6490491b3c9a79b"
 tags:
   - "Startups"
 wpId: 772
+noindex: true
 ---
 
 Gutes Personal ist heute schwierig zu finden. Daher muss man kreativ sein auf der Suche nach neuen Teammitgliedern. Außerdem müssen sich kleine Startups oder mittelständische Unternehmen gegen die Großkonzerne durchsetzen wenn es darum geht Mitarbeiter zu finden.

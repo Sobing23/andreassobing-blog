@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/12/email-marketing-3012786_6401.png"
 category: "email-marketing"
 vgwort: "https://vg08.met.vgwort.de/na/b716ef328e944043bdc7b6c4edf50197"
 wpId: 5864
+noindex: true
 ---
 
 Ist E-Mail-Marketing eine Inbound- oder eine Outbound-Strategie? Diese Frage spaltet die Welt des Marketings. In diesem Artikel erfährst du, wie E-Mail-Marketing in beide Kategorien passt und wie du es effektiv für dein Unternehmen einsetzen kannst.

@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/02/nature-wallpaper-g5e4f27fd9_6401.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/668f2ac83f354a0394ecb6fdd67f4206"
 wpId: 4272
+noindex: true
 ---
 
 Warum ist Evergreen Content so wichtig für deine Online-Präsenz? Als Online-Unternehmer möchtest du sicherstellen, dass deine Inhalte für immer relevant bleiben. Hier kommt der Begriff Evergreen Content ins Spiel. Doch was ist Evergreen Content überhaupt?

@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/10/oats-3717095_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/70d4e136e59d486fae928fdddcdb2a06"
 wpId: 5653
+noindex: true
 ---
 
 In der heutigen Geschäftswelt sind Umwelt-, Sozial- und Governance-Initiativen (ESG) für Unternehmen weltweit zu einer Priorität geworden. Angesichts des wachsenden Interesses von Verbrauchern und Investoren, zu verstehen, wie Unternehmen mit der Welt um sie herum umgehen, ist es an der Zeit, ESG-Ziele in Verbindung mit OKRs in die Tat umzusetzen.

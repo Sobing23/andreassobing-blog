@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2024/04/lens-582605_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/c3de595806d746f09c0d7863bfbe0945"
 wpId: 6334
+noindex: true
 ---
 
 Warum Fokus den Unterschied macht: Was, wenn dein Unternehmen nur einen einzigen Vorteil gegenüber dem Wettbewerb haben könnte? Dieser Ansatz fordert dazu heraus, sich auf das zu konzentrieren, was dein Unternehmen wirklich einzigartig macht.

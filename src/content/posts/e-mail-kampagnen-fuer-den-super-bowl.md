@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/e17a7032887c4db7a3c00c4a6a327cbd"
 tags:
   - "E-Mail-Marketing"
 wpId: 4131
+noindex: true
 ---
 
 Ein weiteres jährliches Highlight ist der Super Bowl. Das Sport Event der Superlative fasziniert über 800 Millionen Zuschauer weltweit. Er findet am zweiten Februar des Jahres statt. Eine von drei Personen über 35 Jahre kontrolliert während des Spiels deren E-Mails. Und 80% telefonieren mehrmals während des Spiels. Zusätzlich gibt es ja den sogenannten Second Screen für soziale Netzwerke, News und weitere Updates. Daher spielt auch die mobile Darstellung eine große Rolle für die Kampagnen.

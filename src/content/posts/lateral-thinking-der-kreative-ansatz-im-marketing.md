@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/09/sunset-485016_6401.png"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/8c963ce671a649bfa83d0b7c1af907a2"
 wpId: 5442
+noindex: true
 ---
 
 Du weißt sicher, dass im Marketing und in der Geschäftswelt oft "out of the box"-Denken gefordert wird. Aber hast du schon einmal von Lateral Thinking oder Querdenken gehört? Es könnte genau das fehlende Puzzleteil in deiner Strategie sein.

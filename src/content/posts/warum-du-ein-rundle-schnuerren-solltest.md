@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2021/01/bundle-1853667_1280.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/d7c7b1700b824065bed32974f9127344"
 wpId: 2349
+noindex: true
 ---
 
 Die meisten Unternehmen besitzen ein Transaktionsmodell. Allerdings ist ein Wechsel zum wiederkehrenden Umsatz interessant. Dies kann in Kombination stattfinden oder die einzige Ausrichtung sein. Aber warum ist der Wechsel sinnvoll und was sind die Vorteile für dich und dein Unternehmen? Hier kommt der Begriff Rundle ins Spiel.

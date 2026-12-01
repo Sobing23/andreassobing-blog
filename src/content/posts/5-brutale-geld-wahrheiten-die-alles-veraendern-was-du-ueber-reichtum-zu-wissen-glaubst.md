@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2025/10/ai-generated-9214572_6401.jpg"
 category: "psychologie"
 vgwort: "https://vg06.met.vgwort.de/na/c4bfcb38624d48e5ac1fedd929559f3c"
 wpId: 6931
+noindex: true
 ---
 
 ## Worum es wirklich geht

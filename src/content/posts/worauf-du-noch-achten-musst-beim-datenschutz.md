@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/a54ab9859e764d49ab00cfbe39a99487"
 tags:
   - "DSGVO"
 wpId: 4185
+noindex: true
 ---
 
 Worauf du noch achten musst beim Datenschutz? Beachte ebenfalls die Nutzungsrechte für die verwendeten Bilder von dir. Woher stammen diese Bilder und dürfen sie für werbliche Zwecke, speziell hier im Newsletter genutzt werden. Wie lange sind die Nutzungsrechte. Auf der sicheren Seite bist du mit einer internen Grafik und einer Möglichkeit Lizenzen für Stockfotos zu kaufen. Vorsichtig solltest du sein bei kostenlosen Bilddatenbanken. Auch hier empfehle ich einmal eine rechtliche Überprüfung deiner verwendeten Bildquellen.

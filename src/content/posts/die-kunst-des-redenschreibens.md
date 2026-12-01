@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/06/mic-1132528_6402.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/4e88ef125e644c6c820c5a177a9063b5"
 wpId: 4703
+noindex: true
 ---
 
 Eine der wirkungsvollsten Formen der Kommunikation ist die Rede. Eine gut geschriebene und überzeugend vorgetragene Rede kann Herzen bewegen, Meinungen ändern und Menschen zum Handeln inspirieren. Aber wie schreibt man eine solche Rede? Heute wollen wir uns mit diesem Thema beschäftigen und einige wertvolle Tipps von einer Expertin auf diesem Gebiet teilen: [Sarah Hurwitz](https://sarahhurwitz.net/), die ehemalige Redenschreiberin von Michelle Obama.

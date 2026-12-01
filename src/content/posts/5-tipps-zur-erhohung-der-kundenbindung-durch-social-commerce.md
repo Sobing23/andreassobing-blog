@@ -9,6 +9,7 @@ vgwort: "https://vg06.met.vgwort.de/na/59126a8f1b2a4e9d849fbca5e3a4861c"
 tags:
   - "Social Media"
 wpId: 258
+noindex: true
 ---
 
 Auf der [Gründerszene Website](http://www.gruenderszene.de/marketing/5-tipps-zur-erhohung-der-kundenbindung-durch-social-commerce "Gründerszene Homepage Artikel") habe ich einige Tipps zum Thema [Social Commerce](http://de.wikipedia.org/wiki/Social_Commerce "Definition Social Commerce") gefunden:

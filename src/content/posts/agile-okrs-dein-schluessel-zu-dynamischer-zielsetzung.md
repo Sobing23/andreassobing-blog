@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/11/gears-5193383_6402.png"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/24d16ca6619e46728355ff30128e5f59"
 wpId: 5744
+noindex: true
 ---
 
 In der Welt des Marketings ist Agilität kein bloßes Buzzword, sondern eine Notwendigkeit. Agile Methoden und OKRs (Objectives and Key Results) sind zwei Strategien, die Deine Flexibilität und Zielorientierung revolutionieren können. Aber was passiert, wenn Du sie kombinierst? In diesem Beitrag erfährst Du, wie Du agile OKRs erstellst, um Deine Marketingziele dynamisch und effektiv zu erreichen.

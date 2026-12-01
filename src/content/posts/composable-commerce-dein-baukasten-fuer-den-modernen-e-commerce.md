@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/06/store-4156934_640.png"
 category: "ki-tools"
 vgwort: "https://vg05.met.vgwort.de/na/c06bd711feaf4d1c8a8990f503a235b0"
 wpId: 4761
+noindex: true
 ---
 
 Composable Commerce ist ein Ansatz, bei dem Geschäftsanwendungen aus unabhängigen, austauschbaren Komponenten bestehen. Dies ist eine Abkehr von monolithischen Systemen, die schwerfällig und unflexibel sein können. Es gibt keinen bestimmten "Erfinder" von Composable Commerce, es ist vielmehr das Ergebnis einer technologischen Evolution als Reaktion auf sich schnell ändernde Marktanforderungen.

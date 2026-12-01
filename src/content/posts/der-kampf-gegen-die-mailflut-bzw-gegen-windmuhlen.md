@@ -9,6 +9,7 @@ vgwort: "https://vg06.met.vgwort.de/na/4e4dff44ccaf42fd8509cd74438dd99e"
 tags:
   - "E-Mail-Marketing"
 wpId: 770
+noindex: true
 ---
 
 Wer kennt es nicht von uns im Arbeitsalltag. Unmengen von Mails welche jeden Tag rein kommen. Das Lesen der Mails nimmt eine Menge Zeit in Anspruch. Zeit, die man besser nutzen kann. Daher sollte man die Mailflut eindämmen. Aber wie??? [Sascha Lobo](http://saschalobo.com/ "Sascha Lobo Homepage") hat sich einmal in seiner Kolumne ["Die Mensch-Maschine" bei Spiegel Online (S.P.O.N.)](http://www.spiegel.de/thema/spon_lobo/ "Spon Mensch Maschine Lobo") Gedanken zu der Thematik gemacht. Hier sein [Leitfaden für Kommunikationsüberladene](http://www.spiegel.de/netzwelt/web/s-p-o-n-die-mensch-maschine-17-tipps-gegen-die-mail-flut-a-817979.html "Leitfaden gegen die Mailflut"):

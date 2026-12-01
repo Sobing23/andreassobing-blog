@@ -7,6 +7,7 @@ description: "Es ist heute sehr einfach im Internet Feedback von seinen Kunden z
 image: "/wp-content/uploads/2026/11/titel/5-fragen-die-man-jedem-kunden-stellen-soll.jpg"
 category: "marketing"
 wpId: 486
+noindex: true
 ---
 
 Es ist heute sehr einfach im Internet Feedback von seinen Kunden zu erhalten und auszuwerten. Somit kann man effektiver arbeiten und heraus finden, was einen von der Konkurrenz unterscheidet. Erstellen Sie ein Formular und finden Sie mehr über die Gewohnheiten der Kunden heraus. Man sollte sich immer an diesen orientieren und dem Kunden 5 Fragen stellen:

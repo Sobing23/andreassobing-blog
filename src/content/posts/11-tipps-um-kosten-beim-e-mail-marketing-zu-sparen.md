@@ -9,6 +9,7 @@ vgwort: "https://vg09.met.vgwort.de/na/d97c69b27a414365bbfd67f005c73a10"
 tags:
   - "E-Mail-Marketing"
 wpId: 4068
+noindex: true
 ---
 
 Lerne 11 Tipps, um Kosten beim E-Mail Marketing zu sparen, kennen. Bei vielen Anbietern berechnet sich der Preis nach der Anzahl der Lizenzen oder der Anzahl der aktiven Empfänger in der Kundendatenbank. Allerdings sind die E-Mail Tools mit steigender Nutzen oder Empfängern ziemlich kostspielig. Daher hier einmal ein paar Tipps wie du etwas Geld sparen kannst bei der der Nutzung.

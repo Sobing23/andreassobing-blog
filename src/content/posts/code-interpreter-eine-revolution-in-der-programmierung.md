@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/07/CODE-interpreter1.png"
 category: "ki-tools"
 vgwort: "https://vg05.met.vgwort.de/na/ba102814e3e04fd48ebd1bfaaaad1e4a"
 wpId: 4991
+noindex: true
 ---
 
 Hast du jemals davon geträumt, in deiner Muttersprache zu programmieren? Dank OpenAI ist dieser Traum jetzt Wirklichkeit geworden. In diesem Beitrag werden wir uns ansehen, wie der Code Interpreter von OpenAI funktioniert und wie er die Art und Weise, wie wir programmieren, revolutionieren kann.

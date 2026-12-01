@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2023/07/online-education-3412473_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/ce8e527147ab48beaf1afd18353fbf4b"
 wpId: 5051
+noindex: true
 ---
 
 Hast du schon einmal von den Lerntypen nach Vester gehört? Diese von Frederic Vester entwickelte Kategorisierung von Lerntypen ist ein nützliches Werkzeug, um zu verstehen, wie Menschen Informationen aufnehmen und verarbeiten. In diesem Blogbeitrag werden wir uns die vier Lerntypen nach Vester genauer ansehen und wie man diese Erkenntnisse nutzen kann, um Marketingstrategien zu optimieren.

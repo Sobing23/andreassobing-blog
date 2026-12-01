@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2025/06/8cbd8421-3313-4afc-9496-a0fd620fe9c31.png"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/89facd9c3a4b4a65b90c8e55b96658f6"
 wpId: 6777
+noindex: true
 ---
 
 Qualitätsmanagement einfach erklärt: Lerne alles über Ziele, Methoden & Normen. Perfekt für BWL-Studierende & Marketing-Profis!

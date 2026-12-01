@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/08/referee-1488156_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/ff5b5b721ae34028a1fd4cd003676b7e"
 wpId: 5232
+noindex: true
 ---
 
 In der komplexen Welt des Marketings stößt man immer wieder auf Herausforderungen, die eine strukturierte Herangehensweise erfordern. Hier kommt das S.C.O.R.E.-Modell ins Spiel. Doch was ist das S.C.O.R.E.-Modell und wie kann es im Marketing angewendet werden?

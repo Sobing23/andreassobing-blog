@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/04/hot-air-balloon-g86268b039_6401.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/ca56a7acd5174ddcb855c8d3dab5c193"
 wpId: 4437
+noindex: true
 ---
 
 Du hast vielleicht schon von der 10X-Regel gehört. Diese besagt, dass es oft einfacher ist, eine zehnmal bessere Lösung für ein Problem zu finden, als eine um 10% verbesserte Lösung. Diese Denkweise kann für Unternehmen und Marken im Marketing sehr nützlich sein, um einen Wettbewerbsvorteil zu erlangen und erfolgreich zu sein.

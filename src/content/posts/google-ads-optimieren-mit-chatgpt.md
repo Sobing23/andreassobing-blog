@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/06/adwords-793034_6401.jpg"
 category: "ki-tools"
 vgwort: "https://vg05.met.vgwort.de/na/719590570b0842c69791e8bf3003423f"
 wpId: 4764
+noindex: true
 ---
 
 Andreas beginnt das Video mit einer Einführung in ChatGPT und Google Ads.Der Inhalt des Videos konzentriert sich auf die Verwendung von 25 spezifischen ChatGPT-Befehlen, die dazu beitragen können, bessere Anzeigen zu schreiben, Keywords effizienter zu verwenden und die Conversion Rates zu steigern.

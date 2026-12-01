@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/06/man-4604423_6401.png"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/a3eb26bd5def45aab47763cfda3d34eb"
 wpId: 4650
+noindex: true
 ---
 
 Es geht um die Entwicklung von Personas. Und nein, du brauchst keine ganze Armee davon. Eigentlich brauchst du nur drei. Ja, du hast richtig gehört, nur drei!

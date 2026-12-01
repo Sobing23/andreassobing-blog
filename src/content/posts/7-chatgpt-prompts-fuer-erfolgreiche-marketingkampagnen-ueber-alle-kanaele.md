@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2024/01/7-marketing-Befehle1.png"
 category: "ki-tools"
 vgwort: "https://vg01.met.vgwort.de/na/a7e74577b9cf4d4c969e325d4fdc8319"
 wpId: 6051
+noindex: true
 ---
 
 7 ChatGPT-Prompts für erfolgreiche Marketingkampagnen über alle Kanäle:

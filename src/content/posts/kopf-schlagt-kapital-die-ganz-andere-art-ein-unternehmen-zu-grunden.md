@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2026/11/titel/kopf-schlagt-kapital-die-ganz-andere-a
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/ce498d41374f4dfb82885147dd49a69c"
 wpId: 592
+noindex: true
 ---
 
 Heute geht es einmal um [Günter Faltin](http://de.wikipedia.org/wiki/G%C3%BCnter_Faltin "Wikipedia Günter Faltin"). 1985 war er Gründer des Unternehmens Projektwerkstatt GmbH und initiierte die „Teekampagne”; diese ist seit 1995, nach Angaben des Tea Board of India, größter Importeur von Darjeeling-Tee weltweit.

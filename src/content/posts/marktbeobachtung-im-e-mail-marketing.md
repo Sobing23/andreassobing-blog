@@ -10,6 +10,7 @@ vgwort: "https://vg09.met.vgwort.de/na/53cca37da42a4e7eae6395424cb3cc99"
 tags:
   - "E-Mail-Marketing"
 wpId: 4081
+noindex: true
 ---
 
 Wie sieht es mit der Marktbeobachtung im E-Mail Marketing aus und deren Analyse?

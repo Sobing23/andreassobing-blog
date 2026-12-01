@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2023/11/success-2081168_640.jpg"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/150149d4dfb945608eca8b1da85431ba"
 wpId: 5705
+noindex: true
 ---
 
 Heute möchte ich mit dir über 7 Marketing-Tricks sprechen, die die Branche im Jahr 2023 und darüber hinaus prägen werden.

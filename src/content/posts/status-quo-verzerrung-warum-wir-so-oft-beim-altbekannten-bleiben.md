@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/11/traffic-light-3612484_6401.jpg"
 category: "psychologie"
 vgwort: "https://vg08.met.vgwort.de/na/15de4474c29749a9a77901e311fa167f"
 wpId: 5734
+noindex: true
 ---
 
 Stell dir vor, du stehst vor einer Entscheidung: Bleibst du beim Bekannten oder wagst du den Sprung ins Neue? Oft entscheiden wir uns für Ersteres, ohne es zu merken. Dieses Phänomen wird in der Psychologie als Status-quo-Verzerrung bezeichnet. Es beschreibt unsere Tendenz, den gegenwärtigen Zustand beizubehalten und Veränderungen zu vermeiden. Aber warum ist das so?

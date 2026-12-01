@@ -12,6 +12,7 @@ tags:
   - "Google"
   - "LeWeb"
 wpId: 631
+noindex: true
 ---
 
 Ich hatte ja schon vorgestern von der LeWeb 2011 Konferenz in Paris (07.12.-09.12.) berichtet wo sich das Who is Who der digitalen Szene vereint. Hier habt Ihr einmal die Livestreams der  verschiedenen Veranstaltungen.

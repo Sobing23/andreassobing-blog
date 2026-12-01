@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2024/11/DALL·E-2024-11-20-15.41.48-Eine-stilisierte
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/7d7bfd6b233a49c29600405f420f4918"
 wpId: 6608
+noindex: true
 ---
 
 ## Was bedeutet Kundenzufriedenheit?

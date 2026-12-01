@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2022/11/newsletter-ge72f4503a_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/10339bc6324c4b879ab4937f8d3470e2"
 wpId: 4064
+noindex: true
 ---
 
 Wie musst du vorgehen beim Newsletter Versand? Newsletter sind in der Regel relativ schnell erstellbar. Hier empfehle ich Dir für zukünftige Mailings ein festes Layout festzulegen. Dies mach die Gestaltung einfacher und hat einen Wiedererkennungseffekt. Später kannst du dann mehrere Layouts erstellen für unterschiedliche Aktionen wie Rabatte.

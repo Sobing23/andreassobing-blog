@@ -11,6 +11,7 @@ vgwort: "https://vg05.met.vgwort.de/na/c276a61d4dd444638604ad2c6faca8a4"
 tags:
   - "ChatGPT"
 wpId: 4583
+noindex: true
 ---
 
 Nutze ChatGPT für Schule und Studium. In diesem Artikel erfährst du wie du eine Menge Zeit sparen kannst und somit effektiver arbeitest.

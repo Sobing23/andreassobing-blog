@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/05/apples-1841132_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/fc2e6ca2dd3047c2bd61b39e52729c6f"
 wpId: 4599
+noindex: true
 ---
 
 B2C-Marketing bezeichnet die Strategien und Taktiken, mit denen ein Unternehmen seine Produkte oder Dienstleistungen direkt an den Endverbraucher verkauft. Im Gegensatz zum B2B (Business-to-Business)-Marketing, bei dem sich ein Unternehmen an andere Unternehmen wendet, geht es beim B2C-Marketing darum, den einzelnen Kunden zu erreichen und zu überzeugen.

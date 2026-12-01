@@ -7,6 +7,7 @@ image: "/wp-content/uploads/2023/06/standup-paddleboarding-1838969_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/0cd56feb7d4b4051b851b1a11ee9f0ea"
 wpId: 4775
+noindex: true
 ---
 
 Hast du schon einmal das Gefühl gehabt, dass du den Überblick über die Aufgaben in deinem Team verloren hast? Oder dass du dich fragst, woran deine Kollegen gerade arbeiten? Dann könnte ein Daily Standup die Lösung sein.

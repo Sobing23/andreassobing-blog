@@ -10,6 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/1ec3905719b84a559b572c55a18c08b5"
 tags:
   - "Social Media"
 wpId: 55
+noindex: true
 ---
 
 ## Top 10 der Internetangebote

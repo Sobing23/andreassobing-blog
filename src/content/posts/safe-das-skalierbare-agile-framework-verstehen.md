@@ -8,6 +8,7 @@ image: "/wp-content/uploads/2023/08/safe-3407061_640.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/5a1c85a01d4547a8b3f8809a9a3f84e6"
 wpId: 5202
+noindex: true
 ---
 
 Eine Methode, die in den letzten Jahren immer mehr an Bedeutung gewonnen hat, ist das Scalable Agile Framework, auch bekannt als SAFe. Aber was genau ist SAFe und wie kann es Ihrem Unternehmen helfen? In diesem Artikel werden wir einen genaueren Blick auf SAFe werfen und herausfinden, wie es Unternehmen helfen kann, ihre Ziele zu erreichen.
