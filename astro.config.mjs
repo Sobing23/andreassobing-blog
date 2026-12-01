@@ -13,6 +13,8 @@ const redirects = {
   '/cookie-richtlinie-eu': '/datenschutz/',
   '/author/sobing': '/',
   '/category/unkategorisiert': '/archiv/',
+  // Alte Adresse aus der Search Console (404)
+  '/wasserfall-macht-mehr-aus-deinem-content': '/wasserfall-prinzip-macht-mehr-aus-deinem-content/',
   // Runde 4 Zusammenführung (Dezember 2026)
   '/wie-du-gewinnbringende-okrs-schreibst': '/effektive-okrs-schreiben/',
   '/nuetzliche-okrs-wie-du-ziele-und-schluesselergebnisse-effektiv-einsetzt': '/effektive-okrs-schreiben/',
