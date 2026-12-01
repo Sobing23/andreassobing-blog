@@ -1,5 +1,6 @@
 ---
 title: "Visual Stacking: So funktioniert das Prinzip der visuellen Hierarchie"
+seoTitle: "Visual Stacking: Das Prinzip der visuellen Hierarchie"
 slug: "visual-stacking-so-funktioniert-das-prinzip-der-visuellen-hierarchie"
 date: 2025-11-10T16:39:08
 description: "Entdecke, wie Visual Stacking die Aufmerksamkeit deiner Nutzer lenkt! Erhöhe die Conversion durch clevere visuelle Hierarchien."

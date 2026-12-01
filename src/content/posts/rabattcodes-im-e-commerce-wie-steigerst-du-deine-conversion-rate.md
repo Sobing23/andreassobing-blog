@@ -1,5 +1,6 @@
 ---
 title: "Rabattcodes im E-Commerce: Wie steigerst du deine Conversion Rate?"
+seoTitle: "Rabattcodes im E-Commerce: Mehr Conversions?"
 slug: "rabattcodes-im-e-commerce-wie-steigerst-du-deine-conversion-rate"
 date: 2026-03-11T15:05:21
 description: "Entdecke clevere Rabattcodes und Coupons für dein Marketing. Dieser Artikel zeigt dir smarte Strategien, Formeln und psychologische Tricks."

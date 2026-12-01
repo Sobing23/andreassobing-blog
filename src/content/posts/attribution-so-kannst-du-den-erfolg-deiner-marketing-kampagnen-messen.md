@@ -1,5 +1,6 @@
 ---
 title: "Attribution: So kannst Du den Erfolg Deiner Marketing-Kampagnen messen"
+seoTitle: "Attribution: Den Erfolg von Marketing-Kampagnen messen"
 slug: "attribution-so-kannst-du-den-erfolg-deiner-marketing-kampagnen-messen"
 date: 2023-04-19T14:15:37
 updated: 2026-10-10T12:00:00

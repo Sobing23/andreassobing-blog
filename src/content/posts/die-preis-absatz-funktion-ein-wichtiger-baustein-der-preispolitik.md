@@ -1,5 +1,6 @@
 ---
 title: "Die Preis-Absatz-Funktion - ein wichtiger Baustein der Preispolitik"
+seoTitle: "Preis-Absatz-Funktion: Baustein der Preispolitik"
 slug: "die-preis-absatz-funktion-ein-wichtiger-baustein-der-preispolitik"
 date: 2024-01-11T12:41:43
 description: "Die Preis-Absatz-Funktion beschreibt den Zusammenhang zwischen dem Preis eines Produktes und der abgesetzten Menge."

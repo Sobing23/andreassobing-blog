@@ -3,7 +3,7 @@ title: "Marktpositionierung: So hebst du dich vom Wettbewerb ab"
 slug: "marktpositionierung-erfolg-planen"
 date: 2026-06-02T10:28:26
 updated: 2026-10-20T12:00:00
-seoTitle: "Marktpositionierung: Herkunft, Framing, USP und Wettbewerbsanalyse"
+seoTitle: "Marktpositionierung: Framing, USP und Wettbewerb"
 description: "Marktpositionierung erklärt: Herkunft bei Ries und Trout, Framing, USP und Wettbewerbsanalyse. So grenzt du dich ab, ohne die Konkurrenz anzugreifen."
 image: "/wp-content/uploads/2026/06/chienba-mountain-8278526_6401.jpg"
 category: "marke"

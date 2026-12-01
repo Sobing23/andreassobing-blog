@@ -3,7 +3,7 @@ title: "Mission und Vision: Unterschied, Formulierung und Beispiele"
 slug: "mission-vs-vision-der-wegweiser-fuer-dein-unternehmen"
 date: 2023-11-20T14:24:58
 updated: 2026-10-20T12:00:00
-seoTitle: "Mission vs. Vision: Unterschied, Beispiele und Formulierungshilfe"
+seoTitle: "Mission vs. Vision: Unterschied und Beispiele"
 description: "Mission und Vision im Vergleich: Unterschied, Anforderungen an gute Formulierungen, Werte, Leitbild, Beispiele bekannter Unternehmen und typische Fehler."
 image: "/wp-content/uploads/2023/11/vision-2372177_6401.jpg"
 category: "strategie"

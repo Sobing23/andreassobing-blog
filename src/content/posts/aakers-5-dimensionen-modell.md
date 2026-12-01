@@ -3,7 +3,7 @@ title: "Aaker-Modell: Markenpersönlichkeit und Markenwert nach Aaker"
 slug: "aakers-5-dimensionen-modell"
 date: 2024-02-26T14:56:14
 updated: 2026-10-20T12:00:00
-seoTitle: "Aaker-Modell: 5 Dimensionen der Markenpersönlichkeit und Brand Equity"
+seoTitle: "Aaker-Modell: 5 Dimensionen der Markenpersönlichkeit"
 description: "Das Aaker-Modell erklärt: die fünf Dimensionen der Markenpersönlichkeit nach Jennifer Aaker und das Brand-Equity-Modell nach David Aaker mit Beispielen."
 image: "/wp-content/uploads/2024/02/swimmer-1678307_6401.jpg"
 category: "marke"

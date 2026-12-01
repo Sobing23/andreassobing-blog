@@ -1,5 +1,6 @@
 ---
 title: "Definition und Evolution des Marketings: Eine Reise durch die Zeit"
+seoTitle: "Marketing: Definition und Entwicklung im Überblick"
 slug: "definition-und-evolution-des-marketings-eine-reise-durch-die-zeit"
 date: 2023-06-28T15:03:33
 description: "Definition und Evolution des Marketings: Wahrscheinlich hast \"Marketing\" schon oft gehört, aber hast du dich einmal gefragt, was es bedeutet?"

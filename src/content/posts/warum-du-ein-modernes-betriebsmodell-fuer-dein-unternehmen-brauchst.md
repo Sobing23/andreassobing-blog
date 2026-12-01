@@ -1,6 +1,6 @@
 ---
 title: "Das moderne Betriebsmodell: Warum dein Unternehmen es braucht (OKR)"
-seoTitle: "Modernes Betriebsmodell mit OKR: Komponenten, Vorteile, Einführung"
+seoTitle: "Modernes Betriebsmodell mit OKR: Aufbau und Einführung"
 slug: "warum-du-ein-modernes-betriebsmodell-fuer-dein-unternehmen-brauchst"
 date: 2023-12-14T14:35:33
 updated: 2026-10-20T12:00:00

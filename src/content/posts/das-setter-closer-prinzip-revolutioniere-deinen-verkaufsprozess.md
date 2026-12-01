@@ -1,5 +1,6 @@
 ---
 title: "Das Setter-Closer-Prinzip: Revolutioniere Deinen Verkaufsprozess"
+seoTitle: "Setter-Closer-Prinzip: Den Verkaufsprozess aufteilen"
 slug: "das-setter-closer-prinzip-revolutioniere-deinen-verkaufsprozess"
 date: 2023-12-22T16:27:26
 updated: 2024-05-13T09:24:49

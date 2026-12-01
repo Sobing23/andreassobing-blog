@@ -1,5 +1,6 @@
 ---
 title: "Rabatt- und Sonderangebotsstrategien: Mehr Umsatz durch kluge Aktionen"
+seoTitle: "Rabattstrategien: Mehr Umsatz durch kluge Aktionen"
 slug: "rabatt-und-sonderangebotsstrategien"
 date: 2024-12-04T14:25:13
 updated: 2024-12-04T14:57:18

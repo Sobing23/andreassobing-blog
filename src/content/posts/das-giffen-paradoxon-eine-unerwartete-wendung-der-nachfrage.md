@@ -1,5 +1,6 @@
 ---
 title: "Das Giffen-Paradoxon - eine unerwartete Wendung der Nachfrage"
+seoTitle: "Giffen-Paradoxon: Wenn höhere Preise die Nachfrage steigern"
 slug: "das-giffen-paradoxon-eine-unerwartete-wendung-der-nachfrage"
 date: 2024-02-20T16:17:27
 description: "Das Giffen-Paradox stellt die klassischen Gesetze der Ökonomie in Frage und zwingt uns, unsere Marketingstrategien neu zu überdenken."

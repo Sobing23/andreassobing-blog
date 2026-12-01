@@ -1,5 +1,6 @@
 ---
 title: "Was du über Preispsychologie wissen musst, um Verkäufe zu steigern!"
+seoTitle: "Preispsychologie: Was du wissen musst, um mehr zu verkaufen"
 slug: "was-du-ueber-preispsychologie-wissen-musst-um-verkaeufe-zu-steigern"
 date: 2025-09-03T10:55:52
 updated: 2025-10-16T06:06:43

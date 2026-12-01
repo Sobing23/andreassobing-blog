@@ -1,5 +1,6 @@
 ---
 title: "Nützliche OKRs: Wie du Ziele und Schlüsselergebnisse effektiv einsetzt"
+seoTitle: "Nützliche OKRs: Ziele und Schlüsselergebnisse richtig nutzen"
 slug: "nuetzliche-okrs-wie-du-ziele-und-schluesselergebnisse-effektiv-einsetzt"
 date: 2024-02-13T14:57:07
 description: "Der Artikel konzentriert sich darauf, wie man wirklich nützliche OKRs erstellt und diese dann implementiert."

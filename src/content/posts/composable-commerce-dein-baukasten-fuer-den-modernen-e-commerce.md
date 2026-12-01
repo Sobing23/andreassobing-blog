@@ -1,5 +1,6 @@
 ---
 title: "Composable Commerce - Dein Baukasten für den modernen E-Commerce"
+seoTitle: "Composable Commerce: Der Baukasten für modernen E-Commerce"
 slug: "composable-commerce-dein-baukasten-fuer-den-modernen-e-commerce"
 date: 2023-06-20T11:47:43
 description: "Composable Commerce ist ein Ansatz, bei dem Geschäftsanwendungen aus unabhängigen, austauschbaren Komponenten bestehen."

@@ -1,5 +1,6 @@
 ---
 title: "Revolution im Marketing: Die Macht von KI-generierten Bildern"
+seoTitle: "KI-generierte Bilder im Marketing"
 slug: "revolution-im-marketing-die-macht-von-ki-generierten-bildern"
 date: 2024-03-08T12:59:29
 updated: 2024-03-08T13:03:20

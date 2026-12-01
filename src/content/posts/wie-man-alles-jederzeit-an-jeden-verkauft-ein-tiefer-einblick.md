@@ -1,5 +1,6 @@
 ---
 title: "Wie man alles jederzeit an jeden verkauft: Ein tiefer Einblick"
+seoTitle: "Wie man alles jederzeit an jeden verkauft"
 slug: "wie-man-alles-jederzeit-an-jeden-verkauft-ein-tiefer-einblick"
 date: 2023-10-04T10:12:59
 updated: 2023-10-04T10:17:32

@@ -1,5 +1,6 @@
 ---
 title: "Marketing Grundlagen: Der perfekte Einstieg für deinen Erfolg"
+seoTitle: "Marketing-Grundlagen: Der Einstieg ins Marketing"
 slug: "marketing-grundlagen-der-perfekte-einstieg-fuer-deinen-erfolg"
 date: 2025-04-28T12:02:48
 description: "Lerne die wichtigsten Marketing Grundlagen kennen! Entdecke Strategien, Methoden und Begriffe für deinen Start im Marketing."

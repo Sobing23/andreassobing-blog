@@ -1,13 +1,27 @@
 ---
-// Schlagwortseite
+// Schlagwortseite. Schreibvarianten eines Schlagworts (z. B. „Content Marketing“ und
+// „Content-Marketing“) ergeben dieselbe Adresse und werden hier zusammengefasst.
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { allePosts, tagSlug } from '../../lib/blog';
 
 export async function getStaticPaths() {
   const posts = await allePosts();
-  const tags = [...new Set(posts.flatMap((p) => p.data.tags))];
-  return tags.map((tag) => ({ params: { tag: tagSlug(tag) }, props: { tag, posts: posts.filter((p) => p.data.tags.includes(tag)) } }));
+  const gruppen = new Map<string, { namen: Map<string, number>; posts: typeof posts }>();
+  for (const p of posts) {
+    for (const t of new Set(p.data.tags)) {
+      const s = tagSlug(t);
+      const g = gruppen.get(s) ?? { namen: new Map(), posts: [] };
+      g.namen.set(t, (g.namen.get(t) ?? 0) + 1);
+      if (!g.posts.includes(p)) g.posts.push(p);
+      gruppen.set(s, g);
+    }
+  }
+  return [...gruppen].map(([s, g]) => {
+    // Anzeigename: die häufigste Schreibweise
+    const tag = [...g.namen].sort((a, b) => b[1] - a[1])[0][0];
+    return { params: { tag: s }, props: { tag, posts: g.posts } };
+  });
 }
 const { tag, posts } = Astro.props;
 ---

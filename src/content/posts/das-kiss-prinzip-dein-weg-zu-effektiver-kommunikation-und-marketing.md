@@ -1,5 +1,6 @@
 ---
 title: "Das KISS-Prinzip: Dein Weg zu effektiver Kommunikation und Marketing"
+seoTitle: "KISS-Prinzip: Einfach kommunizieren im Marketing"
 slug: "das-kiss-prinzip-dein-weg-zu-effektiver-kommunikation-und-marketing"
 date: 2023-07-27T12:51:11
 updated: 2024-10-22T12:11:00

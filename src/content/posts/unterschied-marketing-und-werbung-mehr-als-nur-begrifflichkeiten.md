@@ -1,5 +1,6 @@
 ---
 title: "Unterschied Marketing und Werbung: Mehr als nur Begrifflichkeiten"
+seoTitle: "Marketing und Werbung: Der Unterschied erklärt"
 slug: "unterschied-marketing-und-werbung-mehr-als-nur-begrifflichkeiten"
 date: 2023-09-29T10:00:56
 description: "Jeden Tag begegnest du unzähligen Werbeanzeigen. \"Werbung\" und \"Marketing\" werden oft synonym verwendet - Unterschied Marketing und Werbung"

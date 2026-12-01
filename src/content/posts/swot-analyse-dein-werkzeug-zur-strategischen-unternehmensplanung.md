@@ -1,5 +1,6 @@
 ---
 title: "SWOT-Analyse: Dein Werkzeug zur strategischen Unternehmensplanung"
+seoTitle: "SWOT-Analyse: Werkzeug für die strategische Planung"
 slug: "swot-analyse-dein-werkzeug-zur-strategischen-unternehmensplanung"
 date: 2023-09-28T13:00:09
 updated: 2023-10-02T12:58:19

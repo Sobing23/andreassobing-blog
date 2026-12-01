@@ -1,6 +1,6 @@
 ---
 title: "Die 5-Why-Methode: So findest du die Ursache statt nur das Symptom"
-seoTitle: "5 Whys (Five Whys): Ursachenanalyse mit Beispiel, Ablauf und Grenzen"
+seoTitle: "5 Whys: Ursachenanalyse mit Beispiel und Ablauf"
 slug: "five-whys-methode-ursachen-finden"
 date: 2026-11-11T12:00:00
 description: "Fünfmal Warum fragen und das eigentliche Problem finden: Woher die 5-Why-Methode kommt, wie du sie im Team durchführst, ein Beispiel aus dem Marketing und wo die Methode an ihre Grenzen stößt."

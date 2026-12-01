@@ -1,5 +1,6 @@
 ---
 title: "Exklusivität und Prestige: Der Snobeffekt in der Marketingwelt"
+seoTitle: "Snobeffekt: Exklusivität und Prestige im Marketing"
 slug: "exklusivitaet-und-prestige-der-snobeffekt-in-der-marketingwelt"
 date: 2023-06-15T11:40:56
 updated: 2024-02-29T17:06:23

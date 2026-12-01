@@ -1,5 +1,6 @@
 ---
 title: "Das CCC-Modell: Ein Schlüssel zum Verständnis kultureller Unterschiede"
+seoTitle: "Das CCC-Modell: Kulturelle Unterschiede verstehen"
 slug: "das-ccc-modell-ein-schluessel-zum-verstaendnis-kultureller-unterschiede"
 date: 2023-06-22T12:03:20
 updated: 2023-06-22T12:06:05

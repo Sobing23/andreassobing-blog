@@ -1,5 +1,6 @@
 ---
 title: "7 ChatGPT-Prompts für erfolgreiche Marketingkampagnen über alle Kanäle"
+seoTitle: "7 ChatGPT-Prompts für Marketingkampagnen über alle Kanäle"
 slug: "7-chatgpt-prompts-fuer-erfolgreiche-marketingkampagnen-ueber-alle-kanaele"
 date: 2024-01-18T11:20:45
 updated: 2026-10-10T12:00:00

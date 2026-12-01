@@ -1,5 +1,6 @@
 ---
 title: "Ruth Seligers Leadership-Map: Ein Leitfaden für effektive Führung"
+seoTitle: "Ruth Seligers Leadership-Map: Leitfaden für Führung"
 slug: "ruth-seligers-leadership-map-ein-leitfaden-fuer-effektive-fuehrung"
 date: 2023-07-28T15:41:24
 updated: 2023-10-12T14:44:06

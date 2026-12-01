@@ -1,5 +1,6 @@
 ---
 title: "Maximiere deinen Marktimpact: Warum Fokus den Unterschied macht"
+seoTitle: "Fokus im Marketing: Warum er den Unterschied macht"
 slug: "maximiere-deinen-marktimpact-warum-fokus-den-unterschied-macht"
 date: 2024-04-26T17:08:35
 description: "Warum Fokus den Unterschied macht: Was, wenn dein Unternehmen nur einen einzigen Vorteil gegenüber dem Wettbewerb haben könnte?"

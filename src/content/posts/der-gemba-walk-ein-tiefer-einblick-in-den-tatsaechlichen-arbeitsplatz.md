@@ -1,5 +1,6 @@
 ---
 title: "Der Gemba Walk: Ein tiefer Einblick in den tatsächlichen Arbeitsplatz"
+seoTitle: "Gemba Walk: Verbesserung dort, wo die Arbeit passiert"
 slug: "der-gemba-walk-ein-tiefer-einblick-in-den-tatsaechlichen-arbeitsplatz"
 date: 2023-09-19T09:49:02
 description: "Unternehmen suchen ständig nach Möglichkeiten, ihre Prozesse zu optimieren. Eine Methode hierfür ist der Gemba Walk."

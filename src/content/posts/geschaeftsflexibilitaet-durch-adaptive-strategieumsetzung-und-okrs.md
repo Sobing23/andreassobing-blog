@@ -1,5 +1,6 @@
 ---
 title: "Geschäftsflexibilität durch Adaptive Strategieumsetzung und OKRs"
+seoTitle: "Adaptive Strategieumsetzung mit OKRs"
 slug: "geschaeftsflexibilitaet-durch-adaptive-strategieumsetzung-und-okrs"
 date: 2023-12-13T13:46:30
 updated: 2023-12-13T13:55:56

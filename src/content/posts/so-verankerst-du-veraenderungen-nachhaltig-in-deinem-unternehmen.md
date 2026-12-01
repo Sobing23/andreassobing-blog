@@ -1,5 +1,6 @@
 ---
 title: "So verankerst du Veränderungen nachhaltig in deinem Unternehmen"
+seoTitle: "Veränderungen nachhaltig im Unternehmen verankern"
 slug: "so-verankerst-du-veraenderungen-nachhaltig-in-deinem-unternehmen"
 date: 2023-12-21T16:01:11
 updated: 2023-12-22T14:41:06

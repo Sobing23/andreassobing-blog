@@ -1,5 +1,6 @@
 ---
 title: "Die Rolle von Emotionen und Einstellungen im Konsumentenverhalten"
+seoTitle: "Emotionen und Einstellungen im Konsumentenverhalten"
 slug: "die-rolle-von-emotionen-und-einstellungen-im-konsumentenverhalten"
 date: 2024-10-24T14:38:27
 description: "Ein großer Teil dieser Entscheidungen lässt sich durch die Emotionen und Einstellungen der Konsumenten erklären."

@@ -3,7 +3,7 @@ title: "Das Identitätsprisma von Kapferer: Sechs Facetten der Markenidentität"
 slug: "das-identitaetsprisma-von-kapferer"
 date: 2024-02-29T15:05:50
 updated: 2026-10-20T12:00:00
-seoTitle: "Kapferer Identitätsprisma: 6 Facetten, Beispiele und Anwendung"
+seoTitle: "Kapferer Identitätsprisma: 6 Facetten mit Beispielen"
 description: "Das Identitätsprisma von Kapferer beschreibt Markenidentität in sechs Facetten. Hier findest du Aufbau, Beispiele von Apple bis Tesla und Tipps zur Anwendung."
 image: "/wp-content/uploads/2024/02/finger-2081169_6401.jpg"
 category: "marke"

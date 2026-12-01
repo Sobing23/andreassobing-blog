@@ -1,5 +1,6 @@
 ---
 title: "Nutze ChatGPT für Schule und Studium: Eine Revolution im Lernen"
+seoTitle: "ChatGPT für Schule und Studium nutzen"
 slug: "nutze-chatgpt-fuer-schule-und-studium-eine-revolution-im-lernen"
 date: 2023-05-25T11:05:56
 updated: 2026-10-10T12:00:00

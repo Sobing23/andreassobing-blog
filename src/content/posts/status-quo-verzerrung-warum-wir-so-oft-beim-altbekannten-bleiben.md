@@ -1,5 +1,6 @@
 ---
 title: "Status-quo-Verzerrung: Warum wir so oft beim Altbekannten bleiben"
+seoTitle: "Status-quo-Verzerrung: Warum wir am Alten festhalten"
 slug: "status-quo-verzerrung-warum-wir-so-oft-beim-altbekannten-bleiben"
 date: 2023-11-03T15:03:42
 description: "Bleibst du beim Bekannten oder das Neue? Oft entscheiden wir uns für Ersteres. Dieses wird als Status-quo-Verzerrung bezeichnet."

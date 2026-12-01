@@ -1,5 +1,6 @@
 ---
 title: "Wie man eine unwiderstehliche Wertproposition für E-Commerce erstellt"
+seoTitle: "Value Proposition im E-Commerce erstellen"
 slug: "wie-man-eine-unwiderstehliche-wertproposition-fuer-e-commerce-erstellt"
 date: 2023-07-19T15:47:54
 updated: 2023-07-19T15:49:22

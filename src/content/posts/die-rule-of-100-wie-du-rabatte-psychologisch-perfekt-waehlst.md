@@ -1,5 +1,6 @@
 ---
 title: "Die \"Rule of 100\": Wie du Rabatte psychologisch perfekt wählst"
+seoTitle: "Rule of 100: Rabatte psychologisch richtig wählen"
 slug: "die-rule-of-100-wie-du-rabatte-psychologisch-perfekt-waehlst"
 date: 2026-03-11T15:21:33
 updated: 2026-03-11T16:35:20

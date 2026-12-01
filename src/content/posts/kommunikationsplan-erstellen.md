@@ -1,5 +1,6 @@
 ---
 title: "Kommunikationsplan erstellen – Schritt für Schritt zum klaren Fahrplan"
+seoTitle: "Kommunikationsplan erstellen: Schritt für Schritt"
 slug: "kommunikationsplan-erstellen"
 date: 2025-07-18T15:03:52
 updated: 2025-07-18T15:37:42

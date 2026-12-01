@@ -1,5 +1,6 @@
 ---
 title: "Steve Jobs und das Prinzip der Konzentration: Weniger ist mehr"
+seoTitle: "Steve Jobs und das Prinzip der Konzentration"
 slug: "steve-jobs-und-das-prinzip-der-konzentration-weniger-ist-mehr"
 date: 2023-07-06T15:33:54
 description: "Stell dir vor, du könntest 6 Industriezweige revolutionieren. Die Antwort liegt in seiner Fähigkeit, sich auf wenige Dinge zu konzentrieren."

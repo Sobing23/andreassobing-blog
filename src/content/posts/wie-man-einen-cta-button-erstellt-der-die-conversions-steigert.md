@@ -1,5 +1,6 @@
 ---
 title: "Wie man einen CTA-Button erstellt, der die Conversions steigert"
+seoTitle: "CTA-Button erstellen, der Conversions steigert"
 slug: "wie-man-einen-cta-button-erstellt-der-die-conversions-steigert"
 date: 2022-09-27T09:54:43
 updated: 2026-10-10T12:00:00

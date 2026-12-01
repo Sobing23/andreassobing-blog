@@ -1,5 +1,6 @@
 ---
 title: "Die Zukunft der kreativen Führung: Leitfaden für moderne Leader"
+seoTitle: "Kreative Führung: Leitfaden für moderne Führungskräfte"
 slug: "die-zukunft-der-kreativen-fuehrung-leitfaden-fuer-moderne-leader"
 date: 2023-09-21T14:36:11
 updated: 2023-09-21T14:38:29

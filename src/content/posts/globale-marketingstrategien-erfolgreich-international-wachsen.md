@@ -1,5 +1,6 @@
 ---
 title: "Globale Marketingstrategien: Erfolgreich international wachsen"
+seoTitle: "Globale Marketingstrategien: International wachsen"
 slug: "globale-marketingstrategien-erfolgreich-international-wachsen"
 date: 2025-06-04T15:54:20
 description: "Erfahre, wie globale Marketingstrategien Unternehmen helfen, internationale Märkte zu erobern inklusive Beispielen, Strategien und Tipps."

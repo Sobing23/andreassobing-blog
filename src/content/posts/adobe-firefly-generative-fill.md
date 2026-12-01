@@ -1,5 +1,6 @@
 ---
 title: "Adobe Firefly Generative Fill: Ein Guide zur magischen Bildbearbeitung"
+seoTitle: "Adobe Firefly Generative Fill: Bilder mit KI bearbeiten"
 slug: "adobe-firefly-generative-fill"
 date: 2023-06-02T10:50:33
 updated: 2023-06-02T10:51:56

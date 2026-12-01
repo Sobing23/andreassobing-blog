@@ -1,5 +1,6 @@
 ---
 title: "Amazon Prime ist eine der ungewöhnlichsten Geschäftsideen aller Zeiten"
+seoTitle: "Amazon Prime: Eine der ungewöhnlichsten Geschäftsideen"
 slug: "amazon-prime-ist-eine-der-ungewoehnlichsten-geschaeftsideen-aller-zeiten"
 date: 2021-01-21T22:56:12
 updated: 2022-07-29T13:59:26

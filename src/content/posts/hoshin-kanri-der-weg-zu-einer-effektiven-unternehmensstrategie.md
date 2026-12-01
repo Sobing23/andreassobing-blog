@@ -1,5 +1,6 @@
 ---
 title: "Hoshin Kanri: Der Weg zu einer effektiven Unternehmensstrategie"
+seoTitle: "Hoshin Kanri: Der Weg zur wirksamen Strategie"
 slug: "hoshin-kanri-der-weg-zu-einer-effektiven-unternehmensstrategie"
 date: 2023-10-25T17:54:28
 description: "Ich möchte eine Methode aus Japan vorstellen, um Unternehmen zu helfen, ihre langfristigen Ziele zu erreichen: Hoshin Kanri."

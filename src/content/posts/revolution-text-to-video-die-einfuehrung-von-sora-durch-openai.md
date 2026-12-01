@@ -1,5 +1,6 @@
 ---
 title: "Revolution Text-to-Video: Die Einführung von Sora durch OpenAI"
+seoTitle: "Text-to-Video: Die Einführung von Sora durch OpenAI"
 slug: "revolution-text-to-video-die-einfuehrung-von-sora-durch-openai"
 date: 2024-02-16T10:13:12
 updated: 2024-02-16T10:54:15

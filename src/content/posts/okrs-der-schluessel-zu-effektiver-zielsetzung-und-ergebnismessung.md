@@ -1,5 +1,6 @@
 ---
 title: "OKRs: Der Schlüssel zu effektiver Zielsetzung und Ergebnismessung"
+seoTitle: "OKRs: Ziele setzen und Ergebnisse messen"
 slug: "okrs-der-schluessel-zu-effektiver-zielsetzung-und-ergebnismessung"
 date: 2024-02-15T12:50:59
 updated: 2024-02-15T13:02:18

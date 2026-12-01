@@ -1,5 +1,6 @@
 ---
 title: "Wie du deine bestehenden Leads für dein E-Mail-Marketing nutzt"
+seoTitle: "Bestehende Leads im E-Mail-Marketing nutzen"
 slug: "wie-du-deine-bestehenden-leads-fuer-dein-e-mail-marketing-nutzt"
 date: 2023-12-01T14:35:58
 updated: 2023-12-01T14:42:42

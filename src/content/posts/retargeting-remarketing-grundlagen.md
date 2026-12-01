@@ -1,6 +1,6 @@
 ---
 title: "Retargeting: Wie du Besucher zurückholst und was es wirklich bringt"
-seoTitle: "Retargeting und Remarketing: Arten, Wirkung, Cookies, Strategie"
+seoTitle: "Retargeting und Remarketing: Arten, Wirkung, Strategie"
 slug: "retargeting-remarketing-grundlagen"
 date: 2026-12-01T18:00:00
 description: "Retargeting erklärt: wie es funktioniert, welche Arten es gibt, was Studien über die tatsächliche Wirkung sagen, was Cookies und Einwilligung bedeuten und wie du Zielgruppen sinnvoll aufteilst."

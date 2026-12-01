@@ -1,5 +1,6 @@
 ---
 title: "7Ps des Marketings: Eine Erweiterung des klassischen 4Ps-Modells"
+seoTitle: "7Ps des Marketings: Die Erweiterung des 4P-Modells"
 slug: "7ps-des-marketings-eine-erweiterung-des-klassischen-4ps-modells"
 date: 2023-06-27T16:59:48
 updated: 2023-06-27T17:01:36

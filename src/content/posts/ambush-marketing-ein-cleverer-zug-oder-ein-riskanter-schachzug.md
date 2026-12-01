@@ -1,5 +1,6 @@
 ---
 title: "Ambush-Marketing: Ein cleverer Zug oder ein riskanter Schachzug?"
+seoTitle: "Ambush-Marketing: Cleverer Zug oder riskantes Spiel?"
 slug: "ambush-marketing-ein-cleverer-zug-oder-ein-riskanter-schachzug"
 date: 2023-07-04T11:21:08
 description: "Du organisierst eine Party und jemand nutzt deine Party, um für seine Agenda zu werben. Genau das passiert beim Ambush Marketing."

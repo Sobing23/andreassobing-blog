@@ -1,5 +1,6 @@
 ---
 title: "Lean Startup: Die wichtigsten Prinzipien aus dem Buch von Eric Ries"
+seoTitle: "Lean Startup: Die Prinzipien von Eric Ries"
 slug: "lean-startup-die-wichtigsten-prinzipien-aus-dem-buch-von-eric-ries"
 date: 2024-10-22T16:35:04
 description: "Lean Startup von Eric Ries beschreibt eine innovative Methode, um Unternehmen risikolos und effizient zu gründen."

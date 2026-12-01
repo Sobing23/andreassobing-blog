@@ -1,5 +1,6 @@
 ---
 title: "Preispsychologie: Wie Preise unsere Kaufentscheidungen beeinflussen"
+seoTitle: "Preispsychologie: Wie Preise Kaufentscheidungen lenken"
 slug: "preispsychologie-wie-preise-unsere-kaufentscheidungen-beeinflussen"
 date: 2024-09-16T12:04:04
 updated: 2025-08-11T10:23:59

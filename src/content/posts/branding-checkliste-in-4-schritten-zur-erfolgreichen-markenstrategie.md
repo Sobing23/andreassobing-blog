@@ -1,5 +1,6 @@
 ---
 title: "Branding-Checkliste: In 4 Schritten zur erfolgreichen Markenstrategie"
+seoTitle: "Branding-Checkliste: In 4 Schritten zur Markenstrategie"
 slug: "branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie"
 date: 2025-08-01T09:40:39
 description: "Von der Analyse deiner Zielgruppe bis zur Pflege deines Markenimages – so legst du das Fundament für eine erfolgreiche Markenstrategie."

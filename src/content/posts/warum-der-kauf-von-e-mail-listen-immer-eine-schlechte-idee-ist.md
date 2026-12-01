@@ -1,5 +1,6 @@
 ---
 title: "Warum der Kauf von E-Mail-Listen immer eine schlechte Idee ist"
+seoTitle: "E-Mail-Listen kaufen: Warum das eine schlechte Idee ist"
 slug: "warum-der-kauf-von-e-mail-listen-immer-eine-schlechte-idee-ist"
 date: 2023-12-05T18:52:09
 description: "E-Mail-Adressen schnell und am besten günstig? Doch der Kauf von E-Mail-Listen kann mehr Schaden als Nutzen anrichten."

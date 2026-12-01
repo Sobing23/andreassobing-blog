@@ -1,5 +1,6 @@
 ---
 title: "Startup neben dem Job: Wie du Zweifel überwindest und endlich loslegst"
+seoTitle: "Startup neben dem Job: Zweifel überwinden, loslegen"
 slug: "startup-neben-dem-job-wie-du-zweifel-ueberwindest-und-endlich-loslegst"
 date: 2025-08-19T22:11:27
 description: "Du hast eine vielversprechende Idee und genug Zeit, um dein Startup neben dem Job voranzubringen – und trotzdem kommst du nicht ins Handeln?"

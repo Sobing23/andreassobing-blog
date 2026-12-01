@@ -1,5 +1,6 @@
 ---
 title: "Open Time Marketing: Der Schlüssel zu personalisierter Kundenansprache"
+seoTitle: "Open Time Marketing: Personalisierte Ansprache per E-Mail"
 slug: "open-time-marketing-der-schluessel-zu-personalisierter-kundenansprache"
 date: 2023-09-20T11:10:05
 description: "Heute werden Kunden täglich mit einer Flut von Informationen konfrontiert. Zur richtigen Zeit am richtigen Ort - Open Time Marketing"

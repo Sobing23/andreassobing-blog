@@ -1,5 +1,6 @@
 ---
 title: "Walking Skeleton: Ein effektives Werkzeug für agile Produktentwicklung"
+seoTitle: "Walking Skeleton: Werkzeug für agile Produktentwicklung"
 slug: "walking-skeleton-ein-effektives-werkzeug-fuer-agile-produktentwicklung"
 date: 2024-05-08T12:13:50
 updated: 2024-09-16T11:15:18

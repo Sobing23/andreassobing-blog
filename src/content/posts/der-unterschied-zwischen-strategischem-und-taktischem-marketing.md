@@ -1,5 +1,6 @@
 ---
 title: "Der Unterschied zwischen strategischem und taktischem Marketing"
+seoTitle: "Strategisches und taktisches Marketing: Der Unterschied"
 slug: "der-unterschied-zwischen-strategischem-und-taktischem-marketing"
 date: 2024-05-16T17:03:04
 description: "Der Unterschied zwischen strategischem und taktischem Marketing. Doch was bedeuten diese Begriffe genau?"

@@ -11,7 +11,7 @@ vgwort: "https://vg06.met.vgwort.de/na/9968a15202c74047a989027c9300424f"
 wpId: 4487
 tags:
   - "Audience Development"
-  - "Content Marketing"
+  - "Content-Marketing"
   - "Community"
   - "E-Mail-Marketing"
 ---

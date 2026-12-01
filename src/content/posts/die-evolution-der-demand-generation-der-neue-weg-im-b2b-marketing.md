@@ -1,5 +1,6 @@
 ---
 title: "Die Evolution der Demand Generation: Der neue Weg im B2B-Marketing"
+seoTitle: "Demand Generation: Der neue Weg im B2B-Marketing"
 slug: "die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing"
 date: 2023-07-13T11:42:52
 updated: 2024-10-22T12:23:59

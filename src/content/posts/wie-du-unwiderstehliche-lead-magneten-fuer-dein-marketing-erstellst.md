@@ -1,5 +1,6 @@
 ---
 title: "Wie du unwiderstehliche Lead-Magneten für dein Marketing erstellst"
+seoTitle: "Lead-Magneten erstellen, die wirklich wirken"
 slug: "wie-du-unwiderstehliche-lead-magneten-fuer-dein-marketing-erstellst"
 date: 2023-07-20T19:11:56
 updated: 2023-07-24T11:27:07

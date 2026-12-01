@@ -1,5 +1,6 @@
 ---
 title: "Der Purpose: Der Schlüssel zu einer erfolgreichen Markenstrategie"
+seoTitle: "Purpose: Der Schlüssel zur erfolgreichen Markenstrategie"
 slug: "der-purpose-der-schluessel-zu-einer-erfolgreichen-markenstrategie"
 date: 2024-08-07T13:38:56
 updated: 2024-08-07T14:23:14

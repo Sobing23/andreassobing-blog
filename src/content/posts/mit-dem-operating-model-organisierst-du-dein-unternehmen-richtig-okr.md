@@ -1,5 +1,6 @@
 ---
 title: "Mit dem Operating Model organisierst du dein Unternehmen richtig (OKR)"
+seoTitle: "Operating Model: Das Unternehmen mit OKR organisieren"
 slug: "mit-dem-operating-model-organisierst-du-dein-unternehmen-richtig-okr"
 date: 2023-12-14T13:19:26
 description: "Ein Operating Model beschreibt, wie ein Unternehmen arbeitet, um seine strategischen Ziele zu erreichen. und legt die Rollen fest."

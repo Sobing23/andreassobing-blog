@@ -1,5 +1,6 @@
 ---
 title: "Lose-Win-Garantie: Was steckt dahinter und wie funktioniert sie?"
+seoTitle: "Lose-Win-Garantie: Was dahintersteckt"
 slug: "lose-win-garantie-was-steckt-dahinter-und-wie-funktioniert-sie"
 date: 2025-03-12T10:59:27
 updated: 2025-03-12T16:03:49

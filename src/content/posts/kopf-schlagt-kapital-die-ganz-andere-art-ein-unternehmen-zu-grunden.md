@@ -1,5 +1,6 @@
 ---
 title: "Kopf schlägt Kapital. Die ganz andere Art, ein Unternehmen zu gründen"
+seoTitle: "Kopf schlägt Kapital: Anders ein Unternehmen gründen"
 slug: "kopf-schlagt-kapital-die-ganz-andere-art-ein-unternehmen-zu-grunden"
 date: 2011-11-02T08:26:46
 description: "Günter Faltin und die Teekampagne: Warum für eine Gründung eine durchdachte Idee wichtiger ist als viel Kapital."

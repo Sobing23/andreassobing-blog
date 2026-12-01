@@ -1,5 +1,6 @@
 ---
 title: "Preiswettbewerb und Preiskriege: Wie du dich davor schützen kannst"
+seoTitle: "Preiskriege: Wie du dich vor Preiswettbewerb schützt"
 slug: "preiswettbewerb-und-preiskriege-wie-du-dich-davor-schuetzen-kannst"
 date: 2024-01-16T12:56:57
 description: "Eine Strategie ist der Preiswettbewerb. Unternehmen senken ihre Preise, um mehr Kunden zu gewinnen. Dies kann jedoch zu Preiskriegen führen."

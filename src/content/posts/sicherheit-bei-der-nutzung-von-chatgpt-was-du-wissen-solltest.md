@@ -1,5 +1,6 @@
 ---
 title: "Sicherheit bei der Nutzung von ChatGPT: Was Du wissen solltest"
+seoTitle: "ChatGPT sicher nutzen: Was du wissen solltest"
 slug: "sicherheit-bei-der-nutzung-von-chatgpt-was-du-wissen-solltest"
 date: 2023-08-14T23:53:23
 updated: 2026-10-10T12:00:00

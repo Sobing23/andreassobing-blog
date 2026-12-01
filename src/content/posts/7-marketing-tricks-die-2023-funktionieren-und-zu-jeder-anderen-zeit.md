@@ -1,5 +1,6 @@
 ---
 title: "7 Marketing-Tricks, die 2023 funktionieren (und zu jeder anderen Zeit)"
+seoTitle: "7 Marketing-Tricks, die zu jeder Zeit funktionieren"
 slug: "7-marketing-tricks-die-2023-funktionieren-und-zu-jeder-anderen-zeit"
 date: 2023-11-01T11:27:39
 updated: 2023-11-01T11:29:25

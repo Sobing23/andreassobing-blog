@@ -1,5 +1,6 @@
 ---
 title: "Der Schlüssel zum erfolgreichen digitalen Marketing: Content Creation"
+seoTitle: "Content Creation: Der Schlüssel zum digitalen Marketing"
 slug: "der-schluessel-zum-erfolgreichen-digitalen-marketing-content-creation"
 date: 2023-07-07T10:46:54
 updated: 2023-07-07T10:55:02

@@ -1,6 +1,6 @@
 ---
 title: "Customer Life Cycle: Phasen des Kundenlebenszyklus und Lifecycle-Mails"
-seoTitle: "Customer Life Cycle (Kundenlebenszyklus): Phasen und Beispiele"
+seoTitle: "Customer Life Cycle: Phasen des Kundenlebenszyklus"
 slug: "der-customer-life-cycle-im-ueberblick"
 date: 2023-03-22T23:28:25
 updated: 2026-10-20T12:00:00

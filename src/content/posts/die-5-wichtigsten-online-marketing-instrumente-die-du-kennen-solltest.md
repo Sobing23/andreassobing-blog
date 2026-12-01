@@ -1,5 +1,6 @@
 ---
 title: "Die 5 wichtigsten Online-Marketing-Instrumente, die Du kennen solltest"
+seoTitle: "Die 5 wichtigsten Online-Marketing-Instrumente"
 slug: "die-5-wichtigsten-online-marketing-instrumente-die-du-kennen-solltest"
 date: 2023-07-07T11:04:49
 updated: 2023-07-07T11:08:17

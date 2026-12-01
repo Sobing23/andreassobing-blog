@@ -1,5 +1,6 @@
 ---
 title: "11 Strategien zur Optimierung für den E-Commerce Verkaufstrichter"
+seoTitle: "Verkaufstrichter optimieren: 11 Strategien für E-Commerce"
 slug: "11-strategien-zur-optimierung-verkaufstrichter"
 date: 2023-07-19T17:23:51
 description: "Der Verkaufstrichter besteht aus einer oberen, mittleren und unteren Ebene, die je nach Verkaufsmodell des Einzelhändlers variieren können."

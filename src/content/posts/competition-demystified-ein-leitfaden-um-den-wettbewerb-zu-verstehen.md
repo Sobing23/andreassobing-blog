@@ -1,5 +1,6 @@
 ---
 title: "Competition Demystified: Ein Leitfaden, um den Wettbewerb zu verstehen"
+seoTitle: "Competition Demystified: Den Wettbewerb verstehen"
 slug: "competition-demystified-ein-leitfaden-um-den-wettbewerb-zu-verstehen"
 date: 2023-09-12T10:27:37
 description: "Aber wie gehst du mit dieser Konkurrenz um? Wie kannst du sie analysieren und verstehen? Competition Demystified gibt dir Antworten."

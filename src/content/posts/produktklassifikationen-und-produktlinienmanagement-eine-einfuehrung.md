@@ -1,5 +1,6 @@
 ---
 title: "Produktklassifikationen und Produktlinienmanagement: Eine Einführung"
+seoTitle: "Produktklassifikation und Produktlinienmanagement"
 slug: "produktklassifikationen-und-produktlinienmanagement-eine-einfuehrung"
 date: 2023-11-13T16:22:21
 description: "Produktklassifikationen und Produktlinienmanagement sind wichtige Konzepte im Bereich des Produktmarketings und der Produktentwicklung."

@@ -1,5 +1,6 @@
 ---
 title: "Demand Gen: Dein Leitfaden zur Nachfragesteigerung im Marketing"
+seoTitle: "Demand Gen: Leitfaden zur Nachfragesteigerung"
 slug: "demand-gen-dein-leitfaden-zur-nachfragesteigerung-im-marketing"
 date: 2023-07-13T11:56:24
 description: "Heute ist es wichtig, eine Nachfrage für ein Produkt oder eine Dienstleistung zu wecken. Hier setzt Demand Gen an."

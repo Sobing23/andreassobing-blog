@@ -1,5 +1,6 @@
 ---
 title: "Mit der Van-Westendorp-Methode die Zahlungsbereitschaft ermitteln"
+seoTitle: "Van-Westendorp-Methode: Zahlungsbereitschaft ermitteln"
 slug: "mit-der-van-westendorp-methode-die-zahlungsbereitschaft-ermitteln"
 date: 2023-11-01T11:45:53
 updated: 2023-11-01T11:47:54

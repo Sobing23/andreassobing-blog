@@ -1,5 +1,6 @@
 ---
 title: "Social Media Plattformen und ihre Verwendung für das Marketing"
+seoTitle: "Social-Media-Plattformen im Marketing nutzen"
 slug: "social-media-plattformen-und-ihre-verwendung-fuer-das-marketing"
 date: 2024-08-19T11:00:45
 updated: 2026-10-10T12:00:00

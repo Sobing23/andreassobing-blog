@@ -1,5 +1,6 @@
 ---
 title: "AI-Videos kostenlos erstellen – so nutzt du Google VEO 3 & Perplexity"
+seoTitle: "KI-Videos kostenlos erstellen mit Veo 3 und Perplexity"
 slug: "ai-videos-kostenlos-erstellen-so-nutzt-du-google-veo-3-perplexity"
 date: 2025-07-31T11:06:42
 updated: 2026-10-10T12:00:00

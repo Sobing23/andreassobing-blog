@@ -1,6 +1,6 @@
 ---
 title: "Checkout optimieren: So verlierst du weniger Käufer auf den letzten Metern"
-seoTitle: "Checkout optimieren: Gründe für Abbrüche, Maßnahmen, Pflichten"
+seoTitle: "Checkout optimieren: Abbruchgründe, Maßnahmen, Pflichten"
 slug: "conversions-im-checkout-optimieren"
 date: 2023-10-27T23:50:02
 updated: 2026-12-01T16:00:00

@@ -1,5 +1,6 @@
 ---
 title: "Bill Aulets Perspektive: Wie man ein erfolgreiches Startup gründet"
+seoTitle: "Bill Aulet: Wie man ein erfolgreiches Startup gründet"
 slug: "bill-aulets-perspektive-wie-man-ein-erfolgreiches-startup-gruendet"
 date: 2023-09-12T08:59:40
 description: "In diesem Artikel werfen wir einen Blick auf Bill Aulets Perspektive, einem Experten auf dem Gebiet des Unternehmertums."

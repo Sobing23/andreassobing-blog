@@ -1,6 +1,6 @@
 ---
 title: "CTR vs. CTOR im E-Mail-Marketing: Klickrate und Click-to-Open-Rate"
-seoTitle: "CTR vs. CTOR: Klickrate und Click-to-Open-Rate im E-Mail-Marketing"
+seoTitle: "CTR vs. CTOR: Klickrate und Click-to-Open-Rate im E-Mail"
 slug: "ctr-vs-cto-im-e-mail-marketing"
 date: 2024-01-11T12:46:39
 updated: 2026-10-20T12:00:00

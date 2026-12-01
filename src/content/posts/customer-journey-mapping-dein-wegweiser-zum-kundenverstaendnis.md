@@ -1,5 +1,6 @@
 ---
 title: "Customer Journey Mapping: Dein Wegweiser zum Kundenverständnis"
+seoTitle: "Customer Journey Mapping: Kunden besser verstehen"
 slug: "customer-journey-mapping-dein-wegweiser-zum-kundenverstaendnis"
 date: 2023-08-02T23:23:51
 updated: 2023-08-02T23:27:09

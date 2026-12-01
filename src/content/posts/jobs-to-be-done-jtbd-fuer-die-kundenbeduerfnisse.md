@@ -1,6 +1,6 @@
 ---
 title: "Jobs to be Done (JTBD): Kundenbedürfnisse verstehen statt Produkte verkaufen"
-seoTitle: "Jobs to be Done (JTBD) erklärt: Modell, Beispiel und Anwendung"
+seoTitle: "Jobs to be Done (JTBD): Modell, Beispiel, Anwendung"
 slug: "jobs-to-be-done-jtbd-fuer-die-kundenbeduerfnisse"
 date: 2023-09-20T09:05:47
 updated: 2026-10-20T12:00:00

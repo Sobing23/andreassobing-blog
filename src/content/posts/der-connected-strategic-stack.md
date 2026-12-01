@@ -1,6 +1,6 @@
 ---
 title: "OKR: Der Connected Strategic Stack (Connected Strategic Implementation Stack)"
-seoTitle: "Connected Strategic Stack: Wie OKRs Strategie und Umsetzung verbinden"
+seoTitle: "Connected Strategic Stack: OKRs mit Strategie verbinden"
 slug: "der-connected-strategic-stack"
 date: 2024-02-13T15:53:05
 updated: 2026-10-20T12:00:00

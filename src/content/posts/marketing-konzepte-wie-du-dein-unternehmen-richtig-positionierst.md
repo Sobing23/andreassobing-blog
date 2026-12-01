@@ -1,5 +1,6 @@
 ---
 title: "Marketing Konzepte: Wie du dein Unternehmen richtig positionierst"
+seoTitle: "Marketingkonzepte: Das Unternehmen richtig positionieren"
 slug: "marketing-konzepte-wie-du-dein-unternehmen-richtig-positionierst"
 date: 2025-04-28T11:08:24
 description: "Entdecke alles über Marketing Konzepte, deren Arten und Strategien! Lerne, wie du mit dem richtigen Konzept deine Zielgruppe überzeugst."

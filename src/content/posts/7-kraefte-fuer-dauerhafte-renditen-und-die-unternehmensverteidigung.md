@@ -1,5 +1,6 @@
 ---
 title: "7 Kräfte für dauerhafte Renditen und die Unternehmensverteidigung"
+seoTitle: "7 Powers: Die 7 Kräfte für dauerhafte Wettbewerbsvorteile"
 slug: "7-kraefte-fuer-dauerhafte-renditen-und-die-unternehmensverteidigung"
 date: 2021-09-14T06:35:46
 updated: 2023-01-08T23:27:16

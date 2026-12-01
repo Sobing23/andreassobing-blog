@@ -1,5 +1,6 @@
 ---
 title: "Die Lerntypen nach Vester: Ein Schlüssel zur effektiven Kommunikation"
+seoTitle: "Lerntypen nach Vester: Was dahintersteckt"
 slug: "die-lerntypen-nach-vester-ein-schluessel-zur-effektiven-kommunikation"
 date: 2023-07-28T14:58:58
 updated: 2024-10-22T12:08:35

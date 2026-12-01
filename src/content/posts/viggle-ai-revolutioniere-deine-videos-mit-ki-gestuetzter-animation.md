@@ -1,5 +1,6 @@
 ---
 title: "Viggle AI: Revolutioniere deine Videos mit KI-gestützter Animation"
+seoTitle: "Viggle AI: Videos mit KI-Animation erstellen"
 slug: "viggle-ai-revolutioniere-deine-videos-mit-ki-gestuetzter-animation"
 date: 2024-04-19T15:40:28
 description: "Viggle AI, eine Plattform, die es dir ermöglicht, herkömmliche Videos in animierte Meisterwerke zu verwandeln."

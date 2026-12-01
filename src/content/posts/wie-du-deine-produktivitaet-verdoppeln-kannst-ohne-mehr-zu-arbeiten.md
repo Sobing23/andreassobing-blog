@@ -1,5 +1,6 @@
 ---
 title: "Wie du deine Produktivität verdoppeln kannst, ohne mehr zu arbeiten"
+seoTitle: "Produktivität verdoppeln, ohne mehr zu arbeiten"
 slug: "wie-du-deine-produktivitaet-verdoppeln-kannst-ohne-mehr-zu-arbeiten"
 date: 2024-04-25T16:02:15
 description: "In unserer hektischen Arbeitswelt suchen wir ständig nach Wegen, unsere Produktivität zu steigern. Nicht härter, sondern smarter arbeiten."

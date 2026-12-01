@@ -1,5 +1,6 @@
 ---
 title: "Wie man ChatGPT trainiert, um deinen Schreibstil zu imitieren"
+seoTitle: "ChatGPT trainieren, deinen Schreibstil zu imitieren"
 slug: "wie-man-chatgpt-trainiert-um-deinen-schreibstil-zu-imitieren"
 date: 2023-06-21T10:33:15
 updated: 2026-10-10T12:00:00

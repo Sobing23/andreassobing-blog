@@ -1,5 +1,6 @@
 ---
 title: "Zeitmanagement 101: Das Parkinsonsche Gesetz verstehen und nutzen"
+seoTitle: "Parkinsonsches Gesetz: Zeitmanagement verstehen und nutzen"
 slug: "zeitmanagement-101-das-parkinsonsche-gesetz-verstehen-und-nutzen"
 date: 2023-06-27T12:26:59
 description: "Die Welt des Zeitmanagements ist voll von faszinierenden Theorien und Konzepten. Eines davon ist das Parkinson'sche Gesetz."

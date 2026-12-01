@@ -1,5 +1,6 @@
 ---
 title: "Kognitive Leichtigkeit steigert die Wirkung deiner Botschaften"
+seoTitle: "Kognitive Leichtigkeit: Botschaften, die wirken"
 slug: "kognitive-leichtigkeit-steigert-die-wirkung-deiner-botschaften"
 date: 2023-05-11T15:57:48
 description: "Kognitive Leichtigkeit bezieht sich darauf, wie leicht oder schwer es für unser Gehirn ist, Informationen zu verarbeiten."

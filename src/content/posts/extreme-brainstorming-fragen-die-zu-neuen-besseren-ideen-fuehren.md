@@ -1,5 +1,6 @@
 ---
 title: "Extreme Brainstorming-Fragen, die zu neuen, besseren Ideen führen"
+seoTitle: "Extreme Brainstorming-Fragen für bessere Ideen"
 slug: "extreme-brainstorming-fragen-die-zu-neuen-besseren-ideen-fuehren"
 date: 2024-04-23T17:00:07
 description: "Doch wie bricht man aus eingefahrenen Denkmustern aus? Die Grenzen des gewohnten Denkens werden durch extreme Brainstorming-Fragen gesprengt."

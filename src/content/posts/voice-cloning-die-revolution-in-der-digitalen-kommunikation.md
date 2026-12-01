@@ -1,5 +1,6 @@
 ---
 title: "Voice Cloning - Die Revolution in der digitalen Kommunikation"
+seoTitle: "Voice Cloning: Stimmen mit KI klonen"
 slug: "voice-cloning-die-revolution-in-der-digitalen-kommunikation"
 date: 2024-04-04T13:32:28
 description: "OpenAI hat mit ihrer Voice Engine eine neue Anwendung vorgestellt, die die Möglichkeiten des Voice Cloning erweitert."

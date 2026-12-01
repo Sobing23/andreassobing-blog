@@ -1,5 +1,6 @@
 ---
 title: "Die MoSCoW-Methode zur effizienten Priorisierung im Marketing"
+seoTitle: "MoSCoW-Methode: Effizient priorisieren im Marketing"
 slug: "die-moscow-methode-zur-effizienten-priorisierung-im-marketing"
 date: 2023-09-15T15:06:10
 description: "Wie entscheidet man, was zuerst getan werden soll? Die MoSCoW-Methode bietet dir dafür eine Entscheidungshilfe.."

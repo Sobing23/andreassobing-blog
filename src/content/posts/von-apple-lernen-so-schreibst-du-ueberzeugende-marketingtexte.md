@@ -1,5 +1,6 @@
 ---
 title: "Von Apple lernen: So schreibst du überzeugende Marketingtexte"
+seoTitle: "Von Apple lernen: Überzeugende Marketingtexte schreiben"
 slug: "von-apple-lernen-so-schreibst-du-ueberzeugende-marketingtexte"
 date: 2023-07-25T13:54:20
 updated: 2023-07-25T16:18:32

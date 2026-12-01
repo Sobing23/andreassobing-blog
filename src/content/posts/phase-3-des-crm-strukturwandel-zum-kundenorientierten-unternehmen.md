@@ -1,5 +1,6 @@
 ---
 title: "Phase 3 des CRM: Strukturwandel zum kundenorientierten Unternehmen"
+seoTitle: "CRM Phase 3: Wandel zum kundenorientierten Unternehmen"
 slug: "phase-3-des-crm-strukturwandel-zum-kundenorientierten-unternehmen"
 date: 2025-08-11T10:22:09
 description: "CRM als ganzheitliche Unternehmensstrategie verankern, d.h. alle Geschäftsprozesse und Strukturen vollständig auf die Kunden auszurichten."

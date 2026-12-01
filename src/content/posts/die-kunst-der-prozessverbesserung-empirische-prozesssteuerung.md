@@ -1,5 +1,6 @@
 ---
 title: "Die Kunst der Prozessverbesserung: Empirische Prozesssteuerung"
+seoTitle: "Empirische Prozesssteuerung: Prozesse verbessern"
 slug: "die-kunst-der-prozessverbesserung-empirische-prozesssteuerung"
 date: 2023-07-03T10:19:51
 updated: 2023-07-03T10:47:49

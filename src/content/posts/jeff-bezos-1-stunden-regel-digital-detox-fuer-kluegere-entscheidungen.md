@@ -1,5 +1,6 @@
 ---
 title: "Jeff Bezos 1-Stunden-Regel: Digital Detox für klügere Entscheidungen"
+seoTitle: "Jeff Bezos 1-Stunden-Regel: Digital Detox für Entscheider"
 slug: "jeff-bezos-1-stunden-regel-digital-detox-fuer-kluegere-entscheidungen"
 date: 2025-06-16T15:55:55
 description: "Entdecke Jeff Bezos 1-Stunden-Regel: Eine Smartphone-freie erste Stunde steigert Fokus, Energie und Entscheidungs­qualität."

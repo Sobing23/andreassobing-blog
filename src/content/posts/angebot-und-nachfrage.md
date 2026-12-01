@@ -1,5 +1,6 @@
 ---
 title: "Angebot und Nachfrage: Grundlagen der Marktwirtschaft erklärt"
+seoTitle: "Angebot und Nachfrage: Grundlagen der Marktwirtschaft"
 slug: "angebot-und-nachfrage"
 date: 2024-12-04T15:31:27
 description: "Verstehe das Prinzip von Angebot und Nachfrage! Erfahre, wie Preise entstehen und welche Faktoren Märkte beeinflussen."

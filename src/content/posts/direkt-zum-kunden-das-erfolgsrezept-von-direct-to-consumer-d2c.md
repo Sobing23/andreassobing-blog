@@ -1,5 +1,6 @@
 ---
 title: "Direkt zum Kunden: Das Erfolgsrezept von Direct-to-Consumer (D2C)"
+seoTitle: "Direct-to-Consumer (D2C): Direkt zum Kunden verkaufen"
 slug: "direkt-zum-kunden-das-erfolgsrezept-von-direct-to-consumer-d2c"
 date: 2023-07-18T13:52:44
 updated: 2023-07-18T15:57:39

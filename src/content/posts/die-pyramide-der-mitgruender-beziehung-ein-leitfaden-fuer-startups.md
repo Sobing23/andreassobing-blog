@@ -1,5 +1,6 @@
 ---
 title: "Die Pyramide der Mitgründer Beziehung: Ein Leitfaden für Startups"
+seoTitle: "Pyramide der Mitgründer-Beziehung: Leitfaden für Startups"
 slug: "die-pyramide-der-mitgruender-beziehung-ein-leitfaden-fuer-startups"
 date: 2023-10-16T15:51:29
 description: "Wenn du ein Unternehmen gründest oder gründen willst, weißt du sicherlich, wie wichtig die Beziehung zu deinem Mitgründer ist."

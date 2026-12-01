@@ -1,5 +1,6 @@
 ---
 title: "Die Macht der zielgerichteten Markenbildung: Warum sie so wichtig ist"
+seoTitle: "Zielgerichtete Markenbildung: Warum sie so wichtig ist"
 slug: "die-macht-der-zielgerichteten-markenbildung-warum-sie-so-wichtig-ist"
 date: 2022-09-14T16:37:46
 updated: 2022-09-14T16:40:43

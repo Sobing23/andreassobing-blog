@@ -1,6 +1,6 @@
 ---
 title: "Das McKinsey 7-S-Modell: Die sieben Faktoren erfolgreicher Organisationen"
-seoTitle: "McKinsey 7-S-Modell einfach erklärt: harte und weiche Faktoren"
+seoTitle: "McKinsey 7-S-Modell: Harte und weiche Faktoren erklärt"
 slug: "das-mckinsey-7-s-modell"
 date: 2023-11-27T15:00:05
 updated: 2026-10-20T12:00:00

@@ -1,5 +1,6 @@
 ---
 title: "Die besten Tools zur Analyse deiner Online-Marketing-Konkurrenz"
+seoTitle: "Tools zur Konkurrenzanalyse im Online-Marketing"
 slug: "die-besten-tools-zur-analyse-deiner-online-marketing-konkurrenz"
 date: 2023-07-05T12:50:12
 updated: 2023-07-05T12:52:30

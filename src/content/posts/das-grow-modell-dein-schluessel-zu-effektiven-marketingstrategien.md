@@ -1,5 +1,6 @@
 ---
 title: "Das GROW-Modell: Dein Schlüssel zu effektiven Marketingstrategien"
+seoTitle: "Das GROW-Modell: Coaching und Strategie im Marketing"
 slug: "das-grow-modell-dein-schluessel-zu-effektiven-marketingstrategien"
 date: 2023-06-07T12:39:35
 updated: 2026-10-10T12:00:00

@@ -1,5 +1,6 @@
 ---
 title: "Neurorhetorik: Dein Schweizer Taschenmesser für effektive Websites"
+seoTitle: "Neurorhetorik: Werkzeug für wirksame Websites"
 slug: "neurorhetorik-dein-schweizer-taschenmesser-fuer-effektive-websites"
 date: 2023-07-27T16:53:18
 updated: 2023-07-27T16:54:20

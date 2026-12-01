@@ -1,5 +1,6 @@
 ---
 title: "Top-Down Strategic Planning: Ein effektiver Weg zur Geschäftssteuerung"
+seoTitle: "Top-Down Strategic Planning: Das Geschäft steuern"
 slug: "top-down-strategic-planning-ein-effektiver-weg-zur-geschaeftssteuerung"
 date: 2024-05-06T16:11:17
 description: "Unternehmen müssen eine klare Strategie entwickeln, um ihre Ziele zu erreichen. Top-Down Strategic Planning ist ein effektiver Ansatz."

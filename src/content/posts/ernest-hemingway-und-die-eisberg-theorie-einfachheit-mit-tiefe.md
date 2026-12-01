@@ -1,5 +1,6 @@
 ---
 title: "Ernest Hemingway und die Eisberg-Theorie: Einfachheit mit Tiefe"
+seoTitle: "Hemingways Eisberg-Theorie: Einfachheit mit Tiefe"
 slug: "ernest-hemingway-und-die-eisberg-theorie-einfachheit-mit-tiefe"
 date: 2025-01-22T14:55:42
 updated: 2025-07-02T10:40:53

@@ -1,5 +1,6 @@
 ---
 title: "Brand Mantras: Wie Du Deine Marke mit Herz und Seele auflädst"
+seoTitle: "Brand Mantra: So gibst du deiner Marke einen Kern"
 slug: "brand-mantras-wie-du-deine-marke-mit-herz-und-seele-auflaedst"
 date: 2024-03-01T12:16:44
 updated: 2024-03-01T12:30:00

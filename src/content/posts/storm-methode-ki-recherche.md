@@ -1,6 +1,6 @@
 ---
 title: "Die STORM-Methode: Erst recherchieren, dann schreiben lassen"
-seoTitle: "STORM-Methode von Stanford: So recherchierst du mit ChatGPT und Claude"
+seoTitle: "STORM-Methode: Recherchieren mit ChatGPT und Claude"
 slug: "storm-methode-ki-recherche"
 date: 2026-10-06T12:00:00
 description: "Warum KI-Texte oft flach bleiben und wie du mit der STORM-Methode der Stanford University in drei Schritten bessere Recherchen mit ChatGPT oder Claude machst."

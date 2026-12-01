@@ -1,5 +1,6 @@
 ---
 title: "Personal Branding Canvas - 9 Elemente für deine erfolgreiche Marke"
+seoTitle: "Personal Branding Canvas: 9 Elemente für deine Marke"
 slug: "personal-branding-canvas-9-elemente-fuer-deine-erfolgreiche-marke"
 date: 2023-03-28T11:28:46
 updated: 2023-11-03T09:40:08

@@ -1,5 +1,6 @@
 ---
 title: "Der Reaktanz-Effekt - wie du Widerstand in Zustimmung verwandelst"
+seoTitle: "Reaktanz-Effekt: Widerstand in Zustimmung verwandeln"
 slug: "der-reaktanz-effekt-wie-du-widerstand-in-zustimmung-verwandelst"
 date: 2024-02-20T17:26:57
 description: "Psychologischer Widerstand gegen Einschränkungen unserer Freiheit oder Wahlmöglichkeiten - den Reaktanz-Effekt"

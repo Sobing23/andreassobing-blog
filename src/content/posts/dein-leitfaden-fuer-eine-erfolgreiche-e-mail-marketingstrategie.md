@@ -1,5 +1,6 @@
 ---
 title: "Dein Leitfaden für eine erfolgreiche E-Mail-Marketingstrategie"
+seoTitle: "E-Mail-Marketingstrategie: Ein Leitfaden in Schritten"
 slug: "dein-leitfaden-fuer-eine-erfolgreiche-e-mail-marketingstrategie"
 date: 2023-12-01T11:09:04
 description: "Der Schlüssel liegt darin, Vertrauen aufzubauen und langfristige Beziehungen zu Deinen Kontakten zu pflegen. (E-Mail-Marketingstrategie)"

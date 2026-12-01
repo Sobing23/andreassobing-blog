@@ -1,5 +1,6 @@
 ---
 title: "Organisatorische Ausrichtung: Ein Schritt-für-Schritt-Leitfaden"
+seoTitle: "Organisatorische Ausrichtung: Ein Leitfaden"
 slug: "organisatorische-ausrichtung-ein-schritt-fuer-schritt-leitfaden"
 date: 2023-10-17T16:42:30
 updated: 2023-10-17T16:43:25

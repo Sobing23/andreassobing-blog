@@ -1,5 +1,6 @@
 ---
 title: "Kundenabwanderungsrate - wie man sie berechnet und was sie bedeutet"
+seoTitle: "Kundenabwanderungsrate: Berechnung und Bedeutung"
 slug: "kundenabwanderungsrate-wie-man-sie-berechnet-und-was-sie-bedeutet"
 date: 2023-03-20T13:08:45
 description: "Die Kundenabwanderungsrate gibt an, wie viele Kunden innerhalb eines bestimmten Zeitraums das Unternehmen verlassen haben."

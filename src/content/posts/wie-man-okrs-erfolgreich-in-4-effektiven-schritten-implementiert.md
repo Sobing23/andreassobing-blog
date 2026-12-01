@@ -1,5 +1,6 @@
 ---
 title: "Wie man OKRs erfolgreich in 4 effektiven Schritten implementiert"
+seoTitle: "OKRs einführen: In 4 Schritten zum Erfolg"
 slug: "wie-man-okrs-erfolgreich-in-4-effektiven-schritten-implementiert"
 date: 2023-10-25T22:32:14
 updated: 2023-10-25T22:45:11

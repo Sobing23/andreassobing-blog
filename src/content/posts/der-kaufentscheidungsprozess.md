@@ -1,6 +1,6 @@
 ---
 title: "Der Kaufentscheidungsprozess: 5 Phasen nach Kotler, Einflussfaktoren und Messy Middle"
-seoTitle: "Kaufentscheidungsprozess: 5 Phasen, Beispiele und Messy Middle"
+seoTitle: "Kaufentscheidungsprozess: 5 Phasen und Messy Middle"
 slug: "der-kaufentscheidungsprozess"
 date: 2024-10-30T11:16:08
 updated: 2026-10-20T12:00:00

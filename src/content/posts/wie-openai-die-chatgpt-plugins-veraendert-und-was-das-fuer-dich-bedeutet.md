@@ -1,5 +1,6 @@
 ---
 title: "Wie OpenAI die ChatGPT Plugins verändert und was das für dich bedeutet"
+seoTitle: "ChatGPT-Plugins: Was die Änderungen bedeuten"
 slug: "wie-openai-die-chatgpt-plugins-veraendert-und-was-das-fuer-dich-bedeutet"
 date: 2024-03-05T12:31:00
 updated: 2026-10-10T12:00:00

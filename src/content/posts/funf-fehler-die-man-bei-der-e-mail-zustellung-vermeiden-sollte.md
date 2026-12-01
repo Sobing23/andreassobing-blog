@@ -1,5 +1,6 @@
 ---
 title: "Fünf Fehler die man bei der E-Mail Zustellung vermeiden sollte"
+seoTitle: "E-Mail-Zustellung: Fünf Fehler, die du vermeiden solltest"
 slug: "funf-fehler-die-man-bei-der-e-mail-zustellung-vermeiden-sollte"
 date: 2012-02-23T16:59:18
 updated: 2026-10-10T12:00:00

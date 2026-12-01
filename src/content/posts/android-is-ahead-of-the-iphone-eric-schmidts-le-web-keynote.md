@@ -1,5 +1,6 @@
 ---
 title: "“Android is Ahead Of The iPhone” Eric Schmidt’s Le Web Keynote"
+seoTitle: "„Android is ahead of the iPhone“: Eric Schmidt auf der LeWeb"
 slug: "android-is-ahead-of-the-iphone-eric-schmidts-le-web-keynote"
 date: 2011-12-08T11:19:58
 updated: 2022-09-23T10:19:46

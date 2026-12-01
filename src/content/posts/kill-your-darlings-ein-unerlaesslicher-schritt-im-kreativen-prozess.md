@@ -1,5 +1,6 @@
 ---
 title: "Kill your Darlings: Ein unerlässlicher Schritt im kreativen Prozess"
+seoTitle: "Kill your Darlings: Ein Schritt im kreativen Prozess"
 slug: "kill-your-darlings-ein-unerlaesslicher-schritt-im-kreativen-prozess"
 date: 2023-07-13T16:06:46
 updated: 2024-08-02T13:00:43

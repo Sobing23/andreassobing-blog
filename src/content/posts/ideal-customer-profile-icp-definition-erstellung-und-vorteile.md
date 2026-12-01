@@ -1,5 +1,6 @@
 ---
 title: "Ideal Customer Profile (ICP): Definition, Erstellung und Vorteile"
+seoTitle: "Ideal Customer Profile (ICP): Definition und Erstellung"
 slug: "ideal-customer-profile-icp-definition-erstellung-und-vorteile"
 date: 2025-01-22T15:08:15
 description: "Was ist ein Ideal Customer Profile (ICP)? Erfahre, wie du deinen perfekten Kunden definierst, um gezielte Marketingstrategien zu entwickeln."

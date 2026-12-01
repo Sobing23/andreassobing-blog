@@ -1,5 +1,6 @@
 ---
 title: "Können Designer von Restaurants Preisgestaltungstechniken lernen?"
+seoTitle: "Preisgestaltung: Was Designer von Restaurants lernen"
 slug: "koennen-designer-von-restaurants-die-besten-preisgestaltungstechniken-lernen"
 date: 2023-04-25T10:32:32
 updated: 2023-05-02T11:44:05

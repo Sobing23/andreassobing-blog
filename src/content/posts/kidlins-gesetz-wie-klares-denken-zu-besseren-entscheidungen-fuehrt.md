@@ -1,5 +1,6 @@
 ---
 title: "Kidlin's Gesetz: Wie klares Denken zu besseren Entscheidungen führt"
+seoTitle: "Kidlins Gesetz: Klar denken, besser entscheiden"
 slug: "kidlins-gesetz-wie-klares-denken-zu-besseren-entscheidungen-fuehrt"
 date: 2025-03-19T14:40:33
 description: "Erfahre, was Kidlins Gesetz bedeutet, warum es so mächtig ist und wie du es nutzen kannst, um Probleme besser zu verstehen."

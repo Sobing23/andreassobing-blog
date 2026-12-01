@@ -1,5 +1,6 @@
 ---
 title: "Der PDCA-Zyklus: Ein Rundgang durch kontinuierliche Verbesserung"
+seoTitle: "PDCA-Zyklus: Kontinuierliche Verbesserung in 4 Schritten"
 slug: "der-pdca-zyklus-ein-rundgang-durch-kontinuierliche-verbesserung"
 date: 2023-09-19T10:08:05
 description: "Unternehmen müssen reaktiv auf Veränderungen reagieren, sondern auch proaktiv nach Verbesserungen suchen. Der PDCA-Zyklus ist die Lösung."

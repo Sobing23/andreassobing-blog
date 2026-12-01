@@ -1,5 +1,6 @@
 ---
 title: "Wie man den Decoy-Effekt bei der Conversion-Optimierung nutzt"
+seoTitle: "Decoy-Effekt: So nutzt du ihn für mehr Conversions"
 slug: "wie-man-den-decoy-effekt-bei-der-conversion-optimierung-nutzt"
 date: 2022-09-15T09:52:03
 updated: 2022-09-15T09:56:14

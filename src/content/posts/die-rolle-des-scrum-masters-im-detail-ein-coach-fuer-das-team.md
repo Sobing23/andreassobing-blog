@@ -1,5 +1,6 @@
 ---
 title: "Die Rolle des Scrum Masters im Detail: Ein Coach für das Team"
+seoTitle: "Scrum Master: Die Rolle im Detail"
 slug: "die-rolle-des-scrum-masters-im-detail-ein-coach-fuer-das-team"
 date: 2023-07-17T15:36:59
 updated: 2023-07-17T15:47:21

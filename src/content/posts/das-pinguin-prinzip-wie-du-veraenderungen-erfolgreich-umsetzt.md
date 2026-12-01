@@ -1,5 +1,6 @@
 ---
 title: "Das Pinguin-Prinzip: Wie Du Veränderungen erfolgreich umsetzt"
+seoTitle: "Das Pinguin-Prinzip: Veränderungen erfolgreich umsetzen"
 slug: "das-pinguin-prinzip-wie-du-veraenderungen-erfolgreich-umsetzt"
 date: 2024-01-02T14:52:40
 description: "Stell dir vor, du könntest dein Team so sicher durch Veränderungen führen wie Pinguine durchs Eis. (Pinguin-Prinzip von John P. Kotter)"

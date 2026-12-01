@@ -1,6 +1,6 @@
 ---
 title: "Funktionieren eure OKRs? Fünf Fragen für Führungskräfte"
-seoTitle: "OKR-Programm prüfen: Fünf Fragen, die Führungskräfte stellen sollten"
+seoTitle: "OKR-Programm prüfen: Fünf Fragen für Führungskräfte"
 slug: "okr-programm-fuenf-fragen"
 date: 2026-10-10T10:00:00
 description: "Ob ein OKR-Programm wirkt, zeigt sich nicht im Tool, sondern im Alltag. Mit diesen fünf Fragen prüfst du als Führungskraft, ob eure OKRs die Strategie wirklich voranbringen."

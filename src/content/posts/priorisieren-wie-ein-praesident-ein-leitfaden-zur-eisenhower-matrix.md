@@ -1,5 +1,6 @@
 ---
 title: "Priorisieren wie ein Präsident: Ein Leitfaden zur Eisenhower-Matrix"
+seoTitle: "Eisenhower-Matrix: Priorisieren wie ein Präsident"
 slug: "priorisieren-wie-ein-praesident-ein-leitfaden-zur-eisenhower-matrix"
 date: 2023-06-19T16:09:54
 updated: 2024-04-23T14:17:39

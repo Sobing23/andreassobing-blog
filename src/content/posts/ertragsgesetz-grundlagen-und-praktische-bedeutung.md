@@ -1,6 +1,6 @@
 ---
 title: "Ertragsgesetz: Das Gesetz der abnehmenden Erträge erklärt"
-seoTitle: "Ertragsgesetz und Diminishing Returns: Phasen, Formel, Beispiele"
+seoTitle: "Ertragsgesetz: Phasen, Formel und Beispiele"
 slug: "ertragsgesetz-grundlagen-und-praktische-bedeutung"
 date: 2025-01-07T23:17:08
 updated: 2026-10-20T12:00:00

@@ -1,5 +1,6 @@
 ---
 title: "Effektive Cold E-Mails: Wie Du Antworten von Beschäftigten erhältst"
+seoTitle: "Cold E-Mails: So bekommst du Antworten von Vielbeschäftigten"
 slug: "effektive-cold-e-mails-wie-du-antworten-von-beschaeftigten-erhaeltst"
 date: 2023-12-18T17:15:56
 updated: 2023-12-18T17:17:50

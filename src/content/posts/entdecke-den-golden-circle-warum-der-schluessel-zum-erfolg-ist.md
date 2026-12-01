@@ -1,5 +1,6 @@
 ---
 title: "Entdecke den Golden Circle: Warum der Schlüssel zum Erfolg ist"
+seoTitle: "Golden Circle: Warum das Warum zählt"
 slug: "entdecke-den-golden-circle-warum-der-schluessel-zum-erfolg-ist"
 date: 2023-05-08T12:28:33
 updated: 2023-05-08T16:17:21

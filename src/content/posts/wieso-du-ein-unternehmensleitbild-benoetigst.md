@@ -3,7 +3,7 @@ title: "Unternehmensleitbild: Ziele, Bestandteile und Erstellung"
 slug: "wieso-du-ein-unternehmensleitbild-benoetigst"
 date: 2021-12-23T15:59:33
 updated: 2026-10-20T12:00:00
-seoTitle: "Unternehmensleitbild erstellen: Ziele, Bestandteile und Vorgehen"
+seoTitle: "Unternehmensleitbild erstellen: Bestandteile und Vorgehen"
 description: "Was ein Unternehmensleitbild ist, welche Ziele es nach innen und außen verfolgt, woraus es besteht und wie du es Schritt für Schritt entwickelst und schreibst."
 image: "/wp-content/uploads/2021/12/compass-g5447ab14a_1280.jpg"
 category: "strategie"

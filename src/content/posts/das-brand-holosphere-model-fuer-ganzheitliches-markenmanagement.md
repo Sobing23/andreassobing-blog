@@ -1,5 +1,6 @@
 ---
 title: "Das Brand Holosphere Model für ganzheitliches Markenmanagement"
+seoTitle: "Brand Holosphere Model: Ganzheitliches Markenmanagement"
 slug: "das-brand-holosphere-model-fuer-ganzheitliches-markenmanagement"
 date: 2024-05-23T15:04:05
 description: "Das Brand Holosphere Model bietet dir eine umfassende Methode, um deine Marke in all ihren Facetten zu verstehen und effektiv zu managen."
