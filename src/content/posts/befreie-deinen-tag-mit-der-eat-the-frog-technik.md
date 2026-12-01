@@ -83,4 +83,7 @@ Mein Rat: Nutze Eat the Frog als Startregel für den Tag und kombiniere sie mit 
 
 Weitere Methoden gegen Aufschieben und für mehr Fokus findest du im Handbuch-Kapitel [Arbeitsweisen und Produktivität](/thema/produktivitaet/).
 
+
+Wie Wenn-dann-Pläne helfen, unangenehme Aufgaben wirklich anzufangen, steht im Artikel [Motiviert bleiben](/motivation-was-wirklich-hilft/).
+
 *Quellen: [Quote Investigator: Eat a Live Frog Every Morning](https://quoteinvestigator.com/2013/04/03/eat-frog/), [Berrett-Koehler: Eat That Frog, Leseprobe](https://www.bkconnection.com/static/Eat-That-Frog-EXCERPT.pdf), [Brian Tracy bei AMA: Create Your Daily To-Do List](https://www.amanet.org/articles/create-your-daily-andquot-to-doandquot-list/), [WorldCat: Eat that frog (2001)](https://search.worldcat.org/oclc/45667835)*

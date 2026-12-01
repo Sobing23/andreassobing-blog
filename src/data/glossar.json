@@ -2812,6 +2812,18 @@
   "buchstabe": "I"
  },
  {
+  "begriff": "Implementation Intention (Wenn-dann-Plan)",
+  "definition": "Von Peter Gollwitzer erforschte Planungsform: Wenn Situation X eintritt, dann tue ich Y. Eine Meta-Analyse über 94 Studien fand eine deutlich bessere Zielerreichung als bei bloßen Vorsätzen.",
+  "artikel": [
+   {
+    "slug": "motivation-was-wirklich-hilft",
+    "titel": "Motiviert bleiben: Was die Forschung zu populären Motivationstipps sagt"
+   }
+  ],
+  "anker": "implementation-intention",
+  "buchstabe": "I"
+ },
+ {
   "begriff": "Inbound E-Mail-Marketing",
   "definition": "Beim Inbound E-Mail-Marketing gewinnst du Kunden durch wertvolle Inhalte und Erlebnisse, etwa Newsletter oder Rabattcodes für bestehende Kunden. Die E-Mails richten sich an Interessenten, die bereits Interesse gezeigt haben. Der Listenaufbau dauert länger, ist aber zielgerichteter und kostengünstiger.",
   "artikel": [
@@ -2881,6 +2893,18 @@
    }
   ],
   "anker": "internationale-marktsegmentierung",
+  "buchstabe": "I"
+ },
+ {
+  "begriff": "Intrinsische und extrinsische Motivation",
+  "definition": "Intrinsische Motivation entsteht aus der Tätigkeit selbst, weil sie interessant ist oder Freude macht. Extrinsische Motivation entsteht durch Folgen außerhalb der Tätigkeit, etwa Geld, Lob oder Druck. Erwartete Belohnungen können intrinsische Motivation schwächen.",
+  "artikel": [
+   {
+    "slug": "motivation-was-wirklich-hilft",
+    "titel": "Motiviert bleiben: Was die Forschung zu populären Motivationstipps sagt"
+   }
+  ],
+  "anker": "intrinsische-und-extrinsische-motivation",
   "buchstabe": "I"
  },
  {
@@ -4654,6 +4678,10 @@
    {
     "slug": "mit-ppp-planst-du-optimal-die-woche",
     "titel": "Mit PPP planst du optimal die Woche"
+   },
+   {
+    "slug": "motivation-was-wirklich-hilft",
+    "titel": "Motiviert bleiben: Was die Forschung zu populären Motivationstipps sagt"
    }
   ],
   "anker": "ppp",
@@ -4941,6 +4969,18 @@
    }
   ],
   "anker": "profit-on-ad-spend",
+  "buchstabe": "P"
+ },
+ {
+  "begriff": "Progress Principle",
+  "definition": "Befund von Teresa Amabile und Steven Kramer aus knapp 12.000 Arbeitstagebüchern: Das Gefühl, bei sinnvoller Arbeit voranzukommen, hat den größten positiven Einfluss auf Stimmung und Motivation, auch bei kleinen Schritten.",
+  "artikel": [
+   {
+    "slug": "motivation-was-wirklich-hilft",
+    "titel": "Motiviert bleiben: Was die Forschung zu populären Motivationstipps sagt"
+   }
+  ],
+  "anker": "progress-principle",
   "buchstabe": "P"
  },
  {
@@ -5548,6 +5588,18 @@
   "buchstabe": "S"
  },
  {
+  "begriff": "Selbstbestimmungstheorie",
+  "definition": "Motivationstheorie von Edward Deci und Richard Ryan. Sie führt Motivation auf drei psychologische Grundbedürfnisse zurück: Autonomie, Kompetenz und Verbundenheit. Werden sie erfüllt, entsteht eher dauerhafte, aus der Sache kommende Motivation.",
+  "artikel": [
+   {
+    "slug": "motivation-was-wirklich-hilft",
+    "titel": "Motiviert bleiben: Was die Forschung zu populären Motivationstipps sagt"
+   }
+  ],
+  "anker": "selbstbestimmungstheorie",
+  "buchstabe": "S"
+ },
+ {
   "begriff": "SEO (Search Engine Optimization)",
   "definition": "SEO, also Suchmaschinenoptimierung, umfasst alle Maßnahmen, mit denen eine Website in den organischen Suchergebnissen von Suchmaschinen besser platziert wird. Organische Ergebnisse sind die unbezahlten Treffer nach einer Suchanfrage. Je weiter oben eine Seite steht, desto wahrscheinlicher klicken Nutzer darauf.",
   "artikel": [
@@ -5702,6 +5754,10 @@
    {
     "slug": "die-fuenf-kriterien-von-smart-zielen",
     "titel": "SMART-Ziele: Die fünf Kriterien, Beispiele und das Verhältnis zu OKR"
+   },
+   {
+    "slug": "motivation-was-wirklich-hilft",
+    "titel": "Motiviert bleiben: Was die Forschung zu populären Motivationstipps sagt"
    }
   ],
   "anker": "smart-ziele",
@@ -6857,6 +6913,18 @@
    }
   ],
   "anker": "wiederkaufrate",
+  "buchstabe": "W"
+ },
+ {
+  "begriff": "WOOP-Methode",
+  "definition": "Methode von Gabriele Oettingen in vier Schritten: Wish (Wunsch), Outcome (bestes Ergebnis), Obstacle (Hindernis), Plan (Wenn-dann-Plan). Sie verbindet mentales Kontrastieren mit Implementation Intentions.",
+  "artikel": [
+   {
+    "slug": "motivation-was-wirklich-hilft",
+    "titel": "Motiviert bleiben: Was die Forschung zu populären Motivationstipps sagt"
+   }
+  ],
+  "anker": "woop",
   "buchstabe": "W"
  },
  {

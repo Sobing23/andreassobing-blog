@@ -96,4 +96,7 @@ Zwei Schwächen sehe ich in der Praxis. Erstens verführt das M dazu, nur das zu
 
 Mein Rat: Nutze SMART als Prüfliste für jedes Key Result und jedes Projektziel. Stell aber immer zuerst die Frage, warum das Ziel wichtig ist. Weitere Artikel zu Zielen und Planung findest du im Handbuch-Kapitel [Strategie und Planung](/thema/strategie/).
 
+
+Warum anspruchsvolle Ziele besser wirken als bloß erreichbare, steht im Artikel [Motiviert bleiben](/motivation-was-wirklich-hilft/).
+
 *Quellen: [Wikipedia: SMART criteria](https://en.wikipedia.org/wiki/SMART_criteria), [What Matters: OKRs and SMART goals](https://www.whatmatters.com/resources/okrs-smart-goals-difference-between)*

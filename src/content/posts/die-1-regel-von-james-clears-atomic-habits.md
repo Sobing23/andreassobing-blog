@@ -35,3 +35,5 @@ Die 1%-Regel ist eine einfache, aber sehr effektive Methode, um gute Gewohnheite
 Insgesamt ist die 1%-Regel ein wertvolles Konzept, das uns daran erinnert, dass kleine Veränderungen große Auswirkungen haben können, wenn sie konsequent umgesetzt werden. Wer sich jeden Tag um nur 1 % verbessert, kann langfristig große Erfolge erzielen und sein Leben in die gewünschte Richtung lenken.
 
 Kennst du das Buch [Shoe Dog](/shoe-dog-eine-geschichte-ueber-die-gruendung-von-nike/) über den Nike Gründer Phil Knight?
+
+Was die Forschung zu Motivation und Wenn-dann-Plänen sagt, fasse ich im Artikel [Motiviert bleiben](/motivation-was-wirklich-hilft/) zusammen.
