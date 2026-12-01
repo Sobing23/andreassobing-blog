@@ -70,3 +70,5 @@ Häufig betrachten wir unsere Marketingstrategien aus der Perspektive des Untern
 Die Anwendung von Erkenntnissen aus Psychologie, Neurologie und Hirnforschung im Marketing birgt ein enormes Potenzial. Von der Schematherapie bis zu Persönlichkeitsmodellen - die Möglichkeiten sind vielfältig.
 
 Der [Artikel der Websiteboosting](https://www.websiteboosting.com/magazin/75/neuromarketing-20-psychotherapie-fuer-websites-und-marketing.html) hat mich inspiriert. Hier habe ich noch einen [weiteren spannenden Artikel](/neurorhetorik-dein-schweizer-taschenmesser-fuer-effektive-websites/) von mir.
+
+Mehr dazu im Artikel [Duftmarketing](/duftmarketing-als-unterschaetztes-werkzeug/).

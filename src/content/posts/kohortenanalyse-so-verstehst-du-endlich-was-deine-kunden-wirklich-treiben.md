@@ -139,3 +139,5 @@ Die Kohortenanalyse ist kein Hexenwerk. Sie hilft dir einfach dabei, deine Kunde
 - *HubSpot Blog – Leitfaden für Customer Retention*
 
 Sieh dir auch diesen Beitrag von mir an: [Nutze den Wert deiner Produkte durch Value Based Pricing](/nutze-den-wert-deiner-produkte-durch-value-based-pricing/)
+
+Mehr dazu im Artikel [Daten analysieren und interpretieren](/analyse-und-interpretation-von-daten/).

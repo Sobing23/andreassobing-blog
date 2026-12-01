@@ -82,6 +82,8 @@ Der Productboard-Beitrag stellt die Methode durchweg positiv dar. Es gibt aber e
 
 **Das Ergebnis hängt von den Menschen ab.** Wer fragt, findet nur Ursachen, die er sich vorstellen kann. Zwei Teams kommen beim selben Problem leicht zu verschiedenen Ergebnissen. Und wer am lautesten spricht, bestimmt oft den Pfad.
 
+Mehr dazu im Artikel [PDCA-Zyklus](/der-pdca-zyklus-ein-rundgang-durch-kontinuierliche-verbesserung/).
+
 ## Was ich davon halte
 
 Für die meisten Probleme im Marketing ist die 5-Why-Methode ein gutes Werkzeug. Sie ist schnell, braucht keine Vorbereitung und zwingt ein Team, über die erste naheliegende Erklärung hinauszudenken. Gerade im Marketing, wo bei sinkenden Zahlen oft sofort an Kampagne, Text oder Budget geschraubt wird, ist das viel wert.

@@ -41,3 +41,5 @@ Stell dir vor, du bist Manager in einem Produktionsbetrieb:
 ## Schlussfolgerung
 
 Du erhältst einen Einblick in die tatsächlichen Arbeitsabläufe und erkennst, wo es Verbesserungsmöglichkeiten gibt. Dabei geht es nicht nur darum, Probleme zu identifizieren, sondern auch darum, sich mit den Mitarbeitern zu vernetzen und eine Kultur der kontinuierlichen Verbesserung zu fördern. Wann steht der nächste Gemba Walk an?
+
+Mehr dazu im Artikel [PDCA-Zyklus](/der-pdca-zyklus-ein-rundgang-durch-kontinuierliche-verbesserung/).

@@ -50,3 +50,5 @@ Ein unverwechselbares Branding entsteht, wenn alle Elemente harmonisch zusammens
 Achte darauf, dass all diese Elemente zueinander passen und ein stimmiges Gesamtbild ergeben – so hinterlässt du einen bleibenden Eindruck und hebst dich deutlich von der Konkurrenz ab.
 
 Sieh dir auch diesen Beitrag an: [Die 90-90-1-Regel](/die-90-90-1-regel/)
+
+Mehr dazu im Artikel [Duftmarketing](/duftmarketing-als-unterschaetztes-werkzeug/).

@@ -115,6 +115,8 @@ Die erste Frage ist die billigste und die am meisten unterschätzte. Sie zeigt m
 
 **Kritik wird nicht gehört.** Auch schlechte Erfahrungen werden weitererzählt. Wer Beschwerden schnell und großzügig löst, kann aus einem Kritiker einen Fürsprecher machen.
 
+Mehr dazu im Artikel [Paid, Owned und Earned Media](/unterschiede-zwischen-paid-owned-und-earned-media/).
+
 ## Was ich davon halte
 
 Empfehlungen sind für viele kleine und mittlere Unternehmen ein wichtiger Weg zu neuen Kunden, und zugleich oft der, in den am wenigsten Arbeit fließt. Das liegt daran, dass sie niemandem gehören. Es gibt ein Budget für Anzeigen und eines für die Website, aber selten jemanden, der dafür zuständig ist, dass Kunden etwas zu erzählen haben.

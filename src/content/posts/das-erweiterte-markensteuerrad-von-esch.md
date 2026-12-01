@@ -87,3 +87,5 @@ Das erweiterte Markensteuerrad von Esch bietet einen umfassenden Rahmen, um die 
 | Markenbild | Die visuelle Darstellung der Marke, einschließlich Logo, Farben und Designelemente. |
 
 Weitere Infos dazu findest du bei [Content Hochzwei](https://c-hochzwei.com/2021/01/02/markenidentitaetsmodelle-eine-uebersicht/). Sieh dir auch diesen Beitrag von mir an: [Die Magie des Storytellings: Lerne von Disney](/die-magie-des-storytellings-lerne-von-disney/)
+
+Mehr dazu im Artikel [Markenleuchtturm](/der-markenleuchtturm-fuer-eine-starke-markenfuehrung/).

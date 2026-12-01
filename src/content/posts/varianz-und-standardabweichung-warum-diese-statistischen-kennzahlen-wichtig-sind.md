@@ -69,3 +69,5 @@ Typische Fehler:
 - Einen einzelnen Ausreißer für einen Trend halten.
 - Die Formeln für Stichprobe und Grundgesamtheit verwechseln. Für Kampagnendaten passt meist die Stichprobenformel.
 - Die Standardabweichung bei sehr schiefen Verteilungen wie Warenkorbwerten allein deuten, ohne auf den Median zu schauen.
+
+Mehr dazu im Artikel [Daten analysieren und interpretieren](/analyse-und-interpretation-von-daten/).

@@ -59,3 +59,5 @@ Laut einer Studie des Content Marketing Institutes setzen 91% der B2B Marketer C
 ## Fazit
 
 Das Content-Marketing-Modell ist Dein Kompass in der Welt des digitalen Contents. Es hilft Dir, den richtigen Content für die richtige Zielgruppe zur richtigen Zeit zu erstellen. Wenn Du diese Prinzipien befolgst, steht Deinem Erfolg im Content-Marketing nichts mehr im Weg.
+
+Mehr dazu im Artikel [Paid, Owned und Earned Media](/unterschiede-zwischen-paid-owned-und-earned-media/).

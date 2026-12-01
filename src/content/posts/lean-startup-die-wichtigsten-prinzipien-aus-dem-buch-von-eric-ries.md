@@ -148,3 +148,5 @@ Die Anwendung der Lean Startup Methode bietet mehrere Vorteile:
 Das Lean-Startup-Modell bietet einen flexiblen, datengetriebenen Ansatz für die Gründung und Weiterentwicklung von Unternehmen. Besonders für BWL- und VWL-Studierende ist es wichtig, die Prinzipien dieses Modells zu verstehen, da es moderne Ansätze wie Experimentieren, Kundenfeedback und iterative Entwicklung mit traditionellen Geschäftsmodellen verbindet.
 
 Durch schnelle, empirische Tests und die ständige Anpassung an Kundenbedürfnisse können Unternehmen nicht nur ihre Produkte und Dienstleistungen verbessern, sondern auch ihre Chancen auf langfristigen Erfolg maximieren.
+
+Mehr dazu im Artikel [PDCA-Zyklus](/der-pdca-zyklus-ein-rundgang-durch-kontinuierliche-verbesserung/).

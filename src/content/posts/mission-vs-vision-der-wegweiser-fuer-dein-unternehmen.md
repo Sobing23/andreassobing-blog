@@ -162,3 +162,5 @@ Glaubwürdigkeit ist der wichtigste Grundsatz für Mission und Vision. Sie entst
 Mission und Vision sind mehr als Worte auf Papier. Sie sind das Fundament, auf dem dein Unternehmen aufbaut, und prägen Strategie, Kultur und Zukunft. Die Vision beschreibt das Ziel, die Mission den Weg dorthin. Werte und Leitbild ergänzen beide. Achte darauf, dass sie inspirierend, kundenorientiert, glaubwürdig und zukunftsweisend sind. Überlege als nächsten Schritt, wie du Mission und Vision in deinem Unternehmen klarer fassen und im Alltag umsetzen kannst.
 
 Weitere Informationen zum Thema findest du bei [Quantive](https://quantive.com/resources/articles/mission-vs-vision).
+
+Mehr dazu im Artikel [Markenleuchtturm](/der-markenleuchtturm-fuer-eine-starke-markenfuehrung/).

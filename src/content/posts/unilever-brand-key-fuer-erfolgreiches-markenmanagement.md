@@ -243,3 +243,5 @@ Der Markt und die Bedürfnisse der Kunden ändern sich ständig. Sei flexibel un
 Der Unilever Brand Key ist ein wertvolles Werkzeug für die Entwicklung einer starken Markenstrategie. Indem du die neun Elemente des Brand Keys sorgfältig analysierst und definierst, kannst du eine klare und konsistente Markenidentität schaffen. Nutze diesen Leitfaden, um den Unilever Brand Key in deinem Unternehmen erfolgreich anzuwenden und deine Marke langfristig zu stärken.
 
 Sieh dir auch diesen  Beitrag von mir an: [Die Rolle des Scrum Masters im Detail: Ein Coach für das Team](/die-rolle-des-scrum-masters-im-detail-ein-coach-fuer-das-team/)
+
+Mehr dazu im Artikel [Markenleuchtturm](/der-markenleuchtturm-fuer-eine-starke-markenfuehrung/).

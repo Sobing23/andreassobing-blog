@@ -47,3 +47,5 @@ Es gibt einige wichtige Dinge, die du bei der Anwendung von Statistiken in deine
 **Interpretiere deine Ergebnisse sorgfältig**: Auch wenn eine statistische Analyse signifikante Ergebnisse liefert, bedeutet das nicht unbedingt, dass deine Hypothese richtig ist. Es ist wichtig, deine Ergebnisse im Kontext zu betrachten und andere mögliche Erklärungen in Betracht zu ziehen.
 
 Kennst du bereits das [CCC-Modell](/das-ccc-modell-ein-schluessel-zum-verstaendnis-kultureller-unterschiede/)? Dies hilft dir kulturelle Unterschiede im Marketing zu verstehen.
+
+Mehr dazu im Artikel [Daten analysieren und interpretieren](/analyse-und-interpretation-von-daten/).

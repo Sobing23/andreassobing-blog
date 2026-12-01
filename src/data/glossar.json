@@ -469,11 +469,11 @@
  },
  {
   "begriff": "AIDA-Formel",
-  "definition": "Die AIDA-Formel ist ein Marketingprinzip, das die vier Schritte beschreibt, die ein Kunde bei einer Kaufentscheidung durchläuft: Attention (Aufmerksamkeit), Interest (Interesse), Desire (Verlangen) und Action (Handlung). Sie zeigt, wie du Aufmerksamkeit in Interesse, Verlangen und schließlich einen Kauf verwandelst.",
+  "definition": "Das AIDA-Modell beschreibt vier Stufen, die eine Werbebotschaft auslösen soll: Attention (Aufmerksamkeit), Interest (Interesse), Desire (Wunsch) und Action (Handlung). Die Abkürzung ist seit 1921 belegt, die Idee geht auf Werbe- und Verkaufsformeln um 1900 zurück.",
   "artikel": [
    {
     "slug": "die-aida-formel-dein-schluessel-zum-erfolgreichen-marketing",
-    "titel": "Die AIDA-Formel: Phasen, Beispiel und Erweiterungen wie AIDAS"
+    "titel": "AIDA-Modell: Phasen, Herkunft, Beispiele und Grenzen der AIDA-Formel"
    }
   ],
   "anker": "aida-formel",
@@ -485,7 +485,7 @@
   "artikel": [
    {
     "slug": "die-aida-formel-dein-schluessel-zum-erfolgreichen-marketing",
-    "titel": "Die AIDA-Formel: Phasen, Beispiel und Erweiterungen wie AIDAS"
+    "titel": "AIDA-Modell: Phasen, Herkunft, Beispiele und Grenzen der AIDA-Formel"
    }
   ],
   "anker": "aidas-modell",
@@ -1653,11 +1653,11 @@
  },
  {
   "begriff": "Datenanalyse",
-  "definition": "Die Datenanalyse bezeichnet den systematischen Prozess der Untersuchung, Bereinigung und Modellierung von Daten, um aussagekräftige Informationen zu gewinnen. Ziele sind unter anderem, Muster und Trends zu erkennen, Hypothesen zu prüfen und Prognosen zu erstellen. Man unterscheidet quantitative und qualitative Datenanalyse.",
+  "definition": "Datenanalyse ist das Ordnen, Bereinigen, Zusammenfassen und Untersuchen von Daten, um Fragen zu beantworten. Man unterscheidet beschreibende, erklärende, vorhersagende und empfehlende Analysen. Die Interpretation ordnet die Ergebnisse anschließend ein.",
   "artikel": [
    {
     "slug": "analyse-und-interpretation-von-daten",
-    "titel": "Analyse und Interpretation von Daten"
+    "titel": "Daten analysieren und interpretieren: Vorgehen, Methoden und typische Denkfehler"
    }
   ],
   "anker": "datenanalyse",
@@ -1725,11 +1725,11 @@
  },
  {
   "begriff": "Desk Research (Sekundärforschung)",
-  "definition": "Desk Research bezeichnet die Sammlung und Analyse bereits vorhandener Daten, etwa aus Studien, Branchenberichten oder Artikeln. Statt eigene Daten zu erheben, nutzt du Informationen, die andere bereits veröffentlicht haben. Sie ist oft der erste Schritt in einem Forschungsprojekt.",
+  "definition": "Desk Research ist die Auswertung bereits vorhandener Daten, die jemand anderes für einen anderen Zweck erhoben hat, etwa amtliche Statistik, Verbandsstudien, Geschäftsberichte oder eigene Kundendaten. Sie ist schneller und günstiger als Feldforschung.",
   "artikel": [
    {
     "slug": "desk-research-und-field-research-im-vergleich",
-    "titel": "Desk Research und Field Research im Vergleich"
+    "titel": "Desk Research und Field Research: Definition, Methoden und Vergleich"
    }
   ],
   "anker": "desk-research",
@@ -1893,11 +1893,11 @@
  },
  {
   "begriff": "Duftmarketing",
-  "definition": "Duftmarketing ist eine subtile Art, mit Kunden zu kommunizieren, indem Düfte das Thema und den Wert einer Marke vermitteln. Unterschieden werden vier Hauptarten: Duft-Billboards, thematische Düfte, Umgebungsdüfte und Signaturdüfte.",
+  "definition": "Duftmarketing ist der gezielte Einsatz von Düften, um die Wahrnehmung eines Ortes, eines Produkts oder einer Marke zu beeinflussen, etwa als Raumduft im Laden oder als eigener Markenduft. Studien zeigen kleine bis mittlere Effekte, vor allem bei passenden und einfachen Düften.",
   "artikel": [
    {
     "slug": "duftmarketing-als-unterschaetztes-werkzeug",
-    "titel": "Duftmarketing als unterschätztes Werkzeug"
+    "titel": "Duftmarketing: Wie Raumduft und Duftbranding wirken und wann sie schaden"
    }
   ],
   "anker": "duftmarketing",
@@ -2281,11 +2281,11 @@
  },
  {
   "begriff": "Field Research (Primärforschung)",
-  "definition": "Bei der Feldforschung, auch Primärforschung genannt, werden neue Daten gesammelt. Man geht dafür ins Feld, an einen physischen Ort oder auf eine Online-Plattform, und erhebt selbst Informationen, etwa durch Befragungen, Beobachtungen, Experimente oder Interviews.",
+  "definition": "Field Research ist die Erhebung neuer Daten für eine eigene Fragestellung, etwa durch Befragungen, Interviews, Fokusgruppen, Beobachtungen oder Experimente. Sie ist genauer als Desk Research, aber teurer und langsamer.",
   "artikel": [
    {
     "slug": "desk-research-und-field-research-im-vergleich",
-    "titel": "Desk Research und Field Research im Vergleich"
+    "titel": "Desk Research und Field Research: Definition, Methoden und Vergleich"
    }
   ],
   "anker": "field-research",
@@ -2469,6 +2469,18 @@
    }
   ],
   "anker": "geschaftsstrategie",
+  "buchstabe": "G"
+ },
+ {
+  "begriff": "Gesetz von Little",
+  "definition": "Das Gesetz von Little verbindet drei Größen eines Arbeitsflusses: Die durchschnittliche Durchlaufzeit entspricht der durchschnittlichen Menge angefangener Arbeit geteilt durch den Durchsatz. Es erklärt, warum WIP-Limits Aufgaben schneller fertig werden lassen.",
+  "artikel": [
+   {
+    "slug": "kanban-optimiert-deinen-arbeitsfluss",
+    "titel": "Kanban: Prinzipien, Board, WIP-Limits und Kennzahlen einfach erklärt"
+   }
+  ],
+  "anker": "gesetz-von-little",
   "buchstabe": "G"
  },
  {
@@ -3009,11 +3021,11 @@
  },
  {
   "begriff": "Kanban",
-  "definition": "Kanban ist eine agile Methode zur Optimierung von Arbeitsabläufen in Teams, die auf der visuellen Darstellung von Aufgaben, transparenter Kommunikation und kontinuierlicher Verbesserung beruht. Aufgaben werden als Karten auf einem Board durch Spalten wie To-Do, In Arbeit und Erledigt bewegt. So werden Engpässe früh sichtbar.",
+  "definition": "Kanban ist eine Methode, um Arbeit auf einem Board sichtbar zu machen und ihren Fluss zu steuern. Kern ist die Begrenzung gleichzeitig angefangener Aufgaben (WIP-Limit). Ursprünglich aus dem Toyota-Produktionssystem, für Wissensarbeit vor allem von David J. Anderson übertragen.",
   "artikel": [
    {
     "slug": "kanban-optimiert-deinen-arbeitsfluss",
-    "titel": "Kanban optimiert deinen Arbeitsfluss"
+    "titel": "Kanban: Prinzipien, Board, WIP-Limits und Kennzahlen einfach erklärt"
    }
   ],
   "anker": "kanban",
@@ -3625,11 +3637,11 @@
  },
  {
   "begriff": "Markenleuchtturm",
-  "definition": "Ein Konzept, das hilft, die zentralen Werte und die Vision einer Marke zu definieren und zu kommunizieren. Er dient als Orientierungspunkt für Marketingaktivitäten und Unternehmensentscheidungen. Seine Elemente sind Vision, Mission, Werte, Positionierung und Markenversprechen.",
+  "definition": "Ein Markenleuchtturm fasst auf einer Seite zusammen, wofür eine Marke steht: Vision, Mission, Werte, Positionierung, Markenversprechen und die Belege dafür. Die Metapher geht auf die Lighthouse Identity von Adam Morgan zurück.",
   "artikel": [
    {
     "slug": "der-markenleuchtturm-fuer-eine-starke-markenfuehrung",
-    "titel": "Der Markenleuchtturm für eine starke Markenführung"
+    "titel": "Markenleuchtturm: Elemente, Vorlage und Beispiele für eine klare Markenführung"
    }
   ],
   "anker": "markenleuchtturm",
@@ -4449,11 +4461,11 @@
  },
  {
   "begriff": "Paid, Owned und Earned Media",
-  "definition": "Paid, Owned und Earned Media sind die drei Säulen einer integrierten Marketingstrategie. Paid Media umfasst bezahlte Verbreitung wie Anzeigen oder PPC-Werbung, Owned Media die Kanäle, die dein Unternehmen besitzt und kontrolliert, etwa Website, Blog oder Newsletter. Earned Media ist die Aufmerksamkeit, die du durch Interaktion mit deiner Zielgruppe erhältst, zum Beispiel durch Mundpropaganda, Rezensionen oder Medienberichte.",
+  "definition": "Paid, Owned und Earned Media teilen Kanäle danach ein, wer sie kontrolliert und bezahlt: Paid Media sind bezahlte Werbung, Owned Media eigene Kanäle wie Website und Newsletter, Earned Media verdiente Aufmerksamkeit wie Presseberichte, Bewertungen und Empfehlungen.",
   "artikel": [
    {
     "slug": "unterschiede-zwischen-paid-owned-und-earned-media",
-    "titel": "Unterschiede zwischen Paid, Owned und Earned Media"
+    "titel": "Paid, Owned und Earned Media: Unterschiede, Beispiele und das Zusammenspiel"
    }
   ],
   "anker": "paid-owned-und-earned-media",
@@ -4549,11 +4561,11 @@
  },
  {
   "begriff": "PDCA-Zyklus (Plan-Do-Check-Act)",
-  "definition": "Ein systematischer Ansatz zur Problemlösung und kontinuierlichen Verbesserung in vier Schritten: Planen, Durchführen, Überprüfen und Handeln. Du planst eine Änderung, setzt sie um, prüfst die Ergebnisse und führst sie bei Erfolg dauerhaft ein.",
+  "definition": "Der PDCA-Zyklus ist ein Verfahren für schrittweise Verbesserung in vier Phasen: Plan, Do, Check, Act. Er geht auf Shewhart (1939) und Deming (1950) zurück, die Fassung PDCA entstand 1951 in Japan. Deming selbst bevorzugte PDSA mit „Study“ statt „Check“.",
   "artikel": [
    {
     "slug": "der-pdca-zyklus-ein-rundgang-durch-kontinuierliche-verbesserung",
-    "titel": "Der PDCA-Zyklus: Ein Rundgang durch kontinuierliche Verbesserung"
+    "titel": "PDCA-Zyklus: Definition, Herkunft, Beispiel und Vorlage für die Praxis"
    },
    {
     "slug": "five-whys-methode-ursachen-finden",
@@ -4597,6 +4609,18 @@
    }
   ],
   "anker": "personal-branding-canvas",
+  "buchstabe": "P"
+ },
+ {
+  "begriff": "PESO-Modell",
+  "definition": "Das PESO-Modell erweitert Paid, Owned und Earned Media um Shared Media, also Inhalte, die in sozialen Netzwerken geteilt und weitergetragen werden. Bekannt gemacht hat es vor allem die PR-Beraterin Gini Dietrich.",
+  "artikel": [
+   {
+    "slug": "unterschiede-zwischen-paid-owned-und-earned-media",
+    "titel": "Paid, Owned und Earned Media: Unterschiede, Beispiele und das Zusammenspiel"
+   }
+  ],
+  "anker": "peso-modell",
   "buchstabe": "P"
  },
  {
@@ -5232,6 +5256,18 @@
   "buchstabe": "R"
  },
  {
+  "begriff": "Reasons to Believe",
+  "definition": "Reasons to Believe sind Belege, die ein Markenversprechen glaubwürdig machen, etwa eine besondere Herstellung, eine Garantie, eine Auszeichnung oder eine messbare Leistung. Ohne sie bleibt ein Versprechen eine Behauptung.",
+  "artikel": [
+   {
+    "slug": "der-markenleuchtturm-fuer-eine-starke-markenfuehrung",
+    "titel": "Markenleuchtturm: Elemente, Vorlage und Beispiele für eine klare Markenführung"
+   }
+  ],
+  "anker": "reasons-to-believe",
+  "buchstabe": "R"
+ },
+ {
   "begriff": "Rebranding",
   "definition": "Rebranding ist der Prozess der Neugestaltung und Neupositionierung einer Marke. Es kann so einfach sein wie eine Änderung des Logos oder so umfassend wie das komplette Überdenken von Markenidentität, Unternehmenswerten und Kommunikationsstrategie.",
   "artikel": [
@@ -5713,6 +5749,18 @@
    }
   ],
   "anker": "silent-meeting",
+  "buchstabe": "S"
+ },
+ {
+  "begriff": "Simpson-Paradox",
+  "definition": "Das Simpson-Paradox beschreibt, dass sich ein Zusammenhang umkehren kann, wenn man Gruppen zusammenfasst. Eine Kampagne kann in jeder Teilgruppe besser abschneiden und insgesamt trotzdem schlechter, weil sich die Gruppen unterschiedlich zusammensetzen.",
+  "artikel": [
+   {
+    "slug": "analyse-und-interpretation-von-daten",
+    "titel": "Daten analysieren und interpretieren: Vorgehen, Methoden und typische Denkfehler"
+   }
+  ],
+  "anker": "simpson-paradox",
   "buchstabe": "S"
  },
  {

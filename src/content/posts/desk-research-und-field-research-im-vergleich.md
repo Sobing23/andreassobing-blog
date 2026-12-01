@@ -1,53 +1,98 @@
 ---
-title: "Desk Research und Field Research im Vergleich"
+title: "Desk Research und Field Research: Definition, Methoden und Vergleich"
+seoTitle: "Desk Research und Field Research: Definition, Vergleich"
 slug: "desk-research-und-field-research-im-vergleich"
 date: 2023-06-29T13:34:51
-updated: 2023-09-27T17:41:53
-description: "Du hast sicher schon einmal von Desk Research und Field Research gehört, aber was bedeutet das eigentlich und worin unterscheiden sie sich?"
-image: "/wp-content/uploads/2023/06/books-5937823_6401.jpg"
+updated: 2026-12-01T17:00:00
+description: "Desk Research und Field Research einfach erklärt: Definitionen, Quellen und Methoden, Vor- und Nachteile im Vergleich, ein Vorgehen in fünf Schritten und ein Beispiel aus der Marktforschung."
+image: "/wp-content/uploads/2026/12/desk-field-research-titelbild.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/1a037bf2bee4482bbf15a0f8c75423c3"
 wpId: 4832
+tags:
+  - "Marktforschung"
+  - "Desk Research"
+  - "Sekundärforschung"
+  - "Primärforschung"
 ---
 
-Du hast sicher schon einmal von Desk Research und Field Research gehört, aber was bedeutet das eigentlich und worin unterscheiden sie sich? In diesem Artikel werden wir diese Fragen beantworten und dir zeigen, wie du diese Methoden in deiner eigenen Forschung anwenden kannst.
+**Desk Research** (Sekundärforschung, Schreibtischforschung) ist die Auswertung von Daten und Informationen, die bereits existieren, weil jemand anderes sie für einen anderen Zweck erhoben hat. **Field Research** (Feldforschung, Primärforschung) ist die Erhebung neuer Daten für die eigene Fragestellung, etwa durch Befragungen, Interviews, Beobachtungen oder Experimente.
 
-## Was ist Desk Research?
-
-Desk Research, auch Sekundärforschung genannt, bezieht sich auf die Sammlung und Analyse bereits vorhandener Daten. Anstatt eigene Daten zu erheben, nutzt man bei der Desk Research Informationen, die bereits von anderen gesammelt und veröffentlicht wurden.
-
-Dabei kann es sich um wissenschaftliche Studien, Branchenberichte, Zeitungsartikel oder Blogposts handeln. Desk Research ist oft der erste Schritt in einem Forschungsprojekt, da es dir einen Überblick über das Thema verschafft und dir hilft, Hypothesen zu formulieren, die du später testen kannst.
-
-Ein Beispiel für Desk Research wäre, wenn du eine Marktanalyse für ein neues Produkt durchführst und vorhandene Berichte und Studien über den Markt und die Konkurrenz nutzt, um dir ein Bild von der aktuellen Situation zu machen.
+Die Faustregel: Desk Research ist schneller und günstiger und zeigt, was schon bekannt ist. Field Research ist aufwendiger, beantwortet aber genau deine Frage. In der Praxis beginnt fast jedes Projekt am Schreibtisch und geht erst dann ins Feld, wenn Fragen offen bleiben.
 
 <div class="video" data-provider="youtube" data-id="Oua0Rqwztk8"></div>
 
-## Was ist Feldforschung?
+## Der Vergleich auf einen Blick
 
-Bei der Feldforschung, auch Primärforschung genannt, werden neue Daten gesammelt. Dabei geht man raus ins "Feld" - sei es ein physischer Ort oder eine Online-Plattform - und sammelt selbst Informationen.
+![Desk Research und Field Research im Vergleich: Desk Research wertet vorhandene Daten aus, ist schnell und günstig, aber nicht auf die eigene Frage zugeschnitten. Field Research erhebt neue Daten, ist genau und aktuell, aber teuer und langsam. Der übliche Weg führt vom Schreibtisch ins Feld.](/wp-content/uploads/2026/12/desk-field-research.jpg)
 
-Dies kann durch Befragungen, Beobachtungen, Experimente oder Interviews geschehen. Field Research ist oft zeitaufwändiger und teurer als Desk Research, aber es ermöglicht dir, spezifische Fragen zu beantworten und Hypothesen zu testen, die du in der Desk Research Phase aufgestellt hast.
+| | Desk Research | Field Research |
+| --- | --- | --- |
+| Daten | vorhanden, von anderen erhoben | neu, selbst erhoben |
+| Kosten | gering, oft kostenlos | mittel bis hoch |
+| Dauer | Stunden bis Tage | Wochen bis Monate |
+| Passung zur Frage | oft nur teilweise | genau |
+| Aktualität | abhängig von der Quelle | aktuell |
+| Exklusivität | auch Wettbewerber haben Zugriff | nur du hast die Daten |
+| Typische Fehlerquelle | veraltete oder unpassende Definitionen | schlechte Fragen, verzerrte Stichprobe |
 
-Ein Beispiel für Field Research wäre eine Umfrage oder Fokusgruppe, um herauszufinden, wie Kunden auf dein neues Produkt reagieren würden.
+## Desk Research: Quellen und Vorgehen
 
-## Woher stammen diese Methoden?
+Desk Research nutzt **interne** und **externe** Quellen.
 
-Desk und Field Research haben ihre Wurzeln in der wissenschaftlichen Methode, die in der Renaissance entwickelt wurde. Wissenschaftler wie [Francis Bacon](https://de.wikipedia.org/wiki/Francis_Bacon) betonten die Bedeutung von Beobachtung und Experiment (ähnlich der Feldforschung) in der wissenschaftlichen Forschung, während andere wie [Isaac Newton](https://de.wikipedia.org/wiki/Isaac_Newton) die Bedeutung von Theorie und Analyse bestehender Werke (ähnlich der Desk Research) betonten.
+**Interne Quellen** liegen im eigenen Unternehmen und werden oft unterschätzt: Umsatz- und Kundendaten, Anfragen an den Kundenservice, Notizen aus dem Vertrieb, Webanalyse, Bewertungen und frühere Studien.
 
-## Was ist zu beachten?
+**Externe Quellen** sind zum Beispiel:
 
-Wenn du Desk Research durchführst, musst du sicherstellen, dass die Informationen, die du verwendest, zuverlässig und aktuell sind. Achte auf die Quelle der Informationen und das Datum der Veröffentlichung.
+| Art | Beispiele |
+| --- | --- |
+| Amtliche Statistik | Statistisches Bundesamt (Destatis) mit der Datenbank GENESIS, Statistische Landesämter, Eurostat |
+| Verbände und Kammern | Branchenverbände wie Bitkom oder der Handelsverband HDE, Industrie- und Handelskammern |
+| Unternehmensinformationen | Geschäftsberichte, Unternehmensregister, Websites und Stellenanzeigen der Wettbewerber |
+| Studien und Datenportale | Marktstudien von Instituten und Beratungen, kostenpflichtige Portale wie Statista |
+| Wissenschaft | Fachzeitschriften, Google Scholar, Hochschulpublikationen |
+| Suchdaten und Medien | Google Trends, Keyword-Werkzeuge, Fachpresse, Foren und Bewertungsportale |
 
-Bei der Feldforschung musst du sicherstellen, dass deine Methoden ethisch vertretbar sind und die Privatsphäre der Teilnehmer respektieren. Du musst auch sicherstellen, dass deine Daten gültig und zuverlässig sind, d.h. dass sie wirklich das messen, was du messen willst, und dass du ähnliche Ergebnisse erhalten würdest, wenn du das Experiment oder die Umfrage wiederholst.
+Bei jeder Quelle lohnen sich vier Fragen: Wer hat die Daten erhoben und warum? Wie wurden sie erhoben, und wie groß war die Stichprobe? Wie alt sind sie? Passen die Definitionen zu deiner Frage? Eine Studie, die „Onlinekäufer“ anders abgrenzt als du, kann zu ganz anderen Zahlen führen. Ausführlich behandelt das der Artikel [Sekundärdaten in der Marktforschung](/verwendung-von-sekundaerdaten-in-der-marktforschung/). Auch KI-Werkzeuge können bei der Recherche helfen, etwa mit der [STORM-Methode](/storm-methode-ki-recherche/). Ihre Angaben müssen aber immer an der Originalquelle geprüft werden.
 
-## Zusammenfassung
+## Field Research: Methoden
 
-Sowohl Desk Research als auch Feldforschung sind wichtige Instrumente in der Forschung. Während Desk Research dir hilft, einen Überblick über dein Forschungsthema zu bekommen und Hypothesen zu formulieren, ermöglicht dir Feldforschung, diese Hypothesen zu testen und neue, spezifische Daten zu sammeln.
+| Methode | Wofür sie taugt | Beispiel |
+| --- | --- | --- |
+| Befragung (quantitativ) | Häufigkeiten und Anteile messen | Onlineumfrage unter 500 Kunden zur Zufriedenheit |
+| Interview (qualitativ) | Motive und Zusammenhänge verstehen | zehn Gespräche mit Kunden, die gekündigt haben |
+| Fokusgruppe | Reaktionen auf Ideen in der Gruppe erleben | sechs Personen diskutieren drei Verpackungsentwürfe |
+| Beobachtung | tatsächliches Verhalten statt Aussagen erfassen | Nutzer bei der Bestellung im Shop beobachten |
+| Experiment und Test | Ursache und Wirkung prüfen | A/B-Test zweier Preise oder Betreffzeilen |
 
-Beide Methoden haben ihre Stärken und Schwächen, und die Wahl zwischen ihnen hängt von deinen spezifischen Forschungszielen ab. In vielen Fällen wirst du feststellen, dass eine Kombination beider Ansätze am effektivsten ist.
+Befragungen messen, was Menschen sagen. Beobachtungen und Experimente messen, was sie tun. Beides kann deutlich auseinanderliegen, weil Menschen ihr eigenes Verhalten schlecht vorhersagen oder sozial erwünscht antworten. Wer wissen will, ob ein Preis akzeptiert wird, erfährt aus einem Test meist mehr als aus der Frage „Würden Sie 20 Euro zahlen?“.
 
-Es gibt viele verschiedene Methoden für beide Arten der Forschung, von Online-Umfragen und Fokusgruppen bis hin zu Archiv- und Literaturrecherche. Die Wahl der Methode hängt von den Forschungszielen, dem Budget und der verfügbaren Zeit ab.
+Vertiefungen findest du zu [Fragebögen](/erstellung-von-frageboegen-dein-leitfaden-fuer-erfolgreiche-umfragen/), zum [experimentellen Design](/experimentelles-design-in-der-marktforschung/), zum [A/B-Test im E-Mail-Marketing](/a-b-test-im-e-mail-marketing/) und zum [Hawthorne-Effekt](/hawthorne-effekt-beobachtung-veraendert-verhalten/), der zeigt, wie Beobachtung Verhalten verändern kann.
 
-Denke daran, dass es bei guter Forschung nicht nur darum geht, Daten zu sammeln, sondern auch darum, die richtigen Fragen zu stellen und die Daten so zu analysieren, dass aussagekräftige und nützliche Antworten entstehen. Unabhängig davon, ob du Desk Research oder Field Research durchführst, denke immer daran, dass die Qualität deiner Forschung in hohem Maße von der Sorgfalt und Genauigkeit abhängt, mit der du sie durchführst.
+## Vorgehen in fünf Schritten
 
-Kennst du schon die [4P im Marketing-Mix](/die-4ps-des-marketings-ein-umfassender-leitfaden-fuer-einsteiger/)?
+1. **Frage formulieren.** Was willst du wissen, und welche Entscheidung hängt davon ab? „Wie groß ist der Markt für Lastenräder in Deutschland?“ ist besser als „Wir wollen den Markt verstehen.“
+2. **Mit Desk Research beginnen.** Sammle, was es schon gibt, intern und extern. Notiere für jede Zahl Quelle, Datum und Definition.
+3. **Lücken benennen.** Welche Fragen sind beantwortet, welche nicht? Welche Angaben widersprechen sich?
+4. **Gezielt ins Feld gehen.** Erhebe nur, was du nicht anders erfahren kannst. Oft reichen zehn gute Interviews, um die richtigen Fragen für eine größere Umfrage zu finden.
+5. **Zusammenführen und entscheiden.** Verbinde beide Quellen, nenne die Unsicherheiten und leite eine Empfehlung ab. Wie das gelingt, beschreibt der Artikel [Daten analysieren und interpretieren](/analyse-und-interpretation-von-daten/).
+
+## Ein Beispiel
+
+Ein Café will wissen, ob sich ein zweiter Standort in einem bestimmten Stadtteil lohnt.
+
+**Am Schreibtisch** prüft es Einwohnerzahl und Altersstruktur des Stadtteils aus der amtlichen Statistik, die Zahl der Cafés und ihre Bewertungen auf Kartendiensten, geplante Bauprojekte aus den Mitteilungen der Stadt und die eigenen Kassendaten: Wie viele Stammkunden wohnen schon in der Gegend?
+
+**Im Feld** zählt es an drei Tagen zu verschiedenen Uhrzeiten die Passanten vor dem möglichen Standort, spricht mit Inhabern benachbarter Geschäfte und befragt Stammgäste, ob sie den neuen Standort nutzen würden.
+
+Die Statistik liefert den Rahmen, die Zählung vor Ort zeigt, ob tatsächlich Menschen vorbeikommen. Erst beides zusammen ergibt eine belastbare Entscheidung.
+
+## Was ich davon halte
+
+Desk Research wird oft als Vorstufe abgetan, dabei beantwortet sie viele Fragen vollständig. Bevor ein Unternehmen eine teure Umfrage beauftragt, sollte es prüfen, ob die Antwort nicht schon in der amtlichen Statistik, in einer Verbandsstudie oder in den eigenen Daten steht. Besonders die eigenen Daten aus Kundenservice und Vertrieb werden selten systematisch ausgewertet.
+
+Field Research lohnt sich vor allem dort, wo es um Motive und Verhalten der eigenen Kunden geht. Hier empfehle ich, klein anzufangen: Wenige gut geführte Interviews bringen oft mehr Erkenntnis als eine große Umfrage mit schlecht formulierten Fragen.
+
+Weitere Artikel zum Thema findest du im Handbuch-Kapitel [Marktforschung](/thema/marktforschung/).
+
+*Quellen: [Statistisches Bundesamt: GENESIS-Online](https://www-genesis.destatis.de/); [Eurostat](https://ec.europa.eu/eurostat); [Google Trends](https://trends.google.de/).*

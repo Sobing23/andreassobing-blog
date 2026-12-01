@@ -84,6 +84,8 @@ Ein Beispiel: Fünf Gäste bewerten den Service auf einer Skala von 1 bis 5 mit 
 
 Willst du Gruppen vergleichen, zum Beispiel Stammgäste und Neukunden, helfen statistische Tests wie der Chi-Quadrat-Test bei kategorialen Antworten. Und wenn du sehen willst, wie sich das Verhalten bestimmter Kundengruppen über die Zeit entwickelt, ergänzt die [Kohortenanalyse](/die-macht-der-kohortenanalyse-ein-tiefer-einblick/) deine Umfrage um echte Verhaltensdaten.
 
+Mehr dazu im Artikel [Desk Research und Field Research](/desk-research-und-field-research-im-vergleich/).
+
 ## Was ich davon halte
 
 Umfragen sind eines der zugänglichsten Werkzeuge der Marktforschung, und genau das ist ihre Schwäche. Weil sie so leicht zu bauen sind, werden sie oft ohne klares Ziel und ohne Test verschickt. Das Ergebnis sind Zahlen, die präzise aussehen, aber wenig bedeuten.

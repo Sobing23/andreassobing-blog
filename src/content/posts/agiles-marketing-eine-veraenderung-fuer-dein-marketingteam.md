@@ -31,3 +31,5 @@ Es ist ein Ansatz, der auf den Prinzipien und Praktiken agiler Methoden basiert.
 Agiles Marketing ist mehr als nur ein Modewort. Es ist ein Ansatz, der deinem Marketingteam helfen kann, effizienter und erfolgreicher zu arbeiten. Durch erhöhte Geschwindigkeit, verbesserte Zusammenarbeit, Flexibilität und Wettbewerbsfähigkeit kann dein Team seine Ziele schneller und effektiver erreichen. Und das Beste daran? Die Methode ist für jedes Team geeignet, unabhängig von Größe oder Branche. Es geht nur darum, die richtigen Methoden für dein Team zu finden und sie so einzusetzen, dass sie für dich am besten funktionieren.
 
 Lerne mehr über [Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/) und warum es für effektive Zusammenarbeit steht. Und kennst du bereits [DevOps](/devops-ein-game-changer-fuer-unternehmen/) und wie du diese für diese nutzen kannst?
+
+Mehr dazu im Artikel [Kanban](/kanban-optimiert-deinen-arbeitsfluss/).

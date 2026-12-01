@@ -159,3 +159,5 @@ Die Wettbewerbsanalyse ist ein unverzichtbares Werkzeug, um deine Marktposition 
 Sieh dir auch diesen Beitrag von mir an: [Vertrauen im Geschäftsleben: Warum es zwei Jahre dauert, bis deine Kunden dir vertrauen](/vertrauen-im-geschaeftsleben-warum-es-zwei-jahre-dauert-bis-deine-kunden-dir-vertrauen/)
 
 Wie du über die vier Arten von Wettbewerbern mehr über deine Kunden lernst, beschreibe ich im Artikel [Hör auf, deine Konkurrenz zu ignorieren](/konkurrenz-nicht-ignorieren-wettbewerber-verstehen/).
+
+Mehr dazu im Artikel [Desk Research und Field Research](/desk-research-und-field-research-im-vergleich/).
