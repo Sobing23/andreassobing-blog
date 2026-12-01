@@ -320,8 +320,8 @@
   "definition": "Bei einem Abo-Geschäftsmodell zahlen Kunden wiederkehrend für ein Angebot, statt jedes Mal neu zu bestellen. Das macht die Einnahmen besser planbar und unabhängiger von Drittanbietern. Beispiele sind Club-Mitgliedschaften, Wartungsverträge, Flatrates oder Mitglieder-Websites.",
   "artikel": [
    {
-    "slug": "wie-du-ein-erfolgreiches-abo-geschaeftsmodell-aufbaust",
-    "titel": "Wie du ein erfolgreiches Abo-Geschäftsmodell aufbaust"
+    "slug": "stabile-umsaetze-mit-recurring-revenue-modellen",
+    "titel": "Stabile Umsätze mit Recurring Revenue Modellen"
    }
   ],
   "anker": "abo-geschaftsmodell",
@@ -406,10 +406,6 @@
    {
     "slug": "einfuehrung-in-das-affiliate-marketing",
     "titel": "Einführung in das Affiliate-Marketing"
-   },
-   {
-    "slug": "so-meisterst-du-affiliate-marketing",
-    "titel": "So meisterst Du Affiliate Marketing"
    }
   ],
   "anker": "affiliate-marketing",
@@ -734,10 +730,6 @@
    {
     "slug": "balanced-scorecard-einfach-erklaert",
     "titel": "Balanced Scorecard einfach erklärt: vier Perspektiven, Anwendung und Grenzen"
-   },
-   {
-    "slug": "okrs-vs-balanced-scorecard",
-    "titel": "OKRs vs. Balanced Scorecard"
    }
   ],
   "anker": "balanced-scorecard",
@@ -1024,8 +1016,8 @@
   "definition": "Die Buyer's Journey ist der Weg, den ein Käufer zurücklegt, um von der Unwissenheit über ein Produkt oder eine Dienstleistung bis zum Kauf zu gelangen. Sie hilft zu erkennen, wo sich potenzielle Kunden befinden, um sie passend anzusprechen und Marketing und Vertrieb besser abzustimmen.",
   "artikel": [
    {
-    "slug": "die-buyers-journey-ein-schluessel-zu-deinem-marketingerfolg",
-    "titel": "Die Buyer's Journey: Ein Schlüssel zu deinem Marketingerfolg"
+    "slug": "die-customer-journey",
+    "titel": "Die Customer Journey: Phasen, Touchpoints und Optimierung"
    }
   ],
   "anker": "buyer-s-journey",
@@ -1493,7 +1485,7 @@
   "artikel": [
    {
     "slug": "csat-das-herzstueck-der-kundenzufriedenheit",
-    "titel": "CSAT: Das Herzstück der Kundenzufriedenheit"
+    "titel": "CSAT und CES: Kundenzufriedenheit und Kundenaufwand messen"
    }
   ],
   "anker": "csat",
@@ -1504,8 +1496,8 @@
   "definition": "Der Customer Effort Score ist ein Maß dafür, wie schwierig es für Kunden ist, dein Produkt oder deine Dienstleistung zu nutzen. Er zeigt, wie einfach oder kompliziert es für sie ist, ihre Ziele zu erreichen oder Probleme zu lösen.",
   "artikel": [
    {
-    "slug": "ces-der-schluessel-zu-effizientem-kundenservice",
-    "titel": "CES: Der Schlüssel zu effizientem Kundenservice"
+    "slug": "csat-das-herzstueck-der-kundenzufriedenheit",
+    "titel": "CSAT und CES: Kundenzufriedenheit und Kundenaufwand messen"
    }
   ],
   "anker": "customer-effort-score",
@@ -1540,8 +1532,8 @@
   "definition": "Customer Journey Mapping ist ein visuelles Werkzeug, mit dem du Erfahrungen und Bedürfnisse deiner Kunden auf jeder Stufe ihrer Reise verstehst und Verbesserungschancen erkennst. Die Customer Journey beschreibt den Weg von der ersten Interaktion mit deiner Marke bis zum Kauf und darüber hinaus, etwa über die Phasen Bewusstsein, Überlegung, Entscheidung und Loyalität.",
   "artikel": [
    {
-    "slug": "customer-journey-mapping-dein-wegweiser-zum-kundenverstaendnis",
-    "titel": "Customer Journey Mapping: Dein Wegweiser zum Kundenverständnis"
+    "slug": "die-customer-journey",
+    "titel": "Die Customer Journey: Phasen, Touchpoints und Optimierung"
    }
   ],
   "anker": "customer-journey-mapping",
@@ -2224,8 +2216,8 @@
   "definition": "Exploitation bedeutet, Bestehendes zu nutzen und zu optimieren, also sich auf das zu konzentrieren, was man schon gut kann, und es noch besser zu machen. Mit OKRs lässt sie sich gezielt mit Exploration ausbalancieren.",
   "artikel": [
    {
-    "slug": "exploitation-vs-exploration-in-verbindung-mit-okr",
-    "titel": "Exploitation vs. Exploration in Verbindung mit OKR"
+    "slug": "das-exploration-exploitation-dilemma-im-alltag-und-business",
+    "titel": "Das Exploration-Exploitation-Dilemma im Alltag und Business"
    }
   ],
   "anker": "exploitation",
@@ -2236,8 +2228,8 @@
   "definition": "Exploration bedeutet, Neues zu entdecken und unbekanntes Terrain zu erforschen, um neue Möglichkeiten und Innovationen zu finden. Mit OKRs lässt sie sich gezielt mit Exploitation ausbalancieren.",
   "artikel": [
    {
-    "slug": "exploitation-vs-exploration-in-verbindung-mit-okr",
-    "titel": "Exploitation vs. Exploration in Verbindung mit OKR"
+    "slug": "das-exploration-exploitation-dilemma-im-alltag-und-business",
+    "titel": "Das Exploration-Exploitation-Dilemma im Alltag und Business"
    }
   ],
   "anker": "exploration",
@@ -2624,8 +2616,8 @@
   "definition": "Growth Marketing ist eine Methode, bei der wissenschaftliche Prinzipien und Marketing zusammenkommen. Statt auf Vermutungen oder Bauchgefühl setzen Teams auf Tests und lassen Daten über die nächsten Schritte entscheiden. Ziel ist ein rigoroser Prozess mit messbaren und vorhersehbaren Ergebnissen.",
   "artikel": [
    {
-    "slug": "die-essenz-des-growth-marketings-ein-umfassender-leitfaden",
-    "titel": "Die Essenz des Growth Marketings: Ein umfassender Leitfaden"
+    "slug": "der-7-stufige-growth-marketing-prozess",
+    "titel": "Der Growth-Marketing-Prozess in 7 Stufen: von der Idee zum System"
    }
   ],
   "anker": "growth-marketing",
@@ -3848,8 +3840,8 @@
   "definition": "Marketinginstrumente sind konkrete Mittel und Maßnahmen, mit denen ein Unternehmen seine Marketingziele erreicht. Bekannt wurden sie als die „vier P's“ des Marketings: Produkt, Preis, Ort (Distribution) und Promotion. Daraus ergeben sich Produkt-, Preis-, Distributions- und Kommunikationspolitik.",
   "artikel": [
    {
-    "slug": "was-sind-marketinginstrumente",
-    "titel": "Was sind Marketinginstrumente?"
+    "slug": "marketing-mix-einfach-erklaert",
+    "titel": "Marketing-Mix einfach erklärt: 4Ps, 7Ps und 4Cs mit Beispiel"
    }
   ],
   "anker": "marketinginstrumente",
@@ -5234,10 +5226,6 @@
    {
     "slug": "der-reaktanz-effekt-wie-du-widerstand-in-zustimmung-verwandelst",
     "titel": "Der Reaktanz-Effekt - wie du Widerstand in Zustimmung verwandelst"
-   },
-   {
-    "slug": "verkaufspsychologie-wie-reaktanz-deine-kunden-beeinflusst",
-    "titel": "Verkaufspsychologie: Wie Reaktanz deine Kunden beeinflusst"
    }
   ],
   "anker": "reaktanz-effekt",
@@ -6212,8 +6200,8 @@
   "definition": "Eine Strategy Map, auch Strategielandkarte genannt, ist eine visuelle Darstellung deiner Unternehmensstrategie. Sie zeigt die Zusammenhänge zwischen den einzelnen Strategieelementen, sodass alle Mitarbeitenden verstehen, warum ihre Arbeit wichtig ist. Wie die Balanced Scorecard betrachtet sie ein Unternehmen aus vier Perspektiven, darunter die Finanzperspektive.",
   "artikel": [
    {
-    "slug": "warum-dein-unternehmen-eine-strategy-map-braucht",
-    "titel": "Warum Dein Unternehmen eine Strategy Map braucht"
+    "slug": "balanced-scorecard-einfach-erklaert",
+    "titel": "Balanced Scorecard einfach erklärt: vier Perspektiven, Anwendung und Grenzen"
    }
   ],
   "anker": "strategy-map",
@@ -6380,10 +6368,6 @@
   "definition": "Time Blocking ist eine Zeitmanagementmethode, bei der du deinen Tag in Zeitblöcke einteilst und jedem Block eine bestimmte Aufgabe oder Aufgabengruppe zuordnest. Statt zwischen Aufgaben zu springen und dich ablenken zu lassen, konzentrierst du dich auf eine Sache nach der anderen.",
   "artikel": [
    {
-    "slug": "maximiere-deine-produktivitaet-mit-time-blocking",
-    "titel": "Maximiere deine Produktivität mit Time Blocking"
-   },
-   {
     "slug": "zeitblockierung-zur-steigerung-der-produktivitaet",
     "titel": "Zeitblockierung zur Steigerung der Produktivität"
    }
@@ -6396,8 +6380,8 @@
   "definition": "Timeboxing ist eine Methode des Zeitmanagements, bei der du deine Zeit in feste Intervalle, sogenannte Boxen, einteilst und jeder Box eine bestimmte Aufgabe zuweist. Während des Zeitfensters konzentrierst du dich nur auf diese Aufgabe und gehst danach weiter, auch wenn sie nicht abgeschlossen ist. Der Ansatz ist in der Softwareentwicklung verbreitet und wird oft mit Scrum und Kanban verbunden.",
   "artikel": [
    {
-    "slug": "timeboxing-dein-schluessel-zu-effektiverem-zeitmanagement",
-    "titel": "Timeboxing - Dein Schlüssel zu effektiverem Zeitmanagement"
+    "slug": "zeitblockierung-zur-steigerung-der-produktivitaet",
+    "titel": "Zeitblockierung zur Steigerung der Produktivität"
    }
   ],
   "anker": "timeboxing",
@@ -6588,8 +6572,8 @@
   "definition": "Die Unique Selling Proposition ist ein einzigartiges Merkmal oder eine Eigenschaft eines Produkts oder einer Dienstleistung, die es von anderen auf dem Markt abhebt. Die Idee geht auf Rosser Reeves zurück. Indem du dich auf ein solches Merkmal konzentrierst, kannst du dein Angebot klar kommunizieren und dich von der Konkurrenz abheben.",
   "artikel": [
    {
-    "slug": "warum-du-einen-usp-benoetigst",
-    "titel": "Warum du einen USP benötigst"
+    "slug": "uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben",
+    "titel": "UVP hilft dir dich von der Konkurrenz abzuheben"
    }
   ],
   "anker": "usp",
@@ -7080,8 +7064,8 @@
   "definition": "Zero-Click Content beantwortet Nutzerfragen direkt in den Suchergebnissen, etwa in Featured Snippets, Answer Boxes oder „People Also Ask“. Der Nutzer liest die Antwort sofort, ohne auf deine Seite zu klicken. Das bringt dir Sichtbarkeit und positioniert dich als Experten.",
   "artikel": [
    {
-    "slug": "zero-click-content-meistern",
-    "titel": "Zero-Click Content meistern"
+    "slug": "generative-engine-optimization-geo-sichtbarkeit-in-ki",
+    "titel": "Generative Engine Optimization (GEO) - Sichtbarkeit in KI"
    }
   ],
   "anker": "zero-click-content",

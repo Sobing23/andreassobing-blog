@@ -37,7 +37,7 @@ Der Name beschreibt die Form: zwei Rauten nebeneinander. Jede Raute öffnet sich
 | **Develop** (entwickeln) | Lösung | öffnen | viele verschiedene Antworten auf die Aufgabe suchen |
 | **Deliver** (liefern) | Lösung | schließen | Lösungen im Kleinen testen, verwerfen, verbessern |
 
-**Discover.** Du sprichst mit den Menschen, um die es geht, und beobachtest sie. Der Design Council beschreibt das Ziel so: verstehen, was das Problem ist, statt es einfach anzunehmen. Werkzeuge dafür sind Interviews, Beobachtung, Auswertung vorhandener Daten und [Customer Journey Mapping](/customer-journey-mapping-dein-wegweiser-zum-kundenverstaendnis/).
+**Discover.** Du sprichst mit den Menschen, um die es geht, und beobachtest sie. Der Design Council beschreibt das Ziel so: verstehen, was das Problem ist, statt es einfach anzunehmen. Werkzeuge dafür sind Interviews, Beobachtung, Auswertung vorhandener Daten und [Customer Journey Mapping](/die-customer-journey/).
 
 **Define.** Aus dem gesammelten Material wird eine klare Aufgabe. Sie darf anders lauten als der ursprüngliche Auftrag. Hilfreich sind hier Methoden zur Ursachenanalyse wie das [Ishikawa-Diagramm](/ishikawa-diagramm-ursachen-finden/) oder der Blick auf die [Jobs to be Done](/jobs-to-be-done-jtbd-fuer-die-kundenbeduerfnisse/). Am Ende dieser Phase steht ein Satz, der das Problem beschreibt, und zwar ohne schon eine Lösung zu enthalten.
 

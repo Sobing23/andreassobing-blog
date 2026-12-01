@@ -24,7 +24,7 @@ Unterbrechungsorientiertes Arbeiten kann jedoch auch Vorteile haben. Es kann zu 
 Um die unterbrechungsorientierte Arbeit effektiv zu gestalten, sind einige Schlüsselstrategien zu beachten.
 
 1. **Prioritäten setzen**: Nicht alle Störungen sind gleich wichtig. Es ist wichtig zu lernen, welche Anfragen sofortige Aufmerksamkeit erfordern und welche warten können.
-2. **Zeitmanagement**: Plane spezielle Zeiten für konzentriertes Arbeiten ohne Unterbrechungen ein und nutze Tools wie [Timeboxing](/timeboxing-dein-schluessel-zu-effektiverem-zeitmanagement/) oder die [Pomodoro-Technik](/pomodoro-sorgt-fuer-produktives-arbeiten/).
+2. **Zeitmanagement**: Plane spezielle Zeiten für konzentriertes Arbeiten ohne Unterbrechungen ein und nutze Tools wie [Timeboxing](/zeitblockierung-zur-steigerung-der-produktivitaet/) oder die [Pomodoro-Technik](/pomodoro-sorgt-fuer-produktives-arbeiten/).
 3. **Kommunikation**: Kommuniziere klar, wann du verfügbar bist und wann du ungestört sein möchtest. Nutze dazu Tools wie Statusmeldungen in Chat-Anwendungen oder visuelle Signale in Büroumgebungen.
 4. **Selbstfürsorge**: Unterbrechungsorientiertes Arbeiten kann stressig sein, deshalb ist es wichtig, Pausen einzuplanen und Stressbewältigungstechniken anzuwenden.
 

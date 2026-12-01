@@ -66,7 +66,7 @@ Bei der Gestaltung einer Website sollte daher darauf geachtet werden, dass wicht
 
 ---
 
-## [Affiliate Marketing](/so-meisterst-du-affiliate-marketing/)
+## [Affiliate Marketing](/einfuehrung-in-das-affiliate-marketing/)
 
 Affiliate Marketing ist eine Online-Marketing-Strategie, bei der du Partner (Affiliates) gewinnst, um deine Produkte oder Dienstleistungen zu bewerben. Der Affiliate erhält für jeden Verkauf oder jede Aktion, die durch seine Empfehlung zustande kommt, eine Provision. Diese Strategie hilft Dir, die Reichweite und den Bekanntheitsgrad Deines Angebots zu erhöhen.
 

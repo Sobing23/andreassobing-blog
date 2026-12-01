@@ -70,4 +70,4 @@ Im E-Mail-Marketing geht es darum, Vertrauen aufzubauen und echte, langfristige 
 | **Optimierung für Konversionen** | Steigere die Öffnungs- und Klickraten Deiner E-Mails. | - Entwickle ansprechende Betreffzeilen<br>- Biete klare und überzeugende Call-to-Actions<br>- Schaffe Wert und Vertrauen |
 | **Wahl der E-Mail-Vorlagen** | Verwende passende Vorlagen für verschiedene E-Mail-Typen. | - Definiere benötigte E-Mail-Typen<br>- Erstelle konsistente, markenkonforme Vorlagen<br>- Sorge für ein reibungsloses Erlebnis |
 
-Weitere Infos findest du im [Hubspot-Artikel](https://blog.hubspot.com/marketing/email-marketing-2017) zu diesem Thema.Finde auch heraus warum dein Unternehmen eine [Strategy Map](/warum-dein-unternehmen-eine-strategy-map-braucht/) braucht.
+Weitere Infos findest du im [Hubspot-Artikel](https://blog.hubspot.com/marketing/email-marketing-2017) zu diesem Thema.Finde auch heraus warum dein Unternehmen eine [Strategy Map](/balanced-scorecard-einfach-erklaert/) braucht.

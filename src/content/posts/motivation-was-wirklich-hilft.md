@@ -61,7 +61,7 @@ Gollwitzer und Paschal Sheeran haben 94 Studien mit mehr als 8.000 Teilnehmenden
 
 ![Vom Vorsatz zum Wenn-dann-Plan: Ein vager Vorsatz wird mit Situation und Handlung zu einem konkreten Plan. In einer Meta-Analyse über 94 Studien verbesserten solche Pläne die Zielerreichung mit einer Effektstärke von 0,65.](/wp-content/uploads/2026/12/motivation-wenn-dann.jpg)
 
-Der Trick: Der Plan nimmt dir die Entscheidung im Moment ab. Du musst nicht mehr abwägen, ob jetzt ein guter Zeitpunkt ist, die Situation löst die Handlung aus. Verwandte Ansätze sind [Eat the Frog](/befreie-deinen-tag-mit-der-eat-the-frog-technik/), [Time-Blocking](/maximiere-deine-produktivitaet-mit-time-blocking/) und die Gewohnheitsregeln aus [Atomic Habits](/die-1-regel-von-james-clears-atomic-habits/).
+Der Trick: Der Plan nimmt dir die Entscheidung im Moment ab. Du musst nicht mehr abwägen, ob jetzt ein guter Zeitpunkt ist, die Situation löst die Handlung aus. Verwandte Ansätze sind [Eat the Frog](/befreie-deinen-tag-mit-der-eat-the-frog-technik/), [Time-Blocking](/zeitblockierung-zur-steigerung-der-produktivitaet/) und die Gewohnheitsregeln aus [Atomic Habits](/die-1-regel-von-james-clears-atomic-habits/).
 
 ### Hindernisse mitdenken statt nur träumen
 

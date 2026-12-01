@@ -43,4 +43,4 @@ Viele Unternehmen haben die Vorteile von SAFe bereits erkannt und umgesetzt. Dur
 
 Das Scaled Agile Framework bietet Unternehmen eine effektive Methode, um die Vorteile des agilen Arbeitens auch in großen Organisationen zu nutzen. Mit seinen vier Ebenen und den dazugehörigen Prinzipien und Praktiken hilft es Unternehmen, ihre Ziele schneller und effizienter zu erreichen. Wenn Sie darüber nachdenken, SAFe in Ihrem Unternehmen einzuführen, könnte jetzt der richtige Zeitpunkt dafür sein.
 
-Inspiriert wurde ich von diesem Artikel auf dem [Atlassian Blog](https://www.atlassian.com/de/agile/agile-at-scale/what-is-safe). Lerne auch etwas über [SCRUM](/scrum-steht-fuer-effektive-zusammenarbeit/).
+Inspiriert wurde ich von diesem Artikel auf dem [Atlassian Blog](https://www.atlassian.com/de/agile/agile-at-scale/what-is-safe). Lerne auch etwas über [SCRUM](/scrum-methode-wie-startest-du/).

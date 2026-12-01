@@ -53,4 +53,4 @@ Laut einer Studie des *Marketing Science Institutes* planen **72% der Unternehme
 
 Die Welt des Marketings ist groß und vielfältig. Jeder Bereich hat seine eigenen Herausforderungen und Chancen. Doch egal, für welchen Bereich du dich entscheidest – wichtig ist, dass du immer den Kunden in den Mittelpunkt stellst und bereit bist, dich ständig weiterzuentwickeln.
 
-Wie sieht es mit Zeitmanagement bei dir aus? Lerne die [Timeboxing Methode](/timeboxing-dein-schluessel-zu-effektiverem-zeitmanagement/) kennen.
+Wie sieht es mit Zeitmanagement bei dir aus? Lerne die [Timeboxing Methode](/zeitblockierung-zur-steigerung-der-produktivitaet/) kennen.

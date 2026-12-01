@@ -3,7 +3,7 @@ title: "Balanced Scorecard einfach erklärt: vier Perspektiven, Anwendung und Gr
 seoTitle: "Balanced Scorecard einfach erklärt mit Marketing-Beispielen"
 slug: "balanced-scorecard-einfach-erklaert"
 date: 2023-03-14T11:33:58
-updated: 2026-10-20T12:00:00
+updated: 2026-12-02T22:00:00
 description: "Balanced Scorecard einfach erklärt: Herkunft, die vier Perspektiven mit Marketing-Beispielen, Einführung, Vor- und Nachteile sowie verwandte Methoden."
 image: "/wp-content/uploads/2023/03/chess-gb5ed81a70_6401.jpg"
 category: "strategie"
@@ -91,6 +91,31 @@ Die Balanced Scorecard eignet sich für Unternehmen jeder Größe und Branche, d
 - Komplexität: Die Einführung und Nutzung kann aufwendig sein. Unternehmen brauchen ausreichende Ressourcen und Fähigkeiten, um die Balanced Scorecard erfolgreich umzusetzen.
 - Messbarkeit: Nicht alle Ziele und Leistungen lassen sich einfach und eindeutig messen. Die Auswahl der richtigen Kennzahlen ist entscheidend.
 - Fehlende Flexibilität: Die Balanced Scorecard ist in der Regel langfristig ausgelegt und reagiert unter Umständen nicht schnell genug auf veränderte Marktbedingungen oder Unternehmensziele.
+
+## Die Strategy Map: Ursache und Wirkung sichtbar machen
+
+Robert S. Kaplan und David P. Norton haben die Balanced Scorecard später um die Strategy Map ergänzt, eine Strategielandkarte. Sie zeigt die Ziele der vier Perspektiven auf einer Seite und verbindet sie mit Pfeilen zu Ursache-Wirkungs-Ketten. Die Logik läuft von unten nach oben:
+
+| Ebene | Beispielziel | wirkt auf |
+| --- | --- | --- |
+| Lernen und Entwicklung | Servicemitarbeitende im neuen Ticketsystem schulen | Prozesse |
+| Prozesse | Anfragen innerhalb eines Tages beantworten | Kunden |
+| Kunden | Zufriedenheit und Wiederkaufrate steigern | Finanzen |
+| Finanzen | Umsatz mit Bestandskunden erhöhen | Ziel der Strategie |
+
+Der Nutzen liegt in den Pfeilen. Sie zwingen zu der Frage, warum ein Ziel überhaupt zum Erfolg beitragen soll, und machen auch Beschäftigten ohne Einblick in die Gesamtstrategie klar, wozu ihre Arbeit dient. So gehst du vor: Vision und Mission klären, die finanziellen Ziele festlegen, rückwärts fragen, was Kunden, Prozesse und Mitarbeitende dafür leisten müssen, und die Verbindungen einzeichnen. Wie Vision und Mission zusammenhängen, steht im Artikel [Mission vs. Vision](/mission-vs-vision-der-wegweiser-fuer-dein-unternehmen/).
+
+## Balanced Scorecard und OKR
+
+| | Balanced Scorecard | OKR |
+| --- | --- | --- |
+| Zweck | dauerhafte Steuerung der Strategie über vier Perspektiven | Veränderung in einem kurzen Zeitraum vorantreiben |
+| Takt | meist jährlich oder halbjährlich überprüft | meist vierteljährlich |
+| Kennzahlen | viele, ausgewogene Messgrößen | wenige Key Results je Ziel |
+| Stärke | Gesamtbild und Stabilität | Fokus und Beweglichkeit |
+| Schwäche | Gefahr zu vieler Kennzahlen, schwerfällig | Gefahr, langfristige Strategie aus dem Blick zu verlieren |
+
+Beide schließen sich nicht aus. Eine bewährte Kombination: Die Balanced Scorecard mit Strategy Map beschreibt, wo das Unternehmen langfristig hinwill und welche Kennzahlen dauerhaft beobachtet werden. OKRs legen fest, was sich im nächsten Quartal verändern soll, und lassen sich den Perspektiven der Scorecard zuordnen. Mehr dazu im Artikel [Was sind OKRs?](/was-sind-okrs/).
 
 ## Ähnliche Methoden
 

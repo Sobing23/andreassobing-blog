@@ -2,6 +2,7 @@
 title: "Mit der Zufriedenheitsumfrage gewinnst du neue Erkenntnisse"
 slug: "mit-der-zufriedenheitsumfrage-gewinnst-du-neue-erkenntnisse"
 date: 2022-09-22T22:31:01
+updated: 2026-12-02T22:30:00
 description: "Mit der Zufriedenheitsumfrage dient diese dazu unzufriedene Kunden zu identifizieren und Verbesserungsvorschläge einzusammeln."
 image: "/wp-content/uploads/2022/09/feedback-g25a5f5e84_6401.jpg"
 category: "email-marketing"
@@ -55,3 +56,20 @@ Neben der Auswertung kannst du aber auch die Kundenangaben in Echtzeit nutzen. S
 Übrigens kannst du die Zufriedenheitsumfrage auch einmal intern in deinem Unternehmen verwenden um Verbesserungsvorschläge, Ideen für Team-Events und weitere Themen einzusammeln. Zum Abschluss noch ein wichtiger Punkt der häufig vernachlässigt wird. Es geht um die Kommunikation der Ziele und deren Umsetzungen. Kunden sind neugierig und nehmen auch deshalb gerne an solchen Zufriedenheitsumfrage teil. Sollte es kein Problem darstellen, könntest du direkt nach der Beantwortung zeigen wie sich sonst die Stimmen verteilt haben. Was aber noch viel besser ist, ist ein Newsletter an die Teilnehmer zu einem späteren Zeitpunkt. In diesem gibst du einen Ausblick auf die Zukunft, kommuniziert wann Produkte oder Services umgesetzt werden sollen. Oder bedankst dich für die Teilnahme da jetzt die Neuerung oder Verbesserung eingeführt wurde und die Empfänger es als erstes kaufen oder testen können.
 
 Kennst du schon das [KANO Modell](/erhoehe-die-kundenzufriedenheit-mit-dem-kano-modell/) um die Kundenzufriedenheit zu erhöhen?
+
+## Aufbau und Beispielfragen
+
+<div class="video" data-provider="youtube" data-id="U6DC9NxZycQ"></div>
+
+Eine Zufriedenheitsumfrage hat drei Teile. In der **Einleitung** begrüßt du die Teilnehmenden, nennst Ziel und Dauer. Im **Mittelteil** stehen geschlossene Fragen mit einer einheitlichen Skala, ohne Suggestivfragen. Den **Schluss** bilden ein Dank und eine offene Frage, was besser werden soll. Die offenen Antworten sind oft die wertvollsten, auch wenn sie mehr Arbeit bei der Auswertung machen.
+
+Mögliche Fragen:
+
+1. Wie zufrieden sind Sie insgesamt mit uns?
+2. Wie zufrieden sind Sie mit der Qualität des Produkts?
+3. Welche Punkte sind Ihnen besonders wichtig, und wie zufrieden waren Sie damit?
+4. Wie bewerten Sie unseren Kundenservice?
+5. Wie wahrscheinlich ist es, dass Sie wieder bei uns kaufen?
+6. Wie wahrscheinlich ist es, dass Sie uns weiterempfehlen? Das ist die Frage des [Net Promoter Score](/zufriedenheit-der-kunden-messen-net-promoter-score/).
+
+Ergänzend gibt es den Customer Effort Score, der fragt, wie einfach etwas war, und den CSAT, der die Zufriedenheit mit einem einzelnen Erlebnis misst. Beide erklärt der Artikel [CSAT und CES](/csat-das-herzstueck-der-kundenzufriedenheit/). Für die Umsetzung reichen Werkzeuge wie Google Forms, Microsoft Forms oder SurveyMonkey. Wichtig ist, dass die Umfrage auf dem Smartphone gut funktioniert.

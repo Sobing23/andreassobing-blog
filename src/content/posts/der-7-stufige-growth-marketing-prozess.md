@@ -16,7 +16,7 @@ tags:
 wpId: 5399
 ---
 
-„Wenn du nicht beschreiben kannst, was du tust, als Prozess, dann weißt du nicht, was du tust.“ Dieser Satz wird W. Edwards Deming zugeschrieben. Er passt gut zum [Growth Marketing](/die-essenz-des-growth-marketings-ein-umfassender-leitfaden/). Wachstum entsteht dort nicht durch einzelne Geistesblitze, sondern durch einen wiederholbaren Ablauf aus Ideen, Tests und Lernen.
+„Wenn du nicht beschreiben kannst, was du tust, als Prozess, dann weißt du nicht, was du tust.“ Dieser Satz wird W. Edwards Deming zugeschrieben. Er passt gut zum Growth Marketing. Wachstum entsteht dort nicht durch einzelne Geistesblitze, sondern durch einen wiederholbaren Ablauf aus Ideen, Tests und Lernen.
 
 In diesem Artikel stelle ich dir einen solchen Ablauf in sieben Stufen vor. Vorab eine Einordnung: Es gibt kein feststehendes „7-Stufen-Modell“ eines bestimmten Urhebers. Die Gliederung hier folgt einem Artikel von Stuart Brameld, dem Gründer von Growth Method. Er beschreibt den Prozess dort selbst mal in sechs, mal in sieben Schritten. Ähnliche Experimentierzyklen findest du bei vielen Growth-Teams. Entscheidend ist nicht die Zahl der Stufen, sondern dass der Kreislauf geschlossen ist.
 
@@ -34,7 +34,7 @@ Jetzt sammelt das Team Ideen. Gute Quellen sind Kundengespräche, Support-Anfrag
 
 > Wenn wir X ändern, dann steigt Y, weil Z.
 
-Ohne das „weil“ ist eine Idee nur eine Vermutung. Mit ihm wird sie prüfbar. Wie du zu besseren Ideen kommst, beschreibe ich in [Hochwertige Wachstumsexperimentideen generieren](/wie-du-hochwertige-wachstumsexperimentideen-generierst/).
+Ohne das „weil“ ist eine Idee nur eine Vermutung. Mit ihm wird sie prüfbar. Wie du zu besseren Ideen kommst, beschreibe ich in [Hochwertige Wachstumsexperimentideen generieren](/die-kultur-des-experimentierens/).
 
 ## 3. Priorisieren
 

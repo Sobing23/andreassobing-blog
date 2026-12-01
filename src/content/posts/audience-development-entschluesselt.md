@@ -60,7 +60,7 @@ Die vier Stufen beschreiben, was passieren soll. Damit es passiert, brauchst du 
 | Kontakt sichern | Klarer Anreiz zur Anmeldung, einfache Formulare | Anmeldung erst ganz unten verstecken |
 | Messen und anpassen | Kennzahlen je Stufe, monatlicher Rückblick | Nur Reichweite messen |
 
-Wie du deine Zielgruppe gründlich kennenlernst, beschreibt der Artikel [Verstehen deiner Zielgruppe](/verstehen-deiner-zielgruppe-5-effektive-strategien/).
+Wie du deine Zielgruppe gründlich kennenlernst, beschreibt der Artikel [Verstehen deiner Zielgruppe](/kundensegmentierung-und-zielgruppenbildung/).
 
 ## Tipps für die Praxis
 

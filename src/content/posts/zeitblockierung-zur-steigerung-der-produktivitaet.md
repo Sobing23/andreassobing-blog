@@ -2,6 +2,7 @@
 title: "Zeitblockierung zur Steigerung der Produktivität"
 slug: "zeitblockierung-zur-steigerung-der-produktivitaet"
 date: 2024-03-19T10:22:46
+updated: 2026-12-02T22:30:00
 description: "Es gibt eine bewährte Methode, um mehr aus deinem Tag herauszuholen: Zeitblockierung. Diese kann dir helfen fokussiert zu bleiben."
 image: "/wp-content/uploads/2024/03/clock-7129960_6401.jpg"
 category: "arbeitsweisen"
@@ -70,6 +71,16 @@ Thementage: Manche finden es hilfreich, jedem Wochentag ein bestimmtes Thema ode
 Technologie nutzen: Digitale Kalender wie Google Calendar oder Microsoft Outlook bieten die Möglichkeit, Zeitblöcke visuell darzustellen und bei Bedarf anzupassen. Viele Anwendungen ermöglichen auch die farbliche Kennzeichnung von Zeitblöcken, was die Übersichtlichkeit erhöht.
 
 Überprüfen und anpassen: Am Ende jeder Woche oder jedes Monats solltest du deine Zeitblöcke überprüfen und bewerten, was gut funktioniert hat und was angepasst werden muss. Lerne aus deinen Erfahrungen, um deine Planung kontinuierlich zu verbessern.
+
+## Timeboxing und Time Blocking
+
+<div class="video" data-provider="youtube" data-id="1t4Grj6vLpM"></div>
+
+Eng verwandt mit der Zeitblockierung, auf Englisch Time Blocking, ist das Timeboxing. Beim Time Blocking reservierst du im Kalender Zeit für eine Aufgabe. Beim Timeboxing legst du zusätzlich fest, dass die Aufgabe in dieser Zeit fertig sein muss oder danach beendet wird. Die Methode ist in der Softwareentwicklung verbreitet, etwa bei Sprints mit fester Länge.
+
+Ein Beispiel: 9 bis 11 Uhr Blogartikel schreiben, 11 bis 12 Uhr Präsentation vorbereiten, 12 bis 13 Uhr Kundenmails beantworten. Wenn um 11 Uhr der Artikel nicht fertig ist, wechselst du trotzdem und planst den Rest neu ein. Das zwingt zu realistischen Schätzungen und verhindert, dass eine Aufgabe den ganzen Tag frisst. Eine bekannte Form mit sehr kurzen Boxen ist die [Pomodoro-Technik](/pomodoro-sorgt-fuer-produktives-arbeiten/) mit 25 Minuten Arbeit und 5 Minuten Pause.
+
+Wichtig bei beiden Methoden: realistisch planen, Puffer und Pausen einbauen und nicht jeden Tag bis zur letzten Minute füllen.
 
 ## Fazit
 

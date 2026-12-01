@@ -12,7 +12,7 @@ noindex: true
 
 Hast du schon einmal das Gefühl gehabt, dass du den Überblick über die Aufgaben in deinem Team verloren hast? Oder dass du dich fragst, woran deine Kollegen gerade arbeiten? Dann könnte ein Daily Standup die Lösung sein.
 
-Daily Standup ist eine Methode, die ihren Ursprung in der agilen Softwareentwicklung hat, insbesondere im [Scrum Framework](/scrum-steht-fuer-effektive-zusammenarbeit/), das in den 1990er Jahren von [Ken Schwaber](https://de.wikipedia.org/wiki/Ken_Schwaber) und [Jeff Sutherland](https://de.wikipedia.org/wiki/Jeff_Sutherland) entwickelt wurde. Sie ist jedoch auch in vielen anderen Arbeitsumgebungen nützlich.
+Daily Standup ist eine Methode, die ihren Ursprung in der agilen Softwareentwicklung hat, insbesondere im [Scrum Framework](/scrum-methode-wie-startest-du/), das in den 1990er Jahren von [Ken Schwaber](https://de.wikipedia.org/wiki/Ken_Schwaber) und [Jeff Sutherland](https://de.wikipedia.org/wiki/Jeff_Sutherland) entwickelt wurde. Sie ist jedoch auch in vielen anderen Arbeitsumgebungen nützlich.
 
 ## **Doch wie funktioniert ein Daily Standup?**
 

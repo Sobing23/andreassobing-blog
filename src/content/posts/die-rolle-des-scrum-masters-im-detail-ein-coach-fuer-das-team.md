@@ -13,7 +13,7 @@ wpId: 4978
 
 In der agilen Welt von Scrum spielt der Scrum Master eine entscheidende Rolle. Er ist nicht nur Manager, sondern vor allem Coach, der das Team dabei unterstützt, seine gemeinsame Verantwortung wahrzunehmen. Dies ist eine zentrale Herausforderung, denn viele Teammitglieder sind es gewohnt, individuelle Aufgaben und Verantwortlichkeiten von einem Vorgesetzten übertragen zu bekommen.
 
-Die Umstellung auf gemeinsame Verantwortung ist ein Kernaspekt von [Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/) und erfordert sowohl Veränderungen in der formalen Organisationsstruktur als auch in der persönlichen Einstellung der Mitarbeiter.
+Die Umstellung auf gemeinsame Verantwortung ist ein Kernaspekt von [Scrum](/scrum-methode-wie-startest-du/) und erfordert sowohl Veränderungen in der formalen Organisationsstruktur als auch in der persönlichen Einstellung der Mitarbeiter.
 
 ## Gemeinsame Verantwortung fördern
 

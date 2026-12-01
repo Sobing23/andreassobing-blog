@@ -108,4 +108,4 @@ Die Essenz der Marke ist der Kern, der deine Marke einzigartig macht und ihre Id
 
 Eine sehr gute Zusammenfassung findest du auch auf der Webseite von Brandholosphere.
 
-Sieh dir  auch diesen Beitrag von mir an: [Die Essenz des Growth Marketings: Ein umfassender Leitfaden](/die-essenz-des-growth-marketings-ein-umfassender-leitfaden/)
+Sieh dir  auch diesen Beitrag von mir an: [Die Essenz des Growth Marketings: Ein umfassender Leitfaden](/der-7-stufige-growth-marketing-prozess/)

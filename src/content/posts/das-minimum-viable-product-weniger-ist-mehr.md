@@ -35,4 +35,4 @@ Es gibt verschiedene Methoden, um ein MVP zu erstellen, von der Entwicklung eine
 
 Das MVP-Konzept ist ein mächtiges Werkzeug für jeden Unternehmer. Indem du dich auf das Wesentliche konzentrierst, Feedback einholst und kontinuierlich lernst, kannst du ein erfolgreiches Produkt auf den Markt bringen, das deinen Kunden einen echten Mehrwert bietet. Probiere es aus und erlebe, wie das MVP-Konzept dein Unternehmen verändern kann!
 
-Kennst du bereits [Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/)? Dann erfahre in meinem Artikel, warum es die Zusammenarbeit verbessert.
+Kennst du bereits [Scrum](/scrum-methode-wie-startest-du/)? Dann erfahre in meinem Artikel, warum es die Zusammenarbeit verbessert.

@@ -25,4 +25,4 @@ Aber Vorsicht: Die ALPEN-Methode funktioniert am besten, wenn du realistisch und
 
 Bist du bereit, die ALPEN-Methode auszuprobieren? Zerlege deine Aufgaben in Einzelteile, schätze die Zeit ein, plane Puffer ein, treffe Entscheidungen und überprüfe deine Leistung. Du wirst erstaunt sein, wie produktiv du sein kannst, wenn du deine Zeit effektiv nutzt. Viel Erfolg!
 
-Es gibt noch weitere Modelle für das Zeitmanagement. Hast du schon einmal vom [Timeboxing](/timeboxing-dein-schluessel-zu-effektiverem-zeitmanagement/) gehört
+Es gibt noch weitere Modelle für das Zeitmanagement. Hast du schon einmal vom [Timeboxing](/zeitblockierung-zur-steigerung-der-produktivitaet/) gehört

@@ -117,7 +117,7 @@ Was OKRs nicht sind: ein Instrument zur Leistungsbeurteilung. Googles Leitfaden 
 
 Die meisten Unternehmen beginnen nicht mit allen Teams gleichzeitig, sondern mit einer Pilotgruppe für ein oder zwei Zyklen. So lässt sich der Prozess anpassen, bevor er sich ausbreitet. Wichtig sind Rückhalt in der Führung, wenige und klare Unternehmensziele und die Bereitschaft, im ersten Zyklus Fehler zu machen. Wie du dabei vorgehst, beschreibe ich im Artikel [OKR erfolgreich einführen](/okr-erfolgreich-einfuehren/). Antworten auf typische Fragen stehen unter [Häufige Fragen und Antworten zu OKR](/haeufige-fragen-und-antworten-zu-okr/).
 
-Für den Anfang reicht eine einfache Tabelle. Ob und wann sich Software lohnt, beschreibt der Artikel [OKR-Tabellen vs. Software](/okr-tabellen-vs-software/). Wie sich OKR von anderen Zielsystemen unterscheidet, zeigen die Vergleiche mit [SMART-Zielen](/die-fuenf-kriterien-von-smart-zielen/) und der [Balanced Scorecard](/okrs-vs-balanced-scorecard/).
+Für den Anfang reicht eine einfache Tabelle. Ob und wann sich Software lohnt, beschreibt der Artikel [OKR-Tabellen vs. Software](/okr-tabellen-vs-software/). Wie sich OKR von anderen Zielsystemen unterscheidet, zeigen die Vergleiche mit [SMART-Zielen](/die-fuenf-kriterien-von-smart-zielen/) und der [Balanced Scorecard](/balanced-scorecard-einfach-erklaert/).
 
 ## Was ich davon halte
 

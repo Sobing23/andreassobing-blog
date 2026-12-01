@@ -98,7 +98,7 @@ Die Transaktion ist oft auch der Start einer Strecke. Was nach der Bestellung si
 
 ## Was ich davon halte
 
-Transaktions-E-Mails sind die am meisten unterschätzten Mails im Unternehmen. Oft hat sie die IT einmal eingerichtet, und seitdem schaut niemand mehr darauf. Dabei sind sie ein fester Teil der [Buyer's Journey](/die-buyers-journey-ein-schluessel-zu-deinem-marketingerfolg/), gerade nach dem Kauf.
+Transaktions-E-Mails sind die am meisten unterschätzten Mails im Unternehmen. Oft hat sie die IT einmal eingerichtet, und seitdem schaut niemand mehr darauf. Dabei sind sie ein fester Teil der [Buyer's Journey](/die-customer-journey/), gerade nach dem Kauf.
 
 Den Rat, Bestellbestätigungen für Cross-Selling zu nutzen, findest du in vielen Ratgebern. Für den deutschen Markt halte ich ihn ohne saubere Rechtsgrundlage für riskant. Das BGH-Urteil zur Bewertungsbitte zeigt, dass schon kleine Zusätze als Werbung gelten. Mein Rat: Mach die Transaktions-E-Mail zuerst richtig gut als Servicemail. Klarer Betreff, schnelle Information, hilfreiche Links und ein echter Kontakt bringen mehr Vertrauen als ein Produktslider unter der Rechnung. Werbung kommt in eigene Mails an Empfänger mit Einwilligung.
 

@@ -64,7 +64,7 @@ Personalisiere Deine Marketingansätze, um auf die individuellen Bedürfnisse un
 
 Die sozialen Charaktertypen von Riesman bieten einen tiefen Einblick in die unterschiedlichen Verhaltensweisen und Motivationen von Menschen in der modernen Gesellschaft. Im Marketing kannst Du dieses Wissen nutzen, um Deine Strategien zu verfeinern und eine stärkere Verbindung zu Deinen Kunden aufzubauen. Indem Du die spezifischen Bedürfnisse und Charaktereigenschaften Deiner Zielgruppe verstehst und ansprichst, kannst Du effektivere und resonantere Marketingkampagnen erstellen.
 
-Weitere Infos findest du beim [Brand Doctor](https://www.brand-doctor.net/blog/tribes-der-neue-heisse-schei). Ich empfehle dir auch meinen  Artikel zum Thema [Buyers Journey](/die-buyers-journey-ein-schluessel-zu-deinem-marketingerfolg/).
+Weitere Infos findest du beim [Brand Doctor](https://www.brand-doctor.net/blog/tribes-der-neue-heisse-schei). Ich empfehle dir auch meinen  Artikel zum Thema [Buyers Journey](/die-customer-journey/).
 
 ### Tabelle: Zusammenfassung des Artikels
 

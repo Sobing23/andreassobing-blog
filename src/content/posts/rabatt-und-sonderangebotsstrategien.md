@@ -103,4 +103,4 @@ Plane strategisch, analysiere deine Zielgruppe und nutze Rabatte gezielt, um lan
 | Rabatt auf Erstkäufe | Gewinnung neuer Kunden | „15 % Rabatt für Erstbesteller“ |
 | Sonderaktionen für Bestandskunden | Stärkung der Kundenloyalität | „15 % Rabatt für langjährige Kunden“ |
 
-Sieh dir auch diesen Beitrag von mir an: [Verkaufspsychologie: Wie Reaktanz deine Kunden beeinflusst](/verkaufspsychologie-wie-reaktanz-deine-kunden-beeinflusst/)
+Sieh dir auch diesen Beitrag von mir an: [Verkaufspsychologie: Wie Reaktanz deine Kunden beeinflusst](/der-reaktanz-effekt-wie-du-widerstand-in-zustimmung-verwandelst/)

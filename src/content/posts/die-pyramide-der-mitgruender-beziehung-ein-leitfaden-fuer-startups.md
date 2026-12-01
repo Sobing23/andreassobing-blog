@@ -48,4 +48,4 @@ Es wurde viel darüber geschrieben, wie man den richtigen Mitgründer findet. Ab
 
 Die Auswahl eines Mitgründers ist erst der Anfang. Eure Beziehung ist der Kern des Unternehmens. Eine gesunde Mitgründer-Beziehung schafft eine starke Kultur, in der die Wahrheit frei fließt, die Menschen sich sicher fühlen, Konflikte produktiv gelöst werden und jeder am Erfolg des anderen interessiert ist.
 
-Sieh dir auch meinen Artikel zur [Buyers Journey](/die-buyers-journey-ein-schluessel-zu-deinem-marketingerfolg/) an. Dies könnte der  Schlüssel für deinen Marketingerfolg sein.
+Sieh dir auch meinen Artikel zur [Buyers Journey](/die-customer-journey/) an. Dies könnte der  Schlüssel für deinen Marketingerfolg sein.

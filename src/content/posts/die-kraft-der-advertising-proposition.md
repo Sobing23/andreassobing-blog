@@ -18,7 +18,7 @@ Die Advertising Proposition ist ein Marketingkonzept, das sich auf die einzigart
 
 ## Erfinder
 
-Die Advertising Proposition wurde nicht von einer bestimmten Person erfunden, sondern ist ein Konzept, das sich im Laufe der Zeit im Marketing entwickelt hat. Es geht zurück auf den Begriff ["Unique Selling Proposition" (USP)](/warum-du-einen-usp-benoetigst/), der erstmals in den 1940er Jahren von Rosser Reeves, einem amerikanischen Werbefachmann, geprägt wurde.
+Die Advertising Proposition wurde nicht von einer bestimmten Person erfunden, sondern ist ein Konzept, das sich im Laufe der Zeit im Marketing entwickelt hat. Es geht zurück auf den Begriff ["Unique Selling Proposition" (USP)](/uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben/), der erstmals in den 1940er Jahren von Rosser Reeves, einem amerikanischen Werbefachmann, geprägt wurde.
 
 ## Anwendung
 

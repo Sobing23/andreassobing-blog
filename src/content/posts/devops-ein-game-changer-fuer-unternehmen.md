@@ -16,7 +16,7 @@ Du hast wahrscheinlich schon von DevOps gehört, aber was bedeutet es wirklich u
 
 DevOps ist eine Kombination aus Entwicklung und Betrieb. Es geht darum, die Zusammenarbeit zwischen diesen beiden Bereichen zu verbessern, um effizienter und kostengünstiger zu arbeiten. Stell dir vor, alle Abteilungen in deinem Unternehmen arbeiten Hand in Hand, unterstützen sich gegenseitig und nutzen moderne digitale Methoden zur Automatisierung. Klingt gut, oder?
 
-Aber wie genau funktioniert das? DevOps nutzt drei Hauptmethoden: [Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/), [Kanban](/kanban-optimiert-deinen-arbeitsfluss/) und Agile. Scrum verbessert die Kommunikation in Teams, während Kanban Aufgaben und Projekte durch Visualisierung optimiert. Agile wiederum ermöglicht es, Projektergebnisse in kleinen Teilschritten auszuliefern, um Fehler frühzeitig zu erkennen und Pläne während des Projekts anzupassen.
+Aber wie genau funktioniert das? DevOps nutzt drei Hauptmethoden: [Scrum](/scrum-methode-wie-startest-du/), [Kanban](/kanban-optimiert-deinen-arbeitsfluss/) und Agile. Scrum verbessert die Kommunikation in Teams, während Kanban Aufgaben und Projekte durch Visualisierung optimiert. Agile wiederum ermöglicht es, Projektergebnisse in kleinen Teilschritten auszuliefern, um Fehler frühzeitig zu erkennen und Pläne während des Projekts anzupassen.
 
 ## Was sind weitere Aspekte?
 

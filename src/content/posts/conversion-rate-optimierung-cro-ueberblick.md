@@ -65,7 +65,7 @@ Eine gute Hypothese verbindet eine Beobachtung mit einer Änderung und einer erw
 
 > Weil wir beobachtet haben, dass [Beobachtung], erwarten wir, dass [Änderung] zu [messbarer Wirkung] führt.
 
-Ein Beispiel: Weil viele Besucher im Warenkorb abbrechen, sobald die Versandkosten erscheinen, erwarten wir, dass die Angabe der Versandkosten auf der Produktseite die Abbrüche im Warenkorb senkt. Die Hypothese legt fest, woran du später Erfolg oder Misserfolg misst. Wie du zu vielen guten Ideen kommst, beschreibe ich im Artikel über [Ideen für Wachstumsexperimente](/wie-du-hochwertige-wachstumsexperimentideen-generierst/).
+Ein Beispiel: Weil viele Besucher im Warenkorb abbrechen, sobald die Versandkosten erscheinen, erwarten wir, dass die Angabe der Versandkosten auf der Produktseite die Abbrüche im Warenkorb senkt. Die Hypothese legt fest, woran du später Erfolg oder Misserfolg misst. Wie du zu vielen guten Ideen kommst, beschreibe ich im Artikel über [Ideen für Wachstumsexperimente](/die-kultur-des-experimentierens/).
 
 ### 4. Priorisieren: Was zuerst?
 

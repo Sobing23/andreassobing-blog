@@ -3,7 +3,7 @@ title: "Die Customer Journey: Phasen, Touchpoints und Optimierung"
 seoTitle: "Customer Journey erklärt: Phasen, Beispiele und Optimierung"
 slug: "die-customer-journey"
 date: 2024-07-10T17:19:00
-updated: 2026-10-20T12:00:00
+updated: 2026-12-02T21:30:00
 description: "Die Customer Journey erklärt: Phasenmodelle von Awareness bis Post-Purchase, Attract bis Convert, Touchpoints, Analyse, Optimierung und Beispiele."
 image: "/wp-content/uploads/2024/07/road-5089188_6401.jpg"
 category: "marketing"
@@ -105,9 +105,18 @@ Die Analyse und Optimierung erfordert ein systematisches Vorgehen. Diese Schritt
 
 ### Customer Journey Mapping
 
-Erstelle eine visuelle Darstellung der Customer Journey, um alle Touchpoints und Phasen zu erfassen.
+Eine Customer Journey Map stellt die Reise eines typischen Kunden als Übersicht dar: in Spalten die Phasen, in Zeilen, was in jeder Phase passiert. So entsteht sie:
 
-**Beispiel:** Zeichne eine Karte, die alle Schritte von der ersten Interaktion bis zum Kauf und darüber hinaus zeigt.
+1. **Ziel und Persona festlegen.** Für welche Kundengruppe und für welchen Anlass wird die Reise beschrieben? Eine Map für alle Kunden wird zu allgemein.
+2. **Phasen bestimmen.** Zum Beispiel Bewusstsein, Überlegung, Entscheidung, Kauf und Nutzung.
+3. **Touchpoints sammeln.** Wo begegnet der Kunde der Marke in jeder Phase: Anzeige, Suchergebnis, Website, Bewertung, Laden, Mail, Hotline?
+4. **Handlungen, Gedanken und Gefühle eintragen.** Was tut der Kunde, was fragt er sich, wie geht es ihm dabei?
+5. **Schmerzpunkte markieren.** Wo hakt es, wo springen Kunden ab, wo kommen Beschwerden?
+6. **Chancen ableiten.** Für jeden Schmerzpunkt eine Maßnahme mit Verantwortlichem.
+
+Wichtig ist die Grundlage: Eine Map, die nur auf Annahmen im Besprechungsraum beruht, zeigt die Sicht des Unternehmens. Interviews mit Kunden, Daten aus Webanalyse und Kundenservice und eigene Testkäufe machen sie belastbar.
+
+**Im B2B-Geschäft** spricht man oft von der Buyer's Journey mit den drei Phasen Bewusstsein für ein Problem, Prüfung möglicher Lösungen und Entscheidung für einen Anbieter. Der Unterschied: Hier entscheidet selten eine Person allein. Eine B2B-Map braucht deshalb oft mehrere Zeilen für die beteiligten Rollen, vom Anwender über die Fachabteilung bis zum Einkauf.
 
 ### Daten sammeln und analysieren
 
@@ -159,5 +168,5 @@ Die Customer Journey hilft dir, die Erfahrungen deiner Kunden mit deiner Marke z
 
 Sieh dir auch diese passenden Beiträge an:
 
-- [Customer Journey Mapping: Dein Wegweiser zum Kundenverständnis](/customer-journey-mapping-dein-wegweiser-zum-kundenverstaendnis/)
+- Customer Journey Mapping: Dein Wegweiser zum Kundenverständnis
 - [Customer Lifetime Value: Der Wert deiner Kunden und wie du ihn erhöhst](/customer-lifetime-value-der-wert-deiner-kunden/)

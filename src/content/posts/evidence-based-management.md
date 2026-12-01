@@ -50,4 +50,4 @@ Obwohl EBM ein leistungsstarkes Werkzeug zur Entscheidungsfindung sein kann, gib
 
 Evidence-Based Management kann ein nützliches Werkzeug sein, um bessere Entscheidungen für dein Unternehmen zu treffen. Es hilft dir, die besten verfügbaren Beweise zu nutzen, um Probleme zu lösen und Chancen zu nutzen. Wie bei jedem Werkzeug ist es jedoch wichtig, es richtig anzuwenden und seine Einschränkungen zu verstehen. Wenn du das tust, kannst du mit EBM bessere, fundiertere Entscheidungen treffen und dein Unternehmen zum Erfolg führen.
 
-Lerne auch die [besten Tools zur Analyse deiner Konkurrenz](/die-besten-tools-zur-analyse-deiner-online-marketing-konkurrenz/) kennen.
+Lerne auch die [besten Tools zur Analyse deiner Konkurrenz](/wettbewerbsanalyse-strategien-methoden-und-beispiele/) kennen.

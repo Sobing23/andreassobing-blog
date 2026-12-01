@@ -85,7 +85,7 @@ Die Zahlen sind ausgedacht. Das Beispiel zeigt aber die Merkmale eines guten PDC
 
 ## PDCA und verwandte Methoden
 
-Der Zyklus taucht unter anderem Namen in vielen Methoden auf. Der Build-Measure-Learn-Kreislauf aus dem [Lean Startup](/lean-startup-die-wichtigsten-prinzipien-aus-dem-buch-von-eric-ries/) folgt derselben Logik. Die Retrospektive in [Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/) und die Feedbackschleifen in [Kanban](/kanban-optimiert-deinen-arbeitsfluss/) sind kleine Verbesserungszyklen. Und der [Gemba Walk](/der-gemba-walk-ein-tiefer-einblick-in-den-tatsaechlichen-arbeitsplatz/) hilft in der Planungsphase, Probleme dort zu verstehen, wo sie entstehen.
+Der Zyklus taucht unter anderem Namen in vielen Methoden auf. Der Build-Measure-Learn-Kreislauf aus dem [Lean Startup](/lean-startup-die-wichtigsten-prinzipien-aus-dem-buch-von-eric-ries/) folgt derselben Logik. Die Retrospektive in [Scrum](/scrum-methode-wie-startest-du/) und die Feedbackschleifen in [Kanban](/kanban-optimiert-deinen-arbeitsfluss/) sind kleine Verbesserungszyklen. Und der [Gemba Walk](/der-gemba-walk-ein-tiefer-einblick-in-den-tatsaechlichen-arbeitsplatz/) hilft in der Planungsphase, Probleme dort zu verstehen, wo sie entstehen.
 
 ## Was ich davon halte
 

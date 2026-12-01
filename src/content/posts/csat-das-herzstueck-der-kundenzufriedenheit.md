@@ -1,51 +1,92 @@
 ---
-title: "CSAT: Das Herzstück der Kundenzufriedenheit"
+title: "CSAT und CES: Kundenzufriedenheit und Kundenaufwand messen"
+seoTitle: "CSAT und CES: Kundenzufriedenheit richtig messen"
 slug: "csat-das-herzstueck-der-kundenzufriedenheit"
 date: 2023-09-20T14:44:00
-updated: 2023-09-20T14:44:20
-description: "Du willst wissen, wie zufrieden deine Kundinnen und Kunden wirklich sind? Dann ist der CSAT genau das Richtige für dich."
+updated: 2026-12-02T23:00:00
+description: "Customer Satisfaction Score und Customer Effort Score erklärt: Fragen, Skalen und Formeln, wann du welche Kennzahl einsetzt, der Vergleich mit dem Net Promoter Score, ein Rechenbeispiel und typische Fehler."
 image: "/wp-content/uploads/2023/09/halloween-1746354_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/8ebc0689165149a48906a5d11fe4b511"
+tags:
+  - "Kundenzufriedenheit"
+  - "CSAT"
+  - "CES"
+  - "Kennzahlen"
 wpId: 5422
 ---
 
-## CSAT: Das Herz der Kundenzufriedenheit
+Wie zufrieden sind deine Kunden, und wie leicht machst du es ihnen? Für diese beiden Fragen gibt es zwei verbreitete Kennzahlen: den **Customer Satisfaction Score (CSAT)** für die Zufriedenheit mit einem Erlebnis und den **Customer Effort Score (CES)** für den Aufwand, den Kunden dafür treiben mussten. Zusammen mit dem Net Promoter Score bilden sie das Grundwerkzeug, um Kundenerfahrungen messbar zu machen. Dieser Artikel erklärt beide, zeigt die Berechnung und sagt, wann welche Kennzahl passt.
 
-Du willst wissen, wie zufrieden deine Kundinnen und Kunden wirklich sind? Dann ist der CSAT genau das Richtige für dich. In diesem Artikel erfährst du alles über den Customer Satisfaction Score (CSAT) - von der Definition über die Anwendung bis hin zu praktischen Beispielen.
+## Drei Kennzahlen im Vergleich
 
-## Einleitung
+| | CSAT | CES | NPS |
+| --- | --- | --- | --- |
+| misst | Zufriedenheit mit einem Erlebnis | Aufwand, um ein Anliegen zu erledigen | Bereitschaft zur Weiterempfehlung |
+| typische Frage | „Wie zufrieden waren Sie mit …?“ | „Wie einfach war es, …?“ | „Wie wahrscheinlich ist es, dass Sie uns weiterempfehlen?“ |
+| Skala | meist 1 bis 5 | meist 1 bis 7 | 0 bis 10 |
+| Zeitpunkt | direkt nach einem Kontakt oder Kauf | direkt nach einem Vorgang, etwa im Service | in regelmäßigen Abständen |
+| Blick | kurzfristig, einzelner Kontakt | kurzfristig, einzelner Vorgang | langfristig, ganze Beziehung |
 
-In einer Welt, in der der Kunde König ist, ist es wichtig zu wissen, wie zufrieden er mit deinem Produkt oder deiner Dienstleistung ist. Hier kommt CSAT ins Spiel.
+Den NPS erklärt der Artikel [Net Promoter Score](/zufriedenheit-der-kunden-messen-net-promoter-score/).
 
-## Was ist CSAT?
+## CSAT: Zufriedenheit mit einem Erlebnis
 
-CSAT, oder Customer Satisfaction, ist ein Maß dafür, wie zufrieden deine Kunden zu einem bestimmten Zeitpunkt mit deinem Produkt oder deiner Dienstleistung sind. Es ist wichtig, Zufriedenheit von Zufriedenheit zu unterscheiden. Deine Kunden können mit einer Kundenservice-Erfahrung zufrieden sein, auch wenn sie mit dem Grund für die Kontaktaufnahme nicht unbedingt glücklich sind. Wenn CSAT über einen längeren Zeitraum beobachtet und analysiert wird, kann es ein leistungsfähiges Werkzeug sein, das dir hilft, die operative Leistung deines Unternehmens zu verstehen.
+Der CSAT fragt nach der Zufriedenheit mit einem konkreten Erlebnis, etwa einem Kauf, einem Lieferprozess oder einem Gespräch mit dem Kundenservice. Typisch ist eine Skala von 1 bis 5, von „sehr unzufrieden“ bis „sehr zufrieden“, danach eine offene Frage nach dem Grund.
 
-## Ursprung und Erfinder
+**CSAT = Anzahl der Antworten mit 4 oder 5 ÷ alle Antworten × 100**
 
-Der genaue Ursprung des CSAT ist schwer zu bestimmen, da die Idee der Kundenzufriedenheit schon immer existiert hat. Mit dem Aufkommen von Big Data und fortschrittlichen Analysewerkzeugen wurde es jedoch möglich, diese Metrik in großem Umfang zu nutzen.
+Beispiel: Nach Serviceanfragen antworten 200 Kunden, 150 davon mit 4 oder 5. Der CSAT liegt bei 75 Prozent.
 
-## Beispiele und Formeln
+Wichtig ist die Unterscheidung: Ein Kunde kann mit dem Gespräch zufrieden sein, obwohl er mit dem Grund seines Anrufs, etwa einem defekten Produkt, unzufrieden ist. Der CSAT misst das Erlebnis, nach dem gefragt wurde, nicht die gesamte Beziehung.
 
-Ein typisches Beispiel für eine CSAT-Umfrage ist eine Umfrage, die nach einer Kundenservice-Interaktion wie einem Ticket, einem Telefonanruf oder einem Live-Chat verschickt wird. Eine CSAT-Umfrage könnte mit einer Bewertungsfrage beginnen, gefolgt von offenen Textfragen:
+## CES: Wie viel Aufwand hatten Kunden?
 
-Wie würdest du deine Erfahrungen mit unserem Produkt bewerten? Sehr zufrieden, Zufrieden, Neutral, Unzufrieden, Sehr unzufrieden.
+Den Customer Effort Score haben Berater des Corporate Executive Board bekannt gemacht, unter anderem 2010 mit dem Artikel „Stop Trying to Delight Your Customers“ in der Harvard Business Review. Die Grundidee: Kunden bleiben weniger wegen begeisternder Extras treu als deshalb, weil es leicht ist, Probleme zu lösen. Hoher Aufwand führt dagegen schnell zu Unzufriedenheit.
 
-## Anwendung und Tipps
+Gefragt wird meist mit einer Aussage, der Kunden auf einer Skala von 1 bis 7 zustimmen oder nicht zustimmen:
 
-Wenn du es in deinem Unternehmen einführen möchtest, gibt es einige Dinge, die du beachten solltest:
+„Das Unternehmen hat es mir leicht gemacht, mein Anliegen zu erledigen.“
+1 stimme überhaupt nicht zu … 7 stimme voll und ganz zu
 
-Daten sind der Schlüssel: Du brauchst genaue und aktuelle Daten über deine Kunden, um effektives CSAT-Marketing betreiben zu können.
-Sei proaktiv: Warte nicht, bis sich deine Kunden beschweren. Frage aktiv nach ihrer Meinung.
-Reagiere auf Feedback: Wenn Kunden dir Feedback geben, sei bereit, darauf zu reagieren und notwendige Änderungen vorzunehmen.
+**CES = Durchschnitt aller Antworten**, oder als Anteil: Antworten mit 5 bis 7 ÷ alle Antworten × 100.
 
-## Statistiken und Zitate
+Ein Beispiel: Ein Kino fragt nach der Änderung einer Online-Buchung per Chat: „Wie einfach war es heute, Ihr Ticket zu ändern?“ Fallen die Werte niedrig aus, liegt das Problem oft nicht beim Personal, sondern im Ablauf, etwa weil Buchungen nur per Chat und nicht selbst geändert werden können.
 
-Laut einem Artikel von [Dominic Bolliger](https://www.linkedin.com/in/dominic-bolliger/?originalSubdomain=ch) auf LinkedIn werden NPS, CSAT und CES weltweit eingesetzt, um Unternehmen dabei zu helfen, die Aufmerksamkeit ihrer Stakeholder zu gewinnen und letztendlich ihre Gewinne zu steigern. CSAT-Umfragen werden in der Regel nach einer Kundenservice-Interaktion durchgeführt und können Unternehmen wertvolle Einblicke in die Kundenzufriedenheit geben.
+## Wann welche Kennzahl?
 
-## Schlussfolgerung
+| Situation | passende Kennzahl |
+| --- | --- |
+| nach einem Kontakt mit dem Kundenservice | CES, ergänzt um CSAT |
+| nach einem Kauf oder einer Lieferung | CSAT |
+| nach einem Vorgang zur Selbsthilfe, etwa Retoure oder Vertragsänderung | CES |
+| regelmäßig, um die Beziehung zu beobachten | NPS |
+| bei einem neuen Produkt oder einer neuen Funktion | CSAT mit offener Frage |
 
-CSAT ist ein leistungsstarkes Instrument, das Unternehmen nutzen können, um die Zufriedenheit ihrer Kunden zu messen und zu verbessern. Mit den richtigen Daten und einem proaktiven Ansatz kannst auch du diese Metrik nutzen, um die Kundenzufriedenheit und letztendlich den Erfolg deines Unternehmens zu steigern.
+Wie eine umfassendere Umfrage aufgebaut ist, beschreibt der Artikel [Zufriedenheitsumfragen](/mit-der-zufriedenheitsumfrage-gewinnst-du-neue-erkenntnisse/).
 
-Sieh dir auch zehn Tipps an, wie du deine [Präsentation im TED Stil](/zehn-tipps-fuer-deine-praesentation-im-stil-der-ted-talks/) erstellen kannst.
+## So setzt du die Messung um
+
+1. **Zeitpunkt festlegen.** Direkt nach dem Ereignis, solange die Erinnerung frisch ist.
+2. **Kurz halten.** Eine Bewertungsfrage und eine offene Frage nach dem Grund reichen.
+3. **Skala beibehalten.** Wer die Skala wechselt, kann Werte nicht mehr vergleichen.
+4. **Nach Kanal und Anlass auswerten.** Ein Durchschnitt über alles verdeckt, wo es hakt.
+5. **Auf Feedback reagieren.** Kunden mit schlechten Werten zeitnah kontaktieren und Ursachen beheben.
+6. **Verlauf beobachten.** Entscheidend ist die Entwicklung über die Zeit, nicht ein einzelner Wert.
+
+## Typische Fehler
+
+- **Zu oft fragen.** Wer nach jedem Kontakt eine Umfrage bekommt, antwortet irgendwann nicht mehr.
+- **Nur die Zahl betrachten.** Ohne die offene Frage nach dem Grund weißt du nicht, was du ändern sollst.
+- **Mitarbeitende an den Wert koppeln.** Dann wird um gute Bewertungen gebeten statt um gute Arbeit.
+- **Wenige Antworten überbewerten.** Bei kleinen Zahlen schwanken die Werte stark.
+
+## Was ich davon halte
+
+CSAT und CES sind einfacher und näher am Alltag als der NPS. Der NPS fragt nach einer Absicht für die Zukunft, CSAT und CES nach einem Erlebnis, das gerade passiert ist. Daraus lassen sich viel leichter konkrete Verbesserungen ableiten.
+
+Den größten Nutzen sehe ich im CES. Viele Unternehmen investieren in Überraschungen und Extras, während Kunden an umständlichen Abläufen scheitern: einer Retoure, die nur per Telefon geht, oder einem Kundenkonto, in dem sich die Adresse nicht ändern lässt. Wer den Aufwand misst, findet genau diese Stellen.
+
+Weitere Artikel zu Kunden und Kundenbindung findest du im Handbuch-Kapitel [Kunden und CRM](/thema/kunden/).
+
+*Quellen: Matthew Dixon, Karen Freeman und Nicholas Toman, „Stop Trying to Delight Your Customers“, Harvard Business Review, Juli/August 2010. Dieser Artikel fasst zwei frühere Beiträge des Blogs zu CSAT und CES zusammen.*

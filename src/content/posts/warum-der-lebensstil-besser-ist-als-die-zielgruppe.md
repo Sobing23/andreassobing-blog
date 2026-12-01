@@ -13,7 +13,7 @@ Die alten Regeln gelten nicht mehr und neue Ansätze sind gefragt. Eine der wich
 
 ## Was ist eine Zielgruppe?
 
-Eine [Zielgruppe](/verstehen-deiner-zielgruppe-5-effektive-strategien/) ist eine Gruppe von Menschen, die ein bestimmtes Produkt oder eine bestimmte Dienstleistung kaufen könnten. In der traditionellen Marketingwelt war es wichtig, eine Zielgruppe zu definieren, um gezielte Marketingmaßnahmen entwickeln zu können.
+Eine [Zielgruppe](/kundensegmentierung-und-zielgruppenbildung/) ist eine Gruppe von Menschen, die ein bestimmtes Produkt oder eine bestimmte Dienstleistung kaufen könnten. In der traditionellen Marketingwelt war es wichtig, eine Zielgruppe zu definieren, um gezielte Marketingmaßnahmen entwickeln zu können.
 
 ## Warum ist die Zielgruppe tot?
 

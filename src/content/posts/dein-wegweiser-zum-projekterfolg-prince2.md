@@ -35,7 +35,7 @@ Es gibt verschiedene Werkzeuge und Techniken, die man im Rahmen der PRINCE2-Meth
 
 **Nutze das Lernen**: PRINCE2 betont das Lernen aus Erfahrung. Nutze dies zu deinem Vorteil und lerne aus jedem Projekt, das du durchführst.
 
-Alternative Projektmanagementmethoden zu PRINCE2 können das [Agile](/agiles-marketing-eine-veraenderung-fuer-dein-marketingteam/) Framework oder [Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/) sein. Während PRINCE2 eher eine Top-Down-Struktur mit klar definierten Rollen und Verantwortlichkeiten bevorzugt, sind Agile und Scrum flexibler und setzen auf Selbstorganisation und kontinuierliche Verbesserung.
+Alternative Projektmanagementmethoden zu PRINCE2 können das [Agile](/agiles-marketing-eine-veraenderung-fuer-dein-marketingteam/) Framework oder [Scrum](/scrum-methode-wie-startest-du/) sein. Während PRINCE2 eher eine Top-Down-Struktur mit klar definierten Rollen und Verantwortlichkeiten bevorzugt, sind Agile und Scrum flexibler und setzen auf Selbstorganisation und kontinuierliche Verbesserung.
 
 Lass dich aber nicht von der Vielfalt der Projektmanagementmethoden überwältigen. Wähle den Ansatz, der am besten zu deinem Projekt, deinem Team und deinem Unternehmen passt. Und vergiss nicht: Egal, für welche Methode du dich entscheidest, das Wichtigste ist, dass du dein Projekt effektiv managst und dein Ziel erreichst.
 

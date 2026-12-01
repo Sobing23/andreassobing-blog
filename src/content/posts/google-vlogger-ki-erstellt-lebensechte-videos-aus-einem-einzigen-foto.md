@@ -54,4 +54,4 @@ Google Vlogger steht erst am Anfang seiner Reise. Die Technologie hat das Potenz
 
 In einer Welt, die immer mehr von digitalen Inhalten geprägt ist, stellt Google Vlogger eine spannende Entwicklung dar. Es ist ein weiterer Schritt hin zu einer Zukunft, in der KI ein integraler Bestandteil unserer Art zu kommunizieren und zu lernen sein wird. Bleib neugierig und offen für die Möglichkeiten, die solche Technologien mit sich bringen.
 
-Sieh dir auch diesen Artikel von mir an: [Die Buyer’s Journey: Ein Schlüssel zu deinem Marketingerfolg](/die-buyers-journey-ein-schluessel-zu-deinem-marketingerfolg/)
+Sieh dir auch diesen Artikel von mir an: [Die Buyer’s Journey: Ein Schlüssel zu deinem Marketingerfolg](/die-customer-journey/)

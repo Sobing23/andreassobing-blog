@@ -79,7 +79,7 @@ Ein Experiment-Steckbrief kann so aussehen:
 | Ergebnis | Wird nach dem Test eingetragen |
 | Gelernt | Was wir beim nächsten Mal anders machen |
 
-Wie du gute Ideen für solche Tests findest, steht im Artikel [Wie du hochwertige Wachstumsexperimentideen generierst](/wie-du-hochwertige-wachstumsexperimentideen-generierst/). Ein Beispiel aus einem großen Konzern liefert der Artikel [Wie Coca-Cola Marketing-Experimente als Superkraft nutzt](/wie-coca-cola-marketing-experimente-als-superkraft-nutzt/). Für den Einstieg in die Technik hilft der [A/B-Test im E-Mail-Marketing](/a-b-test-im-e-mail-marketing/).
+Wie du gute Ideen für solche Tests findest, steht im Artikel Wie du hochwertige Wachstumsexperimentideen generierst. Ein Beispiel aus einem großen Konzern liefert der Artikel Wie Coca-Cola Marketing-Experimente als Superkraft nutzt. Für den Einstieg in die Technik hilft der [A/B-Test im E-Mail-Marketing](/a-b-test-im-e-mail-marketing/).
 
 ## Was ich davon halte
 

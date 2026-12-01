@@ -34,4 +34,4 @@ Working Out Loud (WOL) ist eine Methode, die auf der Idee einer offenen und tran
 - Stelle sicher, dass alle Teammitglieder das Konzept von WOL verstehen und unterstützen. Ein offener Dialog und regelmäßige Schulungen können dazu beitragen.
 - Sei geduldig. Es kann einige Zeit dauern, bis die Vorteile von WOL sichtbar werden. Gib deinem Team Zeit, sich an die neuen Prozesse zu gewöhnen und vertraue auf den Prozess.
 
-Kennst du bereits [Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/), um deine Zusammenarbeit effektiver zu gestalten?
+Kennst du bereits [Scrum](/scrum-methode-wie-startest-du/), um deine Zusammenarbeit effektiver zu gestalten?

@@ -104,7 +104,7 @@ Am Anfang nicht. Eine geteilte Tabelle reicht. Software lohnt sich meist erst, w
 
 ### Gibt es Varianten von OKR?
 
-Ja. Ein Beispiel sind [evolutionäre OKRs](/mit-evolutionaeren-okrs-arbeiten-ein-umfassender-leitfaden/) für Organisationen, deren Erfolg an schwer beeinflussbaren Ergebnissen hängt, etwa Gesundheit oder Bildung. Vergleiche mit anderen Zielsystemen findest du unter [OKR vs. 4DX](/okr-vs-4dx-welches-framework-passt-zu-deinem-unternehmen/) und [OKRs vs. Balanced Scorecard](/okrs-vs-balanced-scorecard/).
+Ja. Ein Beispiel sind [evolutionäre OKRs](/mit-evolutionaeren-okrs-arbeiten-ein-umfassender-leitfaden/) für Organisationen, deren Erfolg an schwer beeinflussbaren Ergebnissen hängt, etwa Gesundheit oder Bildung. Vergleiche mit anderen Zielsystemen findest du unter [OKR vs. 4DX](/okr-vs-4dx-welches-framework-passt-zu-deinem-unternehmen/) und [OKRs vs. Balanced Scorecard](/balanced-scorecard-einfach-erklaert/).
 
 ## Was ich davon halte
 

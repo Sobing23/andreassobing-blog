@@ -82,7 +82,7 @@ So nutzt du die Suchintention:
 3. Baue die Seite so, dass sie diese Absicht erfüllt. Ein Ratgeber für eine Kaufanfrage oder ein Shop für eine Wissensfrage passt selten.
 4. Denk an verwandte Begriffe. Laut Google können seine Sprachsysteme Inhalte auch passenden Anfragen zuordnen, die nicht wörtlich im Text stehen. Du musst also nicht jede Variante eines Begriffs unterbringen.
 
-Immer mehr Fragen beantwortet Google direkt in den Ergebnissen. Wie du damit umgehst, liest du im Artikel über [Zero-Click-Content](/zero-click-content-meistern/). Für KI-Suchsysteme gibt es inzwischen den Ansatz der [Generative Engine Optimization](/glossar/#generative-engine-optimization).
+Immer mehr Fragen beantwortet Google direkt in den Ergebnissen. Wie du damit umgehst, liest du im Artikel über [Zero-Click-Content](/generative-engine-optimization-geo-sichtbarkeit-in-ki/). Für KI-Suchsysteme gibt es inzwischen den Ansatz der [Generative Engine Optimization](/glossar/#generative-engine-optimization).
 
 ## Der Einstieg in sechs Schritten
 
@@ -93,7 +93,7 @@ Immer mehr Fragen beantwortet Google direkt in den Ergebnissen. Wie du damit umg
 5. Inhalte so verbessern, dass sie die Frage hinter der Suche vollständig beantworten.
 6. Nach einigen Wochen in der Search Console prüfen, bei welchen Suchanfragen deine Seiten erscheinen, und nachbessern.
 
-Wie du aus diesen Grundlagen einen Plan machst, steht im Artikel [Aufbau einer SEO-Strategie](/aufbau-einer-seo-strategie/). Einen weiteren Einstieg bietet der Beitrag [Suchen und gefunden werden](/suchen-und-gefunden-werden-google-einfuhrung-in-seo/).
+Wie du aus diesen Grundlagen einen Plan machst, steht im Artikel [Aufbau einer SEO-Strategie](/aufbau-einer-seo-strategie/). Einen weiteren Einstieg bietet der Beitrag Suchen und gefunden werden.
 
 ## Was ich davon halte
 

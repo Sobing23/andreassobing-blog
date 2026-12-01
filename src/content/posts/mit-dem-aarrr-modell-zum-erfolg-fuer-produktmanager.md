@@ -22,7 +22,7 @@ Du hast ein Produkt, ein Dashboard voller Zahlen und trotzdem keine klare Antwor
 
 Das Modell stammt von Dave McClure, einem Investor, der zuvor unter anderem das Marketing bei PayPal geleitet hatte. Er stellte es 2007 bei Ignite Seattle in einem kurzen Vortrag mit dem Titel „Startup Metrics for Pirates“ vor. Seine Kernbotschaft: Startups sollen sich auf echte Zahlen konzentrieren.
 
-Der Spitzname „Pirate Metrics“ kommt vom Kürzel selbst. AARRR klingt wie der Ruf eines Piraten in einem Abenteuerfilm. Der Vortrag entstand übrigens einige Jahre bevor der Begriff [Growth Hacking](/glossar/#growth-hacking) überhaupt geprägt wurde. Trotzdem gilt AARRR heute als eines der Grundmodelle im [Growth Marketing](/die-essenz-des-growth-marketings-ein-umfassender-leitfaden/).
+Der Spitzname „Pirate Metrics“ kommt vom Kürzel selbst. AARRR klingt wie der Ruf eines Piraten in einem Abenteuerfilm. Der Vortrag entstand übrigens einige Jahre bevor der Begriff [Growth Hacking](/glossar/#growth-hacking) überhaupt geprägt wurde. Trotzdem gilt AARRR heute als eines der Grundmodelle im [Growth Marketing](/der-7-stufige-growth-marketing-prozess/).
 
 ## Die fünf Stufen im Überblick
 

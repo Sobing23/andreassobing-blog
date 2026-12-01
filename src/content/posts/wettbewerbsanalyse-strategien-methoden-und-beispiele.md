@@ -6,10 +6,11 @@ description: "Erfahre, wie du mit einer Wettbewerbsanalyse deine Marktposition s
 image: "/wp-content/uploads/2025/01/goats-692660_6401.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/aa4952328fde466cb9537613301cab32"
+updated: 2026-12-02T23:10:00
 wpId: 6665
 ---
 
-Die **Wettbewerbsanalyse** ist ein essenzielles Werkzeug, um die eigene Position im Markt zu verstehen und gezielte Strategien zur Verbesserung zu entwickeln. Egal, ob du ein neues Produkt einführst oder deine Marke stärken möchtest – ein fundiertes Verständnis der Konkurrenz ist unerlässlich. Doch wie führt man eine Wettbewerbsanalyse durch, und welche Vorteile bietet sie deinem Unternehmen?
+Die **Wettbewerbsanalyse** ist ein essenzielles Werkzeug, um die eigene Position im Markt zu verstehen und gezielte Strategien zur Verbesserung zu entwickeln. Egal, ob du ein neues Produkt einführst oder deine Marke stärken möchtest: Ohne ein fundiertes Verständnis der Konkurrenz geht es nicht. Doch wie führt man eine Wettbewerbsanalyse durch, und welche Vorteile bietet sie deinem Unternehmen?
 
 ## Was ist eine Wettbewerbsanalyse?
 
@@ -142,6 +143,18 @@ Ein Mitbewerber bringt eine neue Funktion auf den Markt, die von Nutzern positiv
 1. **Datenbeschaffung:** Nicht alle Informationen sind leicht zugänglich.
 2. **Subjektivität:** Achte darauf, dass du objektive Kriterien nutzt.
 3. **Dynamische Märkte:** Die Wettbewerbssituation kann sich schnell ändern. Aktualisiere deine Analyse regelmäßig.
+
+## Werkzeuge für die Online-Konkurrenz
+
+Für den Blick auf die Online-Auftritte deiner Wettbewerber gibt es spezialisierte Werkzeuge. Alle liefern Schätzungen, keine exakten Zahlen. Für Vergleiche und Trends reicht das, für absolute Werte nicht.
+
+| Werkzeug | wofür | Hinweis |
+| --- | --- | --- |
+| Similarweb | geschätzter Website-Traffic, Herkunft der Besucher, Kanäle | grobe Schätzung, bei kleinen Websites ungenau |
+| Ahrefs oder Semrush | Backlinks, Suchbegriffe, für die Wettbewerber ranken | kostenpflichtig, kostenlose Testfunktionen eingeschränkt |
+| Social Blade | Entwicklung von Followern und Aufrufen auf YouTube, Instagram und anderen Plattformen | nur öffentliche Kennzahlen |
+| Google PageSpeed Insights | Ladezeit und technische Qualität einer Seite | auch für fremde Seiten nutzbar |
+| Meta-Werbebibliothek | aktuell geschaltete Anzeigen eines Unternehmens auf Facebook und Instagram | kostenlos und öffentlich |
 
 ## Fazit
 

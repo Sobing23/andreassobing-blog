@@ -66,4 +66,4 @@ Hoshin Kanri ist eine leistungsstarke Methode, um sicherzustellen, dass dein Unt
 
 Weitere Informationen erhältst du bei [Impulse](https://www.impulse.de/strategie/hoshin-kanri/7608058.html) oder auch beim [Blog von Daniela Kudernatsch](https://www.kudernatsch.com/veroeffentlichungen/blog/)
 
-Erfahre auch wie du das [Timeboxing](/timeboxing-dein-schluessel-zu-effektiverem-zeitmanagement/) für dein Zeitmanagement nutzen kannst.
+Erfahre auch wie du das [Timeboxing](/zeitblockierung-zur-steigerung-der-produktivitaet/) für dein Zeitmanagement nutzen kannst.

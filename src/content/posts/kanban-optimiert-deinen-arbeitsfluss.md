@@ -77,7 +77,7 @@ Ein Beispiel: Ein Team hat im Schnitt 12 Aufgaben gleichzeitig angefangen und sc
 
 ## Kanban oder Scrum?
 
-| | Kanban | [Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/) |
+| | Kanban | [Scrum](/scrum-methode-wie-startest-du/) |
 | --- | --- | --- |
 | Takt | fortlaufend, ohne feste Zyklen | Sprints mit fester Länge, meist ein bis vier Wochen |
 | Rollen | keine vorgeschriebenen Rollen | Product Owner, Scrum Master, Entwicklerteam |

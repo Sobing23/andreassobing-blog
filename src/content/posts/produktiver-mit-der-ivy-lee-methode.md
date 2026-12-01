@@ -69,7 +69,7 @@ Die Ivy-Lee-Methode arbeitet mit drei einfachen Hebeln:
 - **Die Entscheidung am Vorabend** trennt Planen und Tun. Am Morgen musst du nicht überlegen, womit du anfängst.
 - **Eine Aufgabe nach der anderen** verhindert, dass du zwischen halb erledigten Dingen hin und her springst.
 
-Die Methode verbindet sich gut mit anderen Techniken. Mit der [Eisenhower-Matrix](/priorisieren-wie-ein-praesident-ein-leitfaden-zur-eisenhower-matrix/) findest du die richtigen Kandidaten für die Liste. Mit [Time-Blocking](/maximiere-deine-produktivitaet-mit-time-blocking/) reservierst du im Kalender die Zeit für die ersten Aufgaben. Und die erste Aufgabe auf der Liste ist oft genau der Frosch aus der [Eat-the-Frog-Technik](/befreie-deinen-tag-mit-der-eat-the-frog-technik/).
+Die Methode verbindet sich gut mit anderen Techniken. Mit der [Eisenhower-Matrix](/priorisieren-wie-ein-praesident-ein-leitfaden-zur-eisenhower-matrix/) findest du die richtigen Kandidaten für die Liste. Mit [Time-Blocking](/zeitblockierung-zur-steigerung-der-produktivitaet/) reservierst du im Kalender die Zeit für die ersten Aufgaben. Und die erste Aufgabe auf der Liste ist oft genau der Frosch aus der [Eat-the-Frog-Technik](/befreie-deinen-tag-mit-der-eat-the-frog-technik/).
 
 ## Tipps für die Praxis
 

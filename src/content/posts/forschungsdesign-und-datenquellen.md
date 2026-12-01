@@ -126,4 +126,4 @@ Ein gutes Forschungsdesign berücksichtigt, **welche Datenquellen die Forschungs
 
 Ein durchdachtes Forschungsdesign und die Auswahl geeigneter Datenquellen sind essenziell für jede wissenschaftliche Arbeit. **Plane sorgfältig, überprüfe deine Daten und dokumentiere alle Schritte**. So legst du die Basis für eine fundierte und glaubwürdige Studie.
 
-Sieh dir auch diesen Beitrag von mir an: [Die optimale Zufriedenheitsumfrage für deine Kunden](/die-optimale-zufriedenheitsumfrage-fuer-deine-kunden/)
+Sieh dir auch diesen Beitrag von mir an: [Die optimale Zufriedenheitsumfrage für deine Kunden](/mit-der-zufriedenheitsumfrage-gewinnst-du-neue-erkenntnisse/)

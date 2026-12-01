@@ -83,6 +83,6 @@ Der HiPPO-Effekt ist ein nützliches Bild, aber man kann es auch falsch verstehe
 
 Kritisch wird es erst, wenn eine Meinung Daten verdrängt, die vorhanden sind, oder wenn sie verhindert, dass Daten überhaupt erhoben werden. Mein Rat für Führungskräfte: Sag offen, wenn du aus dem Bauch entscheidest, und frag aktiv nach Widerspruch. Mein Rat für Teams: Bring nicht nur eine andere Meinung mit, sondern einen Vorschlag, wie man die Frage prüfen kann. Ein Test ist das beste Argument gegen ein Nilpferd.
 
-Wie du Ideen für solche Tests findest, zeigt der Artikel [Wie du hochwertige Wachstumsexperimentideen generierst](/wie-du-hochwertige-wachstumsexperimentideen-generierst/). Mehr zum Thema findest du im Handbuch-Kapitel [Growth Marketing](/thema/growth/).
+Wie du Ideen für solche Tests findest, zeigt der Artikel [Wie du hochwertige Wachstumsexperimentideen generierst](/die-kultur-des-experimentierens/). Mehr zum Thema findest du im Handbuch-Kapitel [Growth Marketing](/thema/growth/).
 
 *Quellen: [Ronny Kohavi: HiPPO FAQ (exp-platform.com)](https://exp-platform.com/hippo/), [Kohavi und Thomke: The Surprising Power of Online Experiments, Harvard Business Review 2017](https://web-docs.stern.nyu.edu/executive/The%20Surprising%20Power%20of%20Online%20Experiments.pdf)*

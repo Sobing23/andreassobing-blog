@@ -61,4 +61,4 @@ Der Trick liegt darin, das Glas so zu füllen, dass alles hineinpasst. Beginne m
 
 Indem du diese Technik anwendest, kannst du sicherstellen, dass du deine Zeit und Ressourcen optimal nutzt und dabei den Überblick über die wirklich wichtigen Dinge behältst. So maximierst du nicht nur deine Produktivität, sondern steigerst auch die Effektivität deiner Marketingbemühungen.
 
-Weitere Methoden findest du auf dieser [Seite](https://www.produktbezogen.de/sag-mal-wie-priorisierst-du-eigentlich-7-techniken-fuer-klare-entscheidungen/). Sieh dir auch meinen Artikel zum Thema an: [Verkaufspsychologie: Wie Reaktanz deine Kunden beeinflusst](/verkaufspsychologie-wie-reaktanz-deine-kunden-beeinflusst/)
+Weitere Methoden findest du auf dieser [Seite](https://www.produktbezogen.de/sag-mal-wie-priorisierst-du-eigentlich-7-techniken-fuer-klare-entscheidungen/). Sieh dir auch meinen Artikel zum Thema an: [Verkaufspsychologie: Wie Reaktanz deine Kunden beeinflusst](/der-reaktanz-effekt-wie-du-widerstand-in-zustimmung-verwandelst/)

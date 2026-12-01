@@ -79,7 +79,7 @@ Auf ihren Websites erzählen Wettbewerber, wen sie erreichen wollen und womit. P
 - Funktionen und Vorteile: Was stellen sie in den Vordergrund?
 - Preise und Pakete: Wie ist das Angebot aufgebaut?
 
-Wichtig ist, die Formulierungen festzuhalten und Veränderungen über die Zeit zu verfolgen. FYI fiel dabei auf, dass frühe Dokumentenanwendungen vor allem mit Zusammenarbeit warben, neuere dagegen mit dem Versprechen, alles in einer Anwendung zu bündeln. Solche Verschiebungen zeigen, wohin sich ein Markt bewegt. Werkzeuge, mit denen du Websites und Sichtbarkeit von Wettbewerbern beobachten kannst, stelle ich im Artikel [Die besten Tools zur Analyse deiner Online-Marketing-Konkurrenz](/die-besten-tools-zur-analyse-deiner-online-marketing-konkurrenz/) vor.
+Wichtig ist, die Formulierungen festzuhalten und Veränderungen über die Zeit zu verfolgen. FYI fiel dabei auf, dass frühe Dokumentenanwendungen vor allem mit Zusammenarbeit warben, neuere dagegen mit dem Versprechen, alles in einer Anwendung zu bündeln. Solche Verschiebungen zeigen, wohin sich ein Markt bewegt. Werkzeuge, mit denen du Websites und Sichtbarkeit von Wettbewerbern beobachten kannst, stelle ich im Artikel [Die besten Tools zur Analyse deiner Online-Marketing-Konkurrenz](/wettbewerbsanalyse-strategien-methoden-und-beispiele/) vor.
 
 ### 3. Die Bewertungen der Wettbewerber
 

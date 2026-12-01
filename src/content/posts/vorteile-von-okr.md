@@ -111,7 +111,7 @@ OKR lohnt sich, wenn diese Punkte überwiegend zutreffen:
 - Teams haben Spielraum, wie sie ein Ziel erreichen.
 - Verfehlte Stretch-Ziele haben keine negativen Folgen für Gehalt oder Beurteilung.
 
-Wenig Sinn ergibt OKR, wenn die Arbeit überwiegend aus festen Routinen besteht, wenn Ziele ohnehin von oben vorgegeben werden oder wenn niemand Zeit für regelmäßige Check-ins hat. Mehr dazu im Artikel [Für welche Umfelder eignen sich OKRs?](/fuer-welche-umfelder-eignen-sich-okrs/).
+Wenig Sinn ergibt OKR, wenn die Arbeit überwiegend aus festen Routinen besteht, wenn Ziele ohnehin von oben vorgegeben werden oder wenn niemand Zeit für regelmäßige Check-ins hat. Mehr dazu im Artikel Für welche Umfelder eignen sich OKRs?.
 
 ## Was ich davon halte
 

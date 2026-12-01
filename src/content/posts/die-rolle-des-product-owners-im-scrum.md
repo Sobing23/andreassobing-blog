@@ -18,7 +18,7 @@ Es gibt viele Personen und Organisationen, die ein legitimes Interesse an den Er
 
 ## Produktivitätssteigerung durch den Product Owner
 
-[Scrum](/scrum-steht-fuer-effektive-zusammenarbeit/) bietet einer Organisation eine Reihe von Produktivitätssteigerungen. Damit einige dieser Vorteile tatsächlich eintreten, muss die Rolle des PO mit den notwendigen Befugnissen ausgestattet werden. Hier sind einige Beispiele: Die meisten Ideen in einer Organisation sind schlecht. Es braucht die Macht und die Distanz eines Product Owners, um jede Idee zunächst als Experiment zu betrachten und die meisten zu verwerfen. Wenn der PO wichtige Entscheidungen selbst trifft, werden Entscheidungen viel schneller getroffen, als wenn erst ein Gremium oder andere höher gestellte Personen diese Entscheidungen treffen müssen.
+[Scrum](/scrum-methode-wie-startest-du/) bietet einer Organisation eine Reihe von Produktivitätssteigerungen. Damit einige dieser Vorteile tatsächlich eintreten, muss die Rolle des PO mit den notwendigen Befugnissen ausgestattet werden. Hier sind einige Beispiele: Die meisten Ideen in einer Organisation sind schlecht. Es braucht die Macht und die Distanz eines Product Owners, um jede Idee zunächst als Experiment zu betrachten und die meisten zu verwerfen. Wenn der PO wichtige Entscheidungen selbst trifft, werden Entscheidungen viel schneller getroffen, als wenn erst ein Gremium oder andere höher gestellte Personen diese Entscheidungen treffen müssen.
 
 ## Das Produkt-Backlog
 

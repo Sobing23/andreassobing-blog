@@ -39,7 +39,6 @@
           "7ps-des-marketings-eine-erweiterung-des-klassischen-4ps-modells",
           "booms-bitner-7p-service-marketing",
           "das-4c-modell-im-marketing",
-          "was-sind-marketinginstrumente",
           "die-5-wichtigsten-online-marketing-instrumente-die-du-kennen-solltest",
           "marketingmassnahmen-beispiele-der-effektive-weg-zu-mehr-sichtbarkeit-und-erfolg"
         ]
@@ -85,7 +84,6 @@
         "artikel": [
           "stp-modell-segmentieren-zielen-positionieren",
           "kundensegmentierung-und-zielgruppenbildung",
-          "verstehen-deiner-zielgruppe-5-effektive-strategien",
           "ideal-customer-profile-icp-definition-erstellung-und-vorteile",
           "wie-du-deinen-ideal-kunden-avatar-identifizierst",
           "warum-du-nur-drei-personas-fuer-dein-b2b-marketing-brauchst",
@@ -111,8 +109,6 @@
           "das-stepppa-modell-dein-wegweiser-fuer-effektives-marketing",
           "einfuehrung-in-das-see-think-do-care-modell",
           "die-customer-journey",
-          "customer-journey-mapping-dein-wegweiser-zum-kundenverstaendnis",
-          "die-buyers-journey-ein-schluessel-zu-deinem-marketingerfolg",
           "touchpoints-schluesselstellen-der-kundeninteraktion"
         ]
       }
@@ -189,7 +185,6 @@
           "internationale-marktpositionierung-dein-wegweiser-zum-globalen-erfolg",
           "produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren",
           "produkt-differenzierung-strategien-beispiele-vorteile",
-          "warum-du-einen-usp-benoetigst",
           "uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben",
           "kuckucksmarken-und-das-spiel-mit-der-wahrnehmung-wie-foreign-branding-funktioniert"
         ]
@@ -244,7 +239,6 @@
         "artikel": [
           "was-sind-okrs",
           "vorteile-von-okr",
-          "fuer-welche-umfelder-eignen-sich-okrs",
           "haeufige-fragen-und-antworten-zu-okr"
         ]
       },
@@ -284,7 +278,7 @@
           "okr-was-ist-die-cross-functional-alignment",
           "warum-du-ein-modernes-betriebsmodell-fuer-dein-unternehmen-brauchst",
           "geschaeftsflexibilitaet-durch-adaptive-strategieumsetzung-und-okrs",
-          "exploitation-vs-exploration-in-verbindung-mit-okr",
+          "das-exploration-exploitation-dilemma-im-alltag-und-business",
           "schlanke-wachstumsstrategien-mit-okrs",
           "okr-im-change-management"
         ]
@@ -294,7 +288,6 @@
         "text": "Was OKRs für Engagement, Employee Experience und nachhaltige Ziele leisten können.",
         "artikel": [
           "okrs-und-leistungsbeurteilung",
-          "okrs-fuer-mitarbeiterengagement",
           "okrs-und-die-employee-experience",
           "employee-experience-in-deutschland-definition-business-case-und-okrs-als-wachstumsmotor",
           "wie-okrs-bei-der-erreichung-von-esg-zielen-helfen-koennen"
@@ -305,7 +298,6 @@
         "text": "Andere Methoden für Ziele und Strategie und wie sie sich von OKR unterscheiden.",
         "artikel": [
           "okr-vs-4dx-welches-framework-passt-zu-deinem-unternehmen",
-          "okrs-vs-balanced-scorecard",
           "balanced-scorecard-einfach-erklaert",
           "hoshin-kanri-der-weg-zu-einer-effektiven-unternehmensstrategie",
           "mit-v2mom-ziele-setzen-und-erreichen",
@@ -722,7 +714,6 @@
         "artikel": [
           "7-schluesselschritte-im-strategischen-planungsprozess",
           "top-down-strategic-planning-ein-effektiver-weg-zur-geschaeftssteuerung",
-          "warum-dein-unternehmen-eine-strategy-map-braucht",
           "balanced-scorecard-einfach-erklaert",
           "organisatorische-ausrichtung-ein-schritt-fuer-schritt-leitfaden",
           "lean-strategy-canvas",
@@ -754,7 +745,6 @@
         "artikel": [
           "die-geniale-methode-des-business-model-canvas",
           "mit-lean-canvas-schnell-deine-geschaeftsideen-testen",
-          "wie-du-ein-erfolgreiches-abo-geschaeftsmodell-aufbaust",
           "stabile-umsaetze-mit-recurring-revenue-modellen",
           "arpu-als-erfolgsfaktor-fuer-wiederkehrende-einnahmen",
           "warum-du-ein-rundle-schnuerren-solltest",
@@ -1041,8 +1031,7 @@
           "kundenzufriedenheit-und-kundenbindung-warum-sie-entscheidend-fuer-deinen-erfolg-sind",
           "zufriedenheit-der-kunden-messen-net-promoter-score",
           "csat-das-herzstueck-der-kundenzufriedenheit",
-          "ces-der-schluessel-zu-effizientem-kundenservice",
-          "die-optimale-zufriedenheitsumfrage-fuer-deine-kunden",
+          "mit-der-zufriedenheitsumfrage-gewinnst-du-neue-erkenntnisse",
           "erhoehe-die-kundenzufriedenheit-mit-dem-kano-modell",
           "5-fragen-die-man-jedem-kunden-stellen-soll"
         ]
@@ -1171,7 +1160,7 @@
           "audience-development-entschluesselt",
           "unterschiede-zwischen-paid-owned-und-earned-media",
           "was-ist-shoppable-content-wie-erstellt-man-ihn",
-          "zero-click-content-meistern"
+          "generative-engine-optimization-geo-sichtbarkeit-in-ki"
         ]
       },
       {
@@ -1215,7 +1204,6 @@
           "die-drei-saeulen-von-e-a-t",
           "effektive-inhalte-mit-pillar-seiten",
           "grundlagen-der-suchmaschinenoptimierung",
-          "suchen-und-gefunden-werden-google-einfuhrung-in-seo",
           "einfuehrung-in-die-suchmaschinenwerbung-google-ads",
           "single-keyword-ad-groups-skags"
         ]
@@ -1237,7 +1225,6 @@
           "e-mail-kampagnen-zu-weihnachten",
           "duftmarketing-als-unterschaetztes-werkzeug",
           "einfuehrung-in-das-affiliate-marketing",
-          "so-meisterst-du-affiliate-marketing",
           "die-rolle-der-oeffentlichkeitsarbeit-in-krisensituationen"
         ]
       },
@@ -1282,7 +1269,6 @@
         "titel": "Grundlagen und Modelle",
         "text": "Was Growth Marketing ist und mit welchen Modellen du Wachstum beschreibst.",
         "artikel": [
-          "die-essenz-des-growth-marketings-ein-umfassender-leitfaden",
           "der-7-stufige-growth-marketing-prozess",
           "entdecke-die-macht-des-growth-hackings",
           "mit-dem-aarrr-modell-zum-erfolg-fuer-produktmanager",
@@ -1305,8 +1291,7 @@
         "titel": "Experimente und Priorisierung",
         "text": "Ideen für Wachstumsexperimente finden und entscheiden, welche zuerst kommen.",
         "artikel": [
-          "wie-du-hochwertige-wachstumsexperimentideen-generierst",
-          "wie-coca-cola-marketing-experimente-als-superkraft-nutzt",
+          "die-kultur-des-experimentierens",
           "wie-du-die-richtigen-priorisierungs-frameworks-fuer-dein-marketing-auswaehlst",
           "priorisieren-mit-der-ice-bewertungsmethode",
           "so-formulierst-du-ideen-mit-dem-pie-framework",
@@ -1389,7 +1374,7 @@
           "einfuehrung-in-datenanalysetools-dein-leitfaden-zu-spss",
           "die-rolle-von-big-data-und-predictive-analytics-im-marketing",
           "segmentierung-vorgehen-und-vorteile",
-          "die-besten-tools-zur-analyse-deiner-online-marketing-konkurrenz",
+          "wettbewerbsanalyse-strategien-methoden-und-beispiele",
           "data-storytelling-impactvolle-botschaften"
         ]
       }
@@ -1440,8 +1425,7 @@
           "kognitive-leichtigkeit-steigert-die-wirkung-deiner-botschaften",
           "die-fuenf-dimensionen-von-neugier",
           "die-magie-der-drei-worte",
-          "der-reaktanz-effekt-wie-du-widerstand-in-zustimmung-verwandelst",
-          "verkaufspsychologie-wie-reaktanz-deine-kunden-beeinflusst"
+          "der-reaktanz-effekt-wie-du-widerstand-in-zustimmung-verwandelst"
         ]
       },
       {
@@ -1524,7 +1508,6 @@
         "titel": "Scrum",
         "text": "Das bekannteste agile Framework mit seinen Rollen und Ritualen.",
         "artikel": [
-          "scrum-steht-fuer-effektive-zusammenarbeit",
           "scrum-methode-wie-startest-du",
           "die-rolle-des-product-owners-im-scrum",
           "die-rolle-des-scrum-masters-im-detail-ein-coach-fuer-das-team",
@@ -1592,8 +1575,6 @@
           "befreie-deinen-tag-mit-der-eat-the-frog-technik",
           "mit-der-alpen-methode-hast-du-die-zeit-im-blick",
           "pomodoro-sorgt-fuer-produktives-arbeiten",
-          "timeboxing-dein-schluessel-zu-effektiverem-zeitmanagement",
-          "maximiere-deine-produktivitaet-mit-time-blocking",
           "zeitblockierung-zur-steigerung-der-produktivitaet",
           "erledige-mehr-in-weniger-zeit-mit-getting-things-done",
           "woechentlich-reflektieren-taeglich-verbessern-weekly-review",

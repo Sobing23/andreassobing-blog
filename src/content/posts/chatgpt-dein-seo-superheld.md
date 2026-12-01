@@ -52,4 +52,4 @@ Chat GPT, basierend auf fortschrittlicher KI-Technologie, kann deine Website-Per
 
 Chat GPT ist ein wertvolles Werkzeug zur Unterstützung deiner SEO-Initiativen. Es hilft dir, bessere Ergebnisse im organischen Suchranking zu erzielen. Nutze Chat GPT, um deine SEO-Strategie zu revolutionieren und deine Online-Präsenz zu stärken. Viel Erfolg bei der Nutzung von Chat GPT!
 
-Weißt du warum du eine [Strategy Map für dein Unternehmen](/warum-dein-unternehmen-eine-strategy-map-braucht/) brauchst?
+Weißt du warum du eine [Strategy Map für dein Unternehmen](/balanced-scorecard-einfach-erklaert/) brauchst?
