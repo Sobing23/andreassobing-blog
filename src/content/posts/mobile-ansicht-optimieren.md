@@ -20,7 +20,7 @@ Bei der Schriftgröße ist diese meistens in der mobilen Ansicht zu groß. Eine 
 
 Ein weiterer Punkt ist das Deaktivieren von Elementen, also diese in der mobilen Ansicht nicht anzuzeigen. Aufgrund des kleinen Bildschirm im Mobil Bereich wirkt ein Newsletter schnell überladen und unübersichtlich. Dies hat natürlich Auswirkungen auf das Leseverhalten dieser Gruppe. Ein gängiges Beispiel wäre die Navigation. Ursprünglich sind es vielleicht fünf oder mehr Menüinhalte im Header. Diese werden für den mobilen Newsletter auf drei Menüpunkte reduziert. Eine andere Möglichkeit ist Mobile first. Hier werden alle Inhalte basierend für den kleinen Bildschirm zuerst entwickelt und dann für den größeren Bildschirm. Häufig gibt dann die mobile Ansicht auch die Desktop Version vor. Dies bedeutet beispielsweise das beide Ansichten nur drei Menüpunkte.
 
-Kennst du schon die [E-Mail Design Trends](/e-mail-design-trends-2022-fuer-dein-marketing/)? Campaign Monitor hat übrigens einen guten [Guide](https://www.campaignmonitor.com/dev-resources/guides/mobile/) für die mobile Ansicht verfasst.
+Kennst du schon die [E-Mail Design Trends](/wie-sieht-der-aufbau-des-newsletter-aus/)? Campaign Monitor hat übrigens einen guten [Guide](https://www.campaignmonitor.com/dev-resources/guides/mobile/) für die mobile Ansicht verfasst.
 
 ## Ergänzung Oktober 2026
 

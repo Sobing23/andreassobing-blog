@@ -3,7 +3,7 @@ title: "Wie du unwiderstehliche Lead-Magneten für dein Marketing erstellst"
 seoTitle: "Lead-Magneten erstellen, die wirklich wirken"
 slug: "wie-du-unwiderstehliche-lead-magneten-fuer-dein-marketing-erstellst"
 date: 2023-07-20T19:11:56
-updated: 2023-07-24T11:27:07
+updated: 2026-12-01T21:30:00
 description: "Wie baut man eine große E-Mail-Liste für E-Mail-Marketing auf? Die Antwort liegt in der Erstellung von unwiderstehlichen Lead-Magneten."
 image: "/wp-content/uploads/2023/07/magnet-4625650_6401.png"
 category: "email-marketing"
@@ -54,3 +54,20 @@ Da deine Interessenten unterschiedliche Bedürfnisse und Wünsche haben, solltes
 Mit diesen Tipps bist du gut gerüstet, um unwiderstehliche Leadmagnete zu erstellen und deine Mailingliste zu erweitern. Viel Erfolg mit deinem nächsten Leadmagnet-Projekt!
 
 Den ursprünglichen Artikel dazu findest du auf dem [Blog von Hubspot](https://blog.hubspot.de/marketing/lead-magnet). Sieh dir auch meine Tipps an, [wie du einen Verteiler aufbaust](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/).
+
+## Formate, die sich für den Einstieg eignen
+
+Nicht jeder Lead-Magnet muss ein aufwendiges E-Book sein. Für den Start eignen sich kleine Formate, die schnell erstellt sind und ein konkretes Problem lösen:
+
+- eine Liste nützlicher Werkzeuge oder Dienste
+- eine kurze Schnellstartanleitung
+- ein Spickzettel, etwa mit Tastenkombinationen oder Formeln
+- eine Checkliste: Was wird für eine bestimmte Aufgabe alles benötigt?
+- ein Mini-E-Mail-Kurs aus zwei oder mehr Mails zu einem Thema
+- ein Auszug, etwa aus einem Buch oder einem Testbericht
+- Vorlagen für Word, Excel oder PowerPoint
+- ein Video, das nicht frei auf YouTube steht
+
+Welches Format passt, findest du am schnellsten heraus, indem du fragst. Zwei Fragen an bestehende Abonnenten oder Kunden reichen oft: Was ist deine größte Herausforderung beim Thema X? Und was erhoffst du dir von unserem Newsletter? Die Antworten zeigen, welches Problem dein Lead-Magnet lösen sollte.
+
+<div class="video" data-provider="youtube" data-id="IzEo3YGSZB0"></div>

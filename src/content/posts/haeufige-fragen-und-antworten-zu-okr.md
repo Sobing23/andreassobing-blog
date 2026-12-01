@@ -66,4 +66,4 @@ Meist sind diese direkt von Anfang an sichtbar. Dies erfolgt schon bei der Disku
 
 Diese lassen sich am besten mit der Formel von John Doerr formulieren: “We will [ Objective] as measured by [set of Key Results].”, also "Wir werden [ Ziel], gemessen an [Reihe von Schlüsselergebnissen]". Die Ziele müssen immer qualitativ und die Kennzahlen quantitative Maßnahmen darstellen.
 
-Lerne die [Grundlagen von OKR](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/) sowie die Methode kennen. Erfahre wie eine [erfolgreiche Einführung](/okr-erfolgreich-einfuehren/) klappt. Sieh dir doch auch einmal den [Blog](https://murakamy.com/blog) von Murakamy an.
+Lerne die [Grundlagen von OKR](/was-sind-okrs/) sowie die Methode kennen. Erfahre wie eine [erfolgreiche Einführung](/okr-erfolgreich-einfuehren/) klappt. Sieh dir doch auch einmal den [Blog](https://murakamy.com/blog) von Murakamy an.

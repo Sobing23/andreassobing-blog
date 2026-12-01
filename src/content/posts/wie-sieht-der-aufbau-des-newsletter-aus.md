@@ -2,7 +2,7 @@
 title: "Wie sollte dein Newsletter aufgebaut sein?"
 slug: "wie-sieht-der-aufbau-des-newsletter-aus"
 date: 2022-08-17T14:28:26
-updated: 2022-08-17T16:18:02
+updated: 2026-12-01T21:30:00
 description: "Wie sieht der Aufbau des Newsletter aus? Der Aufbau deines Newsletters steht für den Erfolg deiner Kampagnen."
 image: "/wp-content/uploads/2022/08/2019-12-Whitepaper-Einstieg-ins-EMM-v1.0-1-1550x20481-1.png"
 category: "email-marketing"
@@ -52,3 +52,13 @@ Denke aber auch an Web-Safe-Fonts oder E-Mail-Safe-Fonts als Fallbackvariante de
 **Footer**: Dies ist der unterste Teil einer E-Mail und bildet den Abschluss einer Mail. Der Fußbereich ist genau wie der Header ein konstanter Bestandteil. Daher empfiehlt es sich den Header und Footer zentral zu verwalten und bei Bedarf anzupassen. Häufig wird eine andere Hintergrundfarbe für den Fußbereich gewählt, um diesen etwas abzugrenzen. Der Footer sollte rechtliche Informationen enthalten. Es können aber durchaus auch werbliche Elemente genutzt werden. Kontaktmöglichkeiten und Verweis auf soziale Netzwerke sollten hier auch noch einmal vermerkt sein.
 
 <div class="video" data-provider="youtube" data-id="rKCuslqniAo"></div>
+
+## Layout: ein- oder zweispaltig
+
+Für das Layout gibt es zwei Grundformen. Ein einspaltiges Layout bietet viel Platz für Inhalte und funktioniert auf dem Smartphone ohne Umbau. Es wird bei vielen Themen aber schnell lang und unübersichtlich. Ein zweispaltiges Layout bringt mehr Inhalte auf den ersten Blick unter, muss auf dem Smartphone aber in eine Spalte umbrechen. Viele Newsletter kombinieren beides: oben ein breiter Aufmacher, darunter kleinere Elemente in zwei Spalten.
+
+Als Gesamtbreite hat sich ein Wert um 600 Pixel eingebürgert, weil er in vielen Mailprogrammen und Vorschaufenstern vollständig sichtbar ist. Gestalte das Template als Baukasten aus einzelnen Elementen wie Kopfbereich, Aufmacher, Artikelblock und Fußbereich. So kannst du für jede Aussendung neu kombinieren, ohne jedes Mal von vorn zu beginnen. Logo, Farben und Schriften sollten zu deiner Website passen, damit Empfänger den Absender sofort erkennen.
+
+<div class="video" data-provider="youtube" data-id="yRvgLIKtcxA"></div>
+
+Anregungen für die Gestaltung findest du in Sammlungen wie [Really Good Emails](https://reallygoodemails.com/).

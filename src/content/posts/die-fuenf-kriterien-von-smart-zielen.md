@@ -70,7 +70,7 @@ Eine allgemeine Anleitung findest du im Artikel [Die richtigen Ziele setzen](/di
 
 Viele Unternehmen arbeiten mit SMART-Zielen und überlegen irgendwann, OKRs einzuführen. Die gute Nachricht: Beides schließt sich nicht aus. Es beantwortet aber unterschiedliche Fragen.
 
-SMART ist eine Leitlinie für die Formulierung eines einzelnen Ziels. Es sagt dir, wie ein Ziel aussehen sollte, aber nicht, warum es wichtig ist und wie mehrere Ziele zusammenhängen. [OKRs](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/) sind dagegen ein Rahmen: Ein qualitatives Objective beschreibt die Richtung und den Sinn. Mehrere Key Results machen messbar, ob du dort ankommst. Dazu kommen ein fester Rhythmus, meist das Quartal, und offene Ziele für alle Teams.
+SMART ist eine Leitlinie für die Formulierung eines einzelnen Ziels. Es sagt dir, wie ein Ziel aussehen sollte, aber nicht, warum es wichtig ist und wie mehrere Ziele zusammenhängen. [OKRs](/was-sind-okrs/) sind dagegen ein Rahmen: Ein qualitatives Objective beschreibt die Richtung und den Sinn. Mehrere Key Results machen messbar, ob du dort ankommst. Dazu kommen ein fester Rhythmus, meist das Quartal, und offene Ziele für alle Teams.
 
 ![SMART-Kriterien nach Doran links, rechts ein OKR mit Objective und drei messbaren Key Results zum Newsletter als Beispiel](/wp-content/uploads/2026/11/smart-ziele-okr.jpg)
 

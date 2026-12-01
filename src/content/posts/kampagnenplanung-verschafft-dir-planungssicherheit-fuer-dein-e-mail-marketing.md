@@ -73,6 +73,6 @@ Datumsgetriggerte Anlässe
 - Namenstagsmailing
 - Event-Countdown
 
-Neben der Kampagnenplanung solltest du dir auch den [Redaktionsplan](/redaktionsplan-erstellen/) ansehen. Solltest du auf der Suche nach einer Unternehmenorganisation für deine Ziele sein, empfehle ich dir das Thema [OKR](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/).
+Neben der Kampagnenplanung solltest du dir auch den [Redaktionsplan](/redaktionsplan-erstellen/) ansehen. Solltest du auf der Suche nach einer Unternehmenorganisation für deine Ziele sein, empfehle ich dir das Thema [OKR](/was-sind-okrs/).
 
 Grafik und weitere Infos zur Kampagnenplanung: [Inxmail](https://www.inxmail.de/wissen/knowledge-base/kampagnenplanung)

@@ -71,7 +71,7 @@ Wenn du nicht weißt, welche Vorlage oder welche Prozesse für Statusberichte be
 
 # Fazit PPP
 
-Die Implementierung von PPP im Team ist nahtlos und dauert nur wenige Minuten pro Woche. Am Ende des Tages erhältst du ein stärkeres Team, das sich auf das Wesentliche konzentriert. Schaue Dir auch einmal die [OKR Methode](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/) an.
+Die Implementierung von PPP im Team ist nahtlos und dauert nur wenige Minuten pro Woche. Am Ende des Tages erhältst du ein stärkeres Team, das sich auf das Wesentliche konzentriert. Schaue Dir auch einmal die [OKR Methode](/was-sind-okrs/) an.
 
 Grafik: CC0 Creative Commons pixabay Pexels
 

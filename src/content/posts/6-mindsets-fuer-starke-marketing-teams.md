@@ -22,7 +22,7 @@ Aktivität ist nicht Wirkung. Dein Team braucht ein **schriftliches Ziel**, das 
 Mini-Frameworks:
 
 - **North-Star Metric:** eine Kennzahl, die echten Wert für Nutzer zeigt (z. B. aktive Accounts/Woche).
-- **OKR-Light:** [*Objective*](/was-sind-denn-wirklich-okrs/) (Richtung) + 2–3 *Key Results* (messbar).
+- **OKR-Light:** [*Objective*](/was-sind-okrs/) (Richtung) + 2–3 *Key Results* (messbar).
 - [**ICE-Score**](/priorisieren-mit-der-ice-bewertungsmethode/) zur Priorisierung: **Impact × Confidence × Ease** (je 1–10). Höchste Summe gewinnt.  
   Meeting-Ritual: Starte jedes Weekly mit dem Ziel in **einem Satz**. Alles, was nicht einzahlt, wird geparkt.
 

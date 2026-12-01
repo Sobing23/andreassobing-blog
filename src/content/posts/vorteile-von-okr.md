@@ -24,7 +24,7 @@ Der Ruf ist gut, die Praxis gemischt. Viele Teams führen OKRs ein und geben nac
 
 Google beschreibt die Methode in seinem Leitfaden auf re:Work so: Du wählst drei bis fünf Objectives und pro Objective rund drei Key Results. Google arbeitet mit Jahres- und Quartals-OKRs und bewertet sie am Ende des Quartals auf einer Skala von 0 bis 1,0. Als idealer Bereich gelten 0,6 bis 0,7. Wer regelmäßig 1,0 erreicht, setzt seine Ziele zu niedrig. Außerdem sind die OKRs öffentlich, damit alle sehen, woran andere arbeiten.
 
-Wie du gute Objectives und Key Results formulierst, erkläre ich im Artikel [OKR hilft dir bei der Formulierung der Unternehmensziele](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/).
+Wie du gute Objectives und Key Results formulierst, erkläre ich im Artikel [OKR hilft dir bei der Formulierung der Unternehmensziele](/was-sind-okrs/).
 
 ## Die Vorteile von OKR
 

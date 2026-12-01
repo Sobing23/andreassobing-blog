@@ -13,6 +13,15 @@ const redirects = {
   '/cookie-richtlinie-eu': '/datenschutz/',
   '/author/sobing': '/',
   '/category/unkategorisiert': '/archiv/',
+  // Runde 3 Zusammenführung (Dezember 2026)
+  '/was-sind-denn-wirklich-okrs': '/was-sind-okrs/',
+  '/ein-umfassender-okr-leitfaden': '/was-sind-okrs/',
+  '/okrs-der-schluessel-zu-effektiver-zielsetzung-und-ergebnismessung': '/was-sind-okrs/',
+  '/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele': '/was-sind-okrs/',
+  '/crm-die-macht-des-customer-relationship-management': '/crm-verstehen-was-ist-customer-relationship-management/',
+  '/kuenstliche-intelligenz-machine-learning-und-deep-learning-was-ist-der-unterschied': '/was-ist-eine-ki-kuenstliche-intelligenz/',
+  '/e-mail-marketing-2022': '/wie-du-unwiderstehliche-lead-magneten-fuer-dein-marketing-erstellst/',
+  '/e-mail-design-trends-2022-fuer-dein-marketing': '/wie-sieht-der-aufbau-des-newsletter-aus/',
   // Runde 2 Zusammenführung (November 2026)
   '/nachteile-der-okr-methode': '/vorteile-von-okr/',
   '/smart-ziele-und-okrs': '/die-fuenf-kriterien-von-smart-zielen/',

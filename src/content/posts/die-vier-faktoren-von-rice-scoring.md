@@ -59,4 +59,4 @@ Um das Beste aus RICE Scoring herauszuholen, hier einige Tipps:
 - Regelmäßige Überprüfung: Es ist wichtig, RICE Scoring regelmäßig zu überprüfen und zu aktualisieren, um sicherzustellen, dass die Bewertungen korrekt und aktuell sind.
 - Berücksichtigung anderer Faktoren: Obwohl RICE Scoring eine nützliche Methode ist, sollte es nicht das einzige Kriterium bei der Entscheidungsfindung sein. Es ist wichtig, auch andere Faktoren wie Kundenzufriedenheit, Wettbewerbsfähigkeit und Budget zu berücksichtigen.
 
-Kennst du bereits die [OKR Methode](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/), welche dir hilft deine Ziele zu erreichen?
+Kennst du bereits die [OKR Methode](/was-sind-okrs/), welche dir hilft deine Ziele zu erreichen?

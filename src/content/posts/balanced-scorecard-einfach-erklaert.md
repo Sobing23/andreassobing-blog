@@ -97,7 +97,7 @@ Die Balanced Scorecard eignet sich für Unternehmen jeder Größe und Branche, d
 Es gibt eine Reihe ähnlicher Methoden, die Unternehmen bei der Messung und Steuerung ihrer Ziele und Leistungen unterstützen:
 
 - Key Performance Indicators (KPIs): KPIs sind spezifische Kennzahlen, mit denen die Leistung eines Unternehmens in einem bestimmten Bereich gemessen wird, zum Beispiel in der Produktion, im Marketing oder im Kundenservice.
-- [Objectives and Key Results](/okr-erfolgreich-einfuehren/) (OKRs): [OKRs](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/) sind ein Rahmen für die Zielsetzung, mit dem Unternehmen klar definierte Ziele setzen und ihre Fortschritte messen.
+- [Objectives and Key Results](/okr-erfolgreich-einfuehren/) (OKRs): [OKRs](/was-sind-okrs/) sind ein Rahmen für die Zielsetzung, mit dem Unternehmen klar definierte Ziele setzen und ihre Fortschritte messen.
 - Business Model Canvas: Das Business Model Canvas ist ein Werkzeug zur Visualisierung und Analyse des Geschäftsmodells. Es hilft, Geschäftsprozesse, Kundensegmente und Wertangebote zu definieren und zu optimieren.
 
 ## Fazit

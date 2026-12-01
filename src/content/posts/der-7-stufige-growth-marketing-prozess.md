@@ -26,7 +26,7 @@ In diesem Artikel stelle ich dir einen solchen Ablauf in sieben Stufen vor. Vora
 
 Am Anfang steht ein messbares Ziel. Ein Growth-Team, das „mehr Wachstum“ will, verzettelt sich. Ein Team, das die Zahl der aktivierten Testnutzer in diesem Quartal von 400 auf 600 pro Monat steigern will, weiß, wo es ansetzen muss.
 
-Hilfreich ist es, das Ziel als [OKR](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/) zu formulieren: ein qualitatives Objective und zwei bis drei messbare Key Results. Achte darauf, dass das Ziel zu einer Stufe im Kundenweg passt, zum Beispiel zur Aktivierung oder Bindung im [AARRR-Modell](/mit-dem-aarrr-modell-zum-erfolg-fuer-produktmanager/).
+Hilfreich ist es, das Ziel als [OKR](/was-sind-okrs/) zu formulieren: ein qualitatives Objective und zwei bis drei messbare Key Results. Achte darauf, dass das Ziel zu einer Stufe im Kundenweg passt, zum Beispiel zur Aktivierung oder Bindung im [AARRR-Modell](/mit-dem-aarrr-modell-zum-erfolg-fuer-produktmanager/).
 
 ## 2. Chancen finden
 

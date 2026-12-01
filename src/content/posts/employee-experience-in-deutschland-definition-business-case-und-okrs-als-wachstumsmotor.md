@@ -68,7 +68,7 @@ Das PDF betont, dass **Transparenz, Coaching und psychologische Sicherheit** ent
 
 ## Fazit: EX + OKRs = magnetische Arbeitgebermarke in DACH
 
-Für **Deutschland/DACH** heißt das: **Weniger Silos, mehr Sinn & Sichtbarkeit**, klare Prioritäten, faire Prozesse – und eine Journey, die Mitarbeitende wirklich befähigt. **EX liefert harte [KPI](/okr-kpis-vs-metriken/)-Effekte** (Profit, Produktivität, Sales) und stärkt Deine **Arbeitgeberattraktivität** – **wenn** Du sie systematisch mit [OKRs](/was-sind-denn-wirklich-okrs/) unterfütterst
+Für **Deutschland/DACH** heißt das: **Weniger Silos, mehr Sinn & Sichtbarkeit**, klare Prioritäten, faire Prozesse – und eine Journey, die Mitarbeitende wirklich befähigt. **EX liefert harte [KPI](/okr-kpis-vs-metriken/)-Effekte** (Profit, Produktivität, Sales) und stärkt Deine **Arbeitgeberattraktivität** – **wenn** Du sie systematisch mit [OKRs](/was-sind-okrs/) unterfütterst
 
 ## Aktualisierung Oktober 2026
 

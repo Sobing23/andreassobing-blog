@@ -3332,12 +3332,8 @@
   "definition": "Künstliche Intelligenz ist der Oberbegriff für Technologien, die es Computern ermöglichen, menschenähnliche Aufgaben auszuführen. Im Grunde handelt es sich um Software, die Daten erkennen und daraus Schlussfolgerungen ziehen kann. Machine Learning und Deep Learning sind speziellere Formen davon.",
   "artikel": [
    {
-    "slug": "kuenstliche-intelligenz-machine-learning-und-deep-learning-was-ist-der-unterschied",
-    "titel": "Künstliche Intelligenz, Machine Learning und Deep Learning: Was ist der Unterschied?"
-   },
-   {
     "slug": "was-ist-eine-ki-kuenstliche-intelligenz",
-    "titel": "Was ist eine KI (Künstliche Intelligenz)?"
+    "titel": "Was ist KI? Künstliche Intelligenz, Machine Learning und Deep Learning einfach erklärt"
    }
   ],
   "anker": "kunstliche-intelligenz",
@@ -3383,10 +3379,6 @@
   "begriff": "Lead Magnet",
   "definition": "Ein Lead Magnet ist ein für die Empfänger relevantes Angebot, das für Eintragungen in deine E-Mail-Liste sorgt. Geeignet sind zum Beispiel Checklisten, Cheat Sheets, Schnellstartanleitungen, Vorlagen oder ein Mini-E-Mail-Kurs.",
   "artikel": [
-   {
-    "slug": "e-mail-marketing-2022",
-    "titel": "E-Mail Marketing 2022"
-   },
    {
     "slug": "wie-du-unwiderstehliche-lead-magneten-fuer-dein-marketing-erstellst",
     "titel": "Wie du unwiderstehliche Lead-Magneten für dein Marketing erstellst"
@@ -3528,8 +3520,8 @@
   "definition": "Machine Learning ist eine spezielle Form der Künstlichen Intelligenz, bei der Computermodelle aus Erfahrung lernen, statt explizit programmiert zu werden. Durch Training mit Daten lernt der Computer, Muster zu erkennen und Vorhersagen zu treffen. Ein Beispiel sind Produktempfehlungen in Online-Shops auf Basis von Käufen und Surfverhalten.",
   "artikel": [
    {
-    "slug": "kuenstliche-intelligenz-machine-learning-und-deep-learning-was-ist-der-unterschied",
-    "titel": "Künstliche Intelligenz, Machine Learning und Deep Learning: Was ist der Unterschied?"
+    "slug": "was-ist-eine-ki-kuenstliche-intelligenz",
+    "titel": "Was ist KI? Künstliche Intelligenz, Machine Learning und Deep Learning einfach erklärt"
    }
   ],
   "anker": "machine-learning",
@@ -4300,20 +4292,8 @@
   "definition": "OKRs sind ein Rahmenwerk zum Setzen und Verfolgen von Zielen. Sie bestehen aus Objectives, die qualitativ beschreiben, was erreicht werden soll, und Key Results, die quantitativ messen, ob die Ziele erreicht werden. OKRs schaffen Fokus, Transparenz und Verantwortlichkeit im Unternehmen.",
   "artikel": [
    {
-    "slug": "ein-umfassender-okr-leitfaden",
-    "titel": "Ein umfassender OKR Leitfaden"
-   },
-   {
-    "slug": "okr-hilft-dir-bei-der-formulierung-der-unternehmensziele",
-    "titel": "OKR hilft dir bei der Formulierung der Unternehmensziele"
-   },
-   {
-    "slug": "okrs-der-schluessel-zu-effektiver-zielsetzung-und-ergebnismessung",
-    "titel": "OKRs: Der Schlüssel zu effektiver Zielsetzung und Ergebnismessung"
-   },
-   {
     "slug": "was-sind-okrs",
-    "titel": "Was sind OKRs?"
+    "titel": "Was sind OKRs? Definition, Herkunft, Ablauf und Beispiele"
    },
    {
     "slug": "okrs-wenn-der-nutzer-ein-ki-agent-ist",

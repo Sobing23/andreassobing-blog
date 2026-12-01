@@ -50,4 +50,4 @@ In der Folge wurde Scrum in verschiedenen Publikationen und Büchern weiterentwi
 
 Den [Guide](https://scrumguides.org/index.html) für Scrum findet ihr aktuell in 30 Sprachen zum Download.
 
-Schau dir auch einmal unbedingt die [OKR Methode und deren Vorteile](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/) an.
+Schau dir auch einmal unbedingt die [OKR Methode und deren Vorteile](/was-sind-okrs/) an.

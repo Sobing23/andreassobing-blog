@@ -71,4 +71,4 @@ Viele Projekte stehen in Konkurrenz zueinander und die Ressourcen sind begrenzt.
 
 - [Vorteile von OKR](/vorteile-von-okr/)
 - [OKR erfolgreich einführen](/okr-erfolgreich-einfuehren/)
-- [Einführung OKR](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/)
+- [Einführung OKR](/was-sind-okrs/)

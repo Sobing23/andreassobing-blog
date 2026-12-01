@@ -54,4 +54,4 @@ Der andere Ansatz wäre Bottom-up. Hierbei erstellen Teams und die Abteilungen d
 
 Hierbei steht das Sammeln von Erkenntnissen im Vordergrund sowie der Austausch und welche Prozesse bisher sehr gut funktioniert haben. Dies soll ein stetiger Austausch zwischen allen Teammitgliedern sein.
 
-In diesem [Artikel erhälst du weitere Informationen zum Thema OKR](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/)
+In diesem [Artikel erhälst du weitere Informationen zum Thema OKR](/was-sind-okrs/)

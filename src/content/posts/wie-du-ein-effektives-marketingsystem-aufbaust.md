@@ -13,7 +13,7 @@ Heute möchte ich dir zeigen, wie du ein effektives Marketingsystem für dein Un
 
 ## Marketing als System verstehen
 
-Zunächst ist es wichtig zu verstehen, dass Marketingorganisationen als Systeme betrachtet werden sollten. Ein solches System benötigt Input (Menschen, Prozesse und Technologie) und produziert Output (langfristige [Kundenbeziehungen](/crm-die-macht-des-customer-relationship-management/) und Umsatz). Das Ziel der meisten Unternehmen ist es, ein Gleichgewicht zwischen dem Wert eines Kunden für das Unternehmen und den Kosten für seine Gewinnung zu finden.
+Zunächst ist es wichtig zu verstehen, dass Marketingorganisationen als Systeme betrachtet werden sollten. Ein solches System benötigt Input (Menschen, Prozesse und Technologie) und produziert Output (langfristige [Kundenbeziehungen](/crm-verstehen-was-ist-customer-relationship-management/) und Umsatz). Das Ziel der meisten Unternehmen ist es, ein Gleichgewicht zwischen dem Wert eines Kunden für das Unternehmen und den Kosten für seine Gewinnung zu finden.
 
 ## Vorteile von Marketingsystemen
 

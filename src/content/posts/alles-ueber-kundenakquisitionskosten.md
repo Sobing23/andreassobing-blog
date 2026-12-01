@@ -45,4 +45,4 @@ Der CAC ist ein wichtiger Indikator für die Effektivität von Marketing- und Ve
 
 Wie sich die Werbekosten einzelner Kampagnen bewerten lassen, erkläre ich im Artikel zu [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
 
-Hast du schon einmal etwas von [Moals gehört und wie man diese formuliert](/okr-hilft-dir-bei-der-formulierung-der-unternehmensziele/)?
+Hast du schon einmal etwas von [Moals gehört und wie man diese formuliert](/was-sind-okrs/)?

@@ -90,7 +90,7 @@ Core Capabilities sind die Fähigkeiten, die dein How to Win ermöglichen. Sie m
 Ohne Prozesse, KPIs und Kultur bleibt jede Strategie ein Wunschzettel. Management Systems umfassen:
 
 1. **Strukturen** – Rollen, Teams, Governance
-2. **Kennzahlen** – [OKR](/was-sind-denn-wirklich-okrs/), [Balanced Scorecard](/balanced-scorecard-einfach-erklaert/)
+2. **Kennzahlen** – [OKR](/was-sind-okrs/), [Balanced Scorecard](/balanced-scorecard-einfach-erklaert/)
 3. **Feedback-Loops** – Retros, Sprint-Reviews
 4. **Anreiz­systeme** – Boni, Lernbudgets
 
