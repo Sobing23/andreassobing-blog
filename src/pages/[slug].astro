@@ -62,7 +62,7 @@ if (isPost) {
       {isPost && d.description && <p class="intro">{d.description}</p>}
       {isPost && <span class="meta">Andreas Sobing · <time datetime={d.date.toISOString()}>{datum(d.date)}</time>{d.updated && <> · aktualisiert <time datetime={d.updated.toISOString()}>{datum(d.updated)}</time></>} · {lesezeit(entry.body)} Min. Lesezeit</span>}
     </div>
-    {isPost && d.image && <div class="thumb ratio-21-9"><img src={d.image} alt="" fetchpriority="high"></div>}
+    {isPost && d.image && <div class="thumb ratio-21-9"><img src={d.image} alt={d.title} fetchpriority="high"></div>}
     <div class="post-grid">
       <article class="prose" data-pagefind-body>
         <Content />

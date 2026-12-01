@@ -3,7 +3,7 @@
     "key": "grundlagen",
     "name": "Marketing-Grundlagen",
     "titel": "Marketing-Grundlagen: Der Überblick über alle Artikel",
-    "seoTitel": "Marketing-Grundlagen: Marketing-Mix, 4Ps, STP, Zielgruppen und AIDA einfach erklärt",
+    "seoTitel": "Marketing-Grundlagen: Marketing-Mix, Zielgruppen, AIDA",
     "beschreibung": "Die Grundlagen des Marketings an einem Ort: was Marketing ist, Marketing-Mix und 4Ps, Marketingplanung, Zielgruppen und Segmentierung, AIDA und die Customer Journey.",
     "kurz": "Was Marketing ist, Marketing-Mix und 4Ps, Planung, Zielgruppen und Segmentierung, AIDA und Customer Journey.",
     "intro": [
@@ -118,7 +118,7 @@
     "key": "marke",
     "name": "Marke",
     "titel": "Marke: Der Überblick über alle Artikel",
-    "seoTitel": "Marke und Branding: Markenmodelle, Positionierung, USP und Markenidentität",
+    "seoTitel": "Marke und Branding: Modelle, Positionierung und USP",
     "beschreibung": "Alles zu Marke und Branding an einem Ort: Grundlagen, Markenmodelle von Aaker bis Kapferer, Markenidentität und Purpose, Positionierung und USP, Markenwert, Gestaltung sowie Employer und Personal Branding.",
     "kurz": "Branding-Grundlagen, Markenmodelle von Aaker bis Kapferer, Identität, Positionierung, USP und Markenwert.",
     "intro": [
@@ -308,7 +308,7 @@
     "key": "e-mail-marketing",
     "name": "E-Mail-Marketing",
     "titel": "E-Mail-Marketing: Der Überblick über alle Artikel",
-    "seoTitel": "E-Mail-Marketing: Verteiler, Kampagnen, Design, Zustellbarkeit und Kennzahlen",
+    "seoTitel": "E-Mail-Marketing: Verteiler, Kampagnen und Kennzahlen",
     "beschreibung": "Alles zu E-Mail-Marketing an einem Ort: Grundlagen, Verteileraufbau, Segmentierung, Kampagnen und Automatisierung, Design, Datenschutz, Zustellbarkeit und Kennzahlen.",
     "intro": [
       "E-Mail-Marketing ist einer der ältesten digitalen Kanäle und noch immer einer der wirksamsten. Du erreichst Menschen direkt in ihrem Postfach, und zwar nur die, die dir dafür ihre Erlaubnis gegeben haben. Dafür brauchst du keine Plattform, deren Regeln sich morgen ändern: Der Verteiler gehört dir.",
@@ -768,7 +768,7 @@
     "key": "fuehrung",
     "name": "Führung und Organisation",
     "titel": "Führung und Organisation: Der Überblick über alle Artikel",
-    "seoTitel": "Führung und Organisation: Führungsstile, Coaching-Modelle und Unternehmenskultur",
+    "seoTitel": "Führung: Führungsstile, Coaching und Unternehmenskultur",
     "beschreibung": "Alles zu Führung an einem Ort: Führungsstile, Coaching-Modelle wie GROW und CLEAR, Unternehmenskultur, neue Organisationsformen und was du von bekannten Managern lernen kannst.",
     "intro": [
       "Gute Führung entscheidet darüber, ob aus einer Strategie Ergebnisse werden. Sie zeigt sich im Alltag: wie du Gespräche führst, Feedback gibst, Entscheidungen triffst und welche Kultur in deinem Team entsteht.",
@@ -844,7 +844,7 @@
     "key": "change",
     "name": "Change Management",
     "titel": "Change Management: Der Überblick über alle Artikel",
-    "seoTitel": "Change Management: Kotter, Lewin, ADKAR und andere Modelle für Veränderung",
+    "seoTitel": "Change-Management: Kotter, Lewin, ADKAR und mehr",
     "beschreibung": "Alles zu Change Management an einem Ort: warum Veränderungen scheitern, wie du sie planst und welche Modelle helfen, von Kotter über Lewin bis ADKAR.",
     "intro": [
       "Veränderungen scheitern selten an der Idee, sondern daran, dass die Menschen nicht mitgehen. Change Management beschreibt, wie du Veränderungen so planst und begleitest, dass sie im Unternehmen ankommen und bleiben.",
@@ -877,7 +877,7 @@
     "key": "wirtschaft",
     "name": "Wirtschaftliche Grundlagen",
     "titel": "Wirtschaftliche Grundlagen: Der Überblick über alle Artikel",
-    "seoTitel": "Wirtschaftliche Grundlagen: Angebot und Nachfrage, Grenznutzen, Skaleneffekte einfach erklärt",
+    "seoTitel": "Wirtschaftliche Grundlagen einfach erklärt",
     "beschreibung": "Die wichtigsten Begriffe aus der Volks- und Betriebswirtschaft einfach erklärt: Angebot und Nachfrage, Marktgleichgewicht, Grenznutzen, Ertragsgesetz, Skaleneffekte und mehr.",
     "intro": [
       "Viele Entscheidungen im Marketing beruhen auf wirtschaftlichen Grundgesetzen: Wie reagiert die Nachfrage auf einen höheren Preis? Wann lohnt sich mehr Aufwand nicht mehr? Warum werden große Unternehmen manchmal schwerfällig?",
@@ -925,7 +925,7 @@
     "key": "startups",
     "name": "Gründung und Startups",
     "titel": "Gründung und Startups: Der Überblick über alle Artikel",
-    "seoTitel": "Gründung und Startups: Geschäftsidee, Lean Startup, MVP und Produkt-Markt-Fit",
+    "seoTitel": "Gründung und Startups: Lean Startup, MVP, Product-Market-Fit",
     "beschreibung": "Alles zur Gründung an einem Ort: die richtige Geschäftsidee finden, nebenberuflich starten, mit Lean Startup und MVP schnell lernen, den Produkt-Markt-Fit erreichen und von bekannten Gründern lernen.",
     "intro": [
       "Die meisten neuen Geschäftsideen scheitern nicht am Produkt, sondern daran, dass niemand es braucht. Moderne Gründungsmethoden setzen deshalb darauf, früh zu testen, schnell zu lernen und klein anzufangen.",
@@ -977,7 +977,7 @@
     "key": "kunden",
     "name": "Kunden und CRM",
     "titel": "Kunden und CRM: Der Überblick über alle Artikel",
-    "seoTitel": "Kunden und CRM: Customer Lifetime Value, Kundenbindung, NPS und CRM-Einführung",
+    "seoTitel": "Kunden und CRM: Kundenwert, Kundenbindung und NPS",
     "beschreibung": "Alles zu Kundenbeziehungen an einem Ort: CRM-Grundlagen und Einführung in drei Phasen, Customer Lifetime Value, ABC- und RFM-Analyse, NPS, CSAT und CES, Kundenbindung und Customer Experience.",
     "kurz": "CRM einführen, Kundenwert berechnen, Zufriedenheit messen mit NPS und CSAT, Kunden binden.",
     "intro": [
@@ -1063,7 +1063,7 @@
     "key": "preise",
     "name": "Preisgestaltung",
     "titel": "Preisgestaltung: Der Überblick über alle Artikel",
-    "seoTitel": "Preisgestaltung: Preisstrategien, Preiselastizität, Van Westendorp und Preispsychologie",
+    "seoTitel": "Preisgestaltung: Preisstrategien und Preispsychologie",
     "beschreibung": "Alles zur Preisgestaltung an einem Ort: Preisstrategien, Preiselastizität, Zahlungsbereitschaft mit Van Westendorp, Preismodelle, Rabatte und Preispsychologie.",
     "kurz": "Preisstrategien, Preiselastizität, Zahlungsbereitschaft, Preismodelle, Rabatte und Preispsychologie.",
     "intro": [
@@ -1131,7 +1131,7 @@
     "key": "content",
     "name": "Content, SEO und Social Media",
     "titel": "Content, SEO und Social Media: Der Überblick über alle Artikel",
-    "seoTitel": "Content-Marketing, SEO und Social Media: Texte, Storytelling, Werbung und Website",
+    "seoTitel": "Content-Marketing, SEO und Social Media",
     "beschreibung": "Alles zu Inhalten und Sichtbarkeit an einem Ort: Content-Marketing, Texte und Storytelling, SEO und Suchmaschinenwerbung, Social Media und Werbung sowie Website, UX und Conversion.",
     "kurz": "Content-Marketing, Texte und Storytelling, SEO und Google Ads, Social Media, Werbung, Website und UX.",
     "intro": [
@@ -1248,7 +1248,7 @@
     "key": "growth",
     "name": "Growth Marketing",
     "titel": "Growth Marketing: Der Überblick über alle Artikel",
-    "seoTitel": "Growth Marketing: AARRR, Flywheel, Product-Led Growth, Experimente und Attribution",
+    "seoTitel": "Growth Marketing: AARRR, Experimente und Attribution",
     "beschreibung": "Alles zu Wachstum an einem Ort: Growth Marketing und Growth Hacking, AARRR und Flywheel, Product-Led Growth, Experimente und ihre Priorisierung, Leads und Vertrieb sowie Erfolgsmessung und Attribution.",
     "kurz": "AARRR, Flywheel, Product-Led Growth, Experimente priorisieren, Leads, Vertrieb und Attribution.",
     "intro": [
@@ -1331,7 +1331,7 @@
     "key": "marktforschung",
     "name": "Marktforschung",
     "titel": "Marktforschung: Der Überblick über alle Artikel",
-    "seoTitel": "Marktforschung: Desk und Field Research, Fragebögen, Statistik und Datenanalyse",
+    "seoTitel": "Marktforschung: Methoden, Fragebögen und Datenanalyse",
     "beschreibung": "Alles zur Marktforschung an einem Ort: Desk und Field Research, qualitative und quantitative Methoden, Forschungsdesign, Fragebögen, Statistik und Datenanalyse.",
     "kurz": "Desk und Field Research, qualitative und quantitative Methoden, Fragebögen, Statistik und Datenanalyse.",
     "intro": [
@@ -1374,7 +1374,7 @@
     "key": "psychologie",
     "name": "Psychologie im Marketing",
     "titel": "Psychologie im Marketing: Der Überblick über alle Artikel",
-    "seoTitel": "Psychologie im Marketing: Konsumentenverhalten, Denkfehler, Überzeugung und Verkaufspsychologie",
+    "seoTitel": "Psychologie im Marketing: Kaufverhalten und Überzeugung",
     "beschreibung": "Alles zur Psychologie im Marketing an einem Ort: Konsumentenverhalten und Kaufentscheidung, Effekte und Denkfehler, Prinzipien des Überzeugens, Neuromarketing, Verkaufen und Verhandeln sowie Persönlichkeitsmodelle.",
     "kurz": "Kaufentscheidung, Denkfehler und Effekte, Überzeugen nach Cialdini, Neuromarketing, Verkaufen und Verhandeln.",
     "intro": [
@@ -1471,7 +1471,7 @@
     "key": "agil",
     "name": "Agiles Arbeiten",
     "titel": "Agiles Arbeiten: Der Überblick über alle Artikel",
-    "seoTitel": "Agiles Arbeiten: Scrum, Kanban, Spotify-Modell, Design Thinking und Lean",
+    "seoTitel": "Agiles Arbeiten: Scrum, Kanban, Design Thinking, Lean",
     "beschreibung": "Alles zu agilem Arbeiten an einem Ort: Agiles Manifest und Kanban, Scrum und seine Rollen, agile Organisation und Skalierung, Produktentwicklung mit Design Thinking und Priorisierung sowie Lean.",
     "kurz": "Agiles Manifest, Scrum, Kanban, Spotify-Modell und SAFe, Design Thinking, Priorisierung und Lean.",
     "intro": [
@@ -1543,7 +1543,7 @@
     "key": "produktivitaet",
     "name": "Arbeitsweisen und Produktivität",
     "titel": "Arbeitsweisen und Produktivität: Der Überblick über alle Artikel",
-    "seoTitel": "Arbeitsweisen und Produktivität: Zeitmanagement, Fokus, Kreativitätstechniken, Lernen und Meetings",
+    "seoTitel": "Produktivität: Zeitmanagement, Fokus und Kreativität",
     "beschreibung": "Alles zu persönlichen Arbeitsweisen an einem Ort: Zeitmanagement und Priorisierung, Fokus, Kreativitätstechniken, Lernmethoden, Meetings und Kommunikation, Präsentieren und persönliche Entwicklung.",
     "kurz": "Zeitmanagement, Fokus, Kreativitätstechniken, Lernmethoden, Meetings, Präsentieren und persönliche Entwicklung.",
     "intro": [
