@@ -1,33 +1,76 @@
 ---
-title: "Warum Above the fold immer noch wichtig ist"
+title: "Above the Fold: Warum der erste sichtbare Bereich einer Seite immer noch zählt"
+seoTitle: "Above the Fold: Was in den ersten Bildschirm gehört"
 slug: "warum-above-the-fold-immer-noch-wichtig-ist"
 date: 2023-04-18T13:03:55
-description: "Entdecke, warum Above the fold im Marketing entscheidend ist, und lerne effektive Gestaltungstipps, um Besucheraufmerksamkeit zu gewinnen."
+updated: 2026-12-03T20:40:00
+description: "Was Above the Fold bedeutet, was Blickverlaufsstudien über das Scrollen zeigen, was in den ersten sichtbaren Bereich gehört, Besonderheiten auf dem Smartphone und in E-Mails, Ladezeit, typische Fehler und eine Checkliste."
 image: "/wp-content/uploads/2023/04/road-gc0eee2832_6401.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/b4b3ab8b1b4f4fec87b261c4a4c15003"
+tags:
+  - "Webdesign"
+  - "User Experience"
+  - "Conversion-Optimierung"
 wpId: 4459
 ---
 
-Wenn du dich für Marketing interessierst, hast du vielleicht schon einmal von dem Begriff "Above the fold" gehört. Aber was genau bedeutet er und warum ist er so wichtig? In diesem Artikel erklären wir dir, was dieserBegriff bedeutet und warum du es in deinem Marketingplan berücksichtigen solltest.
+Der Begriff **Above the Fold** stammt aus dem Zeitungswesen. Er bezeichnet den Teil einer Titelseite, der nach dem Falten im Kiosk sichtbar bleibt. Dort standen die Schlagzeilen, die zum Kauf bewegen sollten. Im Webdesign ist damit der Bereich einer Seite gemeint, den Besucher sehen, ohne zu scrollen. Immer wieder heißt es, das Konzept sei überholt, weil heute jeder scrollt. Studien zeigen ein anderes Bild.
 
-## Was ist "Above the fold"?
+## Was Studien über das Scrollen zeigen
 
-Der Begriff stammt ursprünglich aus dem Zeitungswesen und bezeichnet den Teil einer Zeitungsseite, der nach dem Zusammenfalten sichtbar bleibt. Im [Webdesign](https://de.wikipedia.org/wiki/Webdesign) und Online-Marketing bezieht sich "Above the fold" auf den Bereich einer Webseite, der ohne Scrollen sichtbar ist. Kurz gesagt ist es der erste Teil einer Webseite, den deine Besucher sehen, wenn sie auf deine Webseite kommen.
+Die Nielsen Norman Group untersuchte mit Blickverlaufsmessungen, wie viel Zeit Menschen in welchem Bereich einer Seite verbringen. In ihrer Studie von 2018 entfielen rund **57 Prozent der Betrachtungszeit** auf den Bereich oberhalb der Falz und **74 Prozent** auf die ersten beiden Bildschirmhöhen. In einer früheren Studie von 2010 waren es noch 80 Prozent oberhalb der Falz.
 
-## Warum ist es immer noch relevant?
+Das heißt zweierlei: Menschen scrollen heute mehr als früher. Und trotzdem bekommt der erste Bildschirm mehr Aufmerksamkeit als jeder andere Teil der Seite. Er entscheidet, ob jemand überhaupt weiterscrollt.
 
-Obwohl Scrollen heutzutage üblich ist, spielt es immer noch eine wichtige Rolle, da die ersten Sekunden auf einer Webseite entscheidend sind, um die Aufmerksamkeit der Besucher zu gewinnen und sie zum Weiterlesen oder zur Interaktion zu bewegen.
+## Was in den ersten Bildschirm gehört
 
-- **Schneller Eindruck**: Besucher entscheiden in wenigen Sekunden, ob sie auf der Website bleiben oder sie verlassen. Ein attraktives und aussagekräftiges "Above the fold"-Design kann sie dazu anregen, weiter zu erkunden.
-- [**Call-to-Action (CTA)**](/wie-man-einen-cta-button-erstellt-der-die-conversions-steigert/): Ein überzeugender CTA im "Above the fold"-Bereich kann die Konversionsrate erhöhen, indem er die Besucher dazu auffordert, eine Aktion durchzuführen, wie z.B. einen Kauf zu tätigen oder einen Newsletter zu abonnieren.
-- **Suchmaschinenoptimierung (SEO)**: Ein gutes "Above the fold"-Design kann die Absprungrate reduzieren, was wiederum zu einem besseren Ranking in Suchmaschinen führen kann.
+1. **Eine klare Aussage, worum es geht.** Wer ist das, was bekomme ich hier, für wen ist das?
+2. **Der wichtigste Nutzen** für den Besucher, nicht das Firmenmotto.
+3. **Ein deutlicher nächster Schritt,** etwa ein Button. Mehr dazu im Artikel [CTA-Button gestalten](/wie-man-einen-cta-button-erstellt-der-die-conversions-steigert/).
+4. **Ein Hinweis, dass es weitergeht,** wenn unten mehr kommt: ein angeschnittener Abschnitt statt einer Fläche, die wie das Seitenende wirkt.
+5. **Vertrauen,** etwa Bewertungen, bekannte Kunden oder Gütesiegel, wo das passt.
 
-## Tipps für eine effektive Gestaltung
+Ein Beispiel: Die Startseite einer Fahrschule zeigt oben groß „Führerschein in Bremen: Theorie online, Praxis flexibel“, darunter „Kostenloses Beratungsgespräch buchen“ und eine Bewertung mit Sternen. Die Geschichte der Fahrschule, das Team und die Preisliste folgen weiter unten.
 
-1. Klare Botschaft: Stelle sicher, dass die Hauptbotschaft und der Zweck deiner Website sofort ersichtlich sind.
-2. Auffälliger CTA: Platziere einen gut sichtbaren und ansprechenden Call-to-Action, der die Besucher dazu bringt, die gewünschte Aktion auszuführen.
-3. Responsive Design: Stelle sicher, dass dein "Above the fold"-Bereich auf verschiedenen Geräten und Bildschirmgrößen gut aussieht und funktioniert.
-4. Schnelle Ladezeit: Optimiere die Ladezeit deiner Website, um die Benutzererfahrung zu verbessern und die Wahrscheinlichkeit zu erhöhen, dass Besucher auf deiner Website bleiben.
+## Die Falz gibt es nicht nur einmal
 
-Achte darauf, dass dein "Above the fold"-Bereich ansprechend gestaltet ist, um die Aufmerksamkeit deiner Besucher zu erregen und sie zur Interaktion mit deiner Webseite zu animieren.
+Es gibt keine einheitliche Falz. Wo der sichtbare Bereich endet, hängt vom Gerät, von der Bildschirmgröße und vom Browserfenster ab. Auf dem Smartphone ist er besonders klein. Deshalb gilt:
+
+- **Für das Smartphone zuerst planen.** Was auf dem kleinsten Bildschirm oben steht, ist das Wichtigste.
+- **Keine riesigen Bilder ohne Botschaft.** Ein bildschirmfüllendes Foto mit kleinem Text darunter verschenkt den ersten Eindruck.
+- **Cookie-Banner und Pop-ups bedenken.** Sie verdecken oft genau den Bereich, um den es geht.
+
+## Above the Fold in E-Mails
+
+In Newslettern gilt dasselbe Prinzip. Im Vorschaufenster und auf dem Smartphone sehen Leser zuerst nur den oberen Teil. Dort gehören die Kernbotschaft und der erste Button hin, nicht ein großes Logo und eine lange Begrüßung. Mehr dazu im Artikel [Aufbau einer E-Mail](/was-du-ueber-den-aufbau-einer-e-mail-wissen-musst/).
+
+## Ladezeit
+
+Was oben steht, muss auch schnell erscheinen. Google misst mit dem Largest Contentful Paint, wie schnell das größte sichtbare Element geladen ist, und empfiehlt höchstens 2,5 Sekunden. Große Bilder im oberen Bereich sind oft der Grund für schlechte Werte. Mehr dazu im Artikel [User Experience](/user-experience-ux-warum-sie-so-wichtig-ist/).
+
+## Typische Fehler
+
+- **Alles nach oben packen.** Wer zehn Botschaften in den ersten Bildschirm drängt, hat keine.
+- **Karussells mit wechselnden Bildern.** Viele Besucher sehen nur das erste Bild, und die Botschaft wechselt, bevor sie gelesen wurde.
+- **Falsche Falz.** Wer nur am großen Monitor im Büro prüft, sieht nicht, was auf dem Smartphone oben steht.
+- **Den Rest vernachlässigen.** Wer überzeugt ist, scrollt weiter. Auch dort braucht es Argumente und einen zweiten Button.
+
+## Checkliste
+
+- [ ] Die Hauptaussage ist ohne Scrollen auf dem Smartphone sichtbar.
+- [ ] Der Nutzen für den Besucher steht vor der Selbstdarstellung.
+- [ ] Es gibt einen klaren nächsten Schritt.
+- [ ] Das größte Element oben lädt schnell.
+- [ ] Banner und Pop-ups verdecken die Botschaft nicht.
+- [ ] Ein Hinweis zeigt, dass weiter unten mehr kommt.
+
+## Was ich davon halte
+
+Above the Fold ist nicht überholt, nur missverstanden. Es geht nicht darum, alles in den ersten Bildschirm zu quetschen, sondern darum, dort die Entscheidung zum Weiterlesen zu ermöglichen. Die Zahlen der Nielsen Norman Group zeigen, dass Menschen scrollen, wenn der Anfang sie überzeugt.
+
+Ein einfacher Test: Die Seite auf dem Smartphone öffnen, nur den ersten Bildschirm ansehen und sich fragen, ob ein Fremder danach sagen kann, worum es geht und was er tun soll. Wenn nicht, gibt es oben etwas zu tun. Wie eine ganze Zielseite aufgebaut sein sollte, beschreibt der Artikel [Landingpage](/landing-page-aufbau-beispiele-checkliste/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Content-Marketing, SEO und Social Media](/thema/content/).
+
+*Quellen: [Nielsen Norman Group: Scrolling and Attention](https://www.nngroup.com/articles/scrolling-and-attention/), 2018; [Google: Largest Contentful Paint](https://web.dev/articles/lcp?hl=de).*
