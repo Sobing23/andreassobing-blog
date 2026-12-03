@@ -3,7 +3,7 @@ title: "Customer Life Cycle: Phasen des Kundenlebenszyklus und Lifecycle-Mails"
 seoTitle: "Customer Life Cycle: Phasen des Kundenlebenszyklus"
 slug: "der-customer-life-cycle-im-ueberblick"
 date: 2023-03-22T23:28:25
-updated: 2026-10-20T12:00:00
+updated: 2026-12-03T22:10:00
 description: "Customer Life Cycle: Phasen vom Interessenten bis zum inaktiven Kunden, Maßnahmen je Phase, Lifecycle-Mails im E-Mail-Marketing, Rechenbeispiel und Grenzen."
 image: "/wp-content/uploads/2023/03/caterpillar-g29e1c1695_6401.jpg"
 category: "marketing"
@@ -92,8 +92,10 @@ Viele bekannte Marken richten ihr Marketing am Kundenlebenszyklus aus. Apple bin
 - Das Konzept kann zu einer starken Fokussierung auf einzelne Phasen führen, während andere Aspekte des Marketings vernachlässigt werden.
 - Die Schwellen für Inaktivität und Verlust sind Annahmen. Sie müssen zum Kaufrhythmus deiner Produkte passen.
 
-## Fazit
+## Was ich davon halte
 
-Der Customer Life Cycle gibt dir eine Struktur, um Kunden je nach Beziehungsphase passend anzusprechen: vom Interessenten über den Neukunden und Bestandskunden bis zur Reaktivierung oder zum bewussten Abschluss. Im E-Mail-Marketing setzt du das über automatisierte, zeitbasierte Strecken um. Ein guter Startpunkt ist der Schritt vom Erstkunden zum Bestandskunden, weil er sich wirtschaftlich am besten abbilden lässt und die Kundenbindung direkt stärkt.
+Der Customer Life Cycle ist für mich eines der praktischsten Modelle im E-Mail- und CRM-Marketing, weil er eine einfache Frage stellt: In welcher Beziehung stehe ich gerade zu diesem Kunden? Ein Interessent braucht andere Botschaften als ein Stammkunde, und ein inaktiver Kunde andere als jemand, der gestern gekauft hat.
+
+Den größten Hebel sehe ich im Übergang vom Erstkauf zum zweiten Kauf. Wer dort eine gut gemachte Strecke aufsetzt, verbessert Kundenwert und Kundenbindung gleichzeitig. Wie sich das in Zahlen ausdrückt, zeigen die Artikel [Customer Lifetime Value](/customer-lifetime-value-der-wert-deiner-kunden/) und [Kohortenanalyse](/die-macht-der-kohortenanalyse-ein-tiefer-einblick/).
 
 Kennst du bereits die [14 Kategorien für perfekte Überschriften](/14-kategorien-fuer-perfekte-ueberschriften/)?

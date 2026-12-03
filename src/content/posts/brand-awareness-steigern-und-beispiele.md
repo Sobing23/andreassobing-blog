@@ -1,58 +1,87 @@
 ---
-title: "Brand Awareness steigern und Beispiele"
+title: "Brand Awareness: Markenbekanntheit messen und steigern"
+seoTitle: "Brand Awareness: Markenbekanntheit messen und steigern"
 slug: "brand-awareness-steigern-und-beispiele"
 date: 2023-10-24T11:55:24
-description: "Warum entscheiden sich die Kunden für eine bestimmte Marke? Die Antwort liegt in der Markenbekanntheit, auch Brand Awareness genannt."
+updated: 2026-12-03T21:20:00
+description: "Was Brand Awareness ist: gestützte und ungestützte Bekanntheit, mentale und physische Verfügbarkeit, warum Bekanntheit Kaufentscheidungen beeinflusst, Strategien mit Beispielen, Messung von Umfragen bis Share of Search und typische Fehler."
 image: "/wp-content/uploads/2023/10/jaguar-1576109_6401.jpg"
 category: "marke"
 vgwort: "https://vg08.met.vgwort.de/na/26511b891dd640738fb1dee7bda07589"
+tags:
+  - "Markenbekanntheit"
+  - "Brand Awareness"
+  - "Markenführung"
 wpId: 5682
 ---
 
-In der heutigen digitalen Welt ist es für Verbraucher üblich, sich vor einem Kauf umfassend im Internet zu informieren. Doch wie kann man angesichts der Flut von Produkten und Dienstleistungen, die online angeboten werden, sicherstellen, dass sich die Kunden für eine bestimmte Marke entscheiden? Die Antwort liegt in der Markenbekanntheit, auch Brand Awareness genannt. Lass uns tiefer in dieses Thema eintauchen und herausfinden, wie wir die Bekanntheit unserer Marke steigern können.
+Bevor jemand eine Marke kauft, muss er sie kennen. **Brand Awareness**, auf Deutsch Markenbekanntheit, beschreibt, wie viele Menschen in einer Zielgruppe eine Marke kennen und wie leicht sie ihnen einfällt. Sie ist die Grundlage für alles Weitere: Eine Marke, an die niemand denkt, wird auch nicht verglichen, empfohlen oder gekauft. Dieser Artikel zeigt, welche Formen von Bekanntheit es gibt, wie du sie misst und wie du sie steigerst.
 
-## Was ist Brand Awareness?
+## Formen der Markenbekanntheit
 
-Brand Awareness, auch Markenbekanntheit oder Markenbewusstsein genannt, ist ein Wert, der den Bekanntheitsgrad einer Marke widerspiegelt. Es geht darum, wie viele Menschen eine Marke erkennen und sie der richtigen Branche oder Produktkategorie zuordnen können.
+| Form | Frage in einer Umfrage | Bedeutung |
+| --- | --- | --- |
+| **gestützte Bekanntheit** | „Kennen Sie diese Marke?“ mit Logo oder Namen | Menschen erkennen die Marke wieder |
+| **ungestützte Bekanntheit** | „Welche Marken für Laufschuhe fallen Ihnen ein?“ | Menschen erinnern sich ohne Hilfe |
+| **Top of Mind** | die erste genannte Marke | Die Marke ist die erste Wahl im Kopf |
 
-## Warum ist Brand Awareness so wichtig?
+Die ungestützte Bekanntheit ist deutlich schwerer zu erreichen, aber wertvoller. In vielen Kaufsituationen, etwa bei einer spontanen Suche im Netz, zählt, welche Marke einem zuerst einfällt.
 
-- Ein hoher Markenwert kann viele Vorteile mit sich bringen:
-- Du kannst höhere Preise für deine Produkte oder Dienstleistungen verlangen.
-- Dein Unternehmenswert kann steigen.
-- Du hast bessere Wachstumsmöglichkeiten.
-- Deine Marke kann mehr gesellschaftlichen Einfluss haben.
+## Mentale und physische Verfügbarkeit
 
-## Strategien zur Steigerung der Markenbekanntheit
+Der Marketingforscher Byron Sharp vom Ehrenberg-Bass-Institut hat in seinem Buch „How Brands Grow“ von 2010 zwei Begriffe geprägt, die das Thema gut ordnen:
 
-1. Gib deiner Marke eine Identität: Ein konsistentes Markenbild, bestehend aus sichtbaren Elementen wie Logo und Design und unsichtbaren Aspekten wie Werten und Emotionen, ist entscheidend.
-2. Sei in den sozialen Medien präsent: Sei authentisch und interagiere mit Deinen Fans und Followern. Vermeide aggressive Verkaufstaktiken und präsentiere Dich als hilfsbereit und sympathisch.
-3. Erzähle eine spannende Geschichte: Nutze Storytelling, um die Werte und Visionen Deines Unternehmens zu vermitteln. Eine emotionale Geschichte kann die Bindung zu Deiner Zielgruppe stärken.
-4. Mache Deine Inhalte teilbar: Mache es Deiner Zielgruppe leicht, Deine Inhalte zu teilen. Dies kann die Mundpropaganda fördern und das Interesse an Deiner Marke steigern.
-5. Setze ergänzende Marketingmaßnahmen ein: Nutze verschiedene Online- und Offline-Marketingstrategien, um Deine Markenbekanntheit zu steigern. Dazu gehören Suchmaschinenwerbung, Social Media Marketing, E-Mail-Marketing und vieles mehr.
+- **Mentale Verfügbarkeit:** Wie leicht fällt Menschen die Marke in einer Kaufsituation ein? Dafür braucht es Bekanntheit und klare Verbindungen zu Anlässen, etwa „Durst nach dem Sport“ oder „Geschenk für die Kollegin“.
+- **Physische Verfügbarkeit:** Wie leicht ist die Marke zu finden und zu kaufen? Im Laden, online, in der Suche, bei Lieferdiensten.
 
-## Ein Beispiel aus der Praxis:
+Sharp argumentiert, dass Marken vor allem wachsen, indem sie mehr Menschen erreichen, auch solche, die nur gelegentlich kaufen, und dass dafür wiedererkennbare Markenelemente wie Farben, Formen und Figuren entscheidend sind.
 
-Stell Dir vor, Du hast ein Start-up gegründet, das nachhaltige Mode produziert. Um Deine Markenbekanntheit zu steigern, könntest Du eine Social Media Kampagne starten, in der Du die Geschichte hinter Deinem Unternehmen erzählst. Zeige, wie Deine Produkte hergestellt werden, welche Werte Dir wichtig sind und wie Du zum Umweltschutz beiträgst. Das könnte nicht nur das Interesse an Deiner Marke wecken, sondern auch das Vertrauen der Verbraucher in Deine Produkte stärken.
+## Warum Bekanntheit wichtig ist
 
-### **Weitere Beispiele für Brand Awareness:**
+- **Sie verkürzt Entscheidungen.** Bekannte Marken wirken vertrauter und weniger riskant.
+- **Sie macht andere Maßnahmen günstiger.** Anzeigen bekannter Marken werden eher angeklickt, Newsletter eher geöffnet.
+- **Sie schafft Spielraum beim Preis.** Wer bekannt und geschätzt ist, muss weniger über Rabatte verkaufen.
+- **Sie wirkt langfristig.** Bekanntheit baut sich langsam auf, aber auch langsam ab.
 
-1. **Nike**: Durch den ikonischen Slogan "Just Do It" und die Zusammenarbeit mit berühmten Athleten hat Nike eine enorme Markenbekanntheit erreicht. Fast jeder erkennt das "Swoosh"-Logo und verbindet es sofort mit Sport und Lifestyle.
-2. **Coca-Cola**: Die rote Farbe und die geschwungene Schrift sind weltweit bekannt. Durch Werbekampagnen, wie die jährliche Weihnachtswerbung, bleibt die Marke im Gedächtnis der Konsumenten.
-3. **Apple**: Das einfache, aber markante Apfel-Logo und die minimalistische Ästhetik der Produkte haben Apple zu einer der bekanntesten Marken der Welt gemacht. Produktpräsentationen werden als große Events inszeniert und ziehen Millionen von Zuschauern an.
-4. **McDonald's**: Die goldenen Bögen sind weltweit bekannt. Obwohl es sich um Fast Food handelt, hat McDonald's durch Werbekampagnen und Sponsoring von Events eine hohe Markenbekanntheit erreicht.
-5. **IKEA**: Das schwedische Möbelhaus ist für seine Selbstbaumöbel, das blaue und gelbe Logo und die einzigartigen Produktnamen bekannt. Die Kataloge werden jedes Jahr von Millionen von Menschen erwartet.
+## Strategien zur Steigerung
 
-### **Tabelle: Zusammenfassung der wichtigsten Punkte zur Brand Awareness**
+1. **Eine klare Identität schaffen.** Logo, Farben, Schrift, Tonalität und Bildwelt überall gleich einsetzen. Mehr dazu im Artikel [Branding-Checkliste](/branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie/).
+2. **Wiedererkennbare Elemente nutzen.** Eine typische Farbe, ein Klang, eine Figur oder eine Verpackungsform, die über Jahre gleich bleiben.
+3. **Breit erreichen.** Nicht nur die bestehenden Kunden ansprechen, sondern regelmäßig auch Menschen, die die Marke noch nicht kennen.
+4. **Geschichten erzählen,** die zur Marke passen und sich weitererzählen lassen. Mehr dazu im Artikel [Storytelling](/storytelling-thats-what-it-is-all-about/).
+5. **Inhalte teilbar machen.** Nützliche oder unterhaltsame Inhalte verbreiten sich über Empfehlungen.
+6. **Kooperationen eingehen,** etwa mit Partnern, Creatorn oder Veranstaltungen, die die Zielgruppe bereits erreichen.
+7. **Bei Kaufanlässen präsent sein.** Suchmaschinen, Vergleichsportale, Marktplätze, der Handel vor Ort.
 
-| **Punkt** | **Beschreibung** |
+## Ein Beispiel
+
+Ein Startup für nachhaltige Mode will bekannter werden. Es legt eine kräftige Markenfarbe und einen wiedererkennbaren Stil für Fotos fest, startet eine Reihe von Kurzvideos über die Herstellung seiner Kleidung, kooperiert mit zwei Creatorn, die nachhaltige Mode zeigen, und ist auf einem Designmarkt in der eigenen Stadt mit einem Stand vertreten. Nach einem halben Jahr fragt es in einer kleinen Umfrage unter Menschen aus der Zielgruppe, welche nachhaltigen Modemarken ihnen einfallen, und vergleicht das Ergebnis mit einer Umfrage vom Start.
+
+## Bekanntheit messen
+
+| Methode | was sie zeigt |
 | --- | --- |
-| **Definition** | Grad, in dem Verbraucher eine Marke erkennen und ihr vertrauen. |
-| **Wichtigkeit** | Höhere Preise, Unternehmenswert, Wachstumschancen, sozialer Einfluss. |
-| **Strategien** | Markenidentität, Social Media Präsenz, Storytelling, teilbarer Content, Marketing-Maßnahmen. |
-| **Messung** | Direktzugriffe, Social Media Engagement, Google Alerts, Umfragen. |
-| **Beispiele** | Nike, Coca-Cola, Apple, McDonald's, IKEA. |
+| **Umfragen** | gestützte und ungestützte Bekanntheit, am aussagekräftigsten, aber aufwendig |
+| **Suchvolumen nach dem Markennamen** | wie oft Menschen gezielt nach der Marke suchen, etwa in Google Trends oder der Search Console |
+| **Share of Search** | Anteil der Suchen nach der eigenen Marke an allen Suchen nach Marken der Kategorie, nach Untersuchungen des Effektivitätsforschers Les Binet ein brauchbarer Hinweis auf den Marktanteil |
+| **direkte Zugriffe** | Besucher, die die Adresse direkt eingeben |
+| **Erwähnungen** | wie oft die Marke in Medien und sozialen Netzwerken genannt wird |
 
-Markenbekanntheit ist nicht nur für große Unternehmen wichtig. Auch kleinere Marken können durch gezielte Strategien und Maßnahmen ihre Bekanntheit steigern und so einen bleibenden Eindruck bei den Konsumenten hinterlassen. Dabei kommt es darauf an, authentisch zu sein, eine klare Botschaft zu vermitteln und die Zielgruppe effektiv anzusprechen.
+Wichtig ist der Verlauf über die Zeit. Ein einzelner Wert sagt wenig, die Entwicklung über Monate viel.
 
-Weitere Informationen zu diesem Thema findest du bei [HubSpot](https://blog.hubspot.de/marketing/brand-awareness). Werde produktiver mit der [Ivy-Lee-Methode](/produktiver-mit-der-ivy-lee-methode/).
+## Typische Fehler
+
+- **Nur Leistungswerbung.** Wer nur Anzeigen für Menschen schaltet, die gerade suchen, baut kaum neue Bekanntheit auf.
+- **Ständige Wechsel im Auftritt.** Jeder neue Look setzt die Wiedererkennung zurück.
+- **Bekanntheit mit Beliebtheit verwechseln.** Eine Marke kann bekannt und trotzdem unbeliebt sein.
+- **Zu früh aufgeben.** Bekanntheit wächst langsam, Ergebnisse zeigen sich oft erst nach Monaten.
+
+## Was ich davon halte
+
+Markenbekanntheit wird im Onlinemarketing oft unterschätzt, weil sie sich schwerer messen lässt als Klicks und Käufe. Aus meiner Sicht ist das ein Fehler: Viele Maßnahmen, die kurzfristig gut aussehen, funktionieren nur, weil irgendwann jemand in die Bekanntheit investiert hat.
+
+Für kleinere Unternehmen würde ich nicht mit großen Kampagnen anfangen, sondern mit Beständigkeit: ein klarer, gleichbleibender Auftritt, regelmäßige Inhalte und Präsenz dort, wo die Zielgruppe ist. Wie Menschen eine Marke wahrnehmen und wie du sie positionierst, beschreibt der Artikel [Positionierung und Differenzierung](/produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Marke](/thema/marke/).
+
+*Quellen: Byron Sharp, „How Brands Grow“, 2010; [IPA: Binet presents fast, cheap, predictive Share of Search metric](https://ipa.co.uk/news/binet-presents-fast-cheap-predictive-share-of-search-metric/); [HubSpot: Brand Awareness](https://blog.hubspot.de/marketing/brand-awareness).*

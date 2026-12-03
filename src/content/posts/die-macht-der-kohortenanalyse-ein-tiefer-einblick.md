@@ -1,45 +1,90 @@
 ---
-title: "Die Macht der Kohortenanalyse: Ein tiefer Einblick"
+title: "Kohortenanalyse: Kundenverhalten über die Zeit verstehen"
+seoTitle: "Kohortenanalyse: Anleitung mit Beispiel und Tabelle"
 slug: "die-macht-der-kohortenanalyse-ein-tiefer-einblick"
 date: 2023-07-24T11:31:22
-updated: 2023-07-24T11:33:59
-description: "Die Kohortenanalyse ist ein Werkzeug, das dir hilft, das Verhalten deiner Kunden im Laufe der Zeit zu verstehen und zu analysieren."
+updated: 2026-12-03T22:20:00
+description: "Die Kohortenanalyse erklärt: was Kohorten sind, wie du eine Kohortentabelle liest, ein Rechenbeispiel zur Kundenbindung, Anwendungen von Wiederkauf bis Umsatz, Ablauf in sechs Schritten, Werkzeuge sowie Vor- und Nachteile."
 image: "/wp-content/uploads/2023/07/rare-disease-2888820_6401.png"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/f5b217d64fb24c70a27e0b0611bcd293"
+tags:
+  - "Datenanalyse"
+  - "Kundenbindung"
+  - "Kennzahlen"
 wpId: 5013
 ---
 
-Du hast bestimmt schon von der Kohortenanalyse gehört, oder? Wenn nicht, ist es höchste Zeit, dass du dich damit vertraut machst. Die Kohortenanalyse ist ein leistungsstarkes Werkzeug, das dir hilft, das Verhalten deiner Kunden im Laufe der Zeit zu verstehen und zu analysieren. In diesem Blogbeitrag nehmen wir die Kohortenanalyse genauer unter die Lupe und zeigen dir, wie du sie effektiv in deinem Unternehmen einsetzen kannst.
+Durchschnittswerte verraten oft wenig. Eine Kundenbindungsrate von 40 Prozent kann bedeuten, dass alle Kunden ähnlich lange bleiben, oder dass neue Kunden schnell gehen, während ältere sehr treu sind. Die **Kohortenanalyse** macht solche Unterschiede sichtbar. Sie teilt Kunden in Gruppen, die ein Ereignis im selben Zeitraum erlebt haben, meist den ersten Kauf, und verfolgt, wie sich jede Gruppe danach verhält.
 
-## Was ist eine Kohortenanalyse?
+## Was eine Kohorte ist
 
-Eine Kohortenanalyse ist eine Methode der Kundenanalyse, bei der Kunden in Gruppen zusammengefasst und gemeinsam betrachtet werden, die ein bestimmtes Ereignis in einem bestimmten Zeitraum gemeinsam haben, wie zum Beispiel das Datum des Erstkaufs. Diese Gruppen werden Kohorten genannt. Im Gegensatz zu Segmenten, bei denen es sich um beliebige Kundengruppen mit einem gemeinsamen Merkmal handeln kann, verfolgt die Kohortenanalyse das Verhalten dieser Gruppen über verschiedene Zeitpunkte hinweg.
+Eine Kohorte ist eine Gruppe von Menschen, die ein bestimmtes Ereignis im selben Zeitraum gemeinsam haben. Im Marketing sind typische Kohorten:
 
-## Welche Effekte lassen sich untersuchen?
+- alle Kunden mit Erstkauf im selben Monat
+- alle Nutzer, die sich in derselben Woche für eine App registriert haben
+- alle Abonnenten, die über dieselbe Aktion gewonnen wurden
+- alle Kunden aus demselben Kanal, etwa Suchanzeigen oder Empfehlungen
 
-Mit der Kohortenanalyse können unterschiedliche Effekte untersucht werden. Dazu gehören Alterseffekte, die sich auf das Alter der Kunden zurückführen lassen, Kohorteneffekte, die sich auf bestimmte Kohorten beziehen, und Periodeneffekte, die sich auf die Periode, also den Zeitpunkt der Erhebung, zurückführen lassen.
+## Die Kohortentabelle lesen
 
-## Anwendungsgebiete der Kohortenanalyse
+Das wichtigste Werkzeug ist eine Tabelle: In den Zeilen stehen die Kohorten, in den Spalten die Zeit seit dem Startereignis. In den Zellen steht, wie viele aus der Kohorte noch aktiv sind.
 
-Die Kohortenanalyse kann in verschiedenen Bereichen des Marketings eingesetzt werden. Hier einige Beispiele:
+Ein Beispiel aus einem Onlineshop, Anteil der Kunden mit einem weiteren Kauf im jeweiligen Monat nach dem Erstkauf:
 
-1. Analyse der Wiederkaufsrate: Hier wird untersucht, welcher Anteil einer Kohorte innerhalb einer Periode einen weiteren Kauf getätigt hat.
-2. Analyse der Retention Rate: Die Retention Rate misst den Anteil der ursprünglich aktiven Kunden, die zum Messzeitpunkt noch als aktiv bezeichnet werden können.
-3. Analyse der Churn Rate: Die Churn Rate misst den Anteil der tatsächlich gekündigten Verträge oder Abonnements.
-4. Analyse der wiederkehrenden Websitebesucher: Für Betreiber von Webshops oder Apps sind nicht nur die Transaktionen der Nutzer von Interesse, sondern die gesamte Aktivität des Kunden.
-5. Analyse von Umsatzeffekten: Unterscheidet man in einer Kohortenanalyse zwischen Neukunden und Bestandskunden, lassen sich Umsatzeffekte durch Wachstum und Bindung voneinander trennen.
+| Erstkauf im | Kunden | Monat 1 | Monat 2 | Monat 3 | Monat 6 |
+| --- | --- | --- | --- | --- | --- |
+| Januar | 400 | 22 % | 15 % | 12 % | 9 % |
+| Februar | 380 | 24 % | 16 % | 13 % | 10 % |
+| März, mit Rabattaktion | 900 | 12 % | 6 % | 4 % | |
+| April, neue Willkommensstrecke | 420 | 31 % | 21 % | 17 % | |
 
-## Ablauf einer Kohortenanalyse
+Aus dieser Tabelle lassen sich drei Dinge ablesen, die ein Durchschnitt verdecken würde:
 
-Die Durchführung einer Kohortenanalyse erfolgt in mehreren Schritten. Zuerst muss man sich darüber im Klaren sein, welche Frage mit der Analyse beantwortet werden soll. Dann definiert man die Kohorten und die Metriken, die zu jedem Zeitpunkt erhoben werden sollen. Der technische Teil besteht aus der Aufbereitung der Rohdaten und der Aggregation der Zielmetrik pro Kohorte und Zeitraum. Schließlich ist eine gute Visualisierung entscheidend, um Effekte sichtbar und als Entscheidungsgrundlage nutzbar zu machen.
+1. **Die Rabattaktion im März** brachte viele Kunden, aber deutlich weniger treue. Viele kamen nur wegen des Preises.
+2. **Die neue Willkommensstrecke im April** wirkt: Mehr Neukunden kaufen ein zweites Mal. Mehr dazu im Artikel [Willkommens-E-Mails](/so-gestaltest-du-effektive-willkommens-e-mails/).
+3. **Der größte Verlust passiert im ersten Monat.** Dort lohnt es sich am meisten anzusetzen.
 
-## Vor- und Nachteile der Kohortenanalyse
+## Was sich untersuchen lässt
 
-Wie jedes Analyseinstrument hat auch die Kohortenanalyse ihre Vor- und Nachteile. Zu den Vorteilen zählen die wertvollen Einblicke in den Kundenlebenszyklus, die Flexibilität für unterschiedlichste Fragestellungen und die Möglichkeit, die Analyse leicht zu automatisieren und für ein regelmäßiges Reporting aufzubereiten. Zu den Nachteilen zählen die Notwendigkeit, im Vorfeld sehr genau zu wissen, welche Fragestellung untersucht werden soll und die Tatsache, dass die Kohortenanalyse eine rein deskriptive Analyse ist und keine eindeutigen Antworten liefert.
+| Fragestellung | Kennzahl je Kohorte |
+| --- | --- |
+| Bleiben Kunden treu? | Wiederkaufrate, Kundenbindungsrate |
+| Wie viele kündigen? | [Churn Rate](/kundenabwanderungsrate-wie-man-sie-berechnet-und-was-sie-bedeutet/) |
+| Wie viel Umsatz bringen sie? | kumulierter Umsatz pro Kunde, Grundlage für den [Customer Lifetime Value](/customer-lifetime-value-der-wert-deiner-kunden/) |
+| Nutzen sie das Produkt? | aktive Nutzer pro Woche oder Monat |
+| Welcher Kanal bringt die besten Kunden? | alle Kennzahlen getrennt nach Herkunft |
 
-## Schlussfolgerung
+In der Statistik unterscheidet man außerdem drei Effekte: **Alterseffekte**, die mit der Dauer der Kundenbeziehung zusammenhängen, **Kohorteneffekte**, die eine bestimmte Gruppe prägen, etwa eine Rabattaktion, und **Periodeneffekte**, die alle Gruppen gleichzeitig treffen, etwa eine Preiserhöhung oder Weihnachten.
 
-Sie ist unverzichtbar für das Verständnis des Kundenverhaltens und des Kundenlebenszyklus. Die Berechnung der Kohorten ist einfach und liefert schnell wichtige Erkenntnisse. Dennoch bleibt die Kohortenanalyse eine rein deskriptive Analyse. Wenn du individuelles Kundenverhalten nicht nur verstehen, sondern auch vorhersagen möchtest, ist die Kohortenanalyse die richtige Wahl.
+## Ablauf in sechs Schritten
 
-Kennst du ach die [Bounce Rate im E-Mail Marketing](/hard-bounces-und-soft-bounces/) und wie man diese ermittelt?
+1. **Frage festlegen.** Zum Beispiel: Wirken unsere Maßnahmen zur Kundenbindung?
+2. **Startereignis bestimmen,** meist Erstkauf oder Registrierung.
+3. **Zeitraum wählen.** Wochen für Apps, Monate für Onlineshops, Quartale für langsame Geschäfte.
+4. **Kennzahl wählen,** etwa Wiederkauf oder Umsatz.
+5. **Tabelle erstellen.** In einer Tabellenkalkulation oder mit Analysewerkzeugen.
+6. **Muster suchen und handeln.** Welche Kohorten weichen ab, und warum?
+
+## Werkzeuge
+
+Viele Werkzeuge bieten Kohortenauswertungen direkt an, etwa Google Analytics 4 im Bereich der explorativen Analysen, Shopsysteme und Produktanalyse-Werkzeuge. Für kleine Datenmengen reicht eine Tabellenkalkulation: eine Spalte mit dem Monat des Erstkaufs, eine mit dem Monat jedes weiteren Kaufs, daraus eine Pivot-Tabelle.
+
+## Vor- und Nachteile
+
+| Vorteile | Nachteile |
+| --- | --- |
+| zeigt Entwicklungen, die Durchschnitte verdecken | braucht saubere Daten über einen längeren Zeitraum |
+| macht die Wirkung von Maßnahmen sichtbar | junge Kohorten haben noch wenige Werte |
+| hilft, Kanäle nach Qualität statt Menge zu bewerten | kleine Kohorten schwanken stark |
+| einfach in einer Tabelle umsetzbar | erklärt das Warum nicht, nur das Was |
+
+## Was ich davon halte
+
+Die Kohortenanalyse ist für mich eines der unterschätztesten Werkzeuge im Marketing. Sie beantwortet eine Frage, an der viele Auswertungen scheitern: Werden unsere Kunden besser oder schlechter? Ein steigender Umsatz kann viele Neukunden mit schwacher Bindung verdecken, und genau das zeigt eine Kohortentabelle.
+
+Besonders wertvoll finde ich die Auswertung nach Kanal und Aktion. Sie zeigt oft, dass günstig gewonnene Kunden nicht die besten sind. Wer Marketingbudgets nach Kosten pro Neukunde verteilt, sollte deshalb immer auch schauen, wie sich diese Kunden nach drei und sechs Monaten verhalten. Mehr dazu im Artikel [Kundenakquisitionskosten](/alles-ueber-kundenakquisitionskosten/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Kunden und CRM](/thema/kunden/).
+
+*Die Zahlen in der Beispieltabelle sind ausgedacht und dienen nur der Veranschaulichung.*

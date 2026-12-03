@@ -3,7 +3,7 @@ title: "Jobs to be Done (JTBD): Kundenbedürfnisse verstehen statt Produkte verk
 seoTitle: "Jobs to be Done (JTBD): Modell, Beispiel, Anwendung"
 slug: "jobs-to-be-done-jtbd-fuer-die-kundenbeduerfnisse"
 date: 2023-09-20T09:05:47
-updated: 2026-10-20T12:00:00
+updated: 2026-12-03T22:00:00
 description: "Jobs to be Done erklärt: warum Kunden Produkte für einen Job „mieten“, woher das Modell stammt, wie du es in Interviews, Produkt und Marketing anwendest."
 image: "/wp-content/uploads/2023/09/screw-4929711_6401.jpg"
 category: "marketing"
@@ -35,6 +35,22 @@ Das klingt banal, verändert aber den Blick auf dein Produkt und deine Kunden gr
 
 Diese Sicht öffnet auch den Blick für die echte Konkurrenz. Wer ein Loch in der Wand will, vergleicht nicht nur Bohrmaschinen verschiedener Marken. Er vergleicht jede Lösung, die zum gleichen Ergebnis führt.
 
+## Das Milchshake-Beispiel
+
+Christensen erzählte gern ein Beispiel aus einem Projekt für eine Fast-Food-Kette, die mehr Milchshakes verkaufen wollte. Klassische Befragungen zu Geschmack und Konsistenz brachten nichts. Erst als das Team beobachtete, wann und warum Menschen Milchshakes kauften, zeigte sich: Viele kauften sie früh am Morgen, allein, für eine lange Autofahrt zur Arbeit. Der Job war nicht „Durst stillen“, sondern „die langweilige Fahrt überbrücken und bis mittags satt bleiben“. Die Konkurrenz waren nicht andere Milchshakes, sondern Bananen, Bagels und Müsliriegel. Ein dickerer Shake, der länger hält, und ein schneller Kauf ohne Wartezeit erfüllten diesen Job besser als ein neuer Geschmack.
+
+## Jobs richtig formulieren
+
+Eine bewährte Form für eine Job-Beschreibung ist: **Verb + Gegenstand + Situation**. Zum Beispiel:
+
+| schwach | besser |
+| --- | --- |
+| „Kunden wollen eine Buchhaltungssoftware“ | „Belege am Monatsende in unter einer Stunde für den Steuerberater aufbereiten“ |
+| „Eltern wollen Nachhilfe“ | „dem Kind vor der Klassenarbeit wieder Sicherheit in Mathe geben“ |
+| „Teams wollen ein Chat-Tool“ | „Abstimmungen ohne lange E-Mail-Ketten treffen, auch im Homeoffice“ |
+
+Die gute Formulierung beschreibt kein Produkt, sondern den Fortschritt, den jemand in einer bestimmten Situation erreichen will. So bleiben auch Lösungen sichtbar, an die man zunächst nicht denkt.
+
 ## Die Dimensionen eines Jobs
 
 Ein Job hat selten nur eine sachliche Seite. Es hilft, drei Dimensionen zu unterscheiden:
@@ -62,9 +78,11 @@ JTBD ist kein theoretisches Konstrukt, sondern ein praktisches Werkzeug. Die Anw
 - **Dranbleiben:** Ein einzelnes Gespräch reicht nicht. Um JTBD wirksam zu nutzen, bleibst du dauerhaft mit deinen Kunden im Kontakt und fragst immer wieder nach.
 - **Jobs nicht mit Lösungen verwechseln:** „Ich brauche eine Bohrmaschine“ beschreibt eine Lösung. „Ich will ein Bild aufhängen“ beschreibt den Job. Nur der Job bleibt stabil, wenn sich die Technik ändert.
 
-## Fazit
+## Was ich davon halte
 
-Jobs to be Done verschiebt den Fokus vom Produkt auf das Ergebnis, das Kunden erreichen wollen. Kunden „mieten“ Produkte, um einen Job zu erledigen, und wechseln, sobald eine andere Lösung den Job besser erledigt. Wer diese Jobs kennt, entwickelt passendere Produkte, erkennt die echte Konkurrenz und kommuniziert so, dass Kunden sich verstanden fühlen. Damit hebst du dich vom Wettbewerb ab und schaffst echten Mehrwert für Marketing und Produktentwicklung.
+Jobs to be Done ist für mich eines der nützlichsten Denkmodelle im Marketing, weil es eine einfache Frage stellt, die erstaunlich oft fehlt: Wofür benutzen Menschen unser Produkt wirklich? Die Antwort verändert Werbebotschaften, Produktentscheidungen und den Blick auf die Konkurrenz.
+
+Die Schwierigkeit liegt in der Umsetzung. Gute Job-Beschreibungen entstehen nur aus Gesprächen mit echten Kunden, vor allem mit denen, die gerade gekauft oder gewechselt haben. Wer Jobs am Schreibtisch erfindet, beschreibt meist doch wieder das eigene Produkt.
 
 ## Weiterlesen
 
@@ -72,3 +90,5 @@ Jobs to be Done verschiebt den Fokus vom Produkt auf das Ergebnis, das Kunden er
 - Kennst du das [Lean Canvas, um schnell deine Ideen zu testen](/mit-lean-canvas-schnell-deine-geschaeftsideen-testen/)?
 - Erfahre, wie du mit dem [AARRR-Modell als Produktmanager zum Erfolg](/mit-dem-aarrr-modell-zum-erfolg-fuer-produktmanager/) gelangst.
 - Lerne, wie du deine [Nutzer durch das Hooked-Modell effektiv an dein Produkt bindest](/wie-du-mit-dem-hooked-modell-deine-nutzer-an-dein-produkt-bindest/).
+
+*Quellen: Clayton M. Christensen, Taddy Hall, Karen Dillon und David S. Duncan, [„Know Your Customers’ Jobs to Be Done“](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done), Harvard Business Review, September 2016.*
