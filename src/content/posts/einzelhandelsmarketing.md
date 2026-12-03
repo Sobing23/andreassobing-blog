@@ -26,7 +26,7 @@ Die Ziele des Einzelhandelsmarketings lassen sich in einigen zentralen Punkten z
 1. Kundengewinnung: Unternehmen möchten neue Kunden gewinnen, die entweder zum ersten Mal im Geschäft einkaufen oder die Online-Shops besuchen.
 2. Kundenbindung: Neben der Kundengewinnung ist es wichtig, bestehende Kunden zu binden. Stammkunden kaufen häufiger und tragen wesentlich zum Umsatz bei.
 3. Umsatzsteigerung: Alle Marketingmaßnahmen zielen darauf ab, den Umsatz zu steigern, indem mehr Produkte verkauft oder höhere Preise durchgesetzt werden.
-4. Verbesserung des Einkaufserlebnisses: Durch ein angenehmes Einkaufserlebnis - ob im Geschäft oder online - können Unternehmen die Kundenzufriedenheit steigern und die Kaufwahrscheinlichkeit erhöhen.
+4. Verbesserung des Einkaufserlebnisses: Durch ein angenehmes Einkaufserlebnis, ob im Geschäft oder online, können Unternehmen die Kundenzufriedenheit steigern und die Kaufwahrscheinlichkeit erhöhen.
 
 ## Die 4 P’s des Einzelhandelsmarketings
 
@@ -68,7 +68,7 @@ Es gibt verschiedene Marketingstrategien, die im Einzelhandel eingesetzt werden,
 
 Die Auswahl der Produkte, die ein Einzelhändler anbietet, ist einer der Schlüsselfaktoren im Einzelhandelsmarketing. Die Sortimentsgestaltung umfasst die Entscheidung, welche Produktlinien, Marken und Varianten angeboten werden sollen. Ziel ist es, ein ausgewogenes Sortiment anzubieten, das den Bedürfnissen der Zielgruppe entspricht.
 
-**Beispiel**: Ein Sportgeschäft bietet eine breite Auswahl an Sportschuhen - von preisgünstigen Marken für Freizeitsportler bis hin zu Premium-Modellen für Profisportler. Dieses breite Sortiment ermöglicht es, unterschiedliche Kundengruppen anzusprechen und die Verkaufschancen zu maximieren.
+**Beispiel**: Ein Sportgeschäft bietet eine breite Auswahl an Sportschuhen, von preisgünstigen Marken für Freizeitsportler bis hin zu Premium-Modellen für Profisportler. Dieses breite Sortiment ermöglicht es, unterschiedliche Kundengruppen anzusprechen und die Verkaufschancen zu maximieren.
 
 ### Preisstrategien im Einzelhandel
 
@@ -134,6 +134,8 @@ Das Verhalten der Konsumenten ändert sich ständig, vor allem durch den Aufstie
 
 Neue Technologien wie künstliche Intelligenz und Big Data haben das Einzelhandelsmarketing revolutioniert. Einzelhändler, die diese Technologien nicht nutzen, laufen Gefahr, den Anschluss zu verlieren. Technologien wie Personalisierung und Datenanalyse tragen dazu bei, das Einkaufserlebnis zu verbessern und das Kundenverhalten besser zu verstehen.
 
-## Fazit: Erfolgreiches Handelsmarketing
+## Was ich davon halte
 
-Einzelhandelsmarketing ist ein komplexer Prozess, der sorgfältige Planung und eine Vielzahl von Strategien erfordert. Ob es darum geht, Kunden mit Werbeaktionen anzulocken, ein positives Einkaufserlebnis zu schaffen oder online zu expandieren - Einzelhändler müssen stets flexibel bleiben und ihre Marketingmethoden kontinuierlich verbessern.
+Einzelhandelsmarketing ist für mich vor allem Marketing am Ort der Entscheidung. Anders als in vielen anderen Branchen fällt die Kaufentscheidung oft erst im Laden oder im Onlineshop: am Regal, an der Kasse, auf der Produktseite. Sortiment, Platzierung und Einkaufserlebnis sind deshalb mindestens so wichtig wie Werbung.
+
+Die größte Aufgabe sehe ich in der Verbindung von stationär und online. Kunden informieren sich im Netz und kaufen im Laden, oder umgekehrt. Händler, die beide Wege als ein Einkaufserlebnis gestalten, mit einheitlichen Preisen, Abholung im Laden und Beratung über alle Kanäle, haben einen klaren Vorteil. Wie Marken im Handel sichtbar werden, beschreibt auch der Artikel [Brand Awareness](/brand-awareness-steigern-und-beispiele/). Weitere Artikel findest du im Handbuch-Kapitel [Marketing-Grundlagen](/thema/grundlagen/).
