@@ -39,7 +39,7 @@ Die Metapher selbst geht auf den Markenstrategen Adam Morgan zurück. In seinem 
 
 Das letzte Element fehlt in vielen Vorlagen, ist aber das wichtigste. In der Markenführung spricht man von „Reasons to Believe“: Belege wie eine besondere Herstellung, eine Garantie, eine Auszeichnung oder eine messbare Leistung. Ohne sie bleibt das Versprechen eine Behauptung.
 
-Wie sich Vision und Mission unterscheiden, erklärt der Artikel [Mission vs. Vision](/mission-vs-vision-der-wegweiser-fuer-dein-unternehmen/). Zur Positionierung siehe [Markenpositionierung und Persönlichkeit](/markenpositionierung-und-persoenlichkeit-wie-du-deine-marke-in-den-koepfen-deiner-kunden-verankerst/).
+Wie sich Vision und Mission unterscheiden, erklärt der Artikel [Mission vs. Vision](/mission-vs-vision-der-wegweiser-fuer-dein-unternehmen/). Zur Positionierung siehe [Markenpositionierung und Persönlichkeit](/produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren/).
 
 ## Zwei Beispiele aus der Praxis
 

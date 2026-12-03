@@ -29,7 +29,7 @@ Und schließlich gibt es das PrompPerfect-Plugin. Dieses Plugin hilft dabei, die
 
 Zusammengefasst kann man sagen, dass ChatGPT-4 und seine Plugins eine Revolution in der Art und Weise darstellen, wie wir mit Technologie interagieren. Sie bieten uns neue Möglichkeiten, Informationen zu sammeln, zu analysieren und zu verstehen. Sie machen es einfacher und effizienter, mit Webinhalten zu interagieren und sie zu nutzen. Und das Beste daran ist, dass sie ständig weiterentwickelt und verbessert werden, um noch mehr Funktionen und Möglichkeiten zu bieten.
 
-[Finde heraus wie man ChatGPT Prompts und warum diese so wichtig sind.](/chatgpt-prompts-erklaert-warum-sie-so-wichtig-sind/)
+[Finde heraus wie man ChatGPT Prompts und warum diese so wichtig sind.](/chatgpt-worauf-muss-man-bei-prompts-achten/)
 
 ## Aktualisierung Oktober 2026
 

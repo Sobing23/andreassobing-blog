@@ -3,7 +3,7 @@ title: "Gute Prompts schreiben: Aufbau, Promptarten und Beispiele für das Marke
 seoTitle: "Gute Prompts schreiben: Aufbau, Arten und Beispiele"
 slug: "chatgpt-worauf-muss-man-bei-prompts-achten"
 date: 2024-02-05T14:26:41
-updated: 2026-12-02T19:00:00
+updated: 2026-12-03T19:10:00
 description: "Worauf es bei Prompts für ChatGPT und andere Sprachmodelle ankommt: die Bausteine eines guten Prompts, Frage-, Informations- und Aufgabenprompts, Beispiele im Prompt, eine Vorlage für Marketingaufgaben und typische Fehler."
 image: "/wp-content/uploads/2024/02/CHATGPT1.png"
 category: "ki-tools"
@@ -71,6 +71,8 @@ Der letzte Satz ist oft der wertvollste. Er bringt das Modell dazu, Lücken anzu
 Das erste Ergebnis ist selten das beste. Statt einen neuen Prompt zu schreiben, lohnt es sich, im selben Gespräch nachzusteuern: „Kürzer“, „sachlicher“, „die zweite Variante, aber mit Preis im Betreff“. Ein bewährter Ansatz ist auch, das Modell selbst nach Verbesserungen am Prompt zu fragen oder es zuerst eine Gliederung erstellen zu lassen, bevor es den Text schreibt. Mehr dazu in den Artikeln [Strukturieren mit ChatGPT](/perfekte-strukturierung-mit-chatgpt/) und [Ideenfindung mit ChatGPT](/kreative-ideenfindung-mit-chat-gpt/).
 
 <div class="video" data-provider="youtube" data-id="YGnJg--GJ2E"></div>
+
+<div class="video" data-provider="youtube" data-id="-7tXzsroIF8"></div>
 
 ## Typische Fehler
 

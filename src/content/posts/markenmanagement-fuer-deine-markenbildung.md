@@ -21,7 +21,7 @@ Ziel der Markenführung ist es, die Markenidentität (wie das Unternehmen sich s
 
 1. [**Markenidentität**](/die-markenidentitaet-nach-meffert-und-burmann/): Die Markenidentität ist das, was die Marke ausmacht. Sie umfasst den Namen, das Logo, die Farben, das Design und die Werte, für die das Unternehmen steht. Diese Identität sollte klar definiert sein, bevor ein Unternehmen versucht, sich auf dem Markt zu positionieren.
 2. [**Markenimage**](/gruenes-marketing-nachhaltigkeit-als-erfolgsfaktor/): So wird die Marke von den Kunden wahrgenommen. Das Image kann von der gewünschten Identität abweichen, wenn das Unternehmen nicht in der Lage ist, seine Botschaft klar zu kommunizieren.
-3. [**Markenpositionierung**](/markenpositionierung-und-persoenlichkeit-wie-du-deine-marke-in-den-koepfen-deiner-kunden-verankerst/): Markenpositionierung bedeutet, dass ein Unternehmen seine Marke so im Markt platziert, dass sie sich von der Konkurrenz abhebt. Dies geschieht durch die gezielte Ansprache der richtigen Zielgruppe und durch die Hervorhebung der Stärken der Marke.
+3. [**Markenpositionierung**](/produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren/): Markenpositionierung bedeutet, dass ein Unternehmen seine Marke so im Markt platziert, dass sie sich von der Konkurrenz abhebt. Dies geschieht durch die gezielte Ansprache der richtigen Zielgruppe und durch die Hervorhebung der Stärken der Marke.
 
 ### Beispiel
 

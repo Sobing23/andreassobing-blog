@@ -28,7 +28,7 @@ Mit diesen vier Komponenten kannst du effektive Befehle in ChatGPT formulieren. 
 
 Ich hoffe, dieser Leitfaden hilft dir dabei, das Potenzial von ChatGPT voll auszuschöpfen. Viel Erfolg bei deinen nächsten Befehlen!
 
-In diesem [Artikel](/chatgpt-prompts-erklaert-warum-sie-so-wichtig-sind/) kannst du  ebenfalls etwas über ChatGPT Befehle lernen.
+In diesem [Artikel](/chatgpt-worauf-muss-man-bei-prompts-achten/) kannst du  ebenfalls etwas über ChatGPT Befehle lernen.
 
 ## Ergänzung Oktober 2026
 

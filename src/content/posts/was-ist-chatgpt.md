@@ -70,7 +70,7 @@ Für Einzelpersonen nennt OpenAI die Tarife Go, Plus und Pro. Für Organisatione
 | Strukturieren | Eine Gliederung für einen Fachartikel erstellen |
 | Analysieren | Eine hochgeladene Tabelle auswerten und Auffälligkeiten finden |
 
-Wie gut das Ergebnis wird, hängt stark von deiner Eingabe ab. Wie du gute Prompts schreibst, erkläre ich in [Warum ChatGPT Prompts so wichtig sind](/chatgpt-prompts-erklaert-warum-sie-so-wichtig-sind/). Weitere Anwendungen findest du in [So nutzt du ChatGPT](/so-nutzt-du-chatgpt/).
+Wie gut das Ergebnis wird, hängt stark von deiner Eingabe ab. Wie du gute Prompts schreibst, erkläre ich in [Warum ChatGPT Prompts so wichtig sind](/chatgpt-worauf-muss-man-bei-prompts-achten/). Weitere Anwendungen findest du in [So nutzt du ChatGPT](/so-nutzt-du-chatgpt/).
 
 ## Datenschutz: Was passiert mit deinen Eingaben?
 

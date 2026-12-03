@@ -3,7 +3,7 @@ title: "Positionierung und Differenzierung: So hebt sich dein Produkt vom Wettbe
 seoTitle: "Produktpositionierung und Differenzierung"
 slug: "produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren"
 date: 2025-02-19T16:02:26
-updated: 2026-12-03T00:15:00
+updated: 2026-12-03T19:10:00
 description: "Was Produktpositionierung und Produktdifferenzierung sind und wie sie zusammenhängen: Ursprung bei Ries und Trout, Arten der Positionierung und Differenzierung, Positionierungskarte, Positioning Statement, Vorgehen in sechs Schritten und typische Fehler."
 image: "/wp-content/uploads/2025/02/ceaf4a5e-bad3-4f17-9773-0718849719561.webp"
 category: "marke"
@@ -74,6 +74,20 @@ Ein ausgedachtes Beispiel: „Für Selbstständige, die keine Zeit für Buchhalt
 
 Das Statement ist ein internes Werkzeug, kein Werbeslogan. Es dient als Maßstab für Produktentscheidungen, Texte und Kampagnen.
 
+## Markenpositionierung und Markenpersönlichkeit
+
+Was für ein Produkt gilt, gilt auch für eine ganze Marke. Zur Positionierung kommt dort die **Markenpersönlichkeit**: die menschlichen Eigenschaften, die Menschen einer Marke zuschreiben. Die Psychologin Jennifer Aaker hat 1997 dafür fünf Dimensionen beschrieben, die bis heute häufig verwendet werden:
+
+| Dimension | typische Eigenschaften |
+| --- | --- |
+| Aufrichtigkeit | bodenständig, ehrlich, herzlich |
+| Spannung | wagemutig, lebendig, fantasievoll |
+| Kompetenz | zuverlässig, intelligent, erfolgreich |
+| Kultiviertheit | anspruchsvoll, elegant, charmant |
+| Robustheit | naturverbunden, zäh, abenteuerlustig |
+
+Eine Marke muss nicht alle Dimensionen bedienen. Sie sollte eine oder zwei wählen, die zur Positionierung passen, und sie überall gleich ausdrücken: in Sprache, Bildern, Produkten und im Umgang mit Kunden. Eine Marke, die sich als bodenständig und ehrlich gibt, aber im Kleingedruckten trickst, verliert ihre Glaubwürdigkeit. Mehr zur Markenidentität im Artikel [Branding-Checkliste](/branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie/).
+
 ## In sechs Schritten zur Positionierung
 
 1. **Zielgruppe festlegen.** Für wen ist das Produkt, und was ist diesen Menschen bei der Kaufentscheidung wichtig?
@@ -99,4 +113,4 @@ Wichtig finde ich außerdem die Reihenfolge: zuerst echte Unterschiede schaffen,
 
 Wie du deinen Unterschied in ein Werteversprechen übersetzt, beschreibt der Artikel [UVP und USP](/uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben/). Weitere Artikel findest du im Handbuch-Kapitel [Marke](/thema/marke/).
 
-*Quellen: Al Ries und Jack Trout, „Positioning: The Battle for Your Mind“, 1981; Michael E. Porter, „Competitive Strategy“, 1980; Geoffrey A. Moore, „Crossing the Chasm“, 1991. Dieser Artikel fasst zwei frühere Beiträge des Blogs zu Produktpositionierung und Produktdifferenzierung zusammen.*
+*Quellen: Al Ries und Jack Trout, „Positioning: The Battle for Your Mind“, 1981; Michael E. Porter, „Competitive Strategy“, 1980; Geoffrey A. Moore, „Crossing the Chasm“, 1991; Jennifer L. Aaker, „Dimensions of Brand Personality“, Journal of Marketing Research, 1997. Dieser Artikel fasst frühere Beiträge des Blogs zu Produkt- und Markenpositionierung, Differenzierung und Markenpersönlichkeit zusammen.*

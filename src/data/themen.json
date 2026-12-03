@@ -61,13 +61,12 @@
         "titel": "Marketingplanung und Management",
         "text": "Vom Marketingkonzept über Ziele und Strategie bis zu den operativen Maßnahmen.",
         "artikel": [
-          "dein-leitfaden-zur-definition-von-marketing-management",
-          "marketing-management-planung-dein-fahrplan",
           "der-marketingprozess-und-seine-stufen",
+          "marketing-management-planung-dein-fahrplan",
           "marketing-konzepte-wie-du-dein-unternehmen-richtig-positionierst",
           "die-kunst-einer-effektiven-strategie-im-marketing",
           "der-unterschied-zwischen-strategischem-und-taktischem-marketing",
-          "operatives-marketing-einfach-erklaert-deine-praxisanleitung-mit-beispielen",
+          "marketingmassnahmen-beispiele-der-effektive-weg-zu-mehr-sichtbarkeit-und-erfolg",
           "marketingstrategien-beispiele-so-bringst-du-dein-unternehmen-auf-erfolgskurs",
           "so-erstellst-du-deine-online-marketing-strategie",
           "das-sostac-modell-dein-leitfaden-fuer-effektives-marketing",
@@ -178,10 +177,9 @@
         "titel": "Positionierung und Differenzierung",
         "text": "Wie du dich vom Wettbewerb abhebst und einen klaren Platz im Kopf deiner Kunden besetzt.",
         "artikel": [
-          "markenpositionierung-und-persoenlichkeit-wie-du-deine-marke-in-den-koepfen-deiner-kunden-verankerst",
+          "produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren",
           "marktpositionierung-erfolg-planen",
           "internationale-marktpositionierung-dein-wegweiser-zum-globalen-erfolg",
-          "produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren",
           "uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben",
           "kuckucksmarken-und-das-spiel-mit-der-wahrnehmung-wie-foreign-branding-funktioniert"
         ]
@@ -544,7 +542,6 @@
         "titel": "Prompts schreiben",
         "text": "Wie du Anweisungen formulierst, die gute Ergebnisse liefern, mit Formeln, Promptarten und Beispielen.",
         "artikel": [
-          "chatgpt-prompts-erklaert-warum-sie-so-wichtig-sind",
           "chatgpt-worauf-muss-man-bei-prompts-achten",
           "perfektioniere-deine-chatgpt-befehle",
           "die-sprache-der-prompts-deutsch-oder-englisch-fuer-chat-gpt",
@@ -1107,7 +1104,6 @@
         "text": "Wann Rabatte, Gutscheine und Sonderangebote helfen und wann sie schaden.",
         "artikel": [
           "rabatt-und-sonderangebotsstrategien",
-          "strategie-fuer-rabatte-mehr-als-nur-preisnachlaesse",
           "rabattcodes-im-e-commerce-wie-steigerst-du-deine-conversion-rate",
           "die-rule-of-100-wie-du-rabatte-psychologisch-perfekt-waehlst",
           "wirklich-ein-guter-deal-gutscheine-und-deren-chancen"
@@ -1598,7 +1594,6 @@
         "artikel": [
           "die-scamper-methode-kreativitaet-trifft-strategie",
           "kreativ-dank-der-6-huete-methode",
-          "osborn-checkliste",
           "unterschiedliche-perspektiven-mit-der-walt-disney-methode",
           "lateral-thinking-der-kreative-ansatz-im-marketing",
           "die-kraft-der-provokation-wie-man-kreativitaet-befreit",

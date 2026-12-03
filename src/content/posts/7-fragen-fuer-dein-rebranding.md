@@ -37,7 +37,7 @@ Die sieben Fragen unten helfen dir, deinen Fall auf diesem Kontinuum einzuordnen
 
 ## 1. Verstehen die Kunden, was wir anbieten?
 
-Deine Kunden müssen in wenigen Sekunden erfassen, was du verkaufst und welchen Nutzen sie davon haben. Prüfe das nicht im Meeting, sondern mit echten Menschen: Bitte fünf bis zehn Kunden, dein Angebot in eigenen Worten zu beschreiben. Wenn die Antworten weit auseinandergehen, liegt das Problem oft in der Kommunikation, nicht im Logo. Dann hilft zuerst eine schärfere [Positionierung](/markenpositionierung-und-persoenlichkeit-wie-du-deine-marke-in-den-koepfen-deiner-kunden-verankerst/).
+Deine Kunden müssen in wenigen Sekunden erfassen, was du verkaufst und welchen Nutzen sie davon haben. Prüfe das nicht im Meeting, sondern mit echten Menschen: Bitte fünf bis zehn Kunden, dein Angebot in eigenen Worten zu beschreiben. Wenn die Antworten weit auseinandergehen, liegt das Problem oft in der Kommunikation, nicht im Logo. Dann hilft zuerst eine schärfere [Positionierung](/produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren/).
 
 ## 2. Verstehen die Kunden, wer wir sind?
 

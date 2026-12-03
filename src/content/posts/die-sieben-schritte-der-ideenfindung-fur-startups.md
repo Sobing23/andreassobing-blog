@@ -33,7 +33,7 @@ Die sieben Schritte lassen sich gut an einer Marketingaufgabe durchspielen. Ange
 1. Ist-Analyse: Prüfe, wo sich Besucher anmelden können, wie das Formular aussieht und was Abonnenten konkret erhalten.
 2. Ziel-Definition: Formuliere ein messbares Ziel mit Zeitraum, etwa eine bestimmte Steigerung der Anmeldungen bis Quartalsende.
 3. Team: Hole neben dem Marketing auch Personen aus Vertrieb und Kundenservice dazu. Sie kennen die Fragen der Kunden.
-4. Ideen-Generierung: Sammle zunächst ohne Bewertung, etwa mit Brainstorming oder der [Osborn-Checkliste](/osborn-checkliste/).
+4. Ideen-Generierung: Sammle zunächst ohne Bewertung, etwa mit Brainstorming oder der [Osborn-Checkliste](/die-scamper-methode-kreativitaet-trifft-strategie/).
 5. Bewertung: Ordne die Ideen nach Aufwand und erwartetem Nutzen. Wähle zwei oder drei aus, die sich schnell testen lassen.
 6. Implementierung: Setze die ausgewählten Ideen als Test um, zum Beispiel ein neues Anmeldeangebot gegen das bisherige.
 7. Kontrolle: Vergleiche die Ergebnisse mit dem Ziel und entscheide, was bleibt.

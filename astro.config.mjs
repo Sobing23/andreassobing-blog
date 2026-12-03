@@ -14,6 +14,12 @@ const redirects = {
   '/author/sobing': '/',
   '/category/unkategorisiert': '/archiv/',
   // Runde 5 Zusammenführung (Dezember 2026)
+  '/strategie-fuer-rabatte-mehr-als-nur-preisnachlaesse': '/rabatt-und-sonderangebotsstrategien/',
+  '/osborn-checkliste': '/die-scamper-methode-kreativitaet-trifft-strategie/',
+  '/operatives-marketing-einfach-erklaert-deine-praxisanleitung-mit-beispielen': '/marketingmassnahmen-beispiele-der-effektive-weg-zu-mehr-sichtbarkeit-und-erfolg/',
+  '/dein-leitfaden-zur-definition-von-marketing-management': '/der-marketingprozess-und-seine-stufen/',
+  '/markenpositionierung-und-persoenlichkeit-wie-du-deine-marke-in-den-koepfen-deiner-kunden-verankerst': '/produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren/',
+  '/chatgpt-prompts-erklaert-warum-sie-so-wichtig-sind': '/chatgpt-worauf-muss-man-bei-prompts-achten/',
   '/mit-der-van-westendorp-methode-die-zahlungsbereitschaft-ermitteln': '/van-westendorp-price-sensitivity-meter-nutzen/',
   '/wie-du-in-5-schritten-eine-erfolgreiche-marke-aufbaust': '/branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie/',
   '/das-a-und-o-des-brandings': '/branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie/',

@@ -1,10 +1,10 @@
 ---
-title: "SCAMPER: Die Kreativitätstechnik mit sieben Fragen, mit Beispielen"
-seoTitle: "SCAMPER-Methode: Kreativitätstechnik mit Beispielen"
+title: "SCAMPER und Osborn-Checkliste: Kreativitätstechniken mit Beispielen"
+seoTitle: "SCAMPER und Osborn-Checkliste mit Beispielen"
 slug: "die-scamper-methode-kreativitaet-trifft-strategie"
 date: 2023-08-29T15:12:51
-updated: 2026-12-03T00:30:00
-description: "Die SCAMPER-Methode erklärt: Herkunft bei Osborn und Eberle, die sieben Fragen mit Leitfragen, ein durchgehendes Beispiel mit einer Grußkarte, Beispiele aus dem Marketing, Ablauf eines Workshops und Grenzen der Technik."
+updated: 2026-12-03T18:20:00
+description: "Die SCAMPER-Methode und die Osborn-Checkliste erklärt: Herkunft bei Osborn und Eberle, die sieben und die zehn Fragen mit Leitfragen, ein durchgehendes Beispiel mit einer Grußkarte, Beispiele aus dem Marketing, Ablauf eines Workshops und Grenzen der Technik."
 image: "/wp-content/uploads/2023/08/lightbulb-3104355_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/6420223e9a3b45fc837c528e18f585b1"
@@ -66,6 +66,38 @@ Die Fragen funktionieren nicht nur für Produkte, sondern auch für Kampagnen, I
 - **Weglassen:** Kanäle streichen, die kaum Ergebnisse bringen, und das Budget auf die besten konzentrieren.
 - **Umkehren:** Statt selbst Inhalte zu produzieren, eine Plattform schaffen, auf der Kunden ihre Erfahrungen teilen.
 
+## Die Osborn-Checkliste: die ausführliche Fassung
+
+Wer mehr Fragen möchte als die sieben von SCAMPER, greift zur Osborn-Checkliste, aus der SCAMPER entstanden ist. In ihrer verbreiteten deutschen Fassung hat sie zehn Fragen, die du auf ein Produkt, eine Idee oder einen Prozess, hier mit x bezeichnet, anwendest. Die Reihenfolge spielt keine Rolle, wichtig ist, dass du jede Frage beantwortest.
+
+| Frage | Leitfrage |
+| --- | --- |
+| Anders verwenden | Wie kann man x anders oder woanders einsetzen? |
+| Anpassen | Was ähnelt x? Was könnte man übernehmen? |
+| Ändern | Welche Merkmale von x lassen sich verändern? |
+| Vergrößern | Kann man x vergrößern, verstärken, verlängern? |
+| Verkleinern | Kann man x verkleinern, abschwächen, verkürzen? |
+| Ersetzen | Was kann man an x ersetzen oder austauschen? |
+| Umstellen | Kann man Teile tauschen oder die Reihenfolge ändern? |
+| Umkehren | Kann man das Gegenteil von x machen? |
+| Kombinieren | Kann man x mit anderen Ideen verbinden oder in Teile aufspalten? |
+| Transformieren | Kann man x verdichten, ausdehnen oder in eine andere Form bringen? |
+
+Ein Beispiel aus dem Marketing: Ein bestehendes Webinarformat soll weiterentwickelt werden.
+
+- **Anders verwenden:** Die Aufzeichnung wird zu einer Serie kurzer Videos für Social Media.
+- **Anpassen:** Du übernimmst das Frage-Antwort-Format eines Podcasts, den deine Zielgruppe hört.
+- **Ändern:** Das Webinar findet zu einer anderen Tageszeit statt.
+- **Vergrößern:** Aus einem Termin wird eine mehrteilige Reihe.
+- **Verkleinern:** Das Format schrumpft auf eine kompakte Viertelstunde.
+- **Ersetzen:** Statt eines internen Experten spricht ein Kunde über seine Erfahrungen.
+- **Umstellen:** Die Fragerunde kommt an den Anfang statt ans Ende.
+- **Umkehren:** Die Teilnehmer bringen ihre Fälle mit, und ihr löst sie gemeinsam.
+- **Kombinieren:** Das Webinar wird mit einer Vorlage zum Download verbunden.
+- **Transformieren:** Die Inhalte werden zu einem schriftlichen Leitfaden verdichtet.
+
+Wähle danach zwei oder drei Ideen aus und teste sie, etwa anhand von Anmeldungen, Teilnahmequote und Anfragen im Anschluss.
+
 ## So läuft ein SCAMPER-Workshop ab
 
 1. **Gegenstand festlegen.** Ein konkretes Produkt, eine Kampagne oder ein Prozess. Je genauer, desto besser.
@@ -94,4 +126,4 @@ Wer allerdings eine völlig neue Geschäftsidee sucht, ist mit SCAMPER schlecht 
 
 Weitere Methoden findest du im Handbuch-Kapitel [Strategie](/thema/strategie/).
 
-*Quellen: Alex F. Osborn, „Applied Imagination“, 1953; Bob Eberle, „SCAMPER: Games for Imagination Development“, 1971; [Wikipedia: SCAMPER](https://de.wikipedia.org/wiki/SCAMPER). Grafik: [CC0 Creative Commons](https://creativecommons.org/publicdomain/zero/1.0/deed.de), Pixabay, TeroVesalainen. Dieser Artikel fasst zwei frühere Beiträge des Blogs zu SCAMPER zusammen.*
+*Quellen: Alex F. Osborn, „Applied Imagination“, 1953; Bob Eberle, „SCAMPER: Games for Imagination Development“, 1971; [Wikipedia: SCAMPER](https://de.wikipedia.org/wiki/SCAMPER). Grafik: [CC0 Creative Commons](https://creativecommons.org/publicdomain/zero/1.0/deed.de), Pixabay, TeroVesalainen. Dieser Artikel fasst frühere Beiträge des Blogs zu SCAMPER und zur Osborn-Checkliste zusammen.*

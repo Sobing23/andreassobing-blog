@@ -127,4 +127,4 @@ Die Marketing-Umgebung ist ein komplexes Zusammenspiel aus internen und externen
 | **Makroumgebung** | Wirtschaft, Technologie, Demografie, Ökologie |
 | **Analyse-Tools** | SWOT, PESTEL, Wettbewerbsanalyse |
 
-Sieh dir diesen Beitrag von mir an: [Markenpositionierung und -persönlichkeit: Wie du deine Marke in den Köpfen deiner Kunden verankerst](/markenpositionierung-und-persoenlichkeit-wie-du-deine-marke-in-den-koepfen-deiner-kunden-verankerst/)
+Sieh dir diesen Beitrag von mir an: [Markenpositionierung und -persönlichkeit: Wie du deine Marke in den Köpfen deiner Kunden verankerst](/produkt-positionierung-strategien-beispiele-und-erfolgsfaktoren/)
