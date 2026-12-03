@@ -3,7 +3,7 @@ title: "E-Mail-Personalisierung: Strategien, Technik und Beispiele"
 seoTitle: "E-Mail-Personalisierung: Strategien, Technik und Beispiele"
 slug: "e-mail-personalisierung-wie-du-deine-kunden-wirklich-erreichst"
 date: 2024-01-30T15:00:19
-updated: 2026-10-20T12:00:00
+updated: 2026-12-04T10:00:00
 description: "E-Mail-Personalisierung erklärt: Segmentierung, Platzhalter, dynamische Inhalte, Recommendation Engines, Praxisbeispiele und typische Fehler im Überblick."
 image: "/wp-content/uploads/2024/01/businessman-2606506_6401.jpg"
 category: "email-marketing"
@@ -15,9 +15,9 @@ Stell dir vor, du erhältst eine E-Mail, die genau zu deinen Bedürfnissen und I
 
 ## Warum Personalisierung wichtig ist
 
-Eine McKinsey-Untersuchung aus dem Jahr 2021 zeigt, dass 71 % der Verbraucher personalisierte Kommunikation von Unternehmen erwarten. Wird diese Erwartung nicht erfüllt, sind 76 % frustriert. Personalisierung ist damit keine nette Geste, sondern eine Grundvoraussetzung für wirksames E-Mail-Marketing.
+Eine [Befragung von McKinsey aus dem Jahr 2021](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-value-of-getting-personalization-right-or-wrong-is-multiplying) zeigt, dass 71 % der Verbraucher personalisierte Kommunikation von Unternehmen erwarten. Wird diese Erwartung nicht erfüllt, sind 76 % frustriert. Personalisierung ist damit keine nette Geste, sondern eine Grundvoraussetzung für wirksames E-Mail-Marketing.
 
-Personalisierte E-Mails führen zu höheren Öffnungsraten, stärkerer Kundenbindung und am Ende zu einem besseren ROI. Eine Studie von Experian Marketing Services zeigt, dass personalisierte E-Mails sechsmal höhere Transaktionsraten erzielen als nicht personalisierte.
+Personalisierte E-Mails führen zu höheren Öffnungsraten, stärkerer Kundenbindung und am Ende zu einem besseren ROI. Eine [Studie von Experian Marketing Services](https://www.experianplc.com/media/latest-news/2014/experian-marketing-services-study-finds-personalized-emails-generate-six/) aus dem Jahr 2014 kam auf sechsmal höhere Transaktionsraten bei personalisierten E-Mails. Die Zahl ist alt und stammt von einem Anbieter, der Personalisierung verkauft. Sie zeigt die Richtung, nicht den Effekt, den du erwarten kannst.
 
 ## Segmentierung kommt vor Personalisierung
 

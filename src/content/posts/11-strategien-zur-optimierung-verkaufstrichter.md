@@ -3,6 +3,7 @@ title: "11 Strategien zur Optimierung für den E-Commerce Verkaufstrichter"
 seoTitle: "Verkaufstrichter optimieren: 11 Strategien für E-Commerce"
 slug: "11-strategien-zur-optimierung-verkaufstrichter"
 date: 2023-07-19T17:23:51
+updated: 2026-12-04T10:00:00
 description: "Der Verkaufstrichter besteht aus einer oberen, mittleren und unteren Ebene, die je nach Verkaufsmodell des Einzelhändlers variieren können."
 image: "/wp-content/uploads/2023/07/glass-271151_6402.jpg"
 category: "marketing"
@@ -52,7 +53,7 @@ Ein gängiges Beispiel für verhaltensbasierte E-Mails sind E-Mails zu abgebroch
 
 Eine eher selten genutzte Art von verhaltensbasierten E-Mails sind Erinnerungs-E-Mails für Wunschlisten. Das Hinzufügen von Produkten zu einer Wunschliste deutet auf eine Kaufabsicht hin, die nicht ignoriert werden sollte. Ermutige die Besucher, deine Wunschlistenfunktion zu nutzen und erinnere sie mit automatisierten verhaltensbasierten E-Mails an diese Artikel. Richte ein Lead-Scoring-System ein und sende deinen Abonnenten sehr gezielte Wunschlisten-E-Mails, wenn sie eine Kategorieseite innerhalb eines Monats fünfmal besucht haben. Kombiniere dies mit der Angst, etwas zu verpassen, um bessere Ergebnisse zu erzielen.
 
-Die letzte Stufe des Trichters ist die Kundenbindung. Herzlichen Glückwunsch, du hast es geschafft, deine Interessenten bis zum Ende des Trichters zu führen. Jetzt beginnt der Spaß: Bringe sie dazu, wiederzukommen und erneut zu kaufen. Wiederkehrende Kunden sind die wichtigsten Umsatzbringer. Studien zeigen, dass wiederkehrende Kunden 9-mal häufiger konvertieren als Erstkäufer und mehr pro Transaktion ausgeben.
+Die letzte Stufe des Trichters ist die Kundenbindung. Herzlichen Glückwunsch, du hast es geschafft, deine Interessenten bis zum Ende des Trichters zu führen. Jetzt beginnt der Spaß: Bringe sie dazu, wiederzukommen und erneut zu kaufen. Wiederkehrende Kunden sind die wichtigsten Umsatzbringer. Sie kennen dich bereits, haben weniger Bedenken und brauchen keinen teuren Erstkontakt.
 
 Hier einige Strategien zur Kundenbindung:
 

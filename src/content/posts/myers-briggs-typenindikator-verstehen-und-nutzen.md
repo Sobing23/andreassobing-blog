@@ -2,6 +2,7 @@
 title: "Myers-Briggs-Typenindikator verstehen und nutzen"
 slug: "myers-briggs-typenindikator-verstehen-und-nutzen"
 date: 2025-06-13T15:35:58
+updated: 2026-12-04T10:00:00
 description: "Myers-Briggs-Typenindikator einfach erklärt! Entdecke MBTI-Dichotomien, 16 Typen, Nutzen in Studium, Marketing und HR – praxisnah, kritisch, fundiert."
 image: "/wp-content/uploads/2025/06/e0eeef3c-adb1-4068-9915-33e2886516631.png"
 category: "psychologie"
@@ -21,7 +22,6 @@ Der **Myers-Briggs-Typenindikator** (MBTI) fasziniert seit Jahrzehnten Fachleute
 - **Erstveröffentlichung**: Fragebogen‐Prototyp 1943, kommerzielle Version 1962.
 - **Heute**: Weltweit über 2 Millionen Tests pro Jahr.
 
-> *„Verstehen kommt vor Veränderung.“* – Isabel Briggs Myers
 
 ## Die vier Dichotomien des MBTI
 
@@ -119,7 +119,7 @@ Die Kombination deiner Präferenzen bildet einen Vier-Buchstaben-Code, z. B. **E
 ## MBTI und Statistik: Ein kurzer Blick
 
 - **Cronbach-Alpha**: 0,70–0,85 für einzelne Skalen (Herstellerdaten).
-- **Test-Retest**: Ca. 50 % behalten denselben Typ nach fünf Wochen.
+- **Test-Retest**: Nach Studien, die David Pittenger zusammengefasst hat, erhält bei einer Wiederholung nach etwa fünf Wochen rund die Hälfte der Teilnehmenden in mindestens einer Dimension ein anderes Ergebnis.
 - **Korrelation mit Big Five**:
 
   - E–I ≈ Extraversion (.70)
@@ -181,5 +181,6 @@ Der **Myers-Briggs-Typenindikator** ist kein Allheilmittel, aber ein wertvoller 
 - Myers, I. B., McCaulley, M. H. (1985): *Manual: A Guide to the Development and Use of the MBTI*.
 - McCrae, R. R. & Costa, P. T. (1989): *Reinterpreting the Myers-Briggs Type Indicator From the Perspective of the Five-Factor Model*. Journal of Personality.
 - CPP Inc. (2023): *MBTI® Step II Technical Brief.*
+- Pittenger, D. J. (1993): *Measuring the MBTI… and Coming Up Short*. Journal of Career Planning and Employment.
 
 Sieh dir auch diesen Beitrag von mir an: [Zeitfresser Meeting und 9 Gegenmaßnahmen](/tipps-fuer-effektive-meetings/)

@@ -3,7 +3,7 @@ title: "Was du über Preispsychologie wissen musst, um Verkäufe zu steigern!"
 seoTitle: "Preispsychologie: Was du wissen musst, um mehr zu verkaufen"
 slug: "was-du-ueber-preispsychologie-wissen-musst-um-verkaeufe-zu-steigern"
 date: 2025-09-03T10:55:52
-updated: 2025-10-16T06:06:43
+updated: 2026-12-04T10:00:00
 description: "Nutze Preispsychologie gezielt: So wirken Preise auf das Kaufverhalten deiner Kunden – mit Beispielen, Formeln & Verkaufstricks"
 image: "/wp-content/uploads/2025/09/d2bad4b8-a1fa-48a2-8035-52346cf122bc1.jpg"
 category: "psychologie"
@@ -149,10 +149,6 @@ Reduziere den Preis → aber nur, wenn du den Nutzen nicht erhöhen kannst.
 - Du ziehst Schnäppchenjäger an, nicht loyale Kunden
 - Kunden zweifeln am Wert
 - Du hast weniger Spielraum für Support, Weiterentwicklung & Marketing
-
-**Zitat von Jason Fried (Basecamp):**
-
-> „Höhere Preise bedeuten, dass wir weniger Kunden brauchen – aber bessere.“
 
 ## Fazit: Preis ist Kommunikation – nutze ihn bewusst
 

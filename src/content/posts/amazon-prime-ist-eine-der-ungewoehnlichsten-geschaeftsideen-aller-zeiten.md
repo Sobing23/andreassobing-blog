@@ -3,7 +3,7 @@ title: "Amazon Prime ist eine der ungewöhnlichsten Geschäftsideen aller Zeiten
 seoTitle: "Amazon Prime: Eine der ungewöhnlichsten Geschäftsideen"
 slug: "amazon-prime-ist-eine-der-ungewoehnlichsten-geschaeftsideen-aller-zeiten"
 date: 2021-01-21T22:56:12
-updated: 2022-07-29T13:59:26
+updated: 2026-12-04T10:00:00
 description: "Die Antwort lautet Amazon Prime. Ich beleuchte, was das Programm für Amazon bedeutet und wie es entstanden ist."
 image: "/wp-content/uploads/2021/01/shop-1908580_1280.jpg"
 category: "strategie"
@@ -18,7 +18,7 @@ Kennst du einen Service, der mehr als 10 Jahre alt ist, einem Unternehmen einen 
 
 ## Wie ist Amazon Prime gestartet?
 
-Zum Start im Jahr 2015 war ein kostenloser zweitägiger Versand für 79 Dollar pro Jahr der Hauptbestandteil. Es dauerte 6 Jahre, bevor Amazon den Preis auf 99 Dollar pro Jahr für US-Kunden anhob. Der Standardversand dauerte in der Anfangszeit ca. 5 Tage. Mittlerweile gibt es Prime in den Vereinigten Staaten, Großbritannien, Spanien, Japan, Italien, Deutschland, Frankreich, Kanada, Österreich und Belgien.
+Zum Start im Jahr 2005 war ein kostenloser zweitägiger Versand für 79 Dollar pro Jahr der Hauptbestandteil. Es dauerte bis 2014, bevor Amazon den Preis auf 99 Dollar pro Jahr für US-Kunden anhob. Der Standardversand dauerte in der Anfangszeit ca. 5 Tage. Mittlerweile gibt es Prime in den Vereinigten Staaten, Großbritannien, Spanien, Japan, Italien, Deutschland, Frankreich, Kanada, Österreich und Belgien.
 
 ## Was hat Prime für einen Zweck?
 
@@ -26,17 +26,14 @@ Jeff Bezos schuf es, um den Konsum der Kunden zu fördern. Dieser wird durch die
 
 ## Wie sieht es mit den Zahlen aus?
 
-Laut einer Untersuchung von Consumer Intelligence Research Partners, geben Prime-Mitglieder im Durchschnitt 1.500 Dollar pro Jahr aus, verglichen mit Nicht-Mitgliedern, die etwa 625 Dollar pro Jahr ausgeben.Außerdem gaben 73 % der Prime-Kunden an, dass sie mindestens zwei- bis dreimal im Monat bei Amazon einkaufen, während dies nur 22 % der Nicht-Prime-Kunden angaben.
-
-Je länger man schon Prime-Mitglied ist, desto mehr gibt man aus: 41 % geben im ersten Jahr der Mitgliedschaft mehr als 800 Dollar im Jahr aus, während 68 % der Prime-Mitglieder mit mehr als vier Jahren dies tun.
-> Mehr US-Haushalte haben eine Amazon Prime-Mitgliedschaft als die, die einen Weihnachtsbaum schmücken, ein Haustier besitzen oder zur Kirche gehen.
-> Scott Galloway
+Das Marktforschungsunternehmen Consumer Intelligence Research Partners schätzte 2017, dass Prime-Mitglieder in den USA im Jahr rund 1.300 Dollar bei Amazon ausgeben, Nicht-Mitglieder rund 700 Dollar, wie [Fortune berichtete](https://fortune.com/2017/10/18/amazon-prime-customer-spending/). Amazon selbst veröffentlicht solche Zahlen nicht.
+Der Marketingprofessor Scott Galloway hat in seinem Buch „The Four“ (2017) zugespitzt beschrieben, dass mehr US-Haushalte Prime haben als einen Weihnachtsbaum schmücken oder zur Kirche gehen.
 
 <div class="video" data-provider="youtube" data-id="mIeMe9tZof8"></div>
 
 ## Was sind die Herausforderungen?
 
-Amazon Prime trägt auch zu den größten Ausgaben von Amazon bei - der **Logistik**. 2015 war das erste Jahr, in dem Amazons Gesamtversandkosten 5 Milliarden US-Dollar überschritten. Dies ist einer der Gründe, warum Amazon Flex, Prime Now und Flugzeuge in Angriff nimmt. Amazon *kann es sich nicht leisten*, Prime wegzunehmen, da diese Kunden evtl. zu anderen Marktplätzen oder Online-Händlern abwandern könnten.
+Amazon Prime trägt auch zu den größten Ausgaben von Amazon bei - der **Logistik**. Die Versandkosten gehören zu den größten Kostenblöcken des Konzerns und wachsen mit Prime weiter. Dies ist einer der Gründe, warum Amazon Flex, Prime Now und Flugzeuge in Angriff nimmt. Amazon *kann es sich nicht leisten*, Prime wegzunehmen, da diese Kunden evtl. zu anderen Marktplätzen oder Online-Händlern abwandern könnten.
 
 ## Was beinhaltet die Mitgliedschaft?
 
@@ -44,7 +41,7 @@ In den ersten sechs Jahren ging es bei Prime um den Versand. Dann, im Jahr 2011,
 
 Stattdessen war diese seltsame Kombination - die inzwischen auch Musik-Streaming, eine E-Book-Bibliothek und Fotospeicher umfasst - ein ungeschminkter Erfolg. Neu ist ebenfalls Prime Gaming im Angebot. Das scheinbar zufällige Sammelsurium von Prime ist, wie sich herausstellt, ein fein abgestimmter Motor, der den Konsum von physischen und digitalen Gütern in einem scheinbar unaufhaltsamen Kreislauf antreibt.
 
-Aber die zusätzlichen Prime-Dienste scheinen mittlerweile mehr zu sein als ein Treiber für die Leute, mehr physische Dinge auf Amazon zu kaufen. Nicht zu vergessen sind die Artikel welche mit Prime kompatibel sind, wie z.b. der Fire Stick. In einer Umfrage gaben 10 % der Prime-Mitglieder an, sie hätten sich hauptsächlich wegen der Videos angemeldet.
+Aber die zusätzlichen Prime-Dienste scheinen mittlerweile mehr zu sein als ein Treiber für die Leute, mehr physische Dinge auf Amazon zu kaufen. Nicht zu vergessen sind die Artikel welche mit Prime kompatibel sind, wie z.b. der Fire Stick.
 
 Netflix produziert Originalsendungen und -filme, um mehr Leute dazu zu bringen, für das Ansehen seiner Videos zu bezahlen. Amazon produziert Original-Sendungen und -Filme, um mehr Leute dazu zu bringen, für das Ansehen seiner Videos zu bezahlen - und um sie dazu zu bringen, eher Klobürsten, Waschmittel, Schuhe und Windeln zu kaufen.
 

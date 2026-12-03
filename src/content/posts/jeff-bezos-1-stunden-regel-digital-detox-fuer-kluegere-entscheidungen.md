@@ -3,6 +3,7 @@ title: "Jeff Bezos 1-Stunden-Regel: Digital Detox für klügere Entscheidungen"
 seoTitle: "Jeff Bezos 1-Stunden-Regel: Digital Detox für Entscheider"
 slug: "jeff-bezos-1-stunden-regel-digital-detox-fuer-kluegere-entscheidungen"
 date: 2025-06-16T15:55:55
+updated: 2026-12-04T10:00:00
 description: "Entdecke Jeff Bezos 1-Stunden-Regel: Eine Smartphone-freie erste Stunde steigert Fokus, Energie und Entscheidungs­qualität."
 image: "/wp-content/uploads/2025/06/57b33fd6-160b-4ca2-882e-d1d07d0bf1231.png"
 category: "arbeitsweisen"
@@ -19,8 +20,8 @@ Die **Jeff Bezos 1-Stunden-Regel** sorgt seit Monaten für Schlagzeilen. Der Ama
 ## Ursprung der 1-Stunden-Regel
 
 - **2018-Interview:** Bezos verriet, dass er morgens „puttern“ wolle – also ohne Termindruck Zeitung liest und mit der Familie frühstückt.
-- **Inc.-Bericht 2024:** Die Praxis wurde als *One-Hour Rule* popularisiert; sie mache ihn „smarter und gelassener“ [inc.com](https://www.inc.com/jessica-stillman/jeff-bezos-says-the-1-hour-rule-makes-him-smarter-new-neuroscience-says-hes-right/90982121?utm_source=chatgpt.com).
-- **Start-up-Medien 2025:** Deutsche Gründerportale griffen das Konzept als **1-Stunden-Regel** auf und empfahlen es als Anti-Stress-Hack [startupwissen.biz](https://startupwissen.biz/jeff-bezos-1-stunden-regel/?utm_source=chatgpt.com).
+- **Inc.-Bericht 2024:** Die Praxis wurde als *One-Hour Rule* popularisiert; sie mache ihn „smarter und gelassener“ [inc.com](https://www.inc.com/jessica-stillman/jeff-bezos-says-the-1-hour-rule-makes-him-smarter-new-neuroscience-says-hes-right/90982121).
+- **Start-up-Medien 2025:** Deutsche Gründerportale griffen das Konzept als **1-Stunden-Regel** auf und empfahlen es als Anti-Stress-Hack [startupwissen.biz](https://startupwissen.biz/jeff-bezos-1-stunden-regel/).
 
 ## Die vier neuro­biologischen Effekte
 
@@ -32,7 +33,7 @@ Die **Jeff Bezos 1-Stunden-Regel** sorgt seit Monaten für Schlagzeilen. Der Ama
 | **Entscheidungs­energie** | Willenskraft‐Reservoir bleibt unangegriffen | Klarere Prioritäten im Meeting-Marathon |
 
  
-Neueste Stanford-Studien bestätigen, dass Bildschirme direkt nach dem Aufstehen Konzentration und Stimmung dämpfen [ceotodaymagazine.com](https://www.ceotodaymagazine.com/2025/02/jeff-bezos-one-hour-rule-the-secret-to-a-smarter-healthier-morning/?utm_source=chatgpt.com)
+Eine belastbare Studie, die genau diese Regel prüft, kenne ich nicht. Die Wirkungen oben sind plausible Erklärungen, keine gesicherten Befunde.
 
 ## Schritt-für-Schritt-Implementierung
 
@@ -79,13 +80,13 @@ Neueste Stanford-Studien bestätigen, dass Bildschirme direkt nach dem Aufstehen
 | „Mein Wecker ist auf dem Smartphone.“ | Ein 10-€-Analoguhrwerk löst das Problem. |
 | „Ich brauche News zum Frühstück.“ | Greif zur Print-Zeitung oder einem gedruckten Newsletter. |
 
-## Messbare Ergebnisse aus Selbst­experimenten
+## Ein Selbstversuch
 
-Eine Medium-Autorin testete die Regel 15 Tage lang:
+Eine Medium-Autorin testete die Regel 15 Tage lang und schätzte ihre Werte selbst ein. Das ist eine Einzelerfahrung, kein Beleg:
 
 - **+28 %** subjektive Produktivität
 - **–35 %** wahrgenommener Stresspegel
-- **+40 Min.** längere Fokus­phasen am Vormittag [medium.com](https://medium.com/in-fitness-and-in-health/i-tried-jeff-bezoss-1-hour-rule-for-15-days-to-boost-my-mental-health-and-productivity-here-s-41432b5f405f?utm_source=chatgpt.com)
+- **+40 Min.** längere Fokus­phasen am Vormittag [medium.com](https://medium.com/in-fitness-and-in-health/i-tried-jeff-bezoss-1-hour-rule-for-15-days-to-boost-my-mental-health-and-productivity-here-s-41432b5f405f)
 
 ---
 

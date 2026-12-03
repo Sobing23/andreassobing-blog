@@ -2,6 +2,7 @@
 title: "Constraint Advantage – Dein Schlüssel zum Wettbewerbsvorteil"
 slug: "constraint-advantage-dein-schluessel-zum-wettbewerbsvorteil"
 date: 2025-06-27T11:23:52
+updated: 2026-12-04T10:00:00
 description: "Nutze geschickt gesetzte Einschränkungen für mehr Kreativität und Effizienz. Erfahre, wie du mit Constraint Advantage punkten kannst."
 image: "/wp-content/uploads/2025/06/59e34644-7cb0-44d5-a261-8065e24dac6a1.png"
 category: "arbeitsweisen"
@@ -32,7 +33,7 @@ Wenn du dich auf einen Kanal (z. B. Instagram-Post) statt zehn konzentrierst, 
 
 ### 2. Kreativität durch Not
 
-Leg dir selbst Begrenzungen auf: „Schreibe diesen Text mit maximal 150 Wörtern“ – plötzlich findest du präzisere, kreativere Formulierungen. Der Psychologe [**Stanley Milgram**](https://de.wikipedia.org/wiki/Stanley_Milgram) zeigte in Experimenten, dass moderate Einschränkungen die Innovationsfähigkeit steigern.
+Leg dir selbst Begrenzungen auf: „Schreibe diesen Text mit maximal 150 Wörtern“ – plötzlich findest du präzisere, kreativere Formulierungen.
 
 ### 3. Schnellere Entscheidungen
 
@@ -117,8 +118,3 @@ Es ist ein pragmatischer Ansatz, der dir hilft, selbst gesetzte Grenzen in **St�
 | **Praxisbeispiel** | Seminararbeit mit Tagesplan und Ressourcen-Constraint |
 | **Tipps** | Iteration, Feedback, regelmässige Anpassung |
 
-**Quellen (Beispiele):**
-
-- Milgram, S. (1977). *The Experience of Living in Cities*. Routledge.
-- Pomodoro-Technik-Leitfaden.
-- Studien zu Kreativität und Constraints (Harvard Business Review).

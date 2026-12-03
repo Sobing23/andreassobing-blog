@@ -2,7 +2,7 @@
 title: "Mitarbeiterempfehlungen sparen dir eine Menge Geld"
 slug: "mitarbeiterempfehlungen-sparen-geld"
 date: 2023-02-21T10:24:19
-updated: 2023-02-23T09:56:20
+updated: 2026-12-04T10:00:00
 description: "Warum sind Mitarbeiterempfehlungen so wichtig? Es werden Unmengen an Geld ausgegeben für Stellenanzeigen in verschiedenen Portalen."
 image: "/wp-content/uploads/2023/02/cv-g05b96701b_6401.jpg"
 category: "arbeitsweisen"
@@ -113,7 +113,7 @@ Das Teilen sollte so einfach wie möglich sein. Und die Mitarbeiter sollten die 
 
 Die **Passgenauigkeit** des Bewerbers ist höher. Zusätzlich gelingt die Einarbeitung in der Regel schneller und das Zurechtfinden im Unternehmen, da ja bereits ein persönlicher Ansprechpartner im Unternehmen ist.
 
-Mitarbeiterempfehlungen sind **erfolgreicher**. Laut der Studie Recruiting Trends 2020 der Uni Bamberg sind bis zu 33% aller Einstellungen auf ein Mitarbeiterempfehlungsprogramm zurückzuführen. Zusätzlich haben die geworbenen Mitarbeiter eine weitaus niedrigere Austrittsrate gegenüber Mitarbeitern von Jobbörsen.
+Mitarbeiterempfehlungen sind **erfolgreicher**. Wer über eine Empfehlung kommt, weiß meist schon mehr über das Unternehmen und passt oft besser ins Team. Eine Untersuchung von Stephen Burks und Kollegen in neun Unternehmen aus Callcentern, Transport und Hightech, veröffentlicht 2015 im Quarterly Journal of Economics, fand, dass empfohlene Beschäftigte seltener kündigten.
 
 Starke **Unterstützung** im Unternehmen durch den Werber, da sich dieser für seine Empfehlung verantwortlich fühlt.
 

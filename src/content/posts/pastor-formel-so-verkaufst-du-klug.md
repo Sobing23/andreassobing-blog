@@ -2,6 +2,7 @@
 title: "PASTOR Formel: So verkaufst du klug"
 slug: "pastor-formel-so-verkaufst-du-klug"
 date: 2025-11-24T13:47:21
+updated: 2026-12-04T10:00:00
 description: "PASTOR Formel verstehen und anwenden: Schreibe Copy, die Probleme löst, Vertrauen schafft und verkauft inkl. Beispielen."
 image: "/wp-content/uploads/2025/11/pencil-1891732_6401.jpg"
 category: "marketing"
@@ -121,6 +122,8 @@ Zeige **Sicherheit**: „Kein Risiko. Kein Spam. Jederzeit abmelden.“
 
 ## PASTOR Beispiel: Von Problem zu Response (Landingpage)
 
+Das Beispiel ist ausgedacht. Im echten Text gehören an die Stelle von Fallbeispiel und Ergebnis nur Kunden und Zahlen, die es wirklich gibt und die du belegen kannst. Erfundene Testimonials sind nicht nur unglaubwürdig, sondern können auch wettbewerbsrechtlich irreführend sein. Das ist keine Rechtsberatung.
+
 1. **Problem:** „Umsatz schwankt. Forecasts stimmen nie.“
 2. **Amplify:** „Du bestellst falsch, läufst Kampagnen zu spät. Marge sinkt.“
 3. **Story/Solution:** „So hat Team Alpha mit unserem Tool Forecasts automatisiert.“
@@ -150,7 +153,7 @@ Zeige **Sicherheit**: „Kein Risiko. Kein Spam. Jederzeit abmelden.“
 - P: „Ihre Pipeline stagniert in Phase 3?“
 - A: „Deals liegen 21 Tage länger.“
 - S: „Playbook mit 3 Touchpoints löst das.“
-- T: „Firma Z: +14 % Win-Rate.“
+- T: „[Kunde]: [belegtes Ergebnis].“
 - O: „Checkliste als PDF“
 - R: „PDF anfordern.“
 

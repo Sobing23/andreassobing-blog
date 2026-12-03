@@ -2,7 +2,7 @@
 title: "OKRs und die Employee Experience"
 slug: "okrs-und-die-employee-experience"
 date: 2023-11-13T11:11:00
-updated: 2023-11-13T16:28:38
+updated: 2026-12-04T10:00:00
 description: "Wir tauchen in die Welt der OKRs ein und entdecken, wie sie die Employee Experience verbessern und zu einem besserem Arbeitsumfeld beitragen."
 image: "/wp-content/uploads/2023/11/businessman-2954004_6402.jpg"
 category: "strategie"
@@ -18,7 +18,7 @@ Employee Experience ist mehr als nur ein Modewort. Es geht um die Beziehung, die
 
 ## Die Vorteile eines guten Mitarbeitererlebnisses
 
-Eine Studie zeigt, dass engagierte Mitarbeiter 20 % mehr Umsatz generieren und die Kundenzufriedenheit verdoppeln können. Sie bleiben auch länger im Unternehmen und tragen zu einem agileren Arbeitsumfeld bei. Daher ist es nicht verwunderlich, dass 80% der Führungskräfte die Mitarbeitererfahrung als strategische Priorität betrachten.
+Engagierte Mitarbeitende bleiben eher im Unternehmen, arbeiten motivierter und gehen besser mit Kunden um. Deshalb lohnt es sich, die Mitarbeitererfahrung als strategisches Thema zu behandeln.
 
 ## Wie OKRs das Mitarbeitererlebnis verbessern
 

@@ -2,6 +2,7 @@
 title: "KISS für E-Mails: Die 5-Satz-Formel"
 slug: "kiss-fuer-e-mails-die-5-satz-formel"
 date: 2025-09-16T10:05:28
+updated: 2026-12-04T10:00:00
 description: "KISS für E-Mails: Schreibe Mails in 5 Sätzen, entscheide schneller, spare Zeit – mit Vorlagen und klaren Regeln für den Alltag."
 image: "/wp-content/uploads/2025/09/email-6993362_6401.png"
 category: "email-marketing"
@@ -136,7 +137,7 @@ Sales-Mails verlieren Leser schnell. Deshalb gilt hier KISS besonders.
 1. Mir fiel euer Hiring im Data-Team auf.
 2. Ziel ist schnelleres Reporting ohne Engineering-Backlog.
 3. Soll ich dir eine 10-Min-Demo für Montag einstellen?
-4. Referenz: Kunde X reduzierte Ad-Spend Fehler um 31 %.
+4. Referenz: [Kunde] hat damit [echtes, belegbares Ergebnis] erreicht.
 5. Wenn nein, sag kurz „später“ – ich plane neu.
 
 ## KISS im Team: Erwartungen und Netiquette

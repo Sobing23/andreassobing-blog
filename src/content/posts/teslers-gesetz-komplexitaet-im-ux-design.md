@@ -2,6 +2,7 @@
 title: "Teslers Gesetz: Komplexität im UX-Design"
 slug: "teslers-gesetz-komplexitaet-im-ux-design"
 date: 2025-12-03T11:39:53
+updated: 2026-12-04T10:00:00
 description: "Teslers Gesetz einfach erklärt: So verschiebst du Komplexität weg vom Nutzer. Mit Formel, Beispielen, KPIs und Checklisten."
 image: "/wp-content/uploads/2025/12/laptop-3214756_640.png"
 category: "marketing"
@@ -144,7 +145,9 @@ Task-Zeit und Fehlerrate fallen. Der Nutzen bleibt gleich oder steigt.
 Wie bleibe ich flexibel?  
 Arbeite mit modularen Regeln, Feature-Flags und klarer Governance.
 
-## Mini-Case: Von 12 auf 5 Felder
+## Rechenbeispiel: Von 12 auf 5 Felder
+
+Die folgenden Zahlen sind ausgedacht und zeigen nur, wie du eine solche Verlagerung bewerten kannst.
 
 Ausgangslage: 12 Pflichtfelder, 8 Prozent Conversion, 2 Minuten Task-Zeit.  
 Maßnahme: Stufenformular, Auto-Vervollständigung, Daten-Enrichment.  
