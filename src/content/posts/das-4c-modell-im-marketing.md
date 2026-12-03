@@ -1,62 +1,83 @@
 ---
-title: "Das 4C-Modell im Marketing"
+title: "Das 4C-Modell im Marketing: Die 4Ps aus Sicht der Kunden"
+seoTitle: "4C-Modell: Marketing-Mix aus Sicht der Kunden"
 slug: "das-4c-modell-im-marketing"
 date: 2023-11-01T15:23:55
-updated: 2023-11-01T15:30:12
-description: "Du hast sicher schon von den 4Ps im Marketing gehört: Product, Price, Place und Promotion. Aber kennst du auch das 4C-Modell?"
+updated: 2026-12-03T23:20:00
+description: "Das 4C-Modell erklärt: Herkunft bei Robert Lauterborn 1990, die vier Cs Kundenbedürfnis, Kosten, Bequemlichkeit und Kommunikation im Vergleich zu den 4Ps, ein durchgehendes Beispiel, Leitfragen für die Anwendung und Grenzen."
 image: "/wp-content/uploads/2023/11/laptop-7723139_6401.jpg"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/a5e5bd852bd84269af4c0e7d001e834d"
+tags:
+  - "Marketing-Mix"
+  - "4C-Modell"
+  - "Kundenorientierung"
 wpId: 5714
 ---
 
-Du hast sicher schon von den 4Ps im Marketing gehört: Product, Price, Place und Promotion. Aber kennst du auch das 4C-Modell? Es ist eine moderne Ergänzung zu den [traditionellen 4Ps](/die-4ps-des-marketings-ein-umfassender-leitfaden-fuer-einsteiger/) und stellt den Kunden stärker in den Mittelpunkt. In diesem Artikel erfährst Du alles, was Du über das 4C-Modell wissen musst.
+Die [4Ps des Marketings](/die-4ps-des-marketings-ein-umfassender-leitfaden-fuer-einsteiger/), also Produkt, Preis, Platzierung und Promotion, beschreiben, was ein Unternehmen tut. Das **4C-Modell** stellt dieselben Fragen aus der Sicht der Kunden: Was brauche ich, was kostet es mich wirklich, wie einfach komme ich daran, und wie spricht das Unternehmen mit mir? Damit ist es weniger ein Ersatz für die 4Ps als eine zweite Perspektive, die hilft, blinde Flecken zu finden.
 
-## Einführung
+## Woher das Modell kommt
 
-Bevor wir uns in die Details stürzen, lass uns kurz klären, warum das 4C-Modell überhaupt entwickelt wurde. In der heutigen Zeit, in der der Kunde im Mittelpunkt steht, reichen die traditionellen 4Ps nicht mehr aus. Das 4C-Modell bietet eine kundenorientierte Perspektive, die in der modernen Marketingwelt unerlässlich ist.
+Der amerikanische Werbefachmann und Professor Robert F. Lauterborn stellte die 4Cs 1990 in einem Beitrag in der Fachzeitschrift Advertising Age vor. Seine Kritik: Die 4Ps stammen aus einer Zeit, in der Unternehmen produzierten und dann verkauften. In Märkten mit großem Angebot entscheiden aber die Kunden, und das Marketing sollte bei ihnen anfangen.
 
-## Definition und Ursprung
+In der Literatur gibt es zwei Fassungen des ersten C: Lauterborn sprach von den **Wünschen und Bedürfnissen der Kunden**, später hat sich vielerorts der Begriff **Kundenlösung** durchgesetzt. Gemeint ist dasselbe.
 
-**Das 4C-Modell steht für**
+## Die vier Cs im Vergleich
 
-1. Customer Solution (Kundenlösung)
-2. Cost (Kosten für den Kunden)
-3. Convenience (Bequemlichkeit)
-4. Communication (Kommunikation)
+| 4P aus Sicht des Unternehmens | 4C aus Sicht der Kunden | Leitfrage |
+| --- | --- | --- |
+| Product: Produkt | **Customer Needs:** Bedürfnis oder Kundenlösung | Welches Problem löst das Angebot für mich? |
+| Price: Preis | **Cost:** Kosten für den Kunden | Was kostet mich das insgesamt, an Geld, Zeit und Aufwand? |
+| Place: Vertrieb | **Convenience:** Bequemlichkeit | Wie einfach kann ich es finden, kaufen und nutzen? |
+| Promotion: Kommunikation | **Communication:** Dialog | Spricht das Unternehmen mit mir oder nur auf mich ein? |
 
-Es wurde in den 90er Jahren von [Robert F. Lauterborn](https://www.researchgate.net/profile/Robert-Lauterborn) entwickelt. Während die 4Ps aus der Sicht des Verkäufers definiert sind, betrachtet das 4C-Modell das Marketing aus der Sicht des Kunden.
+### Kundenbedürfnis
 
-## Beispiele und Anwendung
+Nicht das Produkt steht im Mittelpunkt, sondern der Fortschritt, den Kunden erreichen wollen. Dieser Gedanke ist eng verwandt mit dem Modell [Jobs to be Done](/jobs-to-be-done-jtbd-fuer-die-kundenbeduerfnisse/).
 
-- **Customer Solution (Kundenlösung)**: Statt nur an das Produkt zu denken, frage Dich: Welches Problem meines Kunden löst mein Produkt oder meine Dienstleistung? Zum Beispiel: Ein Regenschirm ist nicht nur ein Produkt, sondern eine Lösung für das Problem "nass werden".
-- **Cost (Kosten für den Kunden)**: Hier geht es nicht nur um den Preis. Denke darüber nach, welche Zeit-, Energie- und anderen Kosten für den Kunden anfallen könnten. Zum Beispiel: Ein günstiges Produkt, das schwer zu verwenden ist, kann den Kunden auf lange Sicht mehr kosten.
-- **Convenience (Bequemlichkeit)**: Wie einfach ist es für den Kunden, Dein Produkt zu kaufen und zu verwenden? Zum Beispiel: Ein Online-Shop, der eine schnelle Lieferung und einfache Rückgabe bietet, erhöht die Bequemlichkeit für den Kunden.
-- **Communication (Kommunikation)**: Hier geht es um den Dialog mit dem Kunden. Es ist nicht nur Werbung, sondern auch das Zuhören und Reagieren auf Kundenfeedback.
+### Kosten
 
-## Worauf ist zu achten?
+Der Preis ist nur ein Teil der Kosten. Dazu kommen Zeit für die Recherche, Aufwand für Einrichtung oder Lernen, Wechselkosten vom bisherigen Anbieter und das Risiko einer Fehlentscheidung. Ein Angebot mit höherem Preis kann insgesamt günstiger sein, wenn es diese Kosten senkt.
 
-Das Wichtigste beim 4C-Modell ist, immer aus der Perspektive des Kunden zu denken. Achte darauf, seine Bedürfnisse und Wünsche zu verstehen und darauf zu reagieren.
+### Bequemlichkeit
 
-## Statistischer Auszug
+Wie leicht ist das Angebot zu finden, zu bestellen, zu bezahlen und zu nutzen? Dazu gehören Lieferzeiten, Öffnungszeiten, Zahlungsarten, eine einfache Website und ein unkomplizierter Kundenservice.
 
-Laut einer Studie von "Marketing Insights" sind Unternehmen, die das 4C-Modell anwenden, 60 % erfolgreicher bei der Kundenbindung als Unternehmen, die sich nur auf die 4Ps konzentrieren. (Quelle: Marketing Insights, 2020)
+### Kommunikation
 
-## Zitat
+Werbung sendet, Kommunikation ist ein Austausch. Dazu gehören Kundenservice, Bewertungen, Antworten in sozialen Medien und die Bereitschaft, auf Feedback zu reagieren.
 
-> "Das 4C-Modell stellt den Kunden in den Mittelpunkt aller Marketingbemühungen und ist damit der Schlüssel zum Erfolg in der heutigen Geschäftswelt." - Robert F. Lauterborn
+## Ein Beispiel
 
-### **Tabelle: Vergleich 4Ps vs. 4Cs**
+Ein Fahrradladen in einer Großstadt analysiert sein Angebot mit den 4Cs:
 
-| 4Ps | 4Cs |
-| --- | --- |
-| Produkt | Kundenlösung |
-| Preis | Kosten für den Kunden |
-| Platz | Bequemlichkeit |
-| Promotion | Kommunikation |
+| C | Ergebnis der Analyse | Maßnahme |
+| --- | --- | --- |
+| Bedürfnis | Viele Kunden wollen nicht ein Fahrrad, sondern zuverlässig und ohne Stress zur Arbeit kommen | Leasing über den Arbeitgeber und Wartungspaket anbieten |
+| Kosten | Größter Aufwand für Kunden: Termine für Reparaturen, Ausfallzeiten | Reparatur mit Abholung, Leihrad während der Reparatur |
+| Bequemlichkeit | Laden schließt um 18 Uhr, viele Kunden arbeiten bis dahin | Online-Terminbuchung, ein Abend pro Woche länger geöffnet |
+| Kommunikation | Fragen kommen per Telefon, oft unbeantwortet | Messenger-Kontakt, Antwort am selben Tag |
 
-## Schlussfolgerung
+## Anwendung in vier Schritten
 
-Es hilft Dir, den Kunden in den Mittelpunkt zu stellen und Deine Marketingstrategie entsprechend auszurichten. Wenn Du das nächste Mal eine Marketingentscheidung triffst, denke an die 4Cs und frage Dich, wie Du den größten Wert für Deine Kunden schaffen kannst.
+1. **Kunden befragen oder beobachten:** Was wollen sie wirklich erreichen, wo hakt es?
+2. **Jedes P mit dem passenden C prüfen:** Passt unser Preis zu den Gesamtkosten aus Kundensicht? Passt unser Vertrieb zur Bequemlichkeit?
+3. **Lücken priorisieren:** Was stört Kunden am meisten?
+4. **Maßnahmen ableiten und messen,** etwa mit Kundenzufriedenheit und Aufwand für Kunden, siehe [CSAT und CES](/csat-das-herzstueck-der-kundenzufriedenheit/).
 
-Wie die 4Cs neben den 4Ps und 7Ps einzuordnen sind, zeigt der Artikel [Marketing-Mix einfach erklärt](/marketing-mix-einfach-erklaert/).
+## Grenzen
+
+- **Keine neuen Werkzeuge:** Die 4Cs verändern die Sicht, nicht die Instrumente. Umgesetzt wird weiterhin über Produkt, Preis, Vertrieb und Kommunikation.
+- **Unternehmenssicht fehlt:** Was Kunden wollen, muss sich für das Unternehmen auch rechnen.
+- **Gefahr der Beliebigkeit:** „Kundenorientierung“ wird schnell zur Floskel, wenn sie nicht auf echten Daten beruht.
+
+## Was ich davon halte
+
+Ich halte das 4C-Modell für eine sehr nützliche Ergänzung zu den 4Ps, nicht für einen Ersatz. Die stärkste Idee darin sind für mich die Kosten aus Kundensicht. Viele Unternehmen diskutieren lange über den Preis und übersehen, dass ihre Kunden vor allem Zeit und Nerven kostet, wie umständlich Bestellung, Einrichtung oder Kundenservice sind.
+
+Mein Vorschlag: die 4Ps für die Planung nutzen und jedes P anschließend mit seinem C gegenprüfen. Wie sich beide Modelle in den gesamten Marketing-Mix einfügen, zeigt der Artikel [Marketing-Mix einfach erklärt](/marketing-mix-einfach-erklaert/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Marketing-Grundlagen](/thema/grundlagen/).
+
+*Quellen: Robert F. Lauterborn, „New Marketing Litany: Four P's Passé: C-Words Take Over“, Advertising Age, 1. Oktober 1990.*

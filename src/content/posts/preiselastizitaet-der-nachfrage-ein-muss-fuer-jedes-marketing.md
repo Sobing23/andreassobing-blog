@@ -3,7 +3,7 @@ title: "Preiselastizität der Nachfrage: Definition, Formel und Nutzen im Market
 seoTitle: "Preiselastizität der Nachfrage: Formel, Beispiele, Marketing"
 slug: "preiselastizitaet-der-nachfrage-ein-muss-fuer-jedes-marketing"
 date: 2024-01-11T10:55:45
-updated: 2026-10-20T12:00:00
+updated: 2026-12-03T23:00:00
 description: "Preiselastizität der Nachfrage: Definition, Formel, Rechenbeispiel, Arten der Elastizität, Messmethoden und typische Fehler bei Preisentscheidungen."
 image: "/wp-content/uploads/2024/01/label-2016248_6401.png"
 category: "marketing"
@@ -105,9 +105,11 @@ Mit der Elastizität kannst du schon vor einer Preisänderung abschätzen, was m
 - Die Reaktion der Wettbewerber ausblenden. Zieht ein Mitbewerber mit, fällt der erwartete Effekt kleiner aus.
 - Die Elastizität für das ganze Sortiment annehmen, obwohl einzelne Produkte und Kundensegmente sehr unterschiedlich reagieren.
 
-## Fazit
+## Was ich davon halte
 
-Die Preiselastizität gehört zu den wichtigsten Faktoren in der Preispolitik eines Unternehmens. Mit Preisexperimenten, Datenanalysen, Befragungen und Erfahrungswerten lässt sie sich bestimmen. Sie hilft dir, Preise und Rabatte zu begründen, die Umsatzwirkung von Preisänderungen vorab zu rechnen und die Preisempfindlichkeit deiner Kunden zu verstehen. Entscheidend ist, sie nicht als feste Größe zu behandeln, sondern je Produkt, Segment und Preisbereich zu prüfen und den Deckungsbeitrag mitzurechnen.
+Die Preiselastizität ist eine der Kennzahlen, über die viel geredet und die selten wirklich gemessen wird. Dabei reicht oft schon ein einfacher Test: Ein Preis wird für eine Zeit oder in einem Kanal verändert, und die Absatzentwicklung wird verglichen. Das sagt mehr als jede Schätzung am Schreibtisch.
+
+Wichtig finde ich den Zusammenhang mit der Positionierung. Wer sich klar vom Wettbewerb abhebt, macht die Nachfrage nach seinem Angebot weniger elastisch und gewinnt Spielraum beim Preis. Wer austauschbar ist, muss über den Preis verkaufen. Mehr dazu in den Artikeln [Angebot und Nachfrage](/angebot-und-nachfrage/) und [Preis-Absatz-Funktion](/die-preis-absatz-funktion-ein-wichtiger-baustein-der-preispolitik/).
 
 ### Zusammenfassung
 

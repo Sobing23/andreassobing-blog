@@ -3,100 +3,87 @@ title: "Preispsychologie: Wie Preise unsere Kaufentscheidungen beeinflussen"
 seoTitle: "Preispsychologie: Wie Preise Kaufentscheidungen lenken"
 slug: "preispsychologie-wie-preise-unsere-kaufentscheidungen-beeinflussen"
 date: 2024-09-16T12:04:04
-updated: 2025-08-11T10:23:59
-description: "Der Preis hat eine starke psychologische Wirkung auf Konsumenten und kann Kaufentscheidungen maßgeblich beeinflussen (Preispsychologie)."
+updated: 2026-12-03T22:40:00
+description: "Die wichtigsten Effekte der Preispsychologie mit Studien und Beispielen: Ankereffekt, Preise mit 9 am Ende, Lockvogel-Effekt, Bündel, Referenzpreise, Preis als Qualitätssignal und Verlustaversion, dazu rechtliche Grenzen und typische Fehler."
 image: "/wp-content/uploads/2024/09/social-3408791_6401.jpg"
 category: "psychologie"
 vgwort: "https://vg08.met.vgwort.de/na/3d6ac86c8c114f008be29270589ee40a"
+tags:
+  - "Preispsychologie"
+  - "Preisgestaltung"
+  - "Verhaltensökonomie"
 wpId: 6541
 ---
 
-Doch hinter der Preisgestaltung steckt weit mehr als nur Zahlen und Kosten. Der Preis hat auch eine starke psychologische Wirkung auf Konsumenten und kann ihre Kaufentscheidungen maßgeblich beeinflussen. Dieses Konzept wird als **Preispsychologie** bezeichnet und ist ein spannendes Feld.
-
-## Was ist Preispsychologie?
-
-Preispsychologie beschreibt, wie der Preis eines Produkts oder einer Dienstleistung die Wahrnehmung und das Kaufverhalten der Konsumenten beeinflusst. Es geht nicht nur darum, wie viel etwas kostet, sondern darum, wie der Preis präsentiert wird und welche Gefühle oder Gedanken er bei den Kunden auslöst.
-
-Konsumenten nehmen Preise oft nicht rational wahr. Viele Faktoren – wie die Art der Darstellung, die Höhe des Preises oder sogar die Farbe des Preisschildes – können unsere Entscheidungen beeinflussen. Unternehmen nutzen dieses Wissen, um ihre Produkte attraktiver zu machen, ohne den eigentlichen Wert zu verändern.
+Ob ein Preis als günstig oder teuer empfunden wird, hängt nicht nur von der Zahl ab. Es kommt darauf an, womit wir ihn vergleichen, wie er dargestellt wird und was wir über das Produkt annehmen. Die **Preispsychologie** untersucht diese Effekte. Viele davon stammen aus der Verhaltensökonomie, die zeigt, dass Menschen bei Preisen nicht so rational entscheiden, wie klassische Modelle annehmen.
 
 ## Video zu Preispsychologie
 
 <div class="video" data-provider="youtube" data-id="nHf1SjAjOpA"></div>
 
-## Warum ist Preispsychologie wichtig?
+## Die wichtigsten Effekte im Überblick
 
-Preispsychologie ist wichtig, weil sie Unternehmen dabei hilft, ihre Preise so zu gestalten, dass Kunden eher bereit sind, zu kaufen. Das Ziel ist es, den Wert des Produkts in den Augen der Kunden zu maximieren und gleichzeitig psychologische Barrieren zu überwinden, die sie vom Kauf abhalten könnten.
+| Effekt | Kern | Beispiel |
+| --- | --- | --- |
+| **Ankereffekt** | Die erste Zahl prägt die Einschätzung aller folgenden | ein teures Modell zuerst zeigen |
+| **Preise mit 9 am Ende** | Die erste Ziffer wird stärker gewichtet | 49,90 statt 50 Euro |
+| **Lockvogel-Effekt** | Eine bewusst unattraktive Option lenkt zur gewünschten | mittlere Kaffeegröße kaum günstiger als die große |
+| **Bündel** | Ein Paket wird als Ganzes bewertet, Einzelpreise verschwimmen | Menü statt einzelner Burger, Pommes, Getränk |
+| **Referenzpreis** | Kunden vergleichen mit einem erinnerten oder gezeigten Preis | durchgestrichener Preis, Preis der Konkurrenz |
+| **Preis als Qualitätssignal** | Höhere Preise wecken höhere Erwartungen | Wein, Kosmetik, Beratung |
+| **Verlustaversion** | Verluste wiegen schwerer als gleich große Gewinne | „Sichern Sie sich den Preis vor der Erhöhung“ |
 
-Für BWL- und VWL-Studierende ist es von großer Bedeutung, die Prinzipien der Preispsychologie zu verstehen, da sie in vielen Bereichen der Wirtschaft – von der Preisgestaltung bis zur Verkaufsförderung – eine Rolle spielen.
+## Ankereffekt
 
-## Wichtige Prinzipien der Preispsychologie
+Die Psychologen Amos Tversky und Daniel Kahneman zeigten 1974, dass Menschen sich bei Schätzungen an einer zuvor genannten Zahl orientieren, selbst wenn diese Zahl offensichtlich zufällig ist. Bei Preisen heißt das: Wer zuerst ein Modell für 1.200 Euro sieht, empfindet eines für 700 Euro als vernünftig. Wer zuerst eines für 400 Euro sieht, empfindet dieselben 700 Euro als teuer.
 
-### Ankerpreise (Anchoring)
+**Anwendung:** Auf Preisseiten das umfangreichste Paket zuerst oder hervorgehoben zeigen, im Verkaufsgespräch mit dem hochwertigen Angebot beginnen.
 
-Das **Ankerprinzip** beschreibt die Tendenz der Menschen, sich bei der Preiswahrnehmung stark an einem ersten Preis zu orientieren, den sie sehen. Dieser erste Preis (der Anker) beeinflusst ihre Einschätzung anderer Preise.
+## Preise mit 9 am Ende
 
-**Beispiel:** Ein Kunde betritt ein Geschäft und sieht eine Designerjacke für 400 Euro. Direkt daneben hängt eine andere Jacke für 250 Euro. Durch den hohen Ankerpreis der teureren Jacke wirkt die zweite Jacke für 250 Euro plötzlich günstiger, obwohl 250 Euro immer noch ein hoher Preis sein könnten.
+Preise wie 9,99 oder 49,90 Euro gehören zu den bekanntesten Mitteln der Preisgestaltung. Die Erklärung: Wir lesen von links nach rechts und gewichten die erste Ziffer stark. Die Forscher Manoj Thomas und Vicki Morwitz zeigten 2005, dass Preise wie 2,99 im Vergleich zu 3,00 vor allem dann günstiger wirken, wenn sich die erste Ziffer ändert. Bei 3,60 gegenüber 3,59 ist der Effekt dagegen kaum vorhanden.
 
-**Formel zur Ankerpreis-Berechnung:** Wenn ein Produkt A einen Preis von 400 Euro hat und ein Produkt B für 250 Euro angeboten wird, dann kann Produkt B als günstiger wahrgenommen werden, obwohl es ohne den Vergleich immer noch teuer erscheinen könnte.
+**Grenze:** Für Premiummarken können runde Preise passender sein, weil sie Wertigkeit und Einfachheit signalisieren statt Schnäppchen.
 
-### Charm Pricing (Psychologische Preisgestaltung)
+## Lockvogel-Effekt
 
-Eine der bekanntesten Methoden der Preispsychologie ist das sogenannte **Charm Pricing**, bei dem Preise oft mit der Ziffer „9“ enden. Ein Preis von 9,99 Euro wirkt deutlich günstiger als 10 Euro, obwohl der Unterschied nur einen Cent beträgt. Dies liegt daran, dass Kunden den Preis linksbündig wahrnehmen – sie sehen die „9“ und nehmen den Preis als wesentlich niedriger wahr.
+Der Verhaltensökonom Dan Ariely beschreibt in seinem Buch „Denken hilft zwar, nützt aber nichts“ ein Beispiel aus dem Magazin The Economist: Ein Abo nur online, ein Abo nur gedruckt und eines für beides, wobei das gedruckte Abo genauso viel kostete wie das kombinierte. Kaum jemand wählte das reine Druckabo, aber seine bloße Existenz ließ das kombinierte Angebot viel attraktiver erscheinen. Ohne diese Option wählten in seinem Experiment deutlich mehr Menschen das günstigere Online-Abo.
 
-**Beispiel:** Ein Produkt, das für 49,99 Euro angeboten wird, erscheint für viele Kunden viel günstiger als ein Produkt, das 50 Euro kostet, obwohl der Unterschied nur minimal ist.
+**Anwendung:** Drei Pakete, bei denen das mittlere oder obere klar das beste Preis-Leistungs-Verhältnis bietet.
 
-**Psychologische Erklärung:** Menschen neigen dazu, den ersten Teil des Preises stärker zu gewichten. Wenn sie die „4“ in 49,99 Euro sehen, denken sie unterbewusst, dass der Preis näher bei 40 Euro liegt als bei 50 Euro.
+## Bündel
 
-### Preis-Bündelung (Bundling)
+Ein Bündel wird als Ganzes bewertet. Der Kunde rechnet selten nach, was jeder Bestandteil kostet. Das macht Bündel attraktiv, um Zubehör oder weniger gefragte Produkte zusammen mit beliebten zu verkaufen, und um Preisvergleiche zu erschweren.
 
-Bei der **Preis-Bündelung** werden mehrere Produkte oder Dienstleistungen zusammen angeboten, oft zu einem scheinbar reduzierten Preis. Dies erzeugt den Eindruck eines besseren Angebots, obwohl der Gesamtpreis möglicherweise kaum gesenkt wurde.
+## Referenzpreise
 
-**Beispiel:** Ein Fitnessstudio bietet ein Jahresabonnement an, bei dem das Fitnessstudio, die Sauna und ein Ernährungsplan zusammen für 49 Euro pro Monat angeboten werden. Einzelne Leistungen würden zusammen 60 Euro pro Monat kosten, aber das Bündel-Angebot lässt den Preis attraktiver erscheinen.
+Kunden vergleichen Preise mit einem Bezugspunkt: dem zuletzt bezahlten Preis, einem Preis bei der Konkurrenz oder einem durchgestrichenen Preis. Bei Preisermäßigungen für Waren gilt in Deutschland, dass als Bezug der niedrigste Preis der letzten 30 Tage angegeben werden muss. Das ist keine Rechtsberatung. Mehr dazu im Artikel [Rabattstrategien](/rabatt-und-sonderangebotsstrategien/).
 
-**Vorteil für Unternehmen:** Unternehmen erhöhen durch Preisbündelungen den wahrgenommenen Wert, indem sie mehrere Produkte oder Dienstleistungen in einem Paket anbieten. Die Kunden fühlen sich, als würden sie mehr für ihr Geld bekommen.
+## Preis als Qualitätssignal
 
-### Referenzpreise
+Wo Menschen Qualität schwer beurteilen können, schließen sie vom Preis auf die Qualität. Eine bekannte Studie um die Forscherin Hilke Plassmann ließ 2008 Versuchspersonen Weine probieren, die mit unterschiedlichen Preisen ausgezeichnet waren. Derselbe Wein schmeckte ihnen besser, wenn er als teurer ausgewiesen war, und auch die Hirnaktivität in Bereichen, die mit Genuss verbunden sind, war höher.
 
-Referenzpreise sind die Preise, die Konsumenten für ein Produkt oder eine Dienstleistung als „normal“ oder „fair“ empfinden. Sie basieren auf früheren Käufen, auf Preisen, die sie in der Werbung gesehen haben, oder auf den Preisen von Wettbewerbern.
+**Folge:** Ein zu niedriger Preis kann bei erklärungsbedürftigen oder hochwertigen Angeboten schaden, weil er Zweifel an der Qualität weckt.
 
-**Beispiel:** Ein Kunde, der regelmäßig für ein Shampoo 5 Euro bezahlt hat, wird ein Shampoo für 10 Euro als zu teuer empfinden, da sein Referenzpreis bei 5 Euro liegt. Bietet das Unternehmen das Shampoo jedoch als „Premium-Version“ für 9 Euro an, könnte der Kunde es als akzeptabel betrachten, da der Preis knapp unter dem neuen Referenzpreis liegt.
+## Verlustaversion
 
-#### Formel für den relativen Referenzpreis:
+Kahneman und Tversky zeigten in ihrer Prospect Theory von 1979, dass Verluste psychologisch stärker wiegen als gleich große Gewinne. Für die Preisgestaltung heißt das: „Sie verlieren 50 Euro, wenn Sie nicht wechseln“ wirkt stärker als „Sie sparen 50 Euro“. Auch Preisgarantien und Testphasen nutzen den Effekt. Wer ein Produkt schon nutzt, will es ungern wieder abgeben.
 
-![Formel zur relativen Preisänderung mit Beispiel: Shampoo von 5 auf 9 Euro ergibt 80 Prozent](/wp-content/uploads/2024/09/Unbenannt-3.png)
+**Grenze:** Erfundene Knappheit wie „Nur noch 3 Stück“, die nicht stimmt, ist irreführend. Mehr dazu im Artikel [Knappheit](/das-prinzip-der-knappheit-mehr-als-nur-ein-verkaufstrick/).
 
-Eine Erhöhung um 80 % könnte als unattraktiv empfunden werden, daher hilft das Unternehmen, dies durch den Vergleich zu einem Premium-Produkt zu relativieren.
+## Typische Fehler
 
-### Rabattpsychologie
+- **Effekte stapeln.** Wer Anker, Lockvogel, Countdown und Rabatt gleichzeitig einsetzt, wirkt unseriös.
+- **Gegen die Marke arbeiten.** Schnäppchenpreise passen nicht zu einer Premiummarke.
+- **Studien zu wörtlich nehmen.** Die Effekte sind belegt, aber ihre Stärke hängt von Produkt, Zielgruppe und Situation ab.
+- **Nicht testen.** Was in einem Experiment funktioniert hat, muss bei dir nicht funktionieren.
 
-Rabatte wirken oft attraktiver, als sie tatsächlich sind. Unternehmen nutzen dies, indem sie große Rabatte visuell betonen, um die Aufmerksamkeit der Kunden zu erregen. Besonders gut funktioniert dies, wenn der ursprüngliche Preis sehr hoch ist und der reduzierte Preis im Vergleich deutlich niedriger erscheint.
+## Was ich davon halte
 
-**Beispiel:** Ein Produkt wird ursprünglich für 100 Euro angeboten, und das Geschäft gibt darauf einen Rabatt von 30 %. Der neue Preis ist 70 Euro, was einen großen Unterschied macht. Der Kunde nimmt den Rabatt als besonders wertvoll wahr, selbst wenn 70 Euro immer noch relativ viel für das Produkt sein könnten.
+Preispsychologie ist für mich eines der wirksamsten und gleichzeitig heikelsten Felder im Marketing. Wirksam, weil schon kleine Änderungen an der Darstellung eines Preises viel bewirken können. Heikel, weil die Grenze zur Manipulation schnell erreicht ist.
 
-#### Rabatt-Berechnungsformel:
+Ich würde die Effekte vor allem nutzen, um Entscheidungen leichter zu machen: eine klare Empfehlung unter drei Paketen, ein verständliches Bündel, ein ehrlicher Vergleich. Wer dagegen mit falschen Referenzpreisen oder erfundener Knappheit arbeitet, gewinnt kurzfristig und verliert das Vertrauen. Wie du die Zahlungsbereitschaft deiner Kunden ermittelst, beschreibt der Artikel [Van Westendorp](/van-westendorp-price-sensitivity-meter-nutzen/).
 
-![Formel für den Preis nach Rabatt, Beispiel: 30 Prozent auf 100 Euro ergibt 70 Euro](/wp-content/uploads/2024/09/Unbenannt1-1.png)
+Weitere Artikel findest du im Handbuch-Kapitel [Preise](/thema/preise/).
 
-## Psychologische Effekte bei der Preisgestaltung
-
-Die Preispsychologie beeinflusst das Verhalten von Kunden auf viele Arten. Hier sind einige psychologische Effekte, die Unternehmen in ihre Preisstrategien einbeziehen:
-
-### Der „Teuer-ist-besser“-Effekt
-
-Viele Kunden nehmen an, dass teure Produkte automatisch von höherer Qualität sind. Unternehmen können diesen Effekt nutzen, indem sie ihre Preise bewusst höher ansetzen, um einen Premium-Anspruch zu vermitteln.
-
-**Beispiel:** Ein Luxushersteller von Uhren könnte eine Uhr für 1.000 Euro verkaufen, um den Eindruck zu erwecken, dass die Uhr exklusiv und von hoher Qualität ist. Kunden, die nach Status und Qualität suchen, werden eher zu einem teureren Produkt greifen.
-
-### Der „Verlustaversion“-Effekt
-
-Menschen reagieren stärker auf Verluste als auf Gewinne. Das bedeutet, dass sie es vermeiden möchten, Geld zu verlieren oder ein schlechtes Geschäft zu machen. Dies können Unternehmen nutzen, indem sie zeitlich begrenzte Angebote oder knappe Verfügbarkeiten kommunizieren.
-
-**Beispiel:** Ein Online-Shop könnte mit dem Slogan „Nur noch 3 Stück verfügbar!“ arbeiten, um die Verlustaversion der Kunden anzusprechen und sie dazu zu bringen, schneller zu kaufen.
-
-## Fazit: Preispsychologie als mächtiges Marketingwerkzeug
-
-Die Preispsychologie ist ein faszinierendes Feld, das zeigt, wie stark unsere Entscheidungen durch die Art und Weise beeinflusst werden, wie Preise präsentiert werden. Für BWL- und VWL-Studierende ist es besonders interessant zu verstehen, wie Unternehmen dieses Wissen nutzen, um Kunden zu beeinflussen und ihre Produkte erfolgreicher zu verkaufen.
-
-Ob durch Ankerpreise, psychologische Preisgrenzen oder Rabattaktionen – die Preispsychologie bietet zahlreiche Möglichkeiten, den Wert eines Produkts in den Augen der Kunden zu erhöhen. Ein tiefes Verständnis dieser Techniken kann nicht nur den Umsatz eines Unternehmens steigern, sondern auch das Verhalten der Kunden auf eine positive Weise lenken.
-
-Sieh dir auch diesen Beitrag von mir an: [Das Pinguin-Prinzip: Wie Du Veränderungen erfolgreich umsetzt](/das-pinguin-prinzip-wie-du-veraenderungen-erfolgreich-umsetzt/)
+*Quellen: Amos Tversky und Daniel Kahneman, „Judgment under Uncertainty: Heuristics and Biases“, Science, 1974; Daniel Kahneman und Amos Tversky, „Prospect Theory“, Econometrica, 1979; Manoj Thomas und Vicki Morwitz, „Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition“, Journal of Consumer Research, 2005; Dan Ariely, „Predictably Irrational“, 2008; Hilke Plassmann und andere, „Marketing actions can modulate neural representations of experienced pleasantness“, PNAS, 2008.*
