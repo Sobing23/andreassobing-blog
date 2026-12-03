@@ -1,55 +1,88 @@
 ---
-title: "Attribution: So kannst Du den Erfolg Deiner Marketing-Kampagnen messen"
-seoTitle: "Attribution: Den Erfolg von Marketing-Kampagnen messen"
+title: "Attribution im Marketing: Welcher Kanal hat den Erfolg gebracht?"
+seoTitle: "Attribution im Marketing: Modelle, GA4 und Grenzen"
 slug: "attribution-so-kannst-du-den-erfolg-deiner-marketing-kampagnen-messen"
 date: 2023-04-19T14:15:37
-updated: 2026-10-10T12:00:00
-description: "Du möchtest wissen, welche Marketingmaßnahmen dazu beitragen, deine Conversions zu steigern? Attribution ist das Stichwort!"
+updated: 2026-12-04T01:10:00
+description: "Attribution im Marketing erklärt: regelbasierte Modelle von Last Click bis positionsbasiert mit Rechenbeispiel, datengetriebene Attribution in Google Analytics 4, Grenzen durch Datenschutz und fehlende Daten, Inkrementalitätstests und Marketing-Mix-Modelle sowie typische Fehler."
 image: "/wp-content/uploads/2023/04/tablet-g191008a50_6401.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/fcb174fd127b4072bc60201dabbca6ab"
+tags:
+  - "Attribution"
+  - "Webanalyse"
+  - "Marketing-Controlling"
 wpId: 4471
 ---
 
-Du möchtest wissen, welche Marketingmaßnahmen dazu beitragen, deine Conversions zu steigern? Attribution ist das Stichwort! In diesem Artikel erfährst Du, was Attribution ist, welche Modelle es gibt und wie Du sie für Dein Marketing nutzen kannst.
+Bevor jemand kauft, kommt er oft mehrfach mit einer Marke in Kontakt: Er sieht eine Anzeige in sozialen Medien, liest einen Blogartikel, bekommt einen Newsletter und klickt schließlich auf eine Suchanzeige. Welcher dieser Kontakte hat den Kauf ausgelöst? **Attribution** ist der Versuch, diese Frage zu beantworten und den Erfolg auf die beteiligten Kanäle zu verteilen. Davon hängt ab, wohin das Budget fließt.
 
-## Was ist Attribution?
+## Die regelbasierten Modelle
 
-Attribution bezeichnet die Zuordnung von Conversions zu den verschiedenen Kontaktpunkten (Touchpoints) in Deinem Marketing. Oft sind es mehrere Kanäle, die Kunden vor der Conversion nutzen, zum Beispiel eine Anzeige auf Facebook, eine E-Mail oder ein Suchergebnis. Ohne Attribution wäre es schwierig zu erkennen, welche Kanäle den größten Beitrag zur Conversion geleistet haben und welche weniger erfolgreich waren.
+| Modell | Verteilung | Stärke | Schwäche |
+| --- | --- | --- | --- |
+| **Last Click** | 100 % an den letzten Kontakt | einfach, zeigt den Abschluss | übersieht alles, was vorher Interesse geweckt hat |
+| **First Click** | 100 % an den ersten Kontakt | zeigt, was Aufmerksamkeit erzeugt | übersieht, was zum Abschluss geführt hat |
+| **Linear** | gleichmäßig auf alle Kontakte | berücksichtigt alle Kanäle | jeder Kontakt zählt gleich, egal wie wichtig |
+| **Zeitverlauf** | spätere Kontakte bekommen mehr | betont die Nähe zum Kauf | benachteiligt frühe Kanäle |
+| **Positionsbasiert** | meist je 40 % an ersten und letzten, 20 % an die übrigen | würdigt Einstieg und Abschluss | die Gewichte sind willkürlich festgelegt |
 
-## Welche Modelle der Attribution gibt es?
+## Ein Rechenbeispiel
 
-Es gibt verschiedene Modelle, um diese zu messen. Hier sind die drei gebräuchlichsten:
+Eine Kundin kauft für 100 Euro. Vorher hatte sie vier Kontakte: Social-Media-Anzeige, Blogartikel, Newsletter, Suchanzeige.
 
-1. **Last-Click-Attribution**: Hier wird der gesamte Erfolg einer Kampagne dem letzten Touchpoint vor der Conversion zugeordnet. Dieses Modell ist einfach zu implementieren, aber oft nicht sehr aussagekräftig.
-2. **First-Click-Attribution**: Hier wird der gesamte Erfolg einer Kampagne dem ersten Touchpoint zugeordnet, den ein Nutzer vor der Conversion erreicht hat. Dieses Modell ist ebenfalls einfach, aber für viele Kampagnen nicht geeignet.
-3. **Multi-Touch-Attribution**: Hier werden alle Touchpoints einer Kampagne gewichtet und jedem Touchpoint ein Anteil am Erfolg zugeordnet. Dieses Modell ist das komplexeste, aber oft auch das aussagekräftigste.
+| Kanal | Last Click | First Click | Linear | Positionsbasiert |
+| --- | --- | --- | --- | --- |
+| Social-Media-Anzeige | 0 € | 100 € | 25 € | 40 € |
+| Blogartikel | 0 € | 0 € | 25 € | 10 € |
+| Newsletter | 0 € | 0 € | 25 € | 10 € |
+| Suchanzeige | 100 € | 0 € | 25 € | 40 € |
 
-## Tipps zur Nutzung
+Je nach Modell wirkt die Suchanzeige wie der einzige Held oder wie einer von vier Beteiligten. Wer nur Last Click betrachtet, würde vermutlich das Budget für Social Media kürzen, obwohl dieser Kanal den ersten Kontakt hergestellt hat.
 
-- Verwende ein Attributionsmodell, das zu Deinem Unternehmen und Deinen Zielen passt.
-- Berücksichtige alle Kontaktpunkte einer Kampagne und nicht nur den letzten.
-- Analysiere Deine Attributionsergebnisse regelmäßig und passe Deine Strategie entsprechend an.
+## Datengetriebene Attribution in Google Analytics 4
 
-## Erfolgreiche Beispiele
+Google Analytics 4 verwendet standardmäßig die **datengetriebene Attribution**. Dabei berechnet ein Modell aus den Daten des eigenen Kontos, welchen Beitrag die einzelnen Kontakte vermutlich geleistet haben. Daneben steht noch Last Click zur Verfügung. Die Modelle First Click, Linear, Zeitverlauf und positionsbasiert hat Google im Herbst 2023 aus Google Analytics 4 und Google Ads entfernt. Universal Analytics, die Vorgängerversion, hat bereits im Juli 2023 die Datenverarbeitung eingestellt.
 
-Ein gutes Beispiel für den Einsatz von Attribution ist der Online-Marktplatz Etsy. Etsy hat seine Attribution optimiert, indem es die Konversionen seiner Kunden den verschiedenen Touchpoints zugeordnet hat. Durch die Analyse dieser Daten konnte das Unternehmen seinen Marketing-Mix optimieren und so den Erfolg seiner Kampagnen steigern.
+Die datengetriebene Attribution ist genauer als feste Regeln, bleibt für Nutzer aber eine Blackbox. Und sie kann nur verteilen, was sie messen kann.
 
-## Wie kann Attribution berechnet und gemessen werden?
+## Die Grenzen jeder Attribution
 
-Es gibt verschiedene Methoden und Tools, um Attribution zu messen. Hier einige wichtige Metriken
+- **Fehlende Daten.** Ohne Einwilligung in Cookies werden viele Kontakte nicht erfasst. Wechsel zwischen Geräten, etwa vom Smartphone zum Laptop, bleiben oft unsichtbar.
+- **Unsichtbare Kanäle.** Empfehlungen im Freundeskreis, ein Podcast, ein Plakat oder ein Gespräch auf einer Messe tauchen in keiner Klickstrecke auf.
+- **Korrelation statt Ursache.** Attribution verteilt Käufe auf Kontakte, beweist aber nicht, dass ein Kontakt den Kauf verursacht hat. Wer ohnehin kaufen wollte und vorher auf eine Anzeige klickt, wird der Anzeige zugerechnet.
+- **Eigene Messung der Plattformen.** Werbeplattformen rechnen sich Erfolge oft großzügig zu. Zusammengezählt ergeben die Werte aller Plattformen häufig mehr Käufe, als es tatsächlich gab.
 
-- **Konversionsrate**: Anzahl der Besucher, die eine bestimmte Aktion auf Ihrer Website durchgeführt haben, im Verhältnis zur Gesamtzahl der Besucher.
-- **Cost-per-Acquisition (CPA)**: Die Kosten für jede erfolgreiche Konversion, die durch eine bestimmte Marketingkampagne generiert wurde.
-- **Return on Ad Spend (ROAS)**: Der Umsatz einer Marketingkampagne im Verhältnis zu ihren Werbekosten. Er misst Umsatz, nicht Gewinn. Ab welchem Wert sich eine Kampagne lohnt, erkläre ich im Artikel zu [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
-- [**Customer Lifetime Value (CLTV)**](/customer-lifetime-value-der-wert-deiner-kunden/): Der geschätzte Wert eines Kunden über die gesamte Dauer der Geschäftsbeziehung.
+## Ergänzende Methoden
 
-Darüber hinaus gibt es verschiedene Tools, die bei der Messung helfen können. [Google Analytics](https://analytics.google.com/analytics/web/) ist eines der bekanntesten Tools für die Attributionsmessung und bietet verschiedene Modelle an, darunter das Last-Click-Modell, das First-Click-Modell und das lineare Modell. Andere Tools wie Adobe Analytics, Mixpanel und Kissmetrics bieten ebenfalls Attributionsmodelle an.
+| Methode | Frage | Vorgehen |
+| --- | --- | --- |
+| **Inkrementalitätstest** | Wie viele Käufe entstehen zusätzlich durch einen Kanal? | Eine Testgruppe sieht Werbung, eine Kontrollgruppe nicht. Der Unterschied ist die echte Wirkung. |
+| **Marketing-Mix-Modell** | Welchen Beitrag leisten Kanäle über längere Zeiträume? | statistische Auswertung von Ausgaben und Umsätzen über Monate, ohne Daten einzelner Nutzer. Mehr dazu im Artikel [Marketing-Mix-Modelle](/marketing-mix-modeling/). |
+| **Selbstauskunft** | Wie sind Kunden auf uns aufmerksam geworden? | ein Feld „Wie hast du von uns erfahren?“ im Formular oder Bestellprozess |
 
-Es ist wichtig zu betonen, dass die Attribution ein kontinuierlicher Prozess ist, der einer ständigen Überprüfung und Anpassung bedarf. Wenn du deine Metriken regelmäßig überwachst und die richtigen Tools verwendest, kannst du deine Attribution verbessern und deine Marketingstrategie optimieren.
+Wie groß der Unterschied zwischen zugeschriebenen und tatsächlich zusätzlichen Käufen sein kann, zeigt ein Experiment, das im Artikel [Retargeting](/retargeting-remarketing-grundlagen/) beschrieben ist.
 
-## Aktualisierung Oktober 2026
+## Kennzahlen im Zusammenhang
 
-Universal Analytics hat am 1. Juli 2023 die Datenverarbeitung eingestellt, mit Google Analytics ist heute GA4 gemeint. Im Herbst 2023 hat Google die Modelle First Click, Linear, Zeitverlauf und positionsbasiert aus GA4 und Google Ads entfernt. Verfügbar sind seitdem die datengetriebene Attribution als Standard sowie zwei Last-Click-Varianten. Einen direkten First-Click-Vergleich bietet GA4 damit nicht mehr ([Search Engine Land](https://searchengineland.com/?p=433352)).
+- **Conversion-Rate:** Anteil der Besucher, die eine gewünschte Aktion ausführen
+- **Kosten pro Conversion** und **Return on Ad Spend**, siehe [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/)
+- **Kundenakquisitionskosten** über alle Kanäle, siehe [CAC](/alles-ueber-kundenakquisitionskosten/)
+- **[Customer Lifetime Value](/customer-lifetime-value-der-wert-deiner-kunden/):** Kunden aus verschiedenen Kanälen bringen oft sehr unterschiedliche Werte
 
-Wie stark sich zugeschriebene und tatsächlich zusätzliche Käufe unterscheiden können, zeigt ein Experiment, das ich im Artikel zum [Retargeting](/retargeting-remarketing-grundlagen/) beschreibe.
+## Typische Fehler
+
+- **Nur Last Click betrachten** und so Kanäle kürzen, die Nachfrage überhaupt erst erzeugen.
+- **Plattformzahlen addieren.** Jede Plattform rechnet sich den Erfolg zu, die Summe ist zu hoch.
+- **Attribution für die Wahrheit halten.** Sie ist ein Modell, keine Messung der Ursache.
+- **Nichts testen.** Ein einfacher Test, bei dem ein Kanal für eine Region oder eine Zeit pausiert wird, sagt oft mehr als jedes Modell.
+
+## Was ich davon halte
+
+Attribution ist nötig, um Budgets nicht blind zu verteilen, aber sie wird oft überschätzt. Jedes Modell erzählt eine andere Geschichte, und keines misst, was ohne den Kanal passiert wäre. Ich würde Attribution deshalb als eine von mehreren Perspektiven nutzen, nicht als Schiedsrichter.
+
+Für kleinere Unternehmen halte ich eine Kombination für sinnvoll: die datengetriebene Attribution in Google Analytics als Orientierung, ein Feld „Wie hast du von uns erfahren?“ im Formular und gelegentlich ein einfacher Test, bei dem ein Kanal pausiert wird. Das ist günstiger als jedes aufwendige Modell und oft näher an der Wahrheit.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Growth](/thema/growth/).
+
+*Quellen: [Google Ads Help: First click, linear, time decay, and position-based attribution models are going away](https://support.google.com/google-ads/answer/13427716); [Search Engine Land: Google confirms sunset details for 4 attribution models in Ads and Analytics](https://searchengineland.com/google-confirms-sunset-details-for-4-attribution-models-in-ads-and-analytics-433352).*

@@ -14,6 +14,8 @@ const redirects = {
   '/author/sobing': '/',
   '/category/unkategorisiert': '/archiv/',
   // Runde 5 Zusammenführung (Dezember 2026)
+  '/das-spotify-modell-wie-du-dein-team-agil-machst-ohne-im-chaos-zu-versinken': '/agile-teamorganisation-wie-das-tribe-modell-die-arbeitswelt-revolutioniert/',
+  '/heterogenitaet-in-wirtschaft-und-marketing': '/homogenitaet-bedeutung-beispiele-und-anwendung/',
   '/strategie-fuer-rabatte-mehr-als-nur-preisnachlaesse': '/rabatt-und-sonderangebotsstrategien/',
   '/osborn-checkliste': '/die-scamper-methode-kreativitaet-trifft-strategie/',
   '/operatives-marketing-einfach-erklaert-deine-praxisanleitung-mit-beispielen': '/marketingmassnahmen-beispiele-der-effektive-weg-zu-mehr-sichtbarkeit-und-erfolg/',

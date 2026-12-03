@@ -93,7 +93,7 @@ Zusammenfassend verändern diese vier Ansätze deine Sichtweise auf Unternehmen 
 | Visionäres Storytelling | Erzählen einer inspirierenden und glaubwürdigen Zukunftsvision. | Anziehung von Investoren, Stakeholdern und Neukunden. |
 
  
-Sieh dir auch diesne Beitrag an: [Das Spotify-Modell: Wie du dein Team agil machst, ohne im Chaos zu versinken](/das-spotify-modell-wie-du-dein-team-agil-machst-ohne-im-chaos-zu-versinken/)
+Sieh dir auch diesne Beitrag an: [Das Spotify-Modell: Wie du dein Team agil machst, ohne im Chaos zu versinken](/agile-teamorganisation-wie-das-tribe-modell-die-arbeitswelt-revolutioniert/)
 
 |  |
 | --- |

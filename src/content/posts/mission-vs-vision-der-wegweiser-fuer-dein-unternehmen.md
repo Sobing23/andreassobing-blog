@@ -2,7 +2,7 @@
 title: "Mission und Vision: Unterschied, Formulierung und Beispiele"
 slug: "mission-vs-vision-der-wegweiser-fuer-dein-unternehmen"
 date: 2023-11-20T14:24:58
-updated: 2026-10-20T12:00:00
+updated: 2026-12-04T02:20:00
 seoTitle: "Mission vs. Vision: Unterschied und Beispiele"
 description: "Mission und Vision im Vergleich: Unterschied, Anforderungen an gute Formulierungen, Werte, Leitbild, Beispiele bekannter Unternehmen und typische Fehler."
 image: "/wp-content/uploads/2023/11/vision-2372177_6401.jpg"
@@ -157,9 +157,9 @@ Glaubwürdigkeit ist der wichtigste Grundsatz für Mission und Vision. Sie entst
 - **Die Vision hat keinen Bezug zu den Unternehmenswerten**: Ein gutes Vision Statement bietet eine ganzheitliche Perspektive.
 - **Die Vision dreht sich nur um das Unternehmen**: Marktführerschaft oder Umsatzziele motivieren kurzfristig, lassen aber den Kunden außen vor.
 
-## Fazit
+## Was ich davon halte
 
-Mission und Vision sind mehr als Worte auf Papier. Sie sind das Fundament, auf dem dein Unternehmen aufbaut, und prägen Strategie, Kultur und Zukunft. Die Vision beschreibt das Ziel, die Mission den Weg dorthin. Werte und Leitbild ergänzen beide. Achte darauf, dass sie inspirierend, kundenorientiert, glaubwürdig und zukunftsweisend sind. Überlege als nächsten Schritt, wie du Mission und Vision in deinem Unternehmen klarer fassen und im Alltag umsetzen kannst.
+Mission und Vision werden oft überschätzt und gleichzeitig unterschätzt. Überschätzt, weil viele Unternehmen glauben, mit einem gut formulierten Satz an der Wand sei die Arbeit getan. Unterschätzt, weil eine klare Vision, die tatsächlich in Entscheidungen auftaucht, die Abstimmung im Team enorm vereinfacht. Mein Prüfstein ist deshalb nicht die Formulierung, sondern die Frage: Hat dieser Satz im letzten Jahr eine einzige Entscheidung verändert? Wenn nicht, ist er Dekoration. Kleinen Unternehmen würde ich raten, mit einer kurzen, ehrlichen Mission anzufangen und die Vision erst zu schärfen, wenn es echte strategische Entscheidungen gibt, die sie leiten soll.
 
 Weitere Informationen zum Thema findest du bei [Quantive](https://quantive.com/resources/articles/mission-vs-vision).
 

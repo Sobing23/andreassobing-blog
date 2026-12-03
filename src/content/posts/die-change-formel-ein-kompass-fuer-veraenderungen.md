@@ -1,52 +1,83 @@
 ---
-title: "Die Change-Formel: Ein Kompass für Veränderungen"
+title: "Die Change-Formel: Warum Veränderungen gelingen oder steckenbleiben"
+seoTitle: "Change-Formel: D × V × F > R einfach erklärt"
 slug: "die-change-formel-ein-kompass-fuer-veraenderungen"
 date: 2023-10-12T15:13:07
-updated: 2023-11-16T16:47:10
-description: "Die Change-Formel gibt uns einen Einblick, wie Veränderungen in Organisationen und sogar in der Gesellschaft strukturiert werden können."
+updated: 2026-12-04T00:50:00
+description: "Die Change-Formel erklärt: Herkunft bei David Gleicher, Richard Beckhard und Kathie Dannemiller, die Bestandteile Unzufriedenheit, Vision, erste Schritte und Widerstand, die systemische Weiterentwicklung, ein Beispiel, Diagnosefragen und Grenzen."
 image: "/wp-content/uploads/2023/10/multitasking-2840792_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/cee1a1a68c164885881f43a70b7fa0d2"
+tags:
+  - "Change-Management"
+  - "Veränderung"
+  - "Führung"
 wpId: 5620
 ---
 
-Die Change-Formel gibt uns einen Einblick, wie Veränderungen in Organisationen und sogar in der Gesellschaft strukturiert werden können. Lassen Sie uns gemeinsam in die Welt der Transformation eintauchen!
+Warum kommen manche Veränderungen in Gang und andere nicht, obwohl alle sagen, dass sie nötig sind? Die **Change-Formel** gibt darauf eine einfache Antwort: Eine Veränderung braucht drei Zutaten, und wenn eine davon fehlt, gewinnt der Widerstand. Sie ist keine Rechenformel im mathematischen Sinn, sondern ein Werkzeug, um schnell zu erkennen, woran es hakt.
 
-## Was ist die Change-Formel?
+## Die Formel
 
-Kannst du dir vorstellen, komplexe Veränderungsprozesse in einer mathematischen Formel darzustellen? Klingt kompliziert, oder? Aber die Change-Formel ist eigentlich ganz einfach. Sie gibt uns Anhaltspunkte in komplexen Prozessen und ist ein nützliches Werkzeug, um Veränderungen besser zu verstehen und zu steuern.
+**D × V × F > R**
 
-## Die Entwicklung der Veränderungsformel
+| Buchstabe | Bedeutung | Frage |
+| --- | --- | --- |
+| **D**, Dissatisfaction | Unzufriedenheit mit dem heutigen Zustand | Wie stark spüren die Betroffenen, dass es so nicht weitergeht? |
+| **V**, Vision | ein klares Bild, wie es danach aussieht | Wissen alle, wohin es gehen soll und was sie davon haben? |
+| **F**, First Steps | konkrete erste Schritte | Ist klar, was morgen anders gemacht wird? |
+| **R**, Resistance | Widerstand, also die Kosten der Veränderung | Was verlieren Menschen: Gewohnheiten, Sicherheit, Einfluss? |
 
-Die Veränderungsformel hat im Laufe der Zeit verschiedene Entwicklungsphasen durchlaufen:
+Das Entscheidende ist das Malzeichen: Ist einer der drei Faktoren null, ist das ganze Produkt null. Eine großartige Vision nützt nichts, wenn niemand unzufrieden ist. Große Unzufriedenheit nützt nichts, wenn keiner weiß, was der erste Schritt ist.
 
-- Die 60er Jahre: In dieser Zeit wurde die Change-Formel erstmals von David Gleicher entwickelt. Sie basierte auf einer Kosten-Nutzen-Rechnung und spiegelte den damaligen Zeitgeist des Taylorismus und der Massenproduktion wider.
-- Die 80er Jahre: Soziale Prozesse rückten in den Vordergrund. Die Veränderungsformel wurde von Dannemiller Tyson Ass. überarbeitet und der Fokus lag nun auf der Überwindung von Widerständen gegen Veränderungen.
+## Woher die Formel kommt
 
-Systemische Beratung: Ruth Seliger, [die Autorin des Artikels](https://www.seliger-consulting.net/blog/2023/02/der-change-der-change-formel/), entwickelte in Zusammenarbeit mit Paul Tolchinsky eine neue Change-Formel, die sich stärker an der systemischen Theorie orientiert. Hier steht nicht mehr der Widerstand, sondern die Energie im Mittelpunkt.
+Die Grundidee wird dem Berater David Gleicher zugeschrieben, der Anfang der 1960er Jahre bei der Beratungsfirma Arthur D. Little arbeitete. Bekannt gemacht hat sie Richard Beckhard, zunächst 1969 in seinem Buch über Organisationsentwicklung und später gemeinsam mit Reuben Harris. Die heute verbreitete, einfache Fassung mit drei Faktoren geht auf die Beraterin Kathie Dannemiller und ihr Team zurück, die damit in großen Veränderungsprojekten arbeiteten.
 
-## Video zur Change-Formel
+## Die systemische Weiterentwicklung
+
+Die österreichische Beraterin Ruth Seliger hat die Formel weitergedacht. In ihrer Fassung lautet sie **D × V × R × F = E**:
+
+- **D** steht für die Treiber der Veränderung, also das, was antreibt.
+- **V** ist die Vision.
+- **R** steht hier für die Ressourcen, die zur Verfügung stehen.
+- **F** sind die ersten Schritte.
+- **E** ist die Energie, die für die Veränderung entsteht.
+
+Statt den Widerstand als Gegenspieler zu betrachten, fragt diese Fassung, woher die Energie für eine Veränderung kommt. Widerstand wird dann eher als Hinweis auf fehlende Treiber, eine unklare Vision oder zu wenige Ressourcen gelesen.
 
 <div class="video" data-provider="youtube" data-id="YDsrenG2Lig"></div>
 
-### Die aktuelle Change-Formel
+## Ein Beispiel
 
-Die Formel lautet: **D (Driver) x V (Vision) x R (Ressourcen) x F (First steps) = E (Energie).**
+Ein Marketingteam soll ein neues CRM-System einführen. Nach drei Monaten nutzt es kaum jemand. Die Formel hilft bei der Diagnose:
 
-- **D (Driver):** Dies sind die Treiber der Veränderung, also das, was uns antreibt.
-- **V (Vision):** Hier geht es um unsere Vision, also das Bild, das wir von der Zukunft haben.
-- **R (Ressourcen):** Dies sind die Mittel und Möglichkeiten, die uns zur Verfügung stehen.
-- **F (First steps):** Das sind die ersten Schritte, die wir in Richtung unserer Vision unternehmen.
-- **E (Energie):** Das ist die Energie, die wir für die Veränderung benötigen.
+| Faktor | Befund | Maßnahme |
+| --- | --- | --- |
+| Unzufriedenheit | Das Team kommt mit den alten Tabellen gut zurecht | zeigen, wie viele Anfragen in Tabellen verloren gingen, Kosten sichtbar machen |
+| Vision | Niemand weiß, was das neue System für den Alltag bringt | konkretes Bild: jede Anfrage an einem Ort, kein Suchen mehr |
+| Erste Schritte | Schulung war ein einziger langer Termin | ein Prozess zuerst, etwa nur neue Anfragen, mit kurzer Anleitung |
+| Widerstand | Sorge vor Mehrarbeit und Kontrolle | ehrlich klären, wofür die Daten genutzt werden, Doppelarbeit abschaffen |
 
-## Was bedeutet das für den Wandel?
+## Diagnosefragen
 
-Die Veränderungsformel kann uns helfen, Veränderungen in Organisationen und sogar in der Gesellschaft besser zu verstehen und zu steuern. Sie zeigt uns, worauf wir uns konzentrieren sollten und welche Faktoren für eine erfolgreiche Transformation wichtig sind.
+- Spüren die Betroffenen das Problem, oder nur die Führung?
+- Können drei zufällig ausgewählte Mitarbeitende das Ziel in einem Satz beschreiben?
+- Gibt es für nächste Woche einen konkreten, kleinen Schritt?
+- Was verlieren die Betroffenen durch die Veränderung, und wurde darüber gesprochen?
 
-**Ein Beispiel aus der Praxis**: Stell dir vor, du möchtest in deinem Unternehmen eine neue Software einführen. Die Veränderungsformel kann dir helfen zu verstehen, welche Faktoren wichtig sind, damit diese Veränderung erfolgreich ist. Du musst die Treiber der Veränderung identifizieren (z.B. die Notwendigkeit, effizienter zu arbeiten), eine klare Vision haben (z.B. alle Mitarbeiter nutzen die neue Software), die notwendigen Ressourcen bereitstellen (z.B. Schulungen) und die ersten Schritte planen (z.B. eine Testphase). Wenn all diese Faktoren gegeben sind, wird die Einführung der neuen Software wahrscheinlich erfolgreich sein.
+## Grenzen
 
-## Schlussfolgerung
+- **Keine echte Rechnung.** Die Faktoren lassen sich nicht messen und multiplizieren. Die Formel ist ein Denkbild.
+- **Vereinfachung.** Machtverhältnisse, Kultur und Geschichte einer Organisation stecken nur indirekt darin.
+- **Unzufriedenheit erzeugen ist heikel.** Wer künstlich Druck aufbaut, um Veränderung zu erzwingen, beschädigt Vertrauen.
 
-Die Veränderungsformel gibt uns einen wertvollen Einblick in die Welt der Veränderung. Sie hilft uns zu verstehen, welche Faktoren wichtig sind und wie wir Veränderungen erfolgreich gestalten können. Egal, ob es sich um eine kleine Veränderung in deinem Unternehmen oder um eine große gesellschaftliche Transformation handelt - die Change-Formel kann dir den Weg weisen!
+## Was ich davon halte
 
-Lerne auch die Rolle des [Scrum Master](/die-rolle-des-scrum-masters-im-detail-ein-coach-fuer-das-team/) im Team kennen.
+Die Change-Formel ist für mich eines der nützlichsten Werkzeuge für Veränderungen, gerade weil sie so einfach ist. Sie lässt sich in fünf Minuten erklären und hilft sofort bei der Frage, warum ein Vorhaben stockt. Meist fehlt nicht die Vision, sondern der konkrete erste Schritt, oder die Unzufriedenheit ist nur bei der Führung angekommen.
+
+Die systemische Fassung von Ruth Seliger finde ich als Ergänzung wertvoll, weil sie den Blick vom Widerstand auf die Energie lenkt. Für den Gesamtzusammenhang mit anderen Modellen siehe den Artikel [Change-Management](/mit-change-management-steuerst-du-erfolgreich-veraenderungen/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Change](/thema/change/).
+
+*Quellen: Richard Beckhard, „Organization Development: Strategies and Models“, 1969; Richard Beckhard und Reuben T. Harris, „Organizational Transitions“; [Ruth Seliger: Der Change der Change-Formel](https://www.seliger-consulting.net/blog/2023/02/der-change-der-change-formel/); [Wikipedia: Formula for change](https://en.wikipedia.org/wiki/Formula_for_change).*

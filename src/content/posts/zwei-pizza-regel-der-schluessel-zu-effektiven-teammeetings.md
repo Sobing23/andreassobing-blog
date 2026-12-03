@@ -54,7 +54,7 @@ Eine feste Obergrenze nennt die Zwei-Pizza-Regel nicht. Der Teamforscher J. Rich
 
 Für Marketingabteilungen lässt sich die Regel gut übertragen. Ein Beispiel: Ein Unternehmen hat ein zentrales Marketingteam mit 25 Menschen, die nach Disziplinen organisiert sind: Content, Performance, Design, CRM. Jede Kampagne braucht Abstimmung zwischen allen vier Gruppen. Freigaben dauern Tage.
 
-Nach der Zwei-Pizza-Logik würde man stattdessen kleine Teams um ein Ziel herum bilden, etwa ein Team für die Neukundengewinnung im Mittelstand mit je einer Person aus Content, Performance und Design. Dieses Team kann eine Kampagne weitgehend allein planen, umsetzen und messen. Das entspricht der Idee der [crossfunktionalen Teams](/crossfunktionale-teams-vs-komponententeams-neuer-ansatz-fuer-effektives-arbeiten/) und ähnelt dem [Spotify-Modell](/das-spotify-modell-wie-du-dein-team-agil-machst-ohne-im-chaos-zu-versinken/).
+Nach der Zwei-Pizza-Logik würde man stattdessen kleine Teams um ein Ziel herum bilden, etwa ein Team für die Neukundengewinnung im Mittelstand mit je einer Person aus Content, Performance und Design. Dieses Team kann eine Kampagne weitgehend allein planen, umsetzen und messen. Das entspricht der Idee der [crossfunktionalen Teams](/crossfunktionale-teams-vs-komponententeams-neuer-ansatz-fuer-effektives-arbeiten/) und ähnelt dem [Spotify-Modell](/agile-teamorganisation-wie-das-tribe-modell-die-arbeitswelt-revolutioniert/).
 
 ## Und die Meetings?
 
