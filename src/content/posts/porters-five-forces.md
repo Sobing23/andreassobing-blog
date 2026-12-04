@@ -59,3 +59,5 @@ Beispielsweise kannst du deine Produktqualität verbessern, deine Preise senken 
 3. Fehlende Flexibilität: Die Methode ist nicht immer flexibel genug, um sich schnell verändernden Marktbedingungen anzupassen.
 
 Kennst du schon die [7 Kräfte für dauerhafte Renditen](/7-kraefte-fuer-dauerhafte-renditen-und-die-unternehmensverteidigung/) und die Unternehmensverteidigung?
+
+Welche Strategie du aus der Analyse ableiten kannst, zeigt der Artikel [Porters Wettbewerbsstrategien](/porters-wettbewerbsstrategien/).

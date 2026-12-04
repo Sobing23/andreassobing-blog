@@ -94,7 +94,7 @@ Die BCG selbst hat die Matrix 2014 überprüft. Ihr Befund: In 75 Prozent der un
 | **McKinsey-Matrix** | Wettbewerbsstärke, Marktattraktivität, jeweils aus mehreren Faktoren | wie BCG, aber mit neun Feldern und mehr Kriterien |
 | **[Ansoff-Matrix](/ansoff-matrix-strategisches-wachstum-einfach-erklaert/)** | Produkte, Märkte, jeweils bestehend oder neu | Wie und wo will ich wachsen? |
 
-Die BCG-Matrix und die Ansoff-Matrix ergänzen sich gut: Die eine zeigt, wo heute Geld entsteht und gebraucht wird, die andere, in welche Richtung neue Fragezeichen entstehen könnten.
+Die BCG-Matrix und die Ansoff-Matrix ergänzen sich gut: Die eine zeigt, wo heute Geld entsteht und gebraucht wird, die andere, in welche Richtung neue Fragezeichen entstehen könnten. Wie sich ein einzelnes Produkt gegen die Konkurrenz durchsetzen kann, beschreibt der Artikel [Porters Wettbewerbsstrategien](/porters-wettbewerbsstrategien/).
 
 ## Was ich davon halte
 
