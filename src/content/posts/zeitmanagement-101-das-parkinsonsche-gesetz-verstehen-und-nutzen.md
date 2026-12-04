@@ -22,6 +22,6 @@ Es gibt keine spezielle Methode, um das Parkinson'sche Gesetz anzuwenden, außer
 
 Bei der Anwendung des Parkinson'schen Gesetzes ist Vorsicht geboten. Es mag verlockend sein, sich immer kürzere Zeitfenster zu setzen, aber das kann zu Stress und Burnout führen. Außerdem ist es wichtig zu wissen, dass nicht alle Aufgaben unter Druck besser erledigt werden. Manche Aufgaben brauchen Zeit und Sorgfalt und sollten nicht gehetzt werden.
 
-Das Parkinsonsche Gesetz ist ein nützliches Werkzeug, um deine Produktivität zu steigern und deine Zeit besser zu nutzen. Probiere es aus und finde heraus, wie es deine Arbeitsweise verändern kann!
+Das Parkinsonsche Gesetz ist ein nützliches Werkzeug, um deine Produktivität zu steigern und deine Zeit besser zu nutzen. Probiere es aus und finde heraus, wie es deine Arbeitsweise verändern kann.
 
 Sieh dir im Bereich [Zeitmanagement auch an, wie die besten CEOs das meiste heraus holen](/zeitmanagement-wie-die-besten-ceos-das-meiste-aus-jedem-tag-herausholen/).

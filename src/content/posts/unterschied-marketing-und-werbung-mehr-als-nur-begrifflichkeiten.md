@@ -3,14 +3,14 @@ title: "Unterschied Marketing und Werbung: Mehr als nur Begrifflichkeiten"
 seoTitle: "Marketing und Werbung: Der Unterschied erklärt"
 slug: "unterschied-marketing-und-werbung-mehr-als-nur-begrifflichkeiten"
 date: 2023-09-29T10:00:56
-description: "Jeden Tag begegnest du unzähligen Werbeanzeigen. \"Werbung\" und \"Marketing\" werden oft synonym verwendet - Unterschied Marketing und Werbung"
+description: "Jeden Tag begegnest du unzähligen Werbeanzeigen. \"Werbung\" und \"Marketing\" werden oft synonym verwendet, Unterschied Marketing und Werbung"
 image: "/wp-content/uploads/2023/09/social-media-5187243_6401.png"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/dfa834a0692c479e8d31a0de0d3dac6e"
 wpId: 5491
 ---
 
-Jeden Tag begegnest du unzähligen Werbeanzeigen. Aber steckt wirklich nur Werbung dahinter? Oder ist sie Teil eines größeren Ganzen, das sich Marketing nennt? Die Begriffe "Werbung" und "Marketing" werden oft synonym verwendet - Unterschied Marketing und Werbung
+Jeden Tag begegnest du unzähligen Werbeanzeigen. Aber steckt wirklich nur Werbung dahinter? Oder ist sie Teil eines größeren Ganzen, das sich Marketing nennt? Die Begriffe "Werbung" und "Marketing" werden oft synonym verwendet, Unterschied Marketing und Werbung
 
 ## Einführung
 
@@ -51,9 +51,9 @@ Laut einer Studie von Nielsen (2019) können gezielte Werbemaßnahmen, die auf s
 
 ### **Zitat**
 
-> *„Gutes Marketing macht das Unternehmen klug aussehen. Großartiges Marketing macht den Kunden klug aussehen.“* – [Kotler, Philip](https://de.wikipedia.org/wiki/Philip_Kotler) (einer der führenden Marketing-Experten)
+> *„Gutes Marketing macht das Unternehmen klug aussehen. Großartiges Marketing macht den Kunden klug aussehen.“*, [Kotler, Philip](https://de.wikipedia.org/wiki/Philip_Kotler) (einer der führenden Marketing-Experten)
 
-*„Der beste Marketing-Trick ist, keine Tricks zu haben. Echtes Marketing ist kein Trick. Es ist ein Handwerk.“* – Bernbach, Bill (Gründer von Doyle Dane Bernbach, eine der weltweit bekanntesten Werbeagenturen)
+*„Der beste Marketing-Trick ist, keine Tricks zu haben. Echtes Marketing ist kein Trick. Es ist ein Handwerk.“*, Bernbach, Bill (Gründer von Doyle Dane Bernbach, eine der weltweit bekanntesten Werbeagenturen)
 
 ## Fazit Unterschied Marketing und Werbung
 

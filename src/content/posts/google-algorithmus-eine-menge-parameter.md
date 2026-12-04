@@ -1,5 +1,5 @@
 ---
-title: "Google Algorithmus - Eine Menge Parameter"
+title: "Google Algorithmus: Eine Menge Parameter"
 slug: "google-algorithmus-eine-menge-parameter"
 date: 2010-01-14T22:59:30
 updated: 2015-03-10T17:16:33

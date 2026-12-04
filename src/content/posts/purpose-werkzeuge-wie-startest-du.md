@@ -87,9 +87,9 @@ Menschen wollen heute sehr viel mehr als nur ihr Geld verdienen. Sie suchen nach
 
 | **Methode** | **Disziplin** | **Dauer** | **Ziel der Methode** |
 | --- | --- | --- | --- |
-| **Ikigai Quest** | Purpose finden | 90 - 180 Min | Den eigenen Sinn im Leben und im Beruf finden. |
-| **Intuition Walk** | Purpose finden | 45 Min - 4 Std | In der freien Natur frische und extrem neue Gedanken sammeln. |
-| **Retrospektive** | Zusammenarbeit | 45 - 120 Min | Die Arbeit im Team sehr ehrlich und extrem offen prüfen. |
+| **Ikigai Quest** | Purpose finden | 90 bis 180 Min | Den eigenen Sinn im Leben und im Beruf finden. |
+| **Intuition Walk** | Purpose finden | 45 Min: 4 Std | In der freien Natur frische und extrem neue Gedanken sammeln. |
+| **Retrospektive** | Zusammenarbeit | 45 bis 120 Min | Die Arbeit im Team sehr ehrlich und extrem offen prüfen. |
 | **Innovation Sprint** | Innovation | 140 Min | Sehr schnell und absolut agil neue Produkte testen. |
 | **Hiring Partners** | Partnerschaft | 3 Wochen | Neue Kollegen passend zum tiefen Sinn der Firma auswählen. |
 

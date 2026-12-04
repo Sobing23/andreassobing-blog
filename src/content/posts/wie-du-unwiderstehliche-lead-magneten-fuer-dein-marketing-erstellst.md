@@ -51,7 +51,7 @@ Manche Wörter regen die Phantasie mehr an als andere. Achte daher auf positive 
 
 Da deine Interessenten unterschiedliche Bedürfnisse und Wünsche haben, solltest du verschiedene Varianten von Leadmagneten anbieten. So kannst du sicherstellen, dass für jeden etwas dabei ist und du eine große Bandbreite an Interessenten ansprichst.
 
-Mit diesen Tipps bist du gut gerüstet, um unwiderstehliche Leadmagnete zu erstellen und deine Mailingliste zu erweitern. Viel Erfolg mit deinem nächsten Leadmagnet-Projekt!
+Mit diesen Tipps bist du gut gerüstet, um unwiderstehliche Leadmagnete zu erstellen und deine Mailingliste zu erweitern. Viel Erfolg mit deinem nächsten Leadmagnet-Projekt.
 
 Den ursprünglichen Artikel dazu findest du auf dem [Blog von Hubspot](https://blog.hubspot.de/marketing/lead-magnet). Sieh dir auch meine Tipps an, [wie du einen Verteiler aufbaust](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/).
 

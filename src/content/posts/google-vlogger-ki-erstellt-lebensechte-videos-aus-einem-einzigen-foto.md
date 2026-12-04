@@ -1,5 +1,5 @@
 ---
-title: "Google VLOGGER - KI erstellt lebensechte Videos aus einem einzigen Foto"
+title: "Google VLOGGER: KI erstellt lebensechte Videos aus einem einzigen Foto"
 seoTitle: "Google VLOGGER: KI macht aus einem Foto ein Video"
 slug: "google-vlogger-ki-erstellt-lebensechte-videos-aus-einem-einzigen-foto"
 date: 2024-04-05T14:54:11
@@ -10,19 +10,19 @@ vgwort: "https://vg01.met.vgwort.de/na/ca191255bf614dbbbb6f7edfd5b4e5c0"
 wpId: 6270
 ---
 
-Stell dir vor, du könntest aus einem einzigen Foto ein Video erstellen, in dem die abgebildete Person spricht und sich bewegt, als wäre sie echt. Klingt nach Science Fiction? Nicht mehr! Google Vlogger, die neueste KI-Innovation von Google, macht genau das möglich. In diesem Artikel tauchen wir tief in diese bahnbrechende Technologie ein, um zu verstehen, wie sie funktioniert, was sie kann und welches Potenzial sie für die digitale Kommunikation bietet.
+Stell dir vor, du könntest aus einem einzigen Foto ein Video erstellen, in dem die abgebildete Person spricht und sich bewegt, als wäre sie echt. Klingt nach Science Fiction? Nicht mehr. Google Vlogger, die neueste KI-Innovation von Google, macht genau das möglich. In diesem Artikel tauchen wir tief in diese bahnbrechende Technologie ein, um zu verstehen, wie sie funktioniert, was sie kann und welches Potenzial sie für die digitale Kommunikation bietet.
 
 ## Was ist Google Vlogger?
 
 Google Vlogger ist eine Technologie, die es ermöglicht, aus einem einzigen Bild einer Person ein Video zu erstellen, in dem diese Person zu sprechen und sich zu bewegen scheint. Diese Technologie nutzt die Kraft der künstlichen Intelligenz und speziell entwickelte Algorithmen, um beeindruckende Ergebnisse zu erzielen.
 
-## Video zu Google VLOGGER - KI erstellt lebensechte Videos aus einem einzigen Foto
+## Video zu Google VLOGGER: KI erstellt lebensechte Videos aus einem einzigen Foto
 
 <div class="video" data-provider="youtube" data-id="0UnuF0sJyuw"></div>
 
 ## Die Technologie dahinter
 
-Google Vlogger basiert auf einem komplexen Netzwerk aus stochastischen Bewegungsmodellen und diffusionsbasierten Architekturen. Diese ermöglichen die Erstellung von Videos mit menschlichen Gesichtern und Körpern, die durch Text- und Audiodateien gesteuert werden. Und das Beste daran? Es ist keine spezielle Vorbereitung für jede Person erforderlich - die KI kann mit einer Vielzahl von Identitäten und Szenarien umgehen.
+Google Vlogger basiert auf einem komplexen Netzwerk aus stochastischen Bewegungsmodellen und diffusionsbasierten Architekturen. Diese ermöglichen die Erstellung von Videos mit menschlichen Gesichtern und Körpern, die durch Text- und Audiodateien gesteuert werden. Und das Beste daran? Es ist keine spezielle Vorbereitung für jede Person erforderlich, die KI kann mit einer Vielzahl von Identitäten und Szenarien umgehen.
 
 ## Vom Foto bis zum Video: Ein magischer Prozess
 

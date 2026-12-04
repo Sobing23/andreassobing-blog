@@ -16,7 +16,7 @@ In diesem Artikel erläutern wir die zentralen Ideen des Lean Startup-Modells un
 
 ## Wer ist Eric Ries?
 
-Eric Ries entwickelte die **Lean Startup Methodik** basierend auf seinen Erfahrungen als Mitgründer und CTO von mehreren Startups. Seine Methode kombiniert Prinzipien aus der schlanken Produktion (Lean Production) und agilen Entwicklungsmethoden. Das Ziel: Effizientes Arbeiten durch schnelles Experimentieren, Lernen aus Kundenfeedback und Iteration – also wiederholte Anpassung. Ries' Ansatz zielt darauf ab, Unsicherheit zu reduzieren und Geschäftsmodelle schneller zu validieren.
+Eric Ries entwickelte die **Lean Startup Methodik** basierend auf seinen Erfahrungen als Mitgründer und CTO von mehreren Startups. Seine Methode kombiniert Prinzipien aus der schlanken Produktion (Lean Production) und agilen Entwicklungsmethoden. Das Ziel: Effizientes Arbeiten durch schnelles Experimentieren, Lernen aus Kundenfeedback und Iteration, also wiederholte Anpassung. Ries' Ansatz zielt darauf ab, Unsicherheit zu reduzieren und Geschäftsmodelle schneller zu validieren.
 
 ## Video zu Lean Startup
 
@@ -84,7 +84,7 @@ Ein Modeunternehmen testet eine kleine Kollektion nachhaltiger Kleidung in einem
 
 ### **Kontinuierliche Bereitstellung: Schnelle Iterationen für Effizienz**
 
-**Kontinuierliche Bereitstellung** (Continuous Delivery) bedeutet, dass Änderungen – ob neue Funktionen, Fehlerbehebungen oder Updates – sofort in das Produkt integriert werden, sobald sie fertiggestellt sind. Ziel ist es, den **Bauen-Messen-Lernen-Zyklus** weiter zu beschleunigen, indem Produkte oder Produktänderungen direkt dem Kunden zur Verfügung gestellt werden.
+**Kontinuierliche Bereitstellung** (Continuous Delivery) bedeutet, dass Änderungen, ob neue Funktionen, Fehlerbehebungen oder Updates, sofort in das Produkt integriert werden, sobald sie fertiggestellt sind. Ziel ist es, den **Bauen-Messen-Lernen-Zyklus** weiter zu beschleunigen, indem Produkte oder Produktänderungen direkt dem Kunden zur Verfügung gestellt werden.
 
 Dieser Ansatz minimiert die Zeit zwischen der Ideenfindung und der Reaktion des Marktes. Statt großer, seltener Updates werden Änderungen in kleinen Schritten kontinuierlich umgesetzt.
 

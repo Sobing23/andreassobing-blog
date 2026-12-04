@@ -83,7 +83,7 @@ Du siehst das Muster. Eine A pro Task. R macht. C berät. I bekommt Updates.
 „Für **[Aufgabe]** ist **[Name]** **A**, **[Name(n)]** **R**, **[Name(n)]** **C**, **[Name(n)]** **I**.“
 
 **Entscheidungsservice-Level**  
-„C gibt Feedback in 24–48 Stunden. Danach entscheidet A.“
+„C gibt Feedback in 24 bis 48 Stunden. Danach entscheidet A.“
 
 **Update-Standard**  
 „I erhält eine kurze Zusammenfassung im Kanal. Maximal fünf Bulletpoints.“
@@ -100,7 +100,7 @@ Halte die Kennzahlen schlank. So erkennst du Fortschritt.
 
 Zielbilder: Entscheidungszeit runter. Klarheitsquote hoch. Rückfragen runter.
 
-## Häufige Fehler – und klare Gegenmittel
+## Häufige Fehler und klare Gegenmittel
 
 - **Zwei A pro Task.** Lösung: A festlegen, Konflikt sofort klären.
 - **Zu viele C.** Lösung: Beratungsgrenze definieren. Maximal drei.
@@ -190,7 +190,7 @@ Regeln öffentlich machen. Entscheidungen im Log dokumentieren.
 
 ## Fazit: RACI bringt Fokus und Verlässlichkeit
 
-RACI ordnet Verantwortung und Kommunikation. Du klärst Rollen vorab. Du verkürzt Entscheidungen. Du schützt Termine und Budgets. Nutze die einfachen Regeln, messe wenige KPIs und halte deine Matrix lebendig. So wird RACI zum leisen Motor deiner Projekte – im Studium wie im Marketing.
+RACI ordnet Verantwortung und Kommunikation. Du klärst Rollen vorab. Du verkürzt Entscheidungen. Du schützt Termine und Budgets. Nutze die einfachen Regeln, messe wenige KPIs und halte deine Matrix lebendig. So wird RACI zum leisen Motor deiner Projekte, im Studium wie im Marketing.
 
 ## Zusammenfassung
 
@@ -200,13 +200,13 @@ RACI ordnet Verantwortung und Kommunikation. Du klärst Rollen vorab. Du verkür
 | Regeln | Eine A, mind. eine R | C ≤ 3, I gezielt | RACI-Check anwenden |
 | Erstellung | Von Aufgaben zu Rollen | Matrix, Snippets | Pilotprojekt starten |
 | Messung | Einfaches KPI-Set | Entscheidungszeit, Klarheit | Wöchentlich prüfen |
-| Governance | Klare Eskalation | Level 1–3, Defaults | Wege und Fristen fixen |
+| Governance | Klare Eskalation | Level 1 bis 3, Defaults | Wege und Fristen fixen |
 | Adoption | Gewohnheit bauen | 30-Tage-Plan | Review alle 2 Wochen |
 
  
 Quellen  
-PMI – A Guide to the Project Management Body of Knowledge (PMBOK)  
-PRINCE2 Official – Roles and Responsibilities (<https://www.axelos.com>)
-Atlassian Work Management – RACI Matrix Guide (<https://www.atlassian.com>)
-MindTools – RACI and Responsibility Assignment Matrix ([https://www.mindtools.com)](https://www.mindtools.com)
-CIPD – Responsibility Assignment Matrix Overview (<https://www.cipd.org>)
+PMI: A Guide to the Project Management Body of Knowledge (PMBOK)  
+PRINCE2 Official: Roles and Responsibilities (<https://www.axelos.com>)
+Atlassian Work Management: RACI Matrix Guide (<https://www.atlassian.com>)
+MindTools: RACI and Responsibility Assignment Matrix ([https://www.mindtools.com)](https://www.mindtools.com)
+CIPD: Responsibility Assignment Matrix Overview (<https://www.cipd.org>)

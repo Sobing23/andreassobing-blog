@@ -9,7 +9,7 @@ vgwort: "https://vg06.met.vgwort.de/na/83ebafbcb44f4ca084c589bd7c147599"
 wpId: 6963
 ---
 
-E-Mail-Marketing-Strategien für mehr Öffnungen, Klicks und Umsatz: 25 praxiserprobte Taktiken, kompakt erklärt, sofort umsetzbar – ideal für Studium und Praxis.
+E-Mail-Marketing-Strategien für mehr Öffnungen, Klicks und Umsatz: 25 praxiserprobte Taktiken, kompakt erklärt, sofort umsetzbar, ideal für Studium und Praxis.
 
 Du willst mit E-Mails verlässlich Reichweite und Umsatz steigern? Dann nutze **E-Mail-Marketing-Strategien**, die klar priorisieren, testen und messen. Hier bekommst du eine leicht verständliche, praxisnahe Zusammenfassung mit Beispielen, Formeln und schnellen To-dos.
 
@@ -89,7 +89,7 @@ Setze Guides, Case-Studys, E-Books und Demos ein. Zeige Nutzen am echten Beispie
 
 ### Drip-Strecken planen
 
-Nutze 3–5 E-Mails mit steigendem Commitment. Starte mit Problem, liefere Proof, biete Demo oder Gespräch an.
+Nutze 3 bis 5 E-Mails mit steigendem Commitment. Starte mit Problem, liefere Proof, biete Demo oder Gespräch an.
 
 ### Interessen erfassen
 
@@ -160,7 +160,7 @@ Miss Wirkung mit klaren Kennzahlen. Nutze einfache Formeln.
 - **Click-to-Open-Rate (CTOR)** = Klicks / Öffnungen
 - **Abmelderate** = Abmeldungen / zugestellte E-Mails
 - **Conversion-Rate** = Conversions / Klicks
-- **E-Mail-ROI** = (Umsatz – Kosten) / Kosten
+- **E-Mail-ROI** = (Umsatz − Kosten) / Kosten
 
 **Beispiel:** 10 000 zugestellt, 2 500 geöffnet, 500 Klicks, 50 Käufe, 2 Abmeldungen, Kosten 800 €, Umsatz 8 000 €.
 
@@ -169,7 +169,7 @@ Miss Wirkung mit klaren Kennzahlen. Nutze einfache Formeln.
 - CTOR = 500 / 2 500 = **20 %**
 - Conversion-Rate = 50 / 500 = **10 %**
 - Abmelderate = 2 / 10 000 = **0,02 %**
-- ROI = (8 000 – 800) / 800 = **9,0** → **900 %**
+- ROI = (8 000 − 800) / 800 = **9,0** → **900 %**
 
 ## Entstehung: Wer E-Mail geprägt hat
 
@@ -189,7 +189,7 @@ Die wirksamsten **E-Mail-Marketing-Strategien** greifen ineinander. Segmentierun
 
 ## Tabelle
 
-| Bereich | Ziel | 1–2 zentrale Taktiken | Kennzahl(en) | Quick-Win |
+| Bereich | Ziel | 1 bis 2 zentrale Taktiken | Kennzahl(en) | Quick-Win |
 | --- | --- | --- | --- | --- |
 | Allgemein | Relevanz & Hygiene | Segmentierung, Preheader | OR, CTR | 3 Segmente starten |
 | Kampagnen | Fokus & Lernkurve | Ein Ziel/Mail, A/B-Tests | OR, CTR, Rev/Mail | Split-Test Betreff |

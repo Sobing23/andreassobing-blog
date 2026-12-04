@@ -1,5 +1,5 @@
 ---
-title: "Peter Drucker – Der Meister des modernen Managements"
+title: "Peter Drucker: Der Meister des modernen Managements"
 slug: "peter-drucker-der-meister-des-modernen-managements"
 date: 2023-07-11T15:56:59
 updated: 2023-07-11T16:18:07

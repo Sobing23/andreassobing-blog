@@ -57,7 +57,7 @@ Laut einer Studie von Hay/McBer haben Führungskräfte, die mehrere dieser Stile
 
 ## Zitat
 
-> "Der effektivste Leader wechselt flexibel zwischen den Führungsstilen, je nach Situation." - Daniel Goleman
+> "Der effektivste Leader wechselt flexibel zwischen den Führungsstilen, je nach Situation." (Daniel Goleman)
 
 ## Tabelle: Die 6 Goleman Leadership Styles im Überblick
 

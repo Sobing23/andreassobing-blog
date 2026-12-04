@@ -32,7 +32,7 @@ Bei der Kohortenanalyse beobachtest du diese Gruppe über einen längeren Zeitra
 
 Stell dir vor, du hast im Januar 1.000 neue Nutzer gewonnen und im Februar auch 1.000.
 
-- Ohne Kohortenanalyse sagst du: „Läuft konstant!“
+- Ohne Kohortenanalyse sagst du: „Läuft konstant.“
 - Mit Kohortenanalyse siehst du vielleicht: Die Leute aus dem Januar kaufen nach drei Monaten immer noch, aber die Leute aus dem Februar sind nach zwei Wochen alle weg.
 
 **Boom.** Jetzt weißt du, dass bei deiner Marketing-Kampagne im Februar irgendwas schiefgelaufen ist (vielleicht hast du die falschen Erwartungen geweckt?).
@@ -53,7 +53,7 @@ Manche Marketing-Kanäle bringen dir billige Klicks, aber Kunden, die nie wieder
 
 ### 3. Du siehst, ob deine Optimierungen wirklich fruchten
 
-Du hast dein Onboarding verbessert oder das Design deiner App geändert? Schau dir die Kohorte an, die *nach* dem Update gekommen ist. Ist ihre Bindung besser als die der Gruppe davor? Dann hast du alles richtig gemacht!
+Du hast dein Onboarding verbessert oder das Design deiner App geändert? Schau dir die Kohorte an, die *nach* dem Update gekommen ist. Ist ihre Bindung besser als die der Gruppe davor? Dann hast du alles richtig gemacht.
 
 ---
 
@@ -74,7 +74,7 @@ Wenn du Tools wie Google Analytics nutzt, wirst du oft auf eine Tabelle stoßen,
 - **In den Spalten (von links nach rechts):** Hier steht die verstrichene Zeit (Monat 0, Monat 1, Monat 2...).
 - **Die Werte in der Mitte:** Das ist meistens die Prozentzahl der Leute, die noch da sind (Retention Rate).
 
-**Ein schneller Check:** Wenn die Zahlen in den Spalten von links nach rechts tiefrot werden, heißt das: Deine Kunden laufen dir weg. Wenn sie stabil bleiben (oder sogar steigen, was selten ist), hast du ein verdammt gutes Produkt!
+**Ein schneller Check:** Wenn die Zahlen in den Spalten von links nach rechts tiefrot werden, heißt das: Deine Kunden laufen dir weg. Wenn sie stabil bleiben (oder sogar steigen, was selten ist), hast du ein verdammt gutes Produkt.
 
 ---
 
@@ -92,7 +92,7 @@ Du schaltest Anzeigen auf Facebook und Google.
 Du merkst, dass Nutzer der Januar-Kohorte nach 4 Wochen massiv aufhören, die App zu nutzen.
 
 - **Deine Reaktion:** Du baust für die Februar-Kohorte eine automatische Motivations-Push-Nachricht in Woche 3 ein.
-- **Ergebnis:** Du checkst die Tabelle und siehst: Die Retention der Februar-Gruppe ist in Woche 4 deutlich höher. Ziel erreicht!
+- **Ergebnis:** Du checkst die Tabelle und siehst: Die Retention der Februar-Gruppe ist in Woche 4 deutlich höher. Ziel erreicht.
 
 ### Beispiel C: Content Marketing & SEO
 
@@ -102,7 +102,7 @@ Du hast einen riesigen Guide geschrieben. Über eine Verhaltens-Kohorte siehst d
 
 ---
 
-## Kohortenanalyse in Google Analytics 4 (GA4) – Ein kurzer Klick-Guide
+## Kohortenanalyse in Google Analytics 4 (GA4): Ein kurzer Klick-Guide
 
 Du musst kein Programmierer sein, um das zu nutzen. In GA4 ist das fest eingebaut:
 
@@ -119,24 +119,24 @@ Schon siehst du, wie viele deiner Neunutzer tatsächlich zu Käufern werden und 
 
 Vielleicht denkst du: „Ich will doch nur bei Google ranken, was interessieren mich Kohorten?“ Aber Achtung: Google wird immer schlauer. Denen geht es nicht nur um Keywords, sondern um die **User Experience**.
 
-Wenn Nutzer über die Suche auf deine Seite kommen und danach nie wieder auftauchen, merkt Google das (indirekt über Signale wie die Brand-Searches oder das allgemeine Nutzerverhalten). Eine starke Kohorte von wiederkehrenden Besuchern signalisiert Google: **„Diese Seite ist relevant und bietet einen echten Mehrwert!“** Gute Kohorten-Werte sind also indirekt ein massiver Boost für dein Branding und dein langfristiges Ranking.
+Wenn Nutzer über die Suche auf deine Seite kommen und danach nie wieder auftauchen, merkt Google das (indirekt über Signale wie die Brand-Searches oder das allgemeine Nutzerverhalten). Eine starke Kohorte von wiederkehrenden Besuchern signalisiert Google: **„Diese Seite ist relevant und bietet einen echten Mehrwert.“** Gute Kohorten-Werte sind also indirekt ein massiver Boost für dein Branding und dein langfristiges Ranking.
 
 ---
 
-## Fazit: Hör auf mit dem Blindflug!
+## Fazit: Hör auf mit dem Blindflug
 
 Die Kohortenanalyse ist kein Hexenwerk. Sie hilft dir einfach dabei, deine Kunden nicht als eine graue Masse zu sehen, sondern als Gruppen mit unterschiedlichen Bedürfnissen und Verhaltensweisen.
 
-**Mein Tipp für dich:** Schau dir heute noch eine einfache Kohorten-Tabelle in deinen Analytics an. Such nach dem Punkt, an dem du die meisten Leute verlierst. Genau dort liegt dein größtes Potenzial für mehr Umsatz!
+**Mein Tipp für dich:** Schau dir heute noch eine einfache Kohorten-Tabelle in deinen Analytics an. Such nach dem Punkt, an dem du die meisten Leute verlierst. Genau dort liegt dein größtes Potenzial für mehr Umsatz.
 
 ---
 
 ### Quellen & Lesetipps für dich
 
-- *Google Analytics Hilfe – Alles zu Kohorten in GA4*
-- *Avinash Kaushik – Der Guru für digitale Analyse (Blog: Occam's Razor)*
-- *Simo Ahava – Experten-Tipps für technisches Tracking*
-- *HubSpot Blog – Leitfaden für Customer Retention*
+- *Google Analytics Hilfe: Alles zu Kohorten in GA4*
+- *Avinash Kaushik: Der Guru für digitale Analyse (Blog: Occam's Razor)*
+- *Simo Ahava: Experten-Tipps für technisches Tracking*
+- *HubSpot Blog: Leitfaden für Customer Retention*
 
 Sieh dir auch diesen Beitrag von mir an: [Nutze den Wert deiner Produkte durch Value Based Pricing](/nutze-den-wert-deiner-produkte-durch-value-based-pricing/)
 

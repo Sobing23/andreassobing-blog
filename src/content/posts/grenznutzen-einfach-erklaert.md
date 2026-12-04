@@ -70,15 +70,15 @@ Ein gutes Beispiel dafür sind All-you-can-eat-Buffets. Das Konzept basiert auf 
 
 ## Fazit: Der Grenznutzen als Entscheidungshilfe
 
-Der Grenznutzen ist ein einfaches, aber mächtiges Konzept, das dir helfen kann, wirtschaftliche Entscheidungen besser zu verstehen. Ob in der Unternehmenswelt oder im täglichen Leben – zu wissen, wie Grenznutzen funktioniert, kann dir helfen, klügere Entscheidungen zu treffen und Ressourcen effizienter zu nutzen.
+Der Grenznutzen ist ein einfaches, aber mächtiges Konzept, das dir helfen kann, wirtschaftliche Entscheidungen besser zu verstehen. Ob in der Unternehmenswelt oder im täglichen Leben, zu wissen, wie Grenznutzen funktioniert, kann dir helfen, klügere Entscheidungen zu treffen und Ressourcen effizienter zu nutzen.
 
 Für Studierende der BWL und VWL ist der Grenznutzen ein zentrales Konzept, das in vielen Bereichen der Wirtschaftstheorie und -praxis eine Rolle spielt. Es hilft zu erklären, warum Menschen bestimmte Entscheidungen treffen und wie Märkte funktionieren. Indem du den Grenznutzen verstehst, wirst du besser in der Lage sein, ökonomische Modelle anzuwenden und reale wirtschaftliche Phänomene zu analysieren.
 
 ## Zusammenfassung
 
-Grenznutzen ist der zusätzliche Nutzen, den eine Person durch den Konsum einer zusätzlichen Einheit eines Gutes erhält. Dieser Nutzen nimmt in der Regel mit jeder zusätzlichen Einheit ab – ein Phänomen, das als Gesetz des abnehmenden Grenznutzens bekannt ist. Das Konzept ist entscheidend für die Preisbildung, das Konsumentenverhalten und die Ressourcenallokation in der Wirtschaft.
+Grenznutzen ist der zusätzliche Nutzen, den eine Person durch den Konsum einer zusätzlichen Einheit eines Gutes erhält. Dieser Nutzen nimmt in der Regel mit jeder zusätzlichen Einheit ab, ein Phänomen, das als Gesetz des abnehmenden Grenznutzens bekannt ist. Das Konzept ist entscheidend für die Preisbildung, das Konsumentenverhalten und die Ressourcenallokation in der Wirtschaft.
 
-Ob beim Einkauf, bei der Entscheidung über Spenden oder beim Management eines Unternehmens – der Grenznutzen beeinflusst viele Entscheidungen im täglichen Leben. Ein tiefes Verständnis dieses Konzepts ist daher unerlässlich für jeden, der in der Wirtschaft tätig ist oder diese studiert.
+Ob beim Einkauf, bei der Entscheidung über Spenden oder beim Management eines Unternehmens, der Grenznutzen beeinflusst viele Entscheidungen im täglichen Leben. Ein tiefes Verständnis dieses Konzepts ist daher unerlässlich für jeden, der in der Wirtschaft tätig ist oder diese studiert.
 
 Den Grenznutzen kannst du in deinem Unternehmen und Marketing auf verschiedene Weise nutzen, um Produkte und Dienstleistungen effektiver zu positionieren und deine Kunden gezielter anzusprechen. Hier sind einige konkrete Ansätze, wie du das Konzept des Grenznutzens anwenden kannst, einschließlich praktischer Beispiele:
 

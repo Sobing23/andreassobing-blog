@@ -46,14 +46,14 @@ Die **On-Page-Optimierung** bezieht sich auf alle Maßnahmen, die direkt auf der
 
 Keyword+Markenname=Optimierter Titel
 
-**Beispiel**: „Nachhaltige Mode für Damen – EcoFashion“
+**Beispiel**: „Nachhaltige Mode für Damen: EcoFashion“
 
 - **URL-Struktur**: Die URL einer Seite sollte kurz und verständlich sein und das Haupt-Keyword enthalten. Beispielsweise: „www.ecofashion.de/nachhaltige-mode-damen“ statt „www.ecofashion.de/produkt12345“.
 - **H1-Überschrift**: Jede Seite sollte eine Hauptüberschrift (H1) haben, die das Haupt-Keyword enthält. Dies zeigt der Suchmaschine, worum es auf der Seite geht.
 
 **Beispiel einer gut optimierten Seite:** Ein Blogpost über „Nachhaltige Mode für Damen“ könnte die folgenden On-Page-Optimierungen haben:
 
-- Titel: „Nachhaltige Mode für Damen – So kleidest du dich umweltbewusst“
+- Titel: „Nachhaltige Mode für Damen: So kleidest du dich umweltbewusst“
 - URL: „www.ecofashion.de/nachhaltige-mode-damen“
 - H1-Überschrift: „Warum nachhaltige Mode für Damen die Zukunft ist“
 - Meta-Beschreibung: „Entdecke die besten Tipps für umweltbewusste Damenmode und finde nachhaltige Kleidung, die gut aussieht und gleichzeitig die Umwelt schützt.“
@@ -79,7 +79,7 @@ Die technische SEO bezieht sich auf die Verbesserung der technischen Aspekte ein
 
 ### Backlinks und Off-Page-SEO
 
-**Off-Page-SEO** bezieht sich auf alle Aktivitäten, die außerhalb der eigenen Website stattfinden und das Ranking in den Suchmaschinen verbessern. Der wichtigste Teil davon sind **Backlinks** – also Links von anderen Websites, die auf deine Seite verweisen. Diese Links zeigen Google, dass deine Seite relevant und vertrauenswürdig ist.
+**Off-Page-SEO** bezieht sich auf alle Aktivitäten, die außerhalb der eigenen Website stattfinden und das Ranking in den Suchmaschinen verbessern. Der wichtigste Teil davon sind **Backlinks**, also Links von anderen Websites, die auf deine Seite verweisen. Diese Links zeigen Google, dass deine Seite relevant und vertrauenswürdig ist.
 
 - **Qualität statt Quantität**: Es ist besser, wenige hochwertige Backlinks von vertrauenswürdigen Seiten zu haben, als viele minderwertige Links. Backlinks von Nachrichtenportalen, Blogs oder großen Websites sind wertvoller.
 - **Gastbeiträge**: Eine Möglichkeit, Backlinks zu erhalten, ist das Schreiben von Gastbeiträgen für andere Blogs oder Websites. In diesen Beiträgen kann auf die eigene Website verlinkt werden.
@@ -95,7 +95,7 @@ Eine SEO-Strategie ist nie abgeschlossen. Nach der Implementierung der Maßnahme
 
 ## Fazit: Eine durchdachte SEO-Strategie als Erfolgsfaktor
 
-Der **Aufbau einer SEO-Strategie** ist ein essenzieller Schritt für jedes Unternehmen, das im digitalen Raum erfolgreich sein will. Durch gezielte Keyword-Recherche, eine saubere On-Page-Optimierung, hochwertigen Content und eine starke technische Basis kann eine Website nachhaltig in den Suchergebnissen steigen. Für BWL- und VWL-Studierende bietet SEO spannende Einblicke in das Zusammenspiel von Marketing und Technologie – ein unverzichtbares Wissen für die Zukunft des Marketings.
+Der **Aufbau einer SEO-Strategie** ist ein essenzieller Schritt für jedes Unternehmen, das im digitalen Raum erfolgreich sein will. Durch gezielte Keyword-Recherche, eine saubere On-Page-Optimierung, hochwertigen Content und eine starke technische Basis kann eine Website nachhaltig in den Suchergebnissen steigen. Für BWL- und VWL-Studierende bietet SEO spannende Einblicke in das Zusammenspiel von Marketing und Technologie, ein unverzichtbares Wissen für die Zukunft des Marketings.
 
 Durch die regelmäßige Analyse und Anpassung der Strategie können Unternehmen langfristig von SEO profitieren und ihre Reichweite stetig vergrößern.
 

@@ -20,7 +20,7 @@ Die Erstellung von visuellen Inhalten kann zeitaufwendig und kostspielig sein, b
 
 ## Wie funktioniert die KI-generierte Bildgenerierung?
 
-Mit Tools wie Chat GPT und Midjourney kannst du einfach eine Textbeschreibung eingeben – sei es eine Szene, ein Charakter oder ein abstraktes Konzept – und die KI generiert daraufhin ein Bild, das deinen Vorstellungen entspricht. Diese Technologie nutzt komplexe Algorithmen, um aus Textbeschreibungen visuelle Darstellungen zu erstellen.
+Mit Tools wie Chat GPT und Midjourney kannst du einfach eine Textbeschreibung eingeben, sei es eine Szene, ein Charakter oder ein abstraktes Konzept und die KI generiert daraufhin ein Bild, das deinen Vorstellungen entspricht. Diese Technologie nutzt komplexe Algorithmen, um aus Textbeschreibungen visuelle Darstellungen zu erstellen.
 
 ### Anwendungsbeispiele im Marketing
 

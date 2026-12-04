@@ -18,6 +18,6 @@ noindex: true
 
 *[John Fitzgerald Kennedy](http://de.wikipedia.org/wiki/John_F._Kennedy "John F Kennedy Wikipedi Definition") war von 1961 bis 1963 der 35. Präsident der Vereinigten Staaten und Mitglied der Demokratischen Partei.*
 
-**"Das Internet wird kein Massenmedium - weil es in seiner Seele keines ist."**
+**"Das Internet wird kein Massenmedium: weil es in seiner Seele keines ist."**
 
 [Matthias Horx](http://de.wikipedia.org/wiki/Matthias_Horx "Matthias Horx Definition Wikipedia") (\*1955) *deutscher Journalist*

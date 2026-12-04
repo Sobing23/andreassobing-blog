@@ -22,7 +22,7 @@ Eine starke Marke steht für mehr als ein Produkt. Sie steht für Vertrauen, Qua
 
 ## 3. Verbessere die Kundenerfahrung
 
-Das Kundenerlebnis umfasst alle Berührungspunkte, die ein Kunde mit deinem Unternehmen hat - von der ersten Interaktion über den Kaufprozess bis hin zum Kundendienst nach dem Kauf. Es ist wichtig, ein positives Erlebnis zu schaffen. Überlege dir, wie du Prozesse vereinfachen und angenehmer gestalten kannst. Dies kann zum Beispiel durch eine benutzerfreundliche Website, einen schnellen und freundlichen Kundenservice oder zusätzliche Dienstleistungen geschehen.
+Das Kundenerlebnis umfasst alle Berührungspunkte, die ein Kunde mit deinem Unternehmen hat, von der ersten Interaktion über den Kaufprozess bis hin zum Kundendienst nach dem Kauf. Es ist wichtig, ein positives Erlebnis zu schaffen. Überlege dir, wie du Prozesse vereinfachen und angenehmer gestalten kannst. Dies kann zum Beispiel durch eine benutzerfreundliche Website, einen schnellen und freundlichen Kundenservice oder zusätzliche Dienstleistungen geschehen.
 
 ## 4. Kundenfeedback nutzen
 

@@ -1,5 +1,5 @@
 ---
-title: "Warum selbständig? - 100 Köpfe verraten es"
+title: "Warum selbständig? 100 Köpfe verraten es"
 slug: "warum-selbstandig-100-kopfe-verraten-es"
 date: 2011-11-24T10:39:57
 updated: 2023-10-04T14:49:39

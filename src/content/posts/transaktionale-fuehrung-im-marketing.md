@@ -2,14 +2,14 @@
 title: "Transaktionale Führung im Marketing"
 slug: "transaktionale-fuehrung-im-marketing"
 date: 2024-01-25T17:08:33
-description: "Transaktionale Führung ist ein Führungsstil, der auf dem Prinzip der Transaktion - Leistung gegen Belohnung - basiert."
+description: "Transaktionale Führung ist ein Führungsstil, der auf dem Prinzip der Transaktion, Leistung gegen Belohnung, basiert."
 image: "/wp-content/uploads/2024/01/thinking-4035982_6401.jpg"
 category: "strategie"
 vgwort: "https://vg01.met.vgwort.de/na/0cf813f072cd4a5f871a75369f7c3351"
 wpId: 6076
 ---
 
-Transaktionale Führung ist ein Führungsstil, der auf dem Prinzip der Transaktion - Leistung gegen Belohnung - basiert. Führungskräfte setzen klare Ziele und bieten Belohnungen für das Erreichen dieser Ziele.
+Transaktionale Führung ist ein Führungsstil, der auf dem Prinzip der Transaktion, Leistung gegen Belohnung, basiert. Führungskräfte setzen klare Ziele und bieten Belohnungen für das Erreichen dieser Ziele.
 
 ## Merkmale der transaktionalen Führung
 

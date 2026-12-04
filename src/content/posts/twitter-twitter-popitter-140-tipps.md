@@ -1,5 +1,5 @@
 ---
-title: "Twitter, Twitter, Popitter - 140 Tipps"
+title: "Twitter, Twitter, Popitter: 140 Tipps"
 slug: "twitter-twitter-popitter-140-tipps"
 date: 2010-01-27T22:54:25
 updated: 2015-03-10T17:16:33

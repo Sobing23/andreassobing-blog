@@ -17,7 +17,7 @@ Die Parkinsonschen Gesetze gehen auf den britischen Historiker und Soziologen Cy
 
 > **„Arbeit dehnt sich in genau dem Maß aus, wie Zeit für ihre Erledigung zur Verfügung steht.“**
 
-Das bedeutet, dass Menschen eine Aufgabe oft nicht effizient erledigen, sondern genau so viel Zeit darauf verwenden, wie ihnen zur Verfügung steht – egal, ob die Aufgabe eigentlich schneller erledigt werden könnte.
+Das bedeutet, dass Menschen eine Aufgabe oft nicht effizient erledigen, sondern genau so viel Zeit darauf verwenden, wie ihnen zur Verfügung steht, egal, ob die Aufgabe eigentlich schneller erledigt werden könnte.
 
 Doch das ist nicht das einzige Parkinsonsche Gesetz. Im Laufe der Zeit wurden mehrere weitere Prinzipien entwickelt, die erklären, warum Bürokratien wachsen, Ressourcen ineffizient genutzt werden und warum manche Unternehmen trotz steigender Gewinne untergehen.
 
@@ -54,7 +54,7 @@ Lösung:
 **„Die Ausgaben steigen immer genau in dem Maß, wie Einkommen oder Budget wachsen.“**
 
 Beispiel:  
-Du bekommst eine Gehaltserhöhung – und plötzlich steigen auch deine Ausgaben für Luxusgüter, größere Wohnungen oder teurere Abos.
+Du bekommst eine Gehaltserhöhung und plötzlich steigen auch deine Ausgaben für Luxusgüter, größere Wohnungen oder teurere Abos.
 
 Lösung:
 
@@ -90,20 +90,20 @@ Lösung:
 
 ## **Wie du die Parkinsonschen Gesetze für dich nutzen kannst**
 
-1. Künstliche Deadlines setzen – Kürzere Fristen erzwingen schnellere Entscheidungen
-2. Priorisieren statt Perfektionismus – Konzentriere dich auf die 20 Prozent der Aufgaben, die 80 Prozent des Ergebnisses bringen
-3. Automatisieren und Delegieren – Nutze Technologie, um repetitive Aufgaben zu reduzieren
-4. Finanzielle Disziplin wahren – Steigende Einnahmen sollten nicht automatisch zu höheren Ausgaben führen
-5. Fokus auf das Wesentliche – Frage dich bei jeder Aufgabe: Bringt sie echten Mehrwert?
+1. Künstliche Deadlines setzen: Kürzere Fristen erzwingen schnellere Entscheidungen
+2. Priorisieren statt Perfektionismus: Konzentriere dich auf die 20 Prozent der Aufgaben, die 80 Prozent des Ergebnisses bringen
+3. Automatisieren und Delegieren: Nutze Technologie, um repetitive Aufgaben zu reduzieren
+4. Finanzielle Disziplin wahren: Steigende Einnahmen sollten nicht automatisch zu höheren Ausgaben führen
+5. Fokus auf das Wesentliche: Frage dich bei jeder Aufgabe: Bringt sie echten Mehrwert?
 
 ## **Fazit: Produktiver Arbeiten mit den Parkinsonschen Gesetzen**
 
-Die Parkinsonschen Gesetze erklären, warum Arbeit oft ineffizient ist – und wie du dem entgegenwirken kannst.
+Die Parkinsonschen Gesetze erklären, warum Arbeit oft ineffizient ist und wie du dem entgegenwirken kannst.
 
 - Reduziere unnötige Bürokratie
 - Arbeite mit künstlichen Deadlines
 - Fokussiere dich auf das Wesentliche
 
-Produktivität beginnt mit der richtigen Denkweise – wende diese Prinzipien an und optimiere deinen Alltag.
+Produktivität beginnt mit der richtigen Denkweise, wende diese Prinzipien an und optimiere deinen Alltag.
 
 Sieh dir auch diesen Beitrag von mir an: [Kopf schlägt Kapital. Die ganz andere Art, ein Unternehmen zu gründen](/kopf-schlagt-kapital-die-ganz-andere-art-ein-unternehmen-zu-grunden/)

@@ -17,7 +17,7 @@ Ein experimentelles Design in der Marktforschung bedeutet, dass Forscher gezielt
 
 ### Beispiel
 
-Ein Unternehmen möchte wissen, ob ein neuer Werbeslogan die Kaufbereitschaft der Kunden erhöht. Mit einem experimentellen Design könnte man zwei Gruppen von Kunden betrachten - eine, die den neuen Slogan sieht, und eine, die den alten Slogan sieht. Anschließend wird verglichen, welche Gruppe mehr Produkte kauft.
+Ein Unternehmen möchte wissen, ob ein neuer Werbeslogan die Kaufbereitschaft der Kunden erhöht. Mit einem experimentellen Design könnte man zwei Gruppen von Kunden betrachten, eine, die den neuen Slogan sieht, und eine, die den alten Slogan sieht. Anschließend wird verglichen, welche Gruppe mehr Produkte kauft.
 
 ## Grundlagen des experimentellen Designs
 
@@ -29,7 +29,7 @@ Ein gutes experimentelles Design besteht aus drei grundlegenden Komponenten:
 
 ### Beispiel:
 
-Wenn der Einfluss der Farbe der Verpackung auf die Kaufentscheidung getestet werden soll, wäre die unabhängige Variable die Farbe der Verpackung und die abhängige Variable die Anzahl der Kunden, die das Produkt kaufen. Alles andere - wie der Preis oder die Verkaufsstelle - bleibt unverändert.
+Wenn der Einfluss der Farbe der Verpackung auf die Kaufentscheidung getestet werden soll, wäre die unabhängige Variable die Farbe der Verpackung und die abhängige Variable die Anzahl der Kunden, die das Produkt kaufen. Alles andere, wie der Preis oder die Verkaufsstelle, bleibt unverändert.
 
 ## Arten des experimentellen Designs
 

@@ -2,14 +2,14 @@
 title: "Einführung in Datenanalysetools: Dein Leitfaden zu SPSS"
 slug: "einfuehrung-in-datenanalysetools-dein-leitfaden-zu-spss"
 date: 2023-08-02T22:58:15
-description: "Hier kommen Datenanalysetools wie SPSS ins Spiel. Aber was ist SPSS, und warum solltest du es lernen? Lass uns das gemeinsam erkunden!"
+description: "Hier kommen Datenanalysetools wie SPSS ins Spiel. Aber was ist SPSS, und warum solltest du es lernen? Lass uns das gemeinsam erkunden."
 image: "/wp-content/uploads/2023/08/business-5475661_6401.jpg"
 category: "ki-tools"
 vgwort: "https://vg05.met.vgwort.de/na/7310fcb374e34660bd95ca88792507ce"
 wpId: 5059
 ---
 
-In der heutigen Geschäftswelt sind Daten das Herzstück vieler Entscheidungen. Ob du in der BWL oder VWL bist, das Verständnis von Daten ist entscheidend. Hier kommen Datenanalysetools wie SPSS ins Spiel. Aber was ist SPSS, und warum solltest du es lernen? Lass uns das gemeinsam erkunden!
+In der heutigen Geschäftswelt sind Daten das Herzstück vieler Entscheidungen. Ob du in der BWL oder VWL bist, das Verständnis von Daten ist entscheidend. Hier kommen Datenanalysetools wie SPSS ins Spiel. Aber was ist SPSS, und warum solltest du es lernen? Lass uns das gemeinsam erkunden.
 
 ### SPSS: Was ist das?
 

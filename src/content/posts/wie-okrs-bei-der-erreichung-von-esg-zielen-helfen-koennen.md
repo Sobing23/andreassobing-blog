@@ -14,7 +14,7 @@ In der heutigen Geschäftswelt sind Umwelt-, Sozial- und Governance-Initiativen 
 
 ## Was sind ESG-Ziele und warum sind sie wichtig?
 
-Unternehmen existieren, um der Gesellschaft zu dienen, und werden dafür mit Gewinnen belohnt. Unsere Gesellschaft ist Teil eines Ökosystems, das aus anderen Gesellschaften und der uns umgebenden Natur besteht. Mit dem kollektiven Wachstum wird immer mehr Wert darauf gelegt, dass Unternehmen den breiteren Stakeholdern unserer Welt dienen - den Menschen und dem Planeten. Die Öffentlichkeit, Regierungen und NGOs üben Druck auf Unternehmensführer aus, ihre Aktivitäten nachhaltiger, ethischer und menschenfreundlicher zu gestalten.
+Unternehmen existieren, um der Gesellschaft zu dienen, und werden dafür mit Gewinnen belohnt. Unsere Gesellschaft ist Teil eines Ökosystems, das aus anderen Gesellschaften und der uns umgebenden Natur besteht. Mit dem kollektiven Wachstum wird immer mehr Wert darauf gelegt, dass Unternehmen den breiteren Stakeholdern unserer Welt dienen, den Menschen und dem Planeten. Die Öffentlichkeit, Regierungen und NGOs üben Druck auf Unternehmensführer aus, ihre Aktivitäten nachhaltiger, ethischer und menschenfreundlicher zu gestalten.
 
 ## Warum OKRs für Unternehmens-ESG-Ziele verwenden?
 

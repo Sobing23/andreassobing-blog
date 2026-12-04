@@ -19,11 +19,11 @@ Kennst Du bereits Bill Campbell? Viele Leute haben noch nie von ihm und vor alle
 
 ## Wer war Bill Campbell?
 
-William Vincent Campbell Jr. (31. August 1940 - 18. April 2016) war ein US-amerikanischer Geschäftsmann und Vorsitzender des Kuratoriums der Columbia University und Vorstandsvorsitzender von Intuit Inc.
+William Vincent Campbell Jr. (31. August 1940 bis 18. April 2016) war ein US-amerikanischer Geschäftsmann und Vorsitzender des Kuratoriums der Columbia University und Vorstandsvorsitzender von Intuit Inc.
 
 Er arbeitete bei J. Walter Thompson, der Werbeagentur, und dann bei Kodak, wo er das europäische Filmgeschäft von Kodak leitete. Er wurde von John Sculley engagiert, wurde Apples Vice President of Marketing und leitete anschließend die Claris-Softwaresparte von Apple. Als Sculley sich weigerte, Claris in ein unabhängiges Unternehmen abzuwickeln, verließen Campbell und ein Großteil der Claris-Führung das Unternehmen. Seit 1997, als Steve Jobs zu Apple zurückkehrte, war Campbell Corporate Director im Board of Directors von Apple.
 
-Bill Campbell half dabei, einige der größten Unternehmen des Silicon Valley aufzubauen - darunter Google, Apple und Intuit - und einen Marktwert von über einer Billion Dollar zu erzielen. Als ehemaliger Footballspieler und -trainer unterrichtete Bill Visionäre wie Larry Page, Sergey Brin, Eric Schmidt, Jonathan Rosenberg und Sundar Pichai bei Google, Steve Jobs bei Apple, Brad Smith bei Intuit, Jeff Bezos bei Amazon, John Donahoe bei eBay, Marissa Mayer bei Yahoo, Dick Costolo bei Twitter und Sheryl Sandberg bei Facebook.
+Bill Campbell half dabei, einige der größten Unternehmen des Silicon Valley aufzubauen, darunter Google, Apple und Intuit und einen Marktwert von über einer Billion Dollar zu erzielen. Als ehemaliger Footballspieler und -trainer unterrichtete Bill Visionäre wie Larry Page, Sergey Brin, Eric Schmidt, Jonathan Rosenberg und Sundar Pichai bei Google, Steve Jobs bei Apple, Brad Smith bei Intuit, Jeff Bezos bei Amazon, John Donahoe bei eBay, Marissa Mayer bei Yahoo, Dick Costolo bei Twitter und Sheryl Sandberg bei Facebook.
 
 ## Das Leadership Playbook
 
@@ -101,7 +101,7 @@ Hören Sie Menschen mit Ihrer vollen und ungeteilten Aufmerksamkeit zu. Überleg
 
 Ein großartiger Chef zu sein, bedeutet zu sagen, was Sie wirklich denken, sodass die Leute wissen, dass es Ihnen wichtig ist. Sei aggressiv und hartnäckig und gib negatives Feedback. Seien Sie unerbittlich ehrlich und offen, koppeln Sie negatives Feedback mit Fürsorge, geben Sie Feedback so schnell wie möglich und geben Sie es privat weiter, wenn das Feedback negativ ist.
 
-**Keine Lücke zwischen Aussagen und Fakten!**
+**Keine Lücke zwischen Aussagen und Fakten**
 
 "Ich weiß es nicht" Wenn Ihnen jemand eine Frage stellt und Sie die Antwort nicht kennen. Sagen Sie ihm, dass Sie es nicht wissen.
 

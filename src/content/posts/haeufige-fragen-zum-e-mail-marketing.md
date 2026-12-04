@@ -28,9 +28,9 @@ Im Gegensatz dazu stehen gekaufte E-Mail-Adressen, die zwar legal erworben wurde
 
 **Optimiere daher deine E-Mail-Adressdatenbank**, indem du sie konsequent um Double-Opt-In-Adressen erweiterst. Das bedeutet, dass die Nutzerinnen und Nutzer aktiv auf einen Link klicken müssen, um den Erhalt des Newsletters zu bestätigen.
 
-## Betreffzeilen: In weniger als 50 Zeichen neugierig machen!
+## Betreffzeilen: In weniger als 50 Zeichen neugierig machen
 
-Die Betreffzeile ist entscheidend dafür, ob deine E-Mail geöffnet wird. Halte sie so kurz und prägnant wie möglich! Im Idealfall sollte sie nicht länger als 50 Zeichen sein.
+Die Betreffzeile ist entscheidend dafür, ob deine E-Mail geöffnet wird. Halte sie so kurz und prägnant wie möglich. Im Idealfall sollte sie nicht länger als 50 Zeichen sein.
 
 Bedenke, dass viele E-Mail-Programme auf Smartphones nur einen Teil der Betreffzeile anzeigen. Die Nutzerinnen und Nutzer sehen unter Umständen nur die ersten 20 Zeichen. Formuliere daher den Anfang deiner Betreffzeile so, dass auch ein Teil davon Interesse weckt.
 
@@ -53,14 +53,14 @@ Bei den Tageszeiten gab es zwei Spitzen: morgens um 6 Uhr und abends zwischen 18
 **Zum Schluss noch drei weitere Tipps zur Optimierung:**
 
 1. Verschicke nicht zu viele Mails pro Woche an einen Empfänger. Je öfter du E-Mails versendest, desto geringer sind die Klickraten deiner Kampagnen. Zweitens: Finde die richtige Balance zwischen Reizüberflutung und Kundenkontaktpunkten.
-2. Mobile first! Gestalte deine E-Mails von Anfang an für die Darstellung auf dem Smartphone. Ein großer Teil der E-Mails wird heute zuerst auf dem Smartphone geöffnet.
+2. Mobile first. Gestalte deine E-Mails von Anfang an für die Darstellung auf dem Smartphone. Ein großer Teil der E-Mails wird heute zuerst auf dem Smartphone geöffnet.
 3. Segmentiere deine E-Mail-Liste. Je relevanter und zielgruppengerechter deine E-Mails sind, desto höher sind die Öffnungsraten.
 
 ## Fazit
 
 E-Mail-Marketing unterliegt vielen Einflussfaktoren. Mit gezielten Tests und kontinuierlicher Optimierung kannst du jedoch sowohl die Öffnungs- als auch die Klickraten deiner Kampagnen steigern.
 
-Wende die Tipps zu Betreffzeilen, Absendern und Versandzeitpunkten an. Ermittle die passende Frequenz für deine Kunden und gestalte die E-Mails zielgruppenspezifisch. So generierst du mehr Conversions über diesen wichtigen Kanal!
+Wende die Tipps zu Betreffzeilen, Absendern und Versandzeitpunkten an. Ermittle die passende Frequenz für deine Kunden und gestalte die E-Mails zielgruppenspezifisch. So generierst du mehr Conversions über diesen wichtigen Kanal.
 
 ## Zusammenfassung E-Mail-Marketing
 

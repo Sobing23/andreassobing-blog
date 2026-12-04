@@ -24,12 +24,12 @@ Hier der vollständige Themenüberblick:
 **eCommerce**
 
 - CRM für Online Shops
-  Warenkorboptimierung - Darauf sollten Sie achten
+  Warenkorboptimierung: Darauf sollten Sie achten
   Usability vs. User Experience
   Interessante Magento-Extensions
   Wie finde ich eine passende Warenwirtschaft?
-  E-Commerce in der Praxis - Erfolgreiche Shopbetreiber im Interview
-  Suchtechnologien für Online-Shops – Ein Marktüberblick
+  E-Commerce in der Praxis: Erfolgreiche Shopbetreiber im Interview
+  Suchtechnologien für Online-Shops: Ein Marktüberblick
   Magento vs. Demandware vs. Hybris
   „Intelligente Shop-Suche: Warum, wie und wozu?“
 
@@ -38,13 +38,13 @@ Hier der vollständige Themenüberblick:
 - Ist Magento sicher?
   Open Source im Praxiseinsatz
   Online-Marketing
-  Google Places – Ein Muss für jeden Seitenbetreiber
-  Online-PR – Der ultimative Marktüberblick
-  Bei Google ist der Bär los - Das Panda Update in Deutschland
+  Google Places: Ein Muss für jeden Seitenbetreiber
+  Online-PR: Der ultimative Marktüberblick
+  Bei Google ist der Bär los: Das Panda Update in Deutschland
   Internationales Social Media
-  SEO-Audit – So funktioniert´s
+  SEO-Audit: So funktioniert´s
   SEO für Online-Videos
-  Corporate Blogging – Top oder Flop?
+  Corporate Blogging, Top oder Flop?
 
 **Mobile**
 

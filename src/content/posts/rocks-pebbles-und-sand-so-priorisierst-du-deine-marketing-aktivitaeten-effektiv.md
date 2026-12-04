@@ -1,5 +1,5 @@
 ---
-title: "Rocks, Pebbles und Sand – So priorisierst du deine Marketing-Aktivitäten effektiv"
+title: "Rocks, Pebbles und Sand: So priorisierst du deine Marketing-Aktivitäten effektiv"
 seoTitle: "Rocks, Pebbles und Sand: Marketing priorisieren"
 slug: "rocks-pebbles-und-sand-so-priorisierst-du-deine-marketing-aktivitaeten-effektiv"
 date: 2024-05-06T12:29:38
@@ -24,7 +24,7 @@ Diese Metapher steht für die Priorisierung deiner Aktivitäten. Stell dir vor, 
 
 ## Priorisierung ist der Schlüssel
 
-Der Trick liegt darin, das Glas so zu füllen, dass alles hineinpasst. Beginne mit den Steinen, füge dann die Kiesel hinzu und lass zum Schluss den Sand durch die Lücken fließen. Wenn du zuerst den Sand einfüllst, bleibt nicht genug Platz für die großen Steine – deine wichtigsten Projekte.
+Der Trick liegt darin, das Glas so zu füllen, dass alles hineinpasst. Beginne mit den Steinen, füge dann die Kiesel hinzu und lass zum Schluss den Sand durch die Lücken fließen. Wenn du zuerst den Sand einfüllst, bleibt nicht genug Platz für die großen Steine, deine wichtigsten Projekte.
 
 ## Beispiele für Rocks (Große, wichtige Projekte)
 

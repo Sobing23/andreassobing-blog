@@ -11,7 +11,7 @@ wpId: 6111
 
 Erfolgreiche internationale Marketingkampagnen: Stell Dir vor, Du könntest mit Deiner Marketingkampagne weltweit für Aufsehen sorgen. Einige Marken haben genau das geschafft. In diesem Artikel werfen wir einen Blick auf erfolgreiche internationale Marketingkampagnen und ziehen wertvolle Lektionen aus ihren Strategien.
 
-## Fallstudie 1: Coca-Cola – „Share a Coke“
+## Fallstudie 1: Coca-Cola: „Share a Coke“
 
 ### Hintergrund
 
@@ -29,7 +29,7 @@ Coca-Cola führte 2011 in Australien die Kampagne „Share a Coke“ ein, bei de
 - Erhöhung des Absatzes nach Jahren rückläufiger Verkäufe
 - Stärkung der Markenbindung
 
-## Fallstudie 2: Spotify – „Wrapped“
+## Fallstudie 2: Spotify: „Wrapped“
 
 ### Hintergrund
 
@@ -47,7 +47,7 @@ Spotify startete seine jährliche „Wrapped“-Kampagne, um Nutzern personalisi
 - Steigerung der Nutzerbindung und -aktivität
 - Positive Markenwahrnehmung
 
-## Fallstudie 3: Nike – „Just Do It“
+## Fallstudie 3: Nike: „Just Do It“
 
 ### Hintergrund
 

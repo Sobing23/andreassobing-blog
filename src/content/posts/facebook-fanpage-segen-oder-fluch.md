@@ -1,5 +1,5 @@
 ---
-title: "Facebook Fanpage - Segen oder Fluch?"
+title: "Facebook Fanpage: Segen oder Fluch?"
 slug: "facebook-fanpage-segen-oder-fluch"
 date: 2012-02-17T15:10:03
 updated: 2023-10-04T13:24:47

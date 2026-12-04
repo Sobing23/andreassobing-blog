@@ -1,5 +1,5 @@
 ---
-title: "Personal Branding Canvas - 9 Elemente für deine erfolgreiche Marke"
+title: "Personal Branding Canvas: 9 Elemente für deine erfolgreiche Marke"
 seoTitle: "Personal Branding Canvas: 9 Elemente für deine Marke"
 slug: "personal-branding-canvas-9-elemente-fuer-deine-erfolgreiche-marke"
 date: 2023-03-28T11:28:46
@@ -41,7 +41,7 @@ Das Personal Branding Canvas besteht aus neun Elementen, die auf einer Seite zus
 - **Botschaft**: Was möchtest du vermitteln? Wie lautet deine Botschaft?
 - **Kanäle**: Über welche Kanäle möchtest du deine Botschaft verbreiten?
 
-<figure><img src="/wp-content/uploads/2023/03/Personal-Branding-Canvas-von-Ibrahim-Evsan-1024x7731-1.png" alt="Personal Branding Canvas" loading="lazy"><figcaption>Personal Branding Canvas – Powered by Ibrahim Evsan PDF Download</figcaption></figure>
+<figure><img src="/wp-content/uploads/2023/03/Personal-Branding-Canvas-von-Ibrahim-Evsan-1024x7731-1.png" alt="Personal Branding Canvas" loading="lazy"><figcaption>Personal Branding Canvas: Powered by Ibrahim Evsan PDF Download</figcaption></figure>
 
 ## Wie kann ich das Personal Branding Canvas verwenden?
 

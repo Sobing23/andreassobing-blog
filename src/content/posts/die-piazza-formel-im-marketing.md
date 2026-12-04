@@ -15,17 +15,17 @@ Die PIAZZA-Formel ist ein umfassendes Framework im Marketing, das darauf abzielt
 
 ## Die Komponenten der PIAZZA-Formel
 
-**P - Purpose (Zweck):** Jede Marketingaktion sollte einen klaren Zweck haben. Was möchtest du erreichen?
+**P, Purpose (Zweck):** Jede Marketingaktion sollte einen klaren Zweck haben. Was möchtest du erreichen?
 
-**I - Interest (Interesse):** Wecke das Interesse deiner Zielgruppe mit ansprechenden und relevanten Inhalten.
+**I, Interest (Interesse):** Wecke das Interesse deiner Zielgruppe mit ansprechenden und relevanten Inhalten.
 
-**A - Attention (Aufmerksamkeit):** Deine Botschaft muss sich abheben und die Aufmerksamkeit deiner Zielgruppe fangen.
+**A, Attention (Aufmerksamkeit):** Deine Botschaft muss sich abheben und die Aufmerksamkeit deiner Zielgruppe fangen.
 
-**Z - Zeal (Eifer):** Erzeuge Begeisterung und Eifer für dein Angebot.
+**Z, Zeal (Eifer):** Erzeuge Begeisterung und Eifer für dein Angebot.
 
-**Z - Zest (Leidenschaft):** Zeige Leidenschaft für deine Marke und deine Produkte, um eine emotionale Verbindung aufzubauen.
+**Z, Zest (Leidenschaft):** Zeige Leidenschaft für deine Marke und deine Produkte, um eine emotionale Verbindung aufzubauen.
 
-**A - Action (Aktion):** Fordere deine Zielgruppe auf, eine spezifische Aktion durchzuführen.
+**A, Action (Aktion):** Fordere deine Zielgruppe auf, eine spezifische Aktion durchzuführen.
 
 ## Anwendung der PIAZZA-Formel
 

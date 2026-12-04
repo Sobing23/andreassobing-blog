@@ -124,4 +124,4 @@ Viele erfolgreiche Marken nutzen das Brand Holosphere Model oder ähnliche Ansä
 
 Das Brand Holosphere Model bietet dir eine umfassende Methode zur Analyse und Verwaltung deiner Marke. Indem du alle Elemente des Modells berücksichtigst, kannst du eine starke, konsistente und flexible Markenstrategie entwickeln. Nutze diesen Leitfaden, um das Brand Holosphere Model erfolgreich in deinem Unternehmen anzuwenden und deine Marke langfristig zu stärken.
 
-Sieh dir auch folgenden Beitrag von mir an: [Personal Branding Canvas – 9 Elemente für deine erfolgreiche Marke](/personal-branding-canvas-9-elemente-fuer-deine-erfolgreiche-marke/)
+Sieh dir auch folgenden Beitrag von mir an: [Personal Branding Canvas: 9 Elemente für deine erfolgreiche Marke](/personal-branding-canvas-9-elemente-fuer-deine-erfolgreiche-marke/)

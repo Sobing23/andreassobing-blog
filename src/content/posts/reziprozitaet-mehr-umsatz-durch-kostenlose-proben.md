@@ -1,6 +1,6 @@
 ---
-title: "Reziprozität - Mehr Umsatz durch kostenlose Proben"
-seoTitle: "Reziprozität - Mehr Umsatz durch kostenlose Proben"
+title: "Reziprozität: Mehr Umsatz durch kostenlose Proben"
+seoTitle: "Reziprozität: Mehr Umsatz durch kostenlose Proben"
 slug: "reziprozitaet-mehr-umsatz-durch-kostenlose-proben"
 date: 2015-03-24T17:36:48
 updated: 2026-10-10T12:00:00
@@ -11,7 +11,7 @@ vgwort: "https://vg06.met.vgwort.de/na/a6094d2c96ed4584a28c6fef8f23462a"
 wpId: 1355
 ---
 
-<figure><img src="/wp-content/uploads/2015/03/reciprocity31.jpg" alt="Reziprozität - Mehr Umsatz durch kostenlose Proben" loading="lazy"><figcaption>Reziprozität (Quelle: danpontefract.com)</figcaption></figure>
+<figure><img src="/wp-content/uploads/2015/03/reciprocity31.jpg" alt="Reziprozität: Mehr Umsatz durch kostenlose Proben" loading="lazy"><figcaption>Reziprozität (Quelle: danpontefract.com)</figcaption></figure>
 
 Mein Lieblingsbegriff zur Umsatzsteigerung ist eindeutig [Reziprozität.](http://de.wikipedia.org/wiki/Reziprozit%C3%A4t_%28Soziologie%29 "Reziprozität Wikipedia Definition") In der Soziologie bedeutet der Begriff **Reziprozität** *Gegenseitigkeit* (auch *Prinzip der Gegenseitigkeit* genannt) und stellt ein Grundprinzip menschlichen Handelns dar. Aber wie genau funktioniert das? Es müssen nicht immer Rabattaktionen sein: Mit psychologischen Beeinflussungstechniken, wie dem Reziprozitätsprinzip, können Kunden aktiviert und Verkäufe stimuliert werden.
 
@@ -29,7 +29,7 @@ Wichtig ist, dass man das "Geschenk" wirklich kostenlos verteilt und diese an m�
 - Probierstände z.B. in Einkaufsmärkten oder auf Wochenmärkten
 - Präsente als Beileger in Postsendungen wie z.B. Aufkleber, Postkarten, etc.
 
-Hat der Kunde erst einmal probiert, empfindet er eine gewisse Verpflichtung, sich für dieses „Geschenk“ zu revanchieren – und kauft das Produkt.
+Hat der Kunde erst einmal probiert, empfindet er eine gewisse Verpflichtung, sich für dieses „Geschenk“ zu revanchieren und kauft das Produkt.
 Daher: **Beschenkt Eure Kunden. Es wird sich lohnen.**
 
 Erhöhe die Kundenzufriedenheit mit dem [Kano Modell](/erhoehe-die-kundenzufriedenheit-mit-dem-kano-modell/).

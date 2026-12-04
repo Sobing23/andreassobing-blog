@@ -45,9 +45,9 @@ Diese Art von Feedback ist überaus wertvoll und spiegelt womöglich die Ansicht
 
 Mitarbeitern sollte die Möglichkeit gegeben werden etwas aus Ihrem Unternehmen zu berichten. Jedoch müssen intern bestimmte Verhaltensregeln definiert werden (Do´s and Dont´s).
 
-**7. Twittern!**
+**7. Twittern**
 
-Umständliche Freigabeprozesse wurden entbürokratisiert oder ganz entfernt. Auch über den Stellenwert von Kritik und unliebsamen Aussagen über das Unternehmen – was einem früher oder später begegnen wird – ist man sich bewusst und stellt sicher, dass Feedback die verantwortlichen Personen/Abteilungen erreicht.
+Umständliche Freigabeprozesse wurden entbürokratisiert oder ganz entfernt. Auch über den Stellenwert von Kritik und unliebsamen Aussagen über das Unternehmen, was einem früher oder später begegnen wird, ist man sich bewusst und stellt sicher, dass Feedback die verantwortlichen Personen/Abteilungen erreicht.
 
 Prima, dann kann nun der Twitter-Account dafür genutzt werden, regelmäßig Informationen aus dem Unternehmen zu veröffentlichen, auf Fragen einzugehen oder mit Usern in Kontakt zu treten, die sich unzufrieden geäußert haben.
 

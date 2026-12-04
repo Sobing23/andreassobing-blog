@@ -10,7 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/f50d1bf4107b4b8bb106efffec4a83f5"
 wpId: 4385
 ---
 
-Das PIE Framework ist eine Methode, die Unternehmen bei der Priorisierung von Optimierungs- und Testideen unterstützt. Es basiert auf drei Faktoren - Potential, Importance und Ease - und verwendet eine einfache Formel, um die Priorität jeder Idee zu bewerten.
+Das PIE Framework ist eine Methode, die Unternehmen bei der Priorisierung von Optimierungs- und Testideen unterstützt. Es basiert auf drei Faktoren, Potential, Importance und Ease und verwendet eine einfache Formel, um die Priorität jeder Idee zu bewerten.
 
 ## Was ist das PIE Framework?
 

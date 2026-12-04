@@ -3,7 +3,7 @@ title: "Kognitive Verzerrungen: Dein Schlüssel zum Kundenhirn"
 slug: "kognitive-verzerrungen-dein-schluessel-zum-kundenhirn"
 date: 2026-03-03T21:41:03
 updated: 2026-03-05T10:36:02
-description: "Nutze kognitive Verzerrungen für dein Marketing! Erfahre, wie Bias menschliche Entscheidungen steuern und wie du sie einsetzt."
+description: "Nutze kognitive Verzerrungen für dein Marketing. Erfahre, wie Bias menschliche Entscheidungen steuern und wie du sie einsetzt."
 image: "/wp-content/uploads/2026/03/franganillo-ai-generated-8475824_6401.jpg"
 category: "psychologie"
 vgwort: "https://vg09.met.vgwort.de/na/7ffb8f283fc945718fabccadacc76fe8"
@@ -14,9 +14,9 @@ Hast du dich jemals gefragt, warum wir oft unlogische Kaufentscheidungen treffen
 
 ## Was sind kognitive Verzerrungen eigentlich?
 
-Kognitive Verzerrungen (englisch: "Cognitive Biases") sind systematische fehlerhafte Neigungen beim Wahrnehmen, Erinnern, Denken und Urteilen. Sie entstehen, weil unser Gehirn versucht, Energie zu sparen. Anstatt jede Information logisch und tiefgreifend zu analysieren, nutzt es Heuristiken – also mentale Abkürzungen.
+Kognitive Verzerrungen (englisch: "Cognitive Biases") sind systematische fehlerhafte Neigungen beim Wahrnehmen, Erinnern, Denken und Urteilen. Sie entstehen, weil unser Gehirn versucht, Energie zu sparen. Anstatt jede Information logisch und tiefgreifend zu analysieren, nutzt es Heuristiken, also mentale Abkürzungen.
 
-Die Entdeckung dieser Phänomene verdanken wir vor allem den Psychologen Daniel Kahneman und Amos Tversky. Kahneman erhielt 2002 den Nobelpreis für Wirtschaftswissenschaften, da er bewies, dass der "Homo Oeconomicus" – der rein rational handelnde Mensch – in der Realität nicht existiert.
+Die Entdeckung dieser Phänomene verdanken wir vor allem den Psychologen Daniel Kahneman und Amos Tversky. Kahneman erhielt 2002 den Nobelpreis für Wirtschaftswissenschaften, da er bewies, dass der "Homo Oeconomicus", der rein rational handelnde Mensch, in der Realität nicht existiert.
 
 ## Warum sind diese Effekte für Marketer so wertvoll?
 
@@ -63,7 +63,7 @@ Die Verfügbarkeitsheuristik führt dazu, dass wir Ereignisse für wahrscheinlic
 
 ## Warum ist ethisches Marketing trotz Biases wichtig?
 
-Kognitive Verzerrungen zu kennen bedeutet auch Verantwortung. In der BWL sprechen wir oft von "Nudging" – einem sanften Stupser in die richtige Richtung. Du solltest diese Werkzeuge nutzen, um dem Kunden die Entscheidung für ein wirklich gutes Produkt zu erleichtern, nicht um ihn zu täuschen. Langfristige Markenbindung entsteht nur durch Vertrauen, nicht durch Manipulation.
+Kognitive Verzerrungen zu kennen bedeutet auch Verantwortung. In der BWL sprechen wir oft von "Nudging", einem sanften Stupser in die richtige Richtung. Du solltest diese Werkzeuge nutzen, um dem Kunden die Entscheidung für ein wirklich gutes Produkt zu erleichtern, nicht um ihn zu täuschen. Langfristige Markenbindung entsteht nur durch Vertrauen, nicht durch Manipulation.
 
 ## Fazit: Psychologie trifft auf Wirtschaft
 

@@ -39,6 +39,6 @@ Wie kannst du diese Erkenntnisse nun anwenden?
 
 ## Schlussfolgerung
 
-Die Yerkes-Dodson-Kurve gibt uns einen wertvollen Einblick in die Beziehung zwischen Stress und Leistung. Sie erinnert uns daran, dass ein bisschen Stress gut sein kann, aber zu viel Stress kontraproduktiv ist. Wenn du diese Erkenntnisse in deinem Alltag anwendest, kannst du nicht nur produktiver werden, sondern auch dein Wohlbefinden steigern. Wo stehst du also auf der Kurve? Es ist Zeit, es herauszufinden und deinen optimalen Stresspunkt zu erreichen!
+Die Yerkes-Dodson-Kurve gibt uns einen wertvollen Einblick in die Beziehung zwischen Stress und Leistung. Sie erinnert uns daran, dass ein bisschen Stress gut sein kann, aber zu viel Stress kontraproduktiv ist. Wenn du diese Erkenntnisse in deinem Alltag anwendest, kannst du nicht nur produktiver werden, sondern auch dein Wohlbefinden steigern. Wo stehst du also auf der Kurve? Es ist Zeit, es herauszufinden und deinen optimalen Stresspunkt zu erreichen.
 
 Kennst du bereits die geniale Methode des [Business-Model-Canvas](/die-geniale-methode-des-business-model-canvas/)?

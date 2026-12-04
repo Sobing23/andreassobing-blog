@@ -10,7 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/1d0f19477f754c92819bd6f4dfd114df"
 wpId: 6953
 ---
 
-Loop Marketing ersetzt den Funnel durch Wachstumsschleifen. Lerne Arten, Formeln, KPIs, Beispiele und ein Q&A – für planbares, selbstverstärkendes Wachstum.
+Loop Marketing ersetzt den Funnel durch Wachstumsschleifen. Lerne Arten, Formeln, KPIs, Beispiele und ein Q&A, für planbares, selbstverstärkendes Wachstum.
 
 ## Einleitung: Warum Loop Marketing heute gewinnt
 
@@ -163,7 +163,7 @@ Zu viele Loops parallel, vage Contribution, Incentive-Inflation, fehlende Messpu
 **Wie überzeuge ich Stakeholder?**  
 Zeige ein kleines **Before/After**: k, T und CLV/CAC vor und nach einer Loop-Änderung. Visualisiere den Kreislauf in einem einfachen Diagramm.
 
-## Häufige Fehler – und schnelle Gegenmittel
+## Häufige Fehler und schnelle Gegenmittel
 
 - **Zu breite Contribution.** → Eine Aktion definieren.
 - **Kein Signal im Value Moment.** → Micro-Success sichtbar machen.
@@ -187,8 +187,8 @@ Zeige ein kleines **Before/After**: k, T und CLV/CAC vor und nach einer Loop-Än
 
 ## Quellen
 
-- [Andrew Chen – *The Cold Start Problem*](https://andrewchen.com)
-- [Brian Balfour – Growth Loops Essays](https://brianbalfour.com)
-- [Casey Winters – Notes on Sustainable Growth](https://caseyaccidental.com)
-- [Lenny Rachitsky – Loops vs. Funnels](https://www.lennysnewsletter.com)
-- [Harvard Business Review – Viral Coefficients & Network Effects](https://hbr.org)
+- [Andrew Chen: *The Cold Start Problem*](https://andrewchen.com)
+- [Brian Balfour: Growth Loops Essays](https://brianbalfour.com)
+- [Casey Winters: Notes on Sustainable Growth](https://caseyaccidental.com)
+- [Lenny Rachitsky: Loops vs. Funnels](https://www.lennysnewsletter.com)
+- [Harvard Business Review: Viral Coefficients & Network Effects](https://hbr.org)

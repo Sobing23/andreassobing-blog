@@ -24,7 +24,7 @@ Hervorzuheben sind hier die Bereiche mobiler Preisvergleich und Produktinformati
 
 Eine **Semantische Suchmaschine** ist eine Suchmaschine, die natürliche Sprache als Eingabe akzeptiert und versucht die Semantik einer Frage zu erfassen. Anschließend sucht sie in ihrem Datenbestand nach passenden Antworten. Idealerweise besteht die Antwort dabei aus einzelnen Aussagen statt ganzen Dokumenten, wie bei an Stichworten orientierten Suchmaschinen üblich.
 
-Stephen Wolframs [“Computational Knowledge Engine” WolframAlpha](http://www.wolframalpha.com/ "Wolfram/Alpha Homepage") ist ab jetzt online verfügbar - allerdings noch nicht ganz ausgereift.
+Stephen Wolframs [“Computational Knowledge Engine” WolframAlpha](http://www.wolframalpha.com/ "Wolfram/Alpha Homepage") ist ab jetzt online verfügbar, allerdings noch nicht ganz ausgereift.
 
 [3.) Mobiles Internet](http://de.wikipedia.org/wiki/Mobiles_Internet "Definition Mobiles Internet")
 

@@ -36,13 +36,13 @@ Heute geht es einmal um das Thema Storytelling und ein klasse TED Video zu dem T
 2. Eine (sympathische) Hauptfigur.
 3. Einen Spannungsbogen durch Ziele und Hindernisse, die die Hauptfigur überwinden muss.
 4. Eine erkennbare Entwicklung (Vorher-Nachher-Effekt).
-5. Und ein auf das eigene Leben anwendbares Fazit – die Moral von der Geschichte.
+5. Und ein auf das eigene Leben anwendbares Fazit, die Moral von der Geschichte.
 
 (Quelle [karrierebibel](http://karrierebibel.de/ "karrierebibel"))
 
 Und zum Ende das grandiose [TED TALK Video](http://www.ted.com/topics/storytelling "TED TALK Storytelling") bei [TED Ideas worth spreading](http://www.ted.com/ "TED.com"). The clues to a great story
 
-Filmmaker [Andrew Stanton](http://de.wikipedia.org/wiki/Andrew_Stanton "Andrew_Stanton") ("Toy Story," "WALL-E") shares what he knows about storytelling -- starting at the end and working back to the beginning. (Quelle ted.com)
+Filmmaker [Andrew Stanton](http://de.wikipedia.org/wiki/Andrew_Stanton "Andrew_Stanton") ("Toy Story," "WALL-E") shares what he knows about storytelling, starting at the end and working back to the beginning. (Quelle ted.com)
 "Don't give [the audience] four; give them two plus two.” (Andrew Stanton)
 
 <div class="video" data-provider="youtube" data-id="fWfq6OE6Z34"></div>

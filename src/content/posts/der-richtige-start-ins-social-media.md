@@ -24,7 +24,7 @@ Social-Media wird heute immer wichtiger. Durch meist kostengünstige Nutzung ist
 
 Weitere Social Media Themen:
 
-#### [Twitter, Twitter, Popitter – 140 Tipps](../twitter-twitter-popitter-140-tipps/467/ "Permanent-Link zu Twitter, Twitter, Popitter – 140 Tipps")
+#### [Twitter, Twitter, Popitter: 140 Tipps](../twitter-twitter-popitter-140-tipps/467/ "Permanent-Link zu Twitter, Twitter, Popitter: 140 Tipps")
 
 #### [Best Practise Facebook Marketing](../best-practise-facebook-marketing/418/ "Permanent-Link zu Best Practise Facebook Marketing")
 

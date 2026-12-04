@@ -76,8 +76,8 @@ Mehr Informationen zu diesem Thema erhältst du bei [Harvard Business Review](ht
 
 | Dimension | Beschreibung | Beispiel |
 | --- | --- | --- |
-| Deprivation-Sensitivität | Reaktion auf Informationslücken und Ungewissheit | "Ich muss sofort wissen, wie das funktioniert!" |
-| Interessenbreite | Breite der Interessen | "Mich interessiert einfach alles!" |
+| Deprivation-Sensitivität | Reaktion auf Informationslücken und Ungewissheit | "Ich muss sofort wissen, wie das funktioniert." |
+| Interessenbreite | Breite der Interessen | "Mich interessiert einfach alles." |
 | Suchverhalten | Suche nach neuen Informationen | "Ich lese ständig Bücher und Artikel." |
 | Gedankenoffenheit | Offenheit gegenüber neuen Ideen | "Ich bin immer offen für neue Perspektiven." |
 | Thrill-Seeking | Bereitschaft, Risiken einzugehen | "Ich liebe Abenteuer und Herausforderungen." |

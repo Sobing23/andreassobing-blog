@@ -61,7 +61,7 @@ Dank dieser Struktur findest du schnell und unkompliziert den richtigen GPT für
 
 ## Abschluss
 
-Nutze die Macht der künstlichen Intelligenz, um deine tägliche Arbeit mit Google Produkten zu optimieren. Mit der von mir zusammengestellten Tabelle hast du schnell und unkompliziert Zugriff auf die besten GPTs, die speziell für die Verbesserung der Google Dienste entwickelt wurden. Viel Spaß beim Ausprobieren und Optimieren! Danke für deine Zeit und bis zum nächsten Mal!
+Nutze die Macht der künstlichen Intelligenz, um deine tägliche Arbeit mit Google Produkten zu optimieren. Mit der von mir zusammengestellten Tabelle hast du schnell und unkompliziert Zugriff auf die besten GPTs, die speziell für die Verbesserung der Google Dienste entwickelt wurden. Viel Spaß beim Ausprobieren und Optimieren. Danke für deine Zeit und bis zum nächsten Mal.
 
 Sieh dir auch diesen Artikel von mir an: [Bildbearbeitung mit DALLE in ChatGPT](/bildbearbeitung-mit-dalle-in-chatgpt/)
 

@@ -81,6 +81,6 @@ Nutze kurze Formate wie Blogposts oder prägnante Artikel. Diese Formate zwingen
 | Sicheren Raum für Ideen schaffen | Etabliere ein festes Outlet für deine kreativen Arbeiten | Blog, Newsletter oder Projekte |
 | Kurze Formate nutzen | Nutze prägnante und kurze Artikel | Sechs-Wort-Geschichte |
 
-Indem du diese Tipps von Seth Godin in deine Blogposts integrierst, kannst du deine Leser fesseln, deine Botschaft klar und effektiv kommunizieren und eine loyale Leserschaft aufbauen. Viel Erfolg beim Schreiben!
+Indem du diese Tipps von Seth Godin in deine Blogposts integrierst, kannst du deine Leser fesseln, deine Botschaft klar und effektiv kommunizieren und eine loyale Leserschaft aufbauen. Viel Erfolg beim Schreiben.
 
 Sieh dir auch diesen Beitrag von mir an: [Der Turbo für deine Kommunikation: Das FUEL Coaching Modell](/der-turbo-fuer-deine-kommunikation-das-fuel-coaching-modell/)

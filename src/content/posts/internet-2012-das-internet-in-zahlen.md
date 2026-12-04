@@ -1,5 +1,5 @@
 ---
-title: "Internet 2012 - Das Internet in Zahlen"
+title: "Internet 2012: Das Internet in Zahlen"
 slug: "internet-2012-das-internet-in-zahlen"
 date: 2012-12-23T07:34:41
 updated: 2017-11-07T11:42:01

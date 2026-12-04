@@ -15,7 +15,7 @@ Es ist wichtig, Produkte schnell auf den Markt zu bringen und gleichzeitig siche
 
 ## Was ist ein Walking Skeleton?
 
-Ein Walking Skeleton ist eine minimalistische Version eines Softwareprodukts, die die Grundfunktionalitäten enthält und es ermöglicht, von Anfang an durch alle Ebenen - von der Benutzeroberfläche bis zur Datenbank - zu arbeiten. Es ist mehr als ein Prototyp: Es ist ein funktionierendes Stück Software, das die Grundlage für die weitere Entwicklung bildet.
+Ein Walking Skeleton ist eine minimalistische Version eines Softwareprodukts, die die Grundfunktionalitäten enthält und es ermöglicht, von Anfang an durch alle Ebenen, von der Benutzeroberfläche bis zur Datenbank, zu arbeiten. Es ist mehr als ein Prototyp: Es ist ein funktionierendes Stück Software, das die Grundlage für die weitere Entwicklung bildet.
 
 ## Video zu Walking Skeleton
 
@@ -31,7 +31,7 @@ Ein Walking Skeleton ist eine minimalistische Version eines Softwareprodukts, di
 ## Wie implementiert man einen Walking Skeleton?
 
 1. Definiere die Kernfunktionen: Bestimme zunächst, welche Funktionen dein Produkt unbedingt benötigt. Diese Funktionen sollten die Basis deines Walking Skeletons bilden.
-   Entwickle eine durchgängige Architektur: Stelle sicher, dass dein Walking Skeleton auf allen Systemebenen funktioniert - von der Datenbank bis zur Benutzeroberfläche.
+   Entwickle eine durchgängige Architektur: Stelle sicher, dass dein Walking Skeleton auf allen Systemebenen funktioniert, von der Datenbank bis zur Benutzeroberfläche.
 2. Implementiere und teste früh: Sobald das grundlegende Skelett steht, beginne sofort mit dem Testen. Nutze das Feedback für kontinuierliche Verbesserungen.
 3. Iteriere auf Basis des Feedbacks: Nutze das Feedback von Nutzern und Stakeholdern, um das Skelett zu erweitern und zu verfeinern.
 

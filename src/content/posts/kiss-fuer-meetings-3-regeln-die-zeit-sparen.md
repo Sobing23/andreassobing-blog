@@ -14,7 +14,7 @@ KISS für Meetings: Mit drei einfachen Regeln kürzt du Besprechungen radikal, t
 
 ## Einleitung: Weniger reden, mehr bewegen
 
-KISS für Meetings hilft dir, Zeit zu sparen und Ergebnisse zu liefern. Du hältst Besprechungen schlank, zielgerichtet und messbar. So entsteht Fokus statt Meeting-Müdigkeit – und du schaffst mehr in weniger Zeit.
+KISS für Meetings hilft dir, Zeit zu sparen und Ergebnisse zu liefern. Du hältst Besprechungen schlank, zielgerichtet und messbar. So entsteht Fokus statt Meeting-Müdigkeit und du schaffst mehr in weniger Zeit.
 
 ## Video zu KISS für Meetings
 
@@ -22,7 +22,7 @@ KISS für Meetings hilft dir, Zeit zu sparen und Ergebnisse zu liefern. Du hält
 
 ## KISS: Ursprung, Bedeutung und warum es wirkt
 
-KISS steht für **Keep it simple, stupid** – oft auch **Keep it short and simple**. Die Idee wurde in den 1960er Jahren populär, u. a. im Umfeld der US-Navy und durch den Luftfahrt-Ingenieur **Kelly Johnson** (Lockheed „Skunk Works“). Der Kern: Systeme funktionieren besser, wenn sie **einfach** bleiben. Das gilt auch für Meetings. Je leichter die Struktur, desto geringer die Reibung, desto schneller die Entscheidung.
+KISS steht für **Keep it simple, stupid**, oft auch **Keep it short and simple**. Die Idee wurde in den 1960er Jahren populär, u. a. im Umfeld der US-Navy und durch den Luftfahrt-Ingenieur **Kelly Johnson** (Lockheed „Skunk Works“). Der Kern: Systeme funktionieren besser, wenn sie **einfach** bleiben. Das gilt auch für Meetings. Je leichter die Struktur, desto geringer die Reibung, desto schneller die Entscheidung.
 
 **Warum KISS in Meetings so stark ist:**
 
@@ -47,7 +47,7 @@ Formuliere **einen** Zweck und **ein** gewünschtes Ergebnis. Teile beides **vor
 - **Agenda (max. 3 Punkte):** Status, Daten, Entscheidung.
 - **DRI (verantwortliche Person):** Eine Person moderiert und entscheidet, falls nötig.
 
-**Mini-Check:** Kannst du das Ergebnis in einem Satz aufschreiben? Wenn nicht, kein Meeting – erst klären.
+**Mini-Check:** Kannst du das Ergebnis in einem Satz aufschreiben? Wenn nicht, kein Meeting, erst klären.
 
 ### Regel 2: **Kleine Runde, kurzer Slot**
 
@@ -55,7 +55,7 @@ Weniger Menschen. Kürzere Zeit. Höherer Output.
 
 - **Besetzung:** Nur Beitragende + Entscheider:in.
 - **[Two-Pizza-Regel](/zwei-pizza-regel-der-schluessel-zu-effektiven-teammeetings/):** So klein, dass zwei Pizzen reichen.
-- **Timeboxing:** 15–30 Minuten Standard; 45 Minuten Ausnahme.
+- **Timeboxing:** 15 bis 30 Minuten Standard; 45 Minuten Ausnahme.
 - **Redezeit-Timer:** Wer spricht, startet den Timer (max. 90 Sekunden am Stück).
 - **Parkliste:** Alles Off-Topic landet auf einer Liste und wird später asynchron gelöst.
 
@@ -67,7 +67,7 @@ Ein Meeting ohne Entscheidung ist nur ein Gespräch.
 
 - **Decision Log:** 1 Satz pro Entscheidung, inkl. Datum und Owner.
 - **Action Items:** Jede Aufgabe mit *Owner* und *Fälligkeitsdatum*.
-- **ROTI-Abfrage (1–5):** Return on Time Invested am Ende.
+- **ROTI-Abfrage (1 bis 5):** Return on Time Invested am Ende.
 - **Asynchrone Nachbereitung:** Summary im Kanal, Dokument verlinken.
 - **Follow-up-Slot:** 10 Minuten in einer Woche, nur falls nötig.
 
@@ -143,7 +143,7 @@ Wähle Werkzeuge, die Reibung **vermeiden**, nicht erhöhen.
 Kosten: 0,33 Std × (80 €+60 €+60 €) = 66 €.  
 Potenzial: +0,4 pp CR → +50 Leads/Monat. **Meeting lohnt sich.**
 
-## Häufige Anti-Patterns – und die KISS-Gegenmaßnahme
+## Häufige Anti-Patterns und die KISS-Gegenmaßnahme
 
 - **„Status-Update-Marathon“** → Asynchron per Schrift oder Kurzvideo.
 - **Zu viele Teilnehmende** → Rollen prüfen; Nur Beitragende + Entscheider.
@@ -164,7 +164,7 @@ Regel 1 zitieren, Timer zeigen und höflich auf Parkliste verweisen.
 
 ## Fazit: KISS für Meetings macht dich schneller
 
-KISS für Meetings spart Zeit, Nerven und Budget. Mit **Zweck & Ergebnis**, **kleiner Runde & kurzer Zeit** und **klaren Entscheidungen** drehst du an den größten Hebeln. Fang heute an, tracke ROTI und Kosten, und verbessere jede Woche einen Punkt. So wird KISS für Meetings zum einfachen Ritual – und dein Team gewinnt echte Arbeitszeit zurück.
+KISS für Meetings spart Zeit, Nerven und Budget. Mit **Zweck & Ergebnis**, **kleiner Runde & kurzer Zeit** und **klaren Entscheidungen** drehst du an den größten Hebeln. Fang heute an, tracke ROTI und Kosten, und verbessere jede Woche einen Punkt. So wird KISS für Meetings zum einfachen Ritual und dein Team gewinnt echte Arbeitszeit zurück.
 
 ## Quellen & weiterführende Links
 

@@ -137,7 +137,7 @@ Nutze diese Mini-Checkliste, bevor du die Vision „final“ nennst:
 | Bereich | Kurz gesagt | Was du jetzt tust |
 | --- | --- | --- |
 | Produktvision | Kompass für Kundennutzen und Richtung | Vision in einem Satz erklärbar machen |
-| Workshop | Gemeinsam ist stärker als „Chef-Vision“ | Schritt 1–3 vorbereiten, Schritt 4–6 verankern |
+| Workshop | Gemeinsam ist stärker als „Chef-Vision“ | Schritt 1 bis 3 vorbereiten, Schritt 4 bis 6 verankern |
 | Tools | Board für Inhalt, Statement für Kommunikation | Board ausfüllen, danach Statement formulieren |
 | Qualität | Konkret, kundenzentriert, entscheidungsfähig | Floskeln streichen, Kriterien prüfen |
 | Umsetzung | Vision muss in Roadmap und Routine leben | Reviews, Ziele und Prioritäten daran ausrichten |

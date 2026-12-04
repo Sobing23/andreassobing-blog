@@ -23,7 +23,7 @@ Die moderne Organisationspsychologie beschäftigt sich intensiv mit diesem wicht
 
 In der Organisationspsychologie existiert für diesen Zustand eine bekannte mathematische Gleichung. Der US-amerikanische Professor Ivan Steiner entwickelte diese logische Formel im Jahr 1972. Sie berechnet die tatsächliche Leistung einer Arbeitsgruppe im Betrieb. Du kannst die Formel ganz einfach kopieren und für deine Analysen nutzen.
 
-Tatsaechliche Produktivitaet = Potenzielle Produktivitaet - Prozessverluste
+Tatsaechliche Produktivitaet = Potenzielle Produktivitaet − Prozessverluste
 
 Die potenziell mögliche Leistung hängt von den Fähigkeiten der Einzelpersonen ab. Die tatsächliche Leistung sinkt jedoch oft durch Reibungsverluste in der Gruppe. Schlechte Kommunikation ist eine häufige Ursache für diese teuren Verluste. Ein starker Teamgeist reduziert Missverständnisse und interne Konflikte im Team. Dadurch arbeitet deine Belegschaft viel näher am theoretischen Maximum des Betriebs. Eine gelebte Kultur minimiert diese Verluste im Alltag spürbar.
 

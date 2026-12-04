@@ -13,7 +13,7 @@ Heute wollen wir uns mit einem Thema Formularoptimierung beschäftigen, das auf 
 
 ## Weniger ist mehr: Überflüssige Felder vermeiden
 
-Jedes zusätzliche Feld in deinem Formular ist eine weitere Hürde für deine Kunden. Stell dir vor, du bist ein Hochspringer. Jede zusätzliche Latte, die du überspringen musst, erhöht die Wahrscheinlichkeit, dass du scheiterst. Genauso verhält es sich mit Formularfeldern. Frage also nur nach den unbedingt notwendigen Informationen. Deine Kundinnen und Kunden werden es dir danken!
+Jedes zusätzliche Feld in deinem Formular ist eine weitere Hürde für deine Kunden. Stell dir vor, du bist ein Hochspringer. Jede zusätzliche Latte, die du überspringen musst, erhöht die Wahrscheinlichkeit, dass du scheiterst. Genauso verhält es sich mit Formularfeldern. Frage also nur nach den unbedingt notwendigen Informationen. Deine Kundinnen und Kunden werden es dir danken.
 
 ## Gib Feedback: Nutze die Inline-Validierung
 
@@ -33,7 +33,7 @@ Die Call-to-Action-Schaltflächen sind das Herzstück des Formulars. Sie sollten
 
 ## Baue Vertrauen auf: Verwende vertrauensbildende Elemente
 
-Vertrauen ist die Grundlage jeder guten Beziehung - auch in der Geschäftswelt. Nutze Testimonials, Kundenbewertungen und Sicherheitssiegel, um das Vertrauen deiner Kunden zu stärken. Zeige ihnen, dass sie dir vertrauen können und du sicher mit ihren Daten umgehst.
+Vertrauen ist die Grundlage jeder guten Beziehung, auch in der Geschäftswelt. Nutze Testimonials, Kundenbewertungen und Sicherheitssiegel, um das Vertrauen deiner Kunden zu stärken. Zeige ihnen, dass sie dir vertrauen können und du sicher mit ihren Daten umgehst.
 
 ## Sei mobil: Optimiere für mobile Endgeräte
 
@@ -41,7 +41,7 @@ Heutzutage ist fast jeder mit seinem Smartphone online. Stelle also sicher, dass
 
 ## Teste und optimiere: Nutze A/B-Tests und Nutzer-Feedback
 
-Die Optimierung von Formularen ist kein einmaliger Prozess. Es ist ein ständiger Kreislauf aus Testen, Lernen und Optimieren. Nutze A/B-Tests, um herauszufinden, welche Elemente deines Formulars am besten funktionieren. Und vergiss nicht, das Feedback deiner Kunden zu nutzen. Sie sind die besten Berater!
+Die Optimierung von Formularen ist kein einmaliger Prozess. Es ist ein ständiger Kreislauf aus Testen, Lernen und Optimieren. Nutze A/B-Tests, um herauszufinden, welche Elemente deines Formulars am besten funktionieren. Und vergiss nicht, das Feedback deiner Kunden zu nutzen. Sie sind die besten Berater.
 
 ## Sprich die Sprache deiner Kunden: Verwende eine klare und verständliche Sprache.
 

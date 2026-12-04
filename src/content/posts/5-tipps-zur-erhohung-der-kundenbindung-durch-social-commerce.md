@@ -18,7 +18,7 @@ Folgende Social-Commerce-Maßnahmen erleichtern Online-Shopbetreibern den Start 
 
 **1. Aktivieren Sie Ihre Besucher**
 
-Eine lebendige Online-Community ist die Basis des Social Commerce. Erhöhen Sie die Verweildauer Ihrer Kunden und damit deren Bindung an den Shop, indem Sie ihnen die Möglichkeit geben, sich selbst aktiv im Shop einzubringen. Community-Elemente wie Foren oder Blogs können hierfür wirkungsvolle Instrumente sein und fördern den gegenseitigen Austausch - über das Warensortiment, Erfahrungen mit bestimmten Produkten oder Fragen zu Versand und Bezahlweise. Durch diese Nutzergemeinschaft entsteht das Gefühl eines Miteinanders, der Shop wird mit Leben gefüllt und verliert seine Anonymität.
+Eine lebendige Online-Community ist die Basis des Social Commerce. Erhöhen Sie die Verweildauer Ihrer Kunden und damit deren Bindung an den Shop, indem Sie ihnen die Möglichkeit geben, sich selbst aktiv im Shop einzubringen. Community-Elemente wie Foren oder Blogs können hierfür wirkungsvolle Instrumente sein und fördern den gegenseitigen Austausch, über das Warensortiment, Erfahrungen mit bestimmten Produkten oder Fragen zu Versand und Bezahlweise. Durch diese Nutzergemeinschaft entsteht das Gefühl eines Miteinanders, der Shop wird mit Leben gefüllt und verliert seine Anonymität.
 
 **2. Machen Sie Ihre Kunden zu Experten**
 

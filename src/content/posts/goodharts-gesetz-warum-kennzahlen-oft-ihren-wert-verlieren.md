@@ -125,6 +125,6 @@ Wer dieses Prinzip versteht, kann bessere Entscheidungen treffen:
 - Bildungseinrichtungen können echte Fähigkeiten fördern, statt nur Testergebnisse zu optimieren.
 - Regierungen können sinnvollere Strategien entwickeln, statt nur Statistiken zu schönen.
 
-Kennzahlen sind wertvoll – aber nur, wenn sie richtig eingesetzt werden. Statt blind einer Zahl hinterherzujagen, sollten wir uns immer fragen: **Erreichen wir wirklich das Ziel, oder nur eine optimierte Zahl?**
+Kennzahlen sind wertvoll, aber nur, wenn sie richtig eingesetzt werden. Statt blind einer Zahl hinterherzujagen, sollten wir uns immer fragen: **Erreichen wir wirklich das Ziel, oder nur eine optimierte Zahl?**
 
-Vielleicht interessiert dich auch dieser Bericht: [Der Wert der Marke – Getränkemarke vorn](/der-wert-der-marke-getrankemarke-vorn/)
+Vielleicht interessiert dich auch dieser Bericht: [Der Wert der Marke: Getränkemarke vorn](/der-wert-der-marke-getrankemarke-vorn/)

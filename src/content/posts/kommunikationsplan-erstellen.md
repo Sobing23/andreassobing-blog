@@ -1,5 +1,5 @@
 ---
-title: "Kommunikationsplan erstellen – Schritt für Schritt zum klaren Fahrplan"
+title: "Kommunikationsplan erstellen: Schritt für Schritt zum klaren Fahrplan"
 seoTitle: "Kommunikationsplan erstellen: Schritt für Schritt"
 slug: "kommunikationsplan-erstellen"
 date: 2025-07-18T15:03:52
@@ -11,7 +11,7 @@ vgwort: "https://vg06.met.vgwort.de/na/78c4700a968e443cadedb2aef886833c"
 wpId: 6799
 ---
 
-Kommunikationsplan erstellen leicht gemacht: Lerne, wie du Zielgruppen, Botschaften, Kanäle und KPIs festlegst – praxisnah, messbar und inspirierend.
+Kommunikationsplan erstellen leicht gemacht: Lerne, wie du Zielgruppen, Botschaften, Kanäle und KPIs festlegst, praxisnah, messbar und inspirierend.
 
 ## Einleitung: Warum ein Kommunikationsplan unverzichtbar ist
 
@@ -52,9 +52,9 @@ Diese Übersicht hilft dir, später Botschaften präzise zu formulieren.
 
 Nutze das [**Golden-Circle-Modell**](/entdecke-den-golden-circle-warum-der-schluessel-zum-erfolg-ist/) („Why-How-What“) von Simon Sinek:
 
-1. **Why** – Zweck: Warum existiert dein Angebot?
-2. **How** – Vorgehen: Wie löst du das Problem?
-3. **What** – Leistung: Was genau lieferst du?
+1. **Why** (Zweck): Warum existiert dein Angebot?
+2. **How** (Vorgehen): Wie löst du das Problem?
+3. **What** (Leistung): Was genau lieferst du?
 
 Halte jede Botschaft in maximal 15 Wörtern. Verwende klare, aktive Verben und verzichte auf Jargon. So bleibt sie in Köpfen haften.
 
@@ -150,7 +150,7 @@ Fazit: Klare Zielgruppensegmentierung plus Story-Telling führten zum Erfolg.
 
 ## Dein Fahrplan zum effektiven Kommunikationsplan
 
-Ein **Kommunikationsplan** ist weit mehr als ein Terminkalender. Er verknüpft Ziele, Zielgruppen, Botschaften und Budgets zu einem stimmigen Ganzen. Befolgst du die Schritte in dieser Anleitung, erreichst du deine Stakeholder punktgenau – und du misst, was wirklich wirkt. Nutze die vorgestellten Modelle, passe sie an dein Umfeld an und optimiere kontinuierlich. So bleibt dein **Kommunikationsplan** lebendig und wirkungsvoll.
+Ein **Kommunikationsplan** ist weit mehr als ein Terminkalender. Er verknüpft Ziele, Zielgruppen, Botschaften und Budgets zu einem stimmigen Ganzen. Befolgst du die Schritte in dieser Anleitung, erreichst du deine Stakeholder punktgenau und du misst, was wirklich wirkt. Nutze die vorgestellten Modelle, passe sie an dein Umfeld an und optimiere kontinuierlich. So bleibt dein **Kommunikationsplan** lebendig und wirkungsvoll.
 
 ## Zusammenfassung des Artikels
 
@@ -169,4 +169,4 @@ Ein **Kommunikationsplan** ist weit mehr als ein Terminkalender. Er verknüpft Z
 
 - Lasswell, H. D. (1948): *The Structure and Function of Communication in Society.*
 - Sinek, S. (2009): *Start with Why.*
-- Gabler Wirtschaftslexikon: „Kommunikationspolitik“ – online verfügbar.
+- Gabler Wirtschaftslexikon: „Kommunikationspolitik“, online verfügbar.

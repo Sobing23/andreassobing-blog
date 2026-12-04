@@ -1,5 +1,5 @@
 ---
-title: "Der Wert der Marke - Getränkemarke vorn"
+title: "Der Wert der Marke: Getränkemarke vorn"
 slug: "der-wert-der-marke-getrankemarke-vorn"
 date: 2011-10-05T09:09:11
 updated: 2017-12-06T16:22:13

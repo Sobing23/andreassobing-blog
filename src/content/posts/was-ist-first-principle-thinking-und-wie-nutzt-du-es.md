@@ -2,7 +2,7 @@
 title: "Was ist First Principle Thinking und wie nutzt du es?"
 slug: "was-ist-first-principle-thinking-und-wie-nutzt-du-es"
 date: 2025-06-27T12:02:06
-description: "Lerne, was First Principle Thinking bedeutet und wie du komplexe Probleme einfacher lösen kannst. Verändere dein Denken nachhaltig!"
+description: "Lerne, was First Principle Thinking bedeutet und wie du komplexe Probleme einfacher lösen kannst. Verändere dein Denken nachhaltig."
 image: "/wp-content/uploads/2025/06/first_principle_thinking1.png"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/d6b6850662a54aef8dfefd42456c7b12"
@@ -10,7 +10,7 @@ wpId: 6780
 noindex: true
 ---
 
-Lerne, was First Principle Thinking bedeutet und wie du komplexe Probleme einfacher lösen kannst. Verändere dein Denken nachhaltig!
+Lerne, was First Principle Thinking bedeutet und wie du komplexe Probleme einfacher lösen kannst. Verändere dein Denken nachhaltig.
 
 ## Einführung: Was ist First Principle Thinking?
 
@@ -98,4 +98,4 @@ Sieh dir auch diesne Beitrag von mir an: [Die Kunst der Priorisierung im Produkt
 
 ## Quellenangaben:
 
-- [Farnam Street – First Principles](https://fs.blog/first-principles/)
+- [Farnam Street: First Principles](https://fs.blog/first-principles/)

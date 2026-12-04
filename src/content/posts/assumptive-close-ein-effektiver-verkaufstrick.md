@@ -115,6 +115,6 @@ Assumptive Close ist eine bewährte Verkaufstechnik, die hilft, den Verkaufsproz
 
 Durch den Einsatz  wird der Kunde subtil zu einer Kaufentscheidung geführt, ohne dass er sich unter Druck gesetzt fühlt. Richtig eingesetzt ist diese Technik eine wertvolle Ergänzung der Verkaufskompetenz eines jeden Verkäufers und kann dazu beitragen, den Verkaufserfolg deutlich zu steigern.
 
-Ob im persönlichen Verkaufsgespräch, am Telefon oder im Online-Marketing - das Assumptive Close ist eine flexible Technik, die in vielen Bereichen des Marketings und Vertriebs eingesetzt werden kann.
+Ob im persönlichen Verkaufsgespräch, am Telefon oder im Online-Marketing, das Assumptive Close ist eine flexible Technik, die in vielen Bereichen des Marketings und Vertriebs eingesetzt werden kann.
 
 Sieh dir auch diesen Beitrag an: [Fakten statt Bauchgefühl: Eine Einführung ins Evidence-Based Management](/evidence-based-management/)

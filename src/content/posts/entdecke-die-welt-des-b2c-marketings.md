@@ -34,7 +34,7 @@ Beim B2C-Marketing geht es darum, die Aufmerksamkeit des Verbrauchers zu gewinne
 ## Was ist zu beachten?
 
 - Kundenorientierung: Im Mittelpunkt jeder B2C-Marketingstrategie sollte immer der Kunde stehen. Stelle sicher, dass du seine Bedürfnisse und Wünsche wirklich verstehst und Lösungen anbietest, die diese erfüllen.
-- Konsistenz: Deine Markenbotschaft sollte über alle Kanäle hinweg konsistent sein. Ob in den sozialen Medien, auf deiner Website oder in deinen E-Mails - die Kunden sollten immer eine einheitliche Botschaft erhalten.
+- Konsistenz: Deine Markenbotschaft sollte über alle Kanäle hinweg konsistent sein. Ob in den sozialen Medien, auf deiner Website oder in deinen E-Mails, die Kunden sollten immer eine einheitliche Botschaft erhalten.
 - Messung und Optimierung: Du musst in der Lage sein, den Erfolg deiner Marketingbemühungen zu messen und sie kontinuierlich zu optimieren, um die besten Ergebnisse zu erzielen.
 - Innovation: In einer sich schnell verändernden Welt ist es wichtig, immer einen Schritt voraus zu sein. Sei offen für neue Ideen und Ansätze und wage es, Dinge anders zu machen.
 

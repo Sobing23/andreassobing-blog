@@ -29,7 +29,7 @@ Daraus folgt der Kern der Positionierung: Du musst eine feste Schublade im Gehir
 
 Für die Planung hilft dir eine einfache Denkformel. Sie ist keine exakte Rechnung, sondern ein Merksatz für die Analyse:
 
-Wahrgenommener Wert = (Dein Nutzen - Nutzen der Konkurrenz) + Vertrauen
+Wahrgenommener Wert = (Dein Nutzen − Nutzen der Konkurrenz) + Vertrauen
 
 Du steigerst deinen Erfolg, wenn du den Nutzen für Käufer maximierst. Gleichzeitig senkst du die Relevanz anderer Anbieter durch gezielt aufgebautes Vertrauen. Hohes Vertrauen senkt das gefühlte Risiko beim Kauf deutlich.
 

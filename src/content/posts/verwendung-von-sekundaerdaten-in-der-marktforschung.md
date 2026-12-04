@@ -132,15 +132,15 @@ Diese einfache Formel gibt einen Überblick über die eigene Position im Markt.
 
 ## Woher stammen diese Daten? Die Quellen-Schatzkarte
 
-- Staat und Behörden: Denk an das Statistische Bundesamt. Die zählen fast alles!
+- Staat und Behörden: Denk an das Statistische Bundesamt. Die zählen fast alles.
 - Unternehmen: Geschäftsberichte sind wie ein Tagebuch für Unternehmen.
 - Forschungsinstitute: Die machen nichts anderes, als spannende Daten zu sammeln.
-- Medien: Zeitungen, Fernsehen, Internet - überall gibt es Informationen!
+- Medien: Zeitungen, Fernsehen, Internet, überall gibt es Informationen.
 - Interne Quellen: Deine eigene Firma hat vielleicht schon tolle Daten gesammelt.
 
 ## Was macht Sekundärdaten so cool? Die Nutzen-Schatztruhe
 
-- Sparfaktor: Du sparst Zeit und Geld. Keine eigenen Erhebungen nötig!
+- Sparfaktor: Du sparst Zeit und Geld. Keine eigenen Erhebungen nötig.
 - Schneller als der Blitz: Die Daten sind schon da. Du musst sie nur nutzen.
 - Großer Überblick: Du kannst riesige Datenberge durchforsten, ohne selbst zu graben.
 - Vergleichbarkeit: Perfekt, um verschiedene Märkte oder Zeiträume zu vergleichen.
@@ -148,13 +148,13 @@ Diese einfache Formel gibt einen Überblick über die eigene Position im Markt.
 
 ## Die Tücken der Schatzsuche: Worauf du achten solltest
 
-Aber Vorsicht, Schatzsucher! Es ist nicht alles Gold, was glänzt. Bei Sekundärdaten lauern einige Fallen:
+Aber Vorsicht, Schatzsucher. Es ist nicht alles Gold, was glänzt. Bei Sekundärdaten lauern einige Fallen:
 
-- Aktualität: Manchmal sind die Daten schon etwas angestaubt. Immer das Datum prüfen!
-- Passgenauigkeit: Passen die Daten wirklich zu deiner Fragestellung? Sei kritisch!
+- Aktualität: Manchmal sind die Daten schon etwas angestaubt. Immer das Datum prüfen.
+- Passgenauigkeit: Passen die Daten wirklich zu deiner Fragestellung? Sei kritisch.
 - Qualität: Wer hat die Daten erhoben? Kannst du der Quelle vertrauen?
 - Unvollständigkeit: Manchmal fehlen wichtige Puzzleteile.
-- Interpretationsfalle: Die Daten sprechen nicht für sich selbst. Du musst sie richtig interpretieren!
+- Interpretationsfalle: Die Daten sprechen nicht für sich selbst. Du musst sie richtig interpretieren.
 
 ### Schlussfolgerung: Sekundärdaten in der Marktforschung
 

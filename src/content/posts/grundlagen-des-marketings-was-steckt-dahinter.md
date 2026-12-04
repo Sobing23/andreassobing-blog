@@ -1,5 +1,5 @@
 ---
-title: "Grundlagen des Marketings – Was steckt dahinter?"
+title: "Grundlagen des Marketings: Was steckt dahinter?"
 slug: "grundlagen-des-marketings-was-steckt-dahinter"
 date: 2023-10-06T16:06:05
 description: "Hast du dich jemals gefragt, was hinter einer erfolgreichen Marke oder einem überzeugenden Produkt steckt? Die Grundlagen des Marketings."
@@ -24,7 +24,7 @@ Marketing, in seiner einfachsten Form, ist die Kunst und Wissenschaft, Produkte 
 1. **Kundenorientierung:** Im Mittelpunkt jeder Marketingstrategie steht der Kunde. Verstehe seine Bedürfnisse und Wünsche.
 2. **Marktforschung:** Sammle Daten und analysiere sie, um fundierte Entscheidungen zu treffen.
 3. **Produktpositionierung:** Stelle sicher, dass dein Produkt oder deine Dienstleistung in den Köpfen der Kunden einen festen Platz hat.
-4. **[Marketing Mix (4Ps)](/die-4ps-des-marketings-ein-umfassender-leitfaden-fuer-einsteiger/):** Produkt, Preis, Platz und Promotion – die vier Säulen jeder Marketingstrategie.
+4. **[Marketing Mix (4Ps)](/die-4ps-des-marketings-ein-umfassender-leitfaden-fuer-einsteiger/):** Produkt, Preis, Platz und Promotion, die vier Säulen jeder Marketingstrategie.
 
 ### **Tabelle: Die 4Ps des Marketings**
 

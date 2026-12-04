@@ -44,6 +44,6 @@ Wenn du den Link zur Tabelle öffnest, findest du verschiedene Datenblätter, un
 
 Du kannst die Tabelle nicht nur für dich nutzen, sondern sie auch herunterladen und mit anderen teilen. Andreas empfiehlt, regelmäßig vorbeizuschauen, da die Liste kontinuierlich erweitert und aktualisiert wird. So bleibst du immer auf dem neuesten Stand über die verfügbaren GPTs und deren Funktionen.
 
-Nutze die Chance, deine Arbeit mit Microsoft Office durch diese kostenlosen GPTs effizienter und kreativer zu gestalten. Viel Spaß beim Ausprobieren!
+Nutze die Chance, deine Arbeit mit Microsoft Office durch diese kostenlosen GPTs effizienter und kreativer zu gestalten. Viel Spaß beim Ausprobieren.
 
 Sieh dir auch an: [Entdecke den Golden Circle: Warum der Schlüssel zum Erfolg ist](/entdecke-den-golden-circle-warum-der-schluessel-zum-erfolg-ist/)

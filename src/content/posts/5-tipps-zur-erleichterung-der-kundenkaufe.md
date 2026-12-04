@@ -23,7 +23,7 @@ Bei der [Gruenderszene](http://www.gruenderszene.de/marketing/sales-sales-sales-
 
 **Finden Sie die Motivation und die Probleme Ihres Kunden heraus**
 
-Stellen Sie Fragen. Wirklich! Stellen Sie viele und die richtigen Fragen. Die Kardinalsünde im Verkauf: Zu viel reden und nicht wirklich zuhören. Verkäufer sprechen häufig über ihrer Firma, über Produktfeatures, über Vorteile des Kaufs und detaillierte Beschreibungen. Das interessiert Ihren Kunden nicht, oder nur in zweiter Linie. Nur ausgemachte Experten oder Liebhaber wollen alle technischen Daten kennen.
+Stellen Sie Fragen. Wirklich. Stellen Sie viele und die richtigen Fragen. Die Kardinalsünde im Verkauf: Zu viel reden und nicht wirklich zuhören. Verkäufer sprechen häufig über ihrer Firma, über Produktfeatures, über Vorteile des Kaufs und detaillierte Beschreibungen. Das interessiert Ihren Kunden nicht, oder nur in zweiter Linie. Nur ausgemachte Experten oder Liebhaber wollen alle technischen Daten kennen.
 
 Finden Sie heraus, was das eigentliche Problem oder der Anlass ist, warum Ihr Kunde über einen Kauf nachdenkt. Erarbeiten Sie, was Ihren Käufer wirklich ärgert, irritiert, verunsichert oder weniger zufrieden macht. Erst dann sollten Sie Ihre Lösung zielgenau präsentieren. Sonst verlieren Sie seine Aufmerksamkeit und den Abschluss.
 

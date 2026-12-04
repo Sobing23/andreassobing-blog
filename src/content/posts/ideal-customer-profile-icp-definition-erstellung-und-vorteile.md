@@ -14,7 +14,7 @@ Das **Ideal Customer Profile (ICP)** ist ein unverzichtbares Konzept im Marketin
 
 ## Was ist ein Ideal Customer Profile (ICP)?
 
-Das Ideal Customer Profile beschreibt den **idealen Kunden** für dein Unternehmen – also den Kunden, der:
+Das Ideal Customer Profile beschreibt den **idealen Kunden** für dein Unternehmen, also den Kunden, der:
 
 - den höchsten Nutzen aus deinem Produkt oder deiner Dienstleistung zieht,
 - langfristig profitabel ist,
@@ -93,7 +93,7 @@ Teste dein ICP anhand neuer Leads oder Kampagnen. Verfeinere es basierend auf de
 **Unternehmenstyp:** SaaS-Anbieter für Projektmanagement
 
 - **Industrie:** Technologie, Marketingagenturen
-- **Unternehmensgröße:** 50–200 Mitarbeiter
+- **Unternehmensgröße:** 50 bis 200 Mitarbeiter
 - **Standort:** USA und Westeuropa
 - **Herausforderung:** Verbesserte Teamkollaboration und Effizienz
 - **Technologie:** Nutzt bereits Tools wie Slack oder Microsoft Teams
@@ -102,7 +102,7 @@ Teste dein ICP anhand neuer Leads oder Kampagnen. Verfeinere es basierend auf de
 
 **Unternehmenstyp:** Fitnessstudio
 
-- **Demografisch:** Männer und Frauen im Alter von 25–40 Jahren
+- **Demografisch:** Männer und Frauen im Alter von 25 bis 40 Jahren
 - **Psychografisch:** Fitnessbewusst, Gesundheit als Priorität
 - **Standort:** Urbaner Raum, 5 km Radius
 - **Verhalten:** Sucht flexible Trainingszeiten und digitale Buchungsmöglichkeiten
@@ -132,7 +132,7 @@ Kundenfeedback von ICP-nahen Zielgruppen hilft, Produkte und Dienstleistungen ge
 
 Das Ideal Customer Profile ist ein mächtiges Werkzeug, um gezielt Marketing- und Vertriebsstrategien zu entwickeln. Es hilft dir, die besten Kunden zu identifizieren, Ressourcen effizienter einzusetzen und langfristige Beziehungen aufzubauen. Durch regelmäßige Analyse und Anpassung bleibt dein ICP relevant und ein entscheidender Baustein für deinen Unternehmenserfolg.
 
-Eine sehr güte Übersicht zu dem Thema findest du bei [OMR](https://omr.com/de/daily/glossary/ideal-customer-profile-icp). Vielleich auch für dich interessant?: [Die Customer Journey: Der Schlüssel zum besseren Verständnis deiner Kunden](/die-customer-journey/)
+Eine sehr güte Übersicht zu dem Thema findest du bei [OMR](https://omr.com/de/daily/glossary/ideal-customer-profile-icp). Vielleich auch für dich interessant? [Die Customer Journey: Der Schlüssel zum besseren Verständnis deiner Kunden](/die-customer-journey/)
 
 ### Zusammenfassung in der Tabelle
 
@@ -141,7 +141,7 @@ Eine sehr güte Übersicht zu dem Thema findest du bei [OMR](https://omr.com/de/
 | **Definition** | Beschreibung des perfekten Kunden für dein Unternehmen |
 | **Vorteile** | Effiziente Ressourcenverteilung, gezieltes Marketing, höhere Loyalität |
 | **Schritte zur Erstellung** | Datenanalyse, Kriterien definieren, Profil erstellen und testen |
-| **Beispiel B2B** | Technologieunternehmen mit 50–200 Mitarbeitern, USA und Europa |
-| **Beispiel B2C** | Fitnessstudio-Kunden, 25–40 Jahre, urban, fitnessorientiert |
+| **Beispiel B2B** | Technologieunternehmen mit 50 bis 200 Mitarbeitern, USA und Europa |
+| **Beispiel B2C** | Fitnessstudio-Kunden, 25 bis 40 Jahre, urban, fitnessorientiert |
 
 ---

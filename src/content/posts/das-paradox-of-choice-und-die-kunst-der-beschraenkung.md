@@ -15,7 +15,7 @@ Das Paradoxon der Wahl ist nicht nur für den Einzelnen, sondern auch für Unter
 
 ## Wer hat Paradox of Choice erfunden?
 
-Der Begriff "Paradox of Choice" wurde von dem amerikanischen Psychologen Barry Schwartz geprägt. Er beschrieb das Phänomen in seinem 2004 erschienenen Buch "The Paradox of Choice: Why More Is Less" (deutscher Titel: "Die Tyrannei der Wahl - Wie wir unsere Freiheit richtig nutzen"). Schwartz diskutiert darin die Auswirkungen von Entscheidungen auf unser Leben und argumentiert, dass zu viele Optionen zu Entscheidungsunfähigkeit und Unzufriedenheit führen können. Seine Forschung hat seither die Psychologie, das Marketing und die Wirtschaftswissenschaften beeinflusst.
+Der Begriff "Paradox of Choice" wurde von dem amerikanischen Psychologen Barry Schwartz geprägt. Er beschrieb das Phänomen in seinem 2004 erschienenen Buch "The Paradox of Choice: Why More Is Less" (deutscher Titel: "Die Tyrannei der Wahl: Wie wir unsere Freiheit richtig nutzen"). Schwartz diskutiert darin die Auswirkungen von Entscheidungen auf unser Leben und argumentiert, dass zu viele Optionen zu Entscheidungsunfähigkeit und Unzufriedenheit führen können. Seine Forschung hat seither die Psychologie, das Marketing und die Wirtschaftswissenschaften beeinflusst.
 
 ## Wie kann es angewendet werden?
 

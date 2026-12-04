@@ -17,7 +17,7 @@ Google hat erkannt, dass eine starke Unternehmenskultur der Schlüssel zum Erfol
 
 ## Strategie und Talente im Mittelpunkt
 
-In einer sich ständig verändernden digitalen Landschaft ist es wichtig, sich schnell anzupassen. Google setzt auf "Smart Creatives" - multifunktionale Mitarbeiterinnen und Mitarbeiter, die nicht nur fachlich kompetent, sondern auch kreativ und innovativ sind. Diese Mitarbeiter sind die treibende Kraft hinter Googles Fähigkeit, sich schnell an neue Markttrends anzupassen und diese zu gestalten.
+In einer sich ständig verändernden digitalen Landschaft ist es wichtig, sich schnell anzupassen. Google setzt auf "Smart Creatives", multifunktionale Mitarbeiterinnen und Mitarbeiter, die nicht nur fachlich kompetent, sondern auch kreativ und innovativ sind. Diese Mitarbeiter sind die treibende Kraft hinter Googles Fähigkeit, sich schnell an neue Markttrends anzupassen und diese zu gestalten.
 
 ## Entscheidungsfindung bei Google
 

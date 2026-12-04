@@ -1,5 +1,5 @@
 ---
-title: "DISG – Was du aus dem Persönlichkeitstest lernst"
+title: "DISG: Was du aus dem Persönlichkeitstest lernst"
 slug: "disg-was-du-aus-dem-persoenlichkeitstest-lernst"
 date: 2023-10-26T13:45:30
 updated: 2023-10-26T13:50:08

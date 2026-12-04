@@ -28,7 +28,7 @@ Der Hebel wirkt aber in beide Richtungen. Kostet das Fremdkapital mehr, als die 
 
 Die Eigenkapitalrentabilität (EKR) ergibt sich aus:
 
-**EKR = GKR + (GKR - FKZ) × FK / EK**
+**EKR = GKR + (GKR − FKZ) × FK / EK**
 
 | Kürzel | Bedeutung |
 |---|---|
@@ -51,8 +51,8 @@ Ein Unternehmen investiert 2 Millionen Euro und erzielt damit ein Ergebnis vor Z
 
 So kommen die Werte zustande:
 
-- **Szenario 2:** EKR = 5 % + (5 % - 3 %) × 1 = 7 %. Zur Kontrolle in Euro: 100.000 € Ergebnis minus 30.000 € Zinsen ergibt 70.000 € auf 1 Million Euro Eigenkapital, also 7 Prozent.
-- **Szenario 3:** EKR = 5 % + (5 % - 6 %) × 3 = 2 %. In Euro: 100.000 € minus 90.000 € Zinsen ergibt 10.000 € auf 500.000 € Eigenkapital, also 2 Prozent.
+- **Szenario 2:** EKR = 5 % + (5 % − 3 %) × 1 = 7 %. Zur Kontrolle in Euro: 100.000 € Ergebnis minus 30.000 € Zinsen ergibt 70.000 € auf 1 Million Euro Eigenkapital, also 7 Prozent.
+- **Szenario 3:** EKR = 5 % + (5 % − 6 %) × 3 = 2 %. In Euro: 100.000 € minus 90.000 € Zinsen ergibt 10.000 € auf 500.000 € Eigenkapital, also 2 Prozent.
 
 Das dritte Szenario zeigt den negativen Leverage-Effekt. Mehr Fremdkapital hat die Rendite nicht erhöht, sondern gedrückt, weil der Kredit teurer ist als das, was die Investition einbringt.
 

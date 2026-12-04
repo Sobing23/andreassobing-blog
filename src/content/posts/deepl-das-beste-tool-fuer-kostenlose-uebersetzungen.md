@@ -45,7 +45,7 @@ DeepL unterstützt derzeit **33 verschiedene Sprachen**. Du kannst aus einer Vie
 - **Feedback geben:** Nach der Übersetzung kannst du angeben, ob dir die Übersetzung gefällt oder nicht, um DeepL bei der Verbesserung zu unterstützen.
 - **Übersetzung optimieren:** Durch Klicken auf einzelne Wörter oder Phrasen kannst du alternative Übersetzungsvorschläge erhalten und diese auswählen.
 - **Kopieren der Übersetzung:** Mit einem Klick auf das Kopiersymbol kannst du die gesamte Übersetzung in deine Zwischenablage kopieren, ohne den Text manuell markieren zu müssen.
-- **Sprachausgabe:** Lasse dir die Übersetzung vorlesen – ideal, wenn du die Aussprache in der Zielsprache hören möchtest.
+- **Sprachausgabe:** Lasse dir die Übersetzung vorlesen, ideal, wenn du die Aussprache in der Zielsprache hören möchtest.
 
 ## Erweiterte Funktionen für angemeldete Nutzer
 

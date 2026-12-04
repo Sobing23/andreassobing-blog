@@ -22,12 +22,12 @@ Nachfolgend die Liste der Begriffe, die Sie in Ihren E-Mail-Kampagnen nach Mögl
 - Textkörper mit „Karten akzeptiert“
 - Textkörper mit „Anweisungen zum Entfernen“
 - Textkörper mit „Extraeinkommen“
-- Betreff mit „!“ UND Betreff mit „$“
-- Betreff mit „!“ UND Betreff mit „kostenlos“
-- Textkörper mit „.000“ UND Textkörper mit „!!“ UND Textkörper mit „$“
+- Betreff mit „.“ UND Betreff mit „$“
+- Betreff mit „.“ UND Betreff mit „kostenlos“
+- Textkörper mit „.000“ UND Textkörper mit „.“ UND Textkörper mit „$“
 - Textkörper mit „Lieber Freund“
 - Textkörper mit „kostenlos?“
-- Textkörper mit „kostenlos!“
+- Textkörper mit „kostenlos.“
 - Textkörper mit „Garantie“ UND (Textkörper mit „Zufriedenheit“ ODER Textkörper mit „absolut“)
 - Textkörper mit „Weitere Informationen“ UND Textkörper mit „besuchen“ UND Textkörper mit „$“
 - Textkörper mit „WERBEAKTION“
@@ -35,7 +35,7 @@ Nachfolgend die Liste der Begriffe, die Sie in Ihren E-Mail-Kampagnen nach Mögl
 - Betreff mit „$$“
 - Textkörper mit „
 - Textkörper mit „bestellen Sie heute”
-- Textkörper mit „bestellen Sie jetzt!“
+- Textkörper mit „bestellen Sie jetzt.“
 - Textkörper mit „Geld-zurück-Garantie“
 - Textkörper mit „100% zufrieden“
 - An mit „Freund@“
@@ -75,7 +75,7 @@ Nachfolgend die Liste der Begriffe, die Sie in Ihren E-Mail-Kampagnen nach Mögl
 - Betreff mit „Erwachsene“
 - Betreff mit „ Sex“
 - Textkörper mit „xxx“
-- Textkörper mit „xxx!“
+- Textkörper mit „xxx.“
 - Betreff mit „kostenlos“ UND Betreff mit „erwachsen“
 - Betreff mit „kostenlos“ UND Betreff mit „Sex“
 

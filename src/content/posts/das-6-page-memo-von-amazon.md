@@ -52,7 +52,7 @@ Laut einer Studie von "Business Efficiency" ( "The Impact of Structured Meetings
 
 ## Zitate
 
-> "Ganze Sätze sind schwieriger zu schreiben. Sie haben Verben. Absätze haben eine Struktur. Die Idee, dass man eine gut durchdachte Idee hat, kommt wirklich rüber." - Jeff Bezos
+> "Ganze Sätze sind schwieriger zu schreiben. Sie haben Verben. Absätze haben eine Struktur. Die Idee, dass man eine gut durchdachte Idee hat, kommt wirklich rüber." (Jeff Bezos)
 
 ## Fazit
 

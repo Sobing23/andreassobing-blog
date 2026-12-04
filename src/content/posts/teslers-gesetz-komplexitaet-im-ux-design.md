@@ -16,7 +16,7 @@ Du willst Produkte bauen, die sich leicht anfühlen? Dann hilft dir **Teslers Ge
 
 ## Teslers Gesetz: Definition in einem Satz
 
-**Teslers Gesetz** (Law of Conservation of Complexity) sagt: **Jedes System besitzt eine irreduzible Komplexität.** Du kannst sie nicht entfernen, nur **verlagern** – entweder trägt sie der **Nutzer** oder das **System/Team**. Ziel guter UX: Mehr Komplexität intern auffangen, weniger beim Nutzer abladen.
+**Teslers Gesetz** (Law of Conservation of Complexity) sagt: **Jedes System besitzt eine irreduzible Komplexität.** Du kannst sie nicht entfernen, nur **verlagern**, entweder trägt sie der **Nutzer** oder das **System/Team**. Ziel guter UX: Mehr Komplexität intern auffangen, weniger beim Nutzer abladen.
 
 ## Ursprung: Wer steckt hinter dem Gesetz?
 
@@ -28,7 +28,7 @@ Das Gesetz geht auf **Larry Tesler** zurück. Tesler prägte Modellosigkeit, Cop
 - **Kognitive Last** (Cognitive Load) entscheidet, ob Nutzer dranbleiben.
 - **Marketing-Conversion** leidet, wenn Reibungspunkte häufen.
 - **B2B-Workflows** haben harte Randbedingungen, aber wenig Zeit.
-- **Automatisierung** kann Lasten in die Maschine verlagern – das fühlt sich simpel an.
+- **Automatisierung** kann Lasten in die Maschine verlagern, das fühlt sich simpel an.
 
 NN/g erinnert daran: **Komplexität aktiv verschieben**, um die UX zu vereinfachen. Genau hier setzt Teslers Gesetz an.
 

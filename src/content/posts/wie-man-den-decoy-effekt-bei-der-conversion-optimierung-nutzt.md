@@ -33,7 +33,7 @@ Es gibt zwei Hauptszenarien, in denen der Effekt eingesetzt werden sollte. Das e
 
 Es gibt einige Möglichkeiten, den Decoy-Effekt optimal zu nutzen. Die beiden wichtigsten Faktoren sind die Positionierung der Lockvogel-Option und die Art und Weise, wie du den Entscheidungsprozess auf der Website formulierst. Überlege zunächst, wie du deine Lockvogeloption positionierst. Du möchtest, dass die Haupt- und die Lockvogelvariante ähnlich sind, die Lockvogelvariante jedoch einen klaren Nachteil aufweist.
 
-Hierfür gibt es mehrere Möglichkeiten. Du kannst den Lockvogel als weniger begehrenswert, weniger wertvoll oder weniger beliebt als die Hauptwahl darstellen. Ich schlage vor, dass u dauch andere Formulierungen verwendest, um die Optionen zu beschreiben. Wenn du beispielsweise für eine Dienstleistung wirbst, kannst du Aussagen wie "Melden Sie sich noch heute an!" oder "Legen Sie los!" verwenden. Alternativ kannst du auch eine neutralere oder sachlichere Sprache verwenden, indem du z. B. sagst: "Wir bieten eine 14-tägige kostenlose Testphase an.
+Hierfür gibt es mehrere Möglichkeiten. Du kannst den Lockvogel als weniger begehrenswert, weniger wertvoll oder weniger beliebt als die Hauptwahl darstellen. Ich schlage vor, dass u dauch andere Formulierungen verwendest, um die Optionen zu beschreiben. Wenn du beispielsweise für eine Dienstleistung wirbst, kannst du Aussagen wie "Melden Sie sich noch heute an." oder "Legen Sie los." verwenden. Alternativ kannst du auch eine neutralere oder sachlichere Sprache verwenden, indem du z. B. sagst: "Wir bieten eine 14-tägige kostenlose Testphase an.
 
 ## **Fazit**
 

@@ -10,7 +10,7 @@ vgwort: "https://vg09.met.vgwort.de/na/2d0b60cf0a8d46459491bbe9d0671c83"
 wpId: 6408
 ---
 
-Heute tauchen wir in die Welt von GPT 4o ein, einer bahnbrechenden Innovation von OpenAI, die jedem, auch dir, Intelligenz auf GPT4-Niveau bietet. Ich werde dir zeigen, wie du diese fortschrittlichen Funktionen in deinen Alltag integrieren kannst und wie du mit der neuen Desktop-App überall Zugang dazu hast. Los geht's!
+Heute tauchen wir in die Welt von GPT 4o ein, einer bahnbrechenden Innovation von OpenAI, die jedem, auch dir, Intelligenz auf GPT4-Niveau bietet. Ich werde dir zeigen, wie du diese fortschrittlichen Funktionen in deinen Alltag integrieren kannst und wie du mit der neuen Desktop-App überall Zugang dazu hast. Los geht's.
 
 ## Was ist GPT 4o?
 

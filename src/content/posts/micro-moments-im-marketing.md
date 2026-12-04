@@ -10,7 +10,7 @@ wpId: 5640
 noindex: true
 ---
 
-Du fragst dich vielleicht: "Was sind eigentlich diese Micro-Moments, von denen alle sprechen?" Keine Sorge, du bist hier genau richtig. In diesem Artikel lernst du alles über Micro-Moments im Marketing: ihre Definition, ihren Ursprung, wie sie funktionieren und wie du sie in deinem Marketing nutzen kannst. Also, lass uns eintauchen!
+Du fragst dich vielleicht: "Was sind eigentlich diese Micro-Moments, von denen alle sprechen?" Keine Sorge, du bist hier genau richtig. In diesem Artikel lernst du alles über Micro-Moments im Marketing: ihre Definition, ihren Ursprung, wie sie funktionieren und wie du sie in deinem Marketing nutzen kannst. Also, lass uns eintauchen.
 
 ## Was sind Micro-Moments?
 

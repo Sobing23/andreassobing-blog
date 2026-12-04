@@ -27,7 +27,7 @@ Aus Umfragen notiere Auslöser, konsumierte Inhalte und Zeitpläne.
 
 ### Muster In Top-Kunden Identifizieren
 
-78 % brauchen mehrere Touchpoints – mache es Standard.
+78 % brauchen mehrere Touchpoints, mache es Standard.
 
 ### Wert-Add-Inhalte Integrieren
 
@@ -49,7 +49,7 @@ Generisch führt zu Churn; gezielt zu Prämien. Ein Rivale machte 70-fach wenige
 
 ## Geduld Für Langfristige Gewinne Umarmen
 
-Sieh Geschäft ganzheitlich – bevorzuge hohe Kosten, hohe Werte. Keywords: "Geduldige Verkaufsstrategien".
+Sieh Geschäft ganzheitlich, bevorzuge hohe Kosten, hohe Werte. Keywords: "Geduldige Verkaufsstrategien".
 
 ## Gängige Fehler Vermeiden
 

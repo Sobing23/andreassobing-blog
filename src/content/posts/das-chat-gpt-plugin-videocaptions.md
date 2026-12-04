@@ -41,10 +41,10 @@ Es ist ganz einfach:
 
 - **Kombiniere Video und Text**: Schau dir das Video an und nutze das Plugin, um den Inhalt später noch einmal zu überprüfen.
 - **Nutze die Zeitstempel**: Wenn du nur einen bestimmten Abschnitt des Videos benötigst, gib einfach den Zeitstempel an.
-- **Feedback geben**: Das Plugin lernt ständig dazu. Wenn du Verbesserungsvorschläge hast, teile sie mit!
+- **Feedback geben**: Das Plugin lernt ständig dazu. Wenn du Verbesserungsvorschläge hast, teile sie mit.
 
 ### Fazit
 
-Das Chat GPT Plugin "VideoCaptions" ist ein Muss für jeden Content-Produzenten, Studenten oder einfach nur für jemanden, der den Inhalt eines Videos schnell und einfach in Textform benötigt. Es ist ein Game-Changer in der Art und Weise, wie wir mit Videoinhalten interagieren. Probier es aus und überzeuge dich selbst!
+Das Chat GPT Plugin "VideoCaptions" ist ein Muss für jeden Content-Produzenten, Studenten oder einfach nur für jemanden, der den Inhalt eines Videos schnell und einfach in Textform benötigt. Es ist ein Game-Changer in der Art und Weise, wie wir mit Videoinhalten interagieren. Probier es aus und überzeuge dich selbst.
 
 Kennst du bereits das [Clear Coaching Modell](/klare-kommunikation-das-clear-coaching-modell/)?

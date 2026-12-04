@@ -37,7 +37,7 @@ Die Idee ist zeitlos. Sie passt auf [Landingpages](/landing-page-aufbau-beispiel
 
 Im Kern beantwortest du pro Buchstabe wenige klare Fragen. Halte Sätze kurz. Stelle den Nutzen nach vorne.
 
-### P – Problem klar machen
+### P: Problem klar machen
 
 Benenne das Kernproblem in einfachen Worten. Zeige Reibung im Alltag. Zeige verpasste Chancen.
 
@@ -50,7 +50,7 @@ Benenne das Kernproblem in einfachen Worten. Zeige Reibung im Alltag. Zeige verp
 **Mini-Copy (SaaS-B2B):**  
 „Dein Reporting dauert Stunden? Daten fehlen? Risiken bleiben unsichtbar?“
 
-### A – Amplify ethisch verstärken
+### A: Amplify ethisch verstärken
 
 Verstärke die Folgen, wenn nichts passiert. Bleibe fair, nicht angstmachend. Zeige Kosten des Nichtstuns.
 
@@ -64,7 +64,7 @@ Verstärke die Folgen, wenn nichts passiert. Bleibe fair, nicht angstmachend. Ze
 **Mini-Copy:**  
 „Jede Woche gehen Chancen verloren. Manuelle Fehler kosten dir Deals.“
 
-### S – Story & Solution verbinden
+### S: Story & Solution verbinden
 
 Erzähle eine kurze, glaubwürdige Geschichte. Führe elegant zur Lösung. Zeige den ersten Quick-Win.
 
@@ -78,7 +78,7 @@ Erzähle eine kurze, glaubwürdige Geschichte. Führe elegant zur Lösung. Zeige
 **Mini-Copy:**  
 „Lisa automatisiert ihr Reporting. Nach zwei Tagen sieht sie klare Trends.“
 
-### T – Transformation & Testimony beweisen
+### T: Transformation & Testimony beweisen
 
 Belege Resultate. Nutze Zahlen, Zitate, Vorher-Nachher. Zeige die **Transformation**, nicht nur Features.
 
@@ -92,7 +92,7 @@ Belege Resultate. Nutze Zahlen, Zitate, Vorher-Nachher. Zeige die **Transformati
 **Mini-Copy:**  
 „-35 % Aufwände im Monat. +18 % Abschlussquote im Q2.“
 
-### O – Offer ohne Reibung
+### O: Offer ohne Reibung
 
 Mache ein schlankes Angebot. Baue Bonus und klare Bedingungen ein. Nimm Einwände vorweg.
 
@@ -106,7 +106,7 @@ Mache ein schlankes Angebot. Baue Bonus und klare Bedingungen ein. Nimm Einwänd
 **Mini-Copy:**  
 „Starte 14 Tage gratis. Onboarding inklusive. Jederzeit kündbar.“
 
-### R – Response eindeutig fordern
+### R: Response eindeutig fordern
 
 Führe zu einer klaren Handlung. Ein CTA. Ein Ziel. Mach den nächsten Schritt klein.
 
@@ -167,7 +167,7 @@ Nutze einfache Formeln. So prüfst du Wirkung und Prioritäten.
 - **Conversion-Rate (CVR)** = Conversions / Klicks
 - **Kosten pro Akquise (CPA)** = Kosten / Conversions
 - **Umsatz pro Besucher (RPV)** = Umsatz / Besucher
-- **E-Mail-ROI** = (Umsatz – Kosten) / Kosten
+- **E-Mail-ROI** = (Umsatz − Kosten) / Kosten
 
 **Mini-Beispiel:**  
 10 000 zugestellt, 2 800 geöffnet, 560 Klicks, 84 Käufe, Kosten 900 €.  
@@ -225,19 +225,19 @@ Die **PASTOR** Formel gibt dir Struktur und Tempo. Du führst vom Problem bis zu
 
 | Schritt | Ziel | Leitfragen | Output |
 | --- | --- | --- | --- |
-| P – Problem | Relevanz erzeugen | Was schmerzt heute? Wo hakt es? | Problem-Statement |
-| A – Amplify | Dringlichkeit erhöhen | Was kostet Nichtstun? | Folgen/Verluste |
-| S – Story/Solution | Lösung zeigen | Wie führt Geschichte zur Lösung? | Kurz-Story + Lösung |
-| T – Transformation/Testimony | Vertrauen aufbauen | Welche Belege gibt es? | Zahl, Zitat, Case |
-| O – Offer | Reibung senken | Was genau biete ich? | Paket, Bonus, Kondition |
-| R – Response | Handlung auslösen | Was ist der nächste Schritt? | 1 klarer CTA |
+| P: Problem | Relevanz erzeugen | Was schmerzt heute? Wo hakt es? | Problem-Statement |
+| A: Amplify | Dringlichkeit erhöhen | Was kostet Nichtstun? | Folgen/Verluste |
+| S: Story/Solution | Lösung zeigen | Wie führt Geschichte zur Lösung? | Kurz-Story + Lösung |
+| T: Transformation/Testimony | Vertrauen aufbauen | Welche Belege gibt es? | Zahl, Zitat, Case |
+| O: Offer | Reibung senken | Was genau biete ich? | Paket, Bonus, Kondition |
+| R: Response | Handlung auslösen | Was ist der nächste Schritt? | 1 klarer CTA |
 
  
 Sieh dir auch diesen Beitrag von mir an: [Strategien zur Verlängerung des Produktlebenszyklus](/strategien-zur-verlaengerung-des-produktlebenszyklus/)
 
 ## Quellenangaben
 
-- [Ray Edwards – PASTOR-Formel und Buch „How to Write Copy That Sells"](https://rayedwards.com/)
+- [Ray Edwards: PASTOR-Formel und Buch „How to Write Copy That Sells"](https://rayedwards.com/)
 - [Buchseite/Info](https://howtowritecopythatsells.com/)
 - [Allgemeine Conversion-Grundlagen und Messgrößen](https://cxl.com/)
 - [Lesbarkeit und Nutzerführung](https://www.nngroup.com/)

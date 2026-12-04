@@ -52,6 +52,6 @@ Die OSKAR-Methode ist nicht nur ein einfaches Framework, sondern eine effektive 
 
 ## Fazit
 
-Die OSKAR-Coaching-Methode ist ein vielseitiges und effektives Werkzeug, mit dem du deine Klienten erfolgreich coachen kannst. Mit den fünf klaren Schritten kannst du den Coachingprozess strukturieren und effektiv zum Ziel führen. Probiere es aus und erlebe, wie du die Ziele deiner Klienten in konkrete Ergebnisse umwandelst!
+Die OSKAR-Coaching-Methode ist ein vielseitiges und effektives Werkzeug, mit dem du deine Klienten erfolgreich coachen kannst. Mit den fünf klaren Schritten kannst du den Coachingprozess strukturieren und effektiv zum Ziel führen. Probiere es aus und erlebe, wie du die Ziele deiner Klienten in konkrete Ergebnisse umwandelst.
 
 Lerne auch etwas über das [Neuromarketing 2.0](/neuromarketing-2-0-ein-umfassender-leitfaden/)

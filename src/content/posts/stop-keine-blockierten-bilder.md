@@ -1,5 +1,5 @@
 ---
-title: "Stop - Keine blockierten Bilder"
+title: "Stop: Keine blockierten Bilder"
 slug: "stop-keine-blockierten-bilder"
 date: 2010-01-25T21:50:17
 updated: 2026-10-10T12:00:00

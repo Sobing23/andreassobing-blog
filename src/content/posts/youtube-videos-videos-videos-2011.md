@@ -1,5 +1,5 @@
 ---
-title: "Youtube - Videos, Videos, Videos 2011"
+title: "Youtube: Videos, Videos, Videos 2011"
 slug: "youtube-videos-videos-videos-2011"
 date: 2012-01-05T12:12:07
 updated: 2021-10-14T06:35:05
@@ -16,16 +16,16 @@ Mit [Youtube Rewind](https://www.youtube.com/channel/UCK-xjaHS_vKRC0GknSSZKCQ "Y
 
 Auf t3n erschein ein Artikel zum Thema der beliebtesten Werbevideos auf Youtube. Grade Plattformen wie Youtube eignen sich für die Werbetreibenden optimal. Hier werden hohe Reichweiten generiert und dank der Share with your Network Funktionen ist es auch um die Viralität gut bestellt. Hier einmal die Top Ten sowie das Gewinnervideo von VW für Euch.
 
-1. VW - The Force
-2. [T-Mobile - Royal Wedding](http://www.youtube.com/watch?v=Kav0FEhtLug)
-3. [Chrysler - Imported From Detroit](http://www.youtube.com/watch?v=SKL254Y_jtc)
-4. [DC Shoes - Ken Block's Gymkhana Four: The Hollywood Megamercial](http://www.youtube.com/watch?v=btViXvIDsi0)
-5. smartwater - Jennifer Aniston goes viral
-6. [Team Hot Wheels - The Yellow Driver's World Record Jump](http://www.youtube.com/watch?v=7SjX7A_FR6g)
-7. Old Spice - Scent Vacation
-8. Apple - Introducing Siri on iPhone 4S
-9. [Samsung - Unleash Your Fingers](http://www.youtube.com/watch?v=zyMfpJh3h4A)
-10. adidas - D Rose: adiZero Rose 2 The Bull
+1. VW: The Force
+2. [T-Mobile: Royal Wedding](http://www.youtube.com/watch?v=Kav0FEhtLug)
+3. [Chrysler: Imported From Detroit](http://www.youtube.com/watch?v=SKL254Y_jtc)
+4. [DC Shoes: Ken Block's Gymkhana Four: The Hollywood Megamercial](http://www.youtube.com/watch?v=btViXvIDsi0)
+5. smartwater: Jennifer Aniston goes viral
+6. [Team Hot Wheels: The Yellow Driver's World Record Jump](http://www.youtube.com/watch?v=7SjX7A_FR6g)
+7. Old Spice: Scent Vacation
+8. Apple: Introducing Siri on iPhone 4S
+9. [Samsung: Unleash Your Fingers](http://www.youtube.com/watch?v=zyMfpJh3h4A)
+10. adidas: D Rose: adiZero Rose 2 The Bull
 
 <div class="video" data-provider="youtube" data-id="R55e-uHQna0"></div>
 

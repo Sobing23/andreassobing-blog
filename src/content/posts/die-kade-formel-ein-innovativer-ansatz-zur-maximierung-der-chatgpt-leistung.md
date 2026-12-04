@@ -40,13 +40,13 @@ Angenommen, du möchtest ChatGPT in einem Kundenservice-Szenario einsetzen. Zuer
 
 Der Kontext definiert die Rolle, in der die KI agieren soll. In diesem Fall ist es ein Experte für Verbraucherrechte. Die Anweisungen sind klare Instruktionen für die KI, in diesem Fall besteht die Aufgabe darin, eine Beschwerde-E-Mail zu verfassen.
 
-Die Details verleihen der Aufgabe spezifische Merkmale, in diesem Fall ist es ein formeller Ton, der sich auf EU-Rechte bezieht. Und schließlich der Input, der die spezifischen Fakten enthält, die in die Aufgabe einfließen - in diesem Fall Details zu einem verspäteten Flug.
+Die Details verleihen der Aufgabe spezifische Merkmale, in diesem Fall ist es ein formeller Ton, der sich auf EU-Rechte bezieht. Und schließlich der Input, der die spezifischen Fakten enthält, die in die Aufgabe einfließen, in diesem Fall Details zu einem verspäteten Flug.
 
 Damit ist der Kontext definiert: Die KI agiert als Experte für Verbraucherrechte. Die Anweisungen sind spezifisch: Sie erhält Details über eine Flugverspätung und wird aufgefordert, eine Beschwerde-E-Mail an die Fluggesellschaft zu schreiben.
 
 Die Details ergänzen den Kontext und die Anweisungen: Ein formeller Ton ist erforderlich und es sollte auf EU-Rechte Bezug genommen werden. Und die Eingabe enthält die konkreten Informationen, die zur Erfüllung der Aufgabe erforderlich sind: Flugdetails, das beteiligte Unternehmen und die Verspätungszeit.
 
-Man beachte den großen Unterschied, den diese Methode ausmacht. Die KI kann die gegebenen Details nutzen, um sich auf eine tatsächlich existierende EU-Verordnung zu beziehen und berechtigte Ansprüche geltend zu machen. Achte auf den Tonfall - er ist professionell und angemessen.
+Man beachte den großen Unterschied, den diese Methode ausmacht. Die KI kann die gegebenen Details nutzen, um sich auf eine tatsächlich existierende EU-Verordnung zu beziehen und berechtigte Ansprüche geltend zu machen. Achte auf den Tonfall, er ist professionell und angemessen.
 
 Es klingt, als würde ein echter Anwalt diese E-Mail schreiben, und die abschließende Aufforderung zum Handeln erhöht die Wahrscheinlichkeit einer zufriedenstellenden Lösung erheblich.
 

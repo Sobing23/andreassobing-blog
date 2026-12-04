@@ -30,7 +30,7 @@ Was schlägst du vor? Dies ist typischerweise ein Satz.
 
 **2. Hintergrund**
 
-Welche Bedingungen sind entstanden, die Sie zu dieser Empfehlung geführt haben? Füge nur Informationen hinzu, auf die sich alle einigen können - das ist die Grundlage für die Diskussion, also muss sie unbestritten sein.
+Welche Bedingungen sind entstanden, die Sie zu dieser Empfehlung geführt haben? Füge nur Informationen hinzu, auf die sich alle einigen können, das ist die Grundlage für die Diskussion, also muss sie unbestritten sein.
 
 **3. Wie es funktioniert**
 

@@ -52,7 +52,7 @@ Nehmen wir an, wir sind ein Automobilhersteller und haben eine Produktlinie von 
 
 Eine grundlegende Formel für das Produktlinienmanagement könnte wie folgt aussehen:
 
-**Profitabilität der Produktlinie = (Gesamtgewinn der Produktlinie - Gesamtkosten der Produktlinie) / Gesamtkosten der Produktlinie**
+**Profitabilität der Produktlinie = (Gesamtgewinn der Produktlinie − Gesamtkosten der Produktlinie) / Gesamtkosten der Produktlinie**
 
 Diese Formel hilft uns, die Rentabilität unserer Produktlinie zu bewerten und gegebenenfalls Anpassungen vorzunehmen.
 

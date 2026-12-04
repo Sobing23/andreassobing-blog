@@ -111,7 +111,7 @@ Formeln:
 
 ### 7) Physical Evidence (Sichtbare Belege)
 
-Mach Qualität sichtbar – in Räumen, Verpackung, Oberfläche, UI.
+Mach Qualität sichtbar, in Räumen, Verpackung, Oberfläche, UI.
 
 - Einrichtung, Sauberkeit, Geräuschkulisse
 - Interface-Design, Ladezeit, Micro-Interactions
@@ -120,7 +120,7 @@ Mach Qualität sichtbar – in Räumen, Verpackung, Oberfläche, UI.
 
 Messpunkt:
 
-- **Perceived Quality Score** aus Kurzumfrage (1–5)
+- **Perceived Quality Score** aus Kurzumfrage (1 bis 5)
 
 ## Booms & Bitner als Plan: So setzt du die 7Ps um
 
@@ -217,7 +217,7 @@ Mini-Rechenbeispiel:
 - Zertifikate, Siegel, Security-Badges nah am CTA
 - Live-Status: „Ihre Anfrage ist bei Person X“
 
-## Häufige Fehler – und die Gegenmittel
+## Häufige Fehler und die Gegenmittel
 
 - **Zu viele Optionen:** Bundle und klare Pakete.
 - **Unklare Preise:** Preislogik auf eine Zeile bringen.
@@ -227,27 +227,27 @@ Mini-Rechenbeispiel:
 
 ## 90-Tage-Plan: Booms & Bitner in die Praxis
 
-### Woche 1–2: Diagnose & Ziel
+### Woche 1 bis 2: Diagnose & Ziel
 
 - Zielgruppe, Needs, Engpässe
 - Ein-Satz-Positionierung, 3 Kernangebote
 
-### Woche 3–4: 7P-Entscheidungen
+### Woche 3 bis 4: 7P-Entscheidungen
 
 - Pro P drei Entscheidungen + je ein KPI
 - Pre-Mortem und Risiken notieren
 
-### Woche 5–8: Pilot
+### Woche 5 bis 8: Pilot
 
 - Ein Segment, ein Kanal, klare SLAs
 - Messen: NPS, FCR, Yield, Payback
 
-### Woche 9–10: Schärfen
+### Woche 9 bis 10: Schärfen
 
 - Preise testen, Prozess verschlanken, People coachen
 - Physical Evidence gezielt aufwerten
 
-### Woche 11–12: Scale
+### Woche 11 bis 12: Scale
 
 - Gewinner skalieren, schwache Taktiken kappen
 - Playbook und Trainings festziehen
@@ -282,11 +282,11 @@ Drei pro Phase reichen oft: ein Qualitäts-, ein Tempo-, ein Wert-KPI.
 Starte mit Engpass-Ps. Baue den Rest iterativ aus.
 
 **Wie verknüpfe ich 7Ps mit OKRs?**  
-Setze je Quartal 1–2 7P-Hebel als Key Results, z. B. FCR 75 %.
+Setze je Quartal 1 bis 2 7P-Hebel als Key Results, z. B. FCR 75 %.
 
 ## Fazit: Booms & Bitner als Service-Betriebssystem
 
-Mit **Booms & Bitner** übersetzt du Strategie in Alltag: klare Angebote, ehrliche Preise, bequemer Zugang, starke Beweise, trainierte Menschen und stabile Prozesse. So liefern Teams verlässlich Qualität und Ertrag. Nutze das 7P-Modell als Rahmen – heute, morgen und im Skalieren. Genau deshalb ist **Booms & Bitner** für moderne Marketer unverzichtbar.
+Mit **Booms & Bitner** übersetzt du Strategie in Alltag: klare Angebote, ehrliche Preise, bequemer Zugang, starke Beweise, trainierte Menschen und stabile Prozesse. So liefern Teams verlässlich Qualität und Ertrag. Nutze das 7P-Modell als Rahmen, heute, morgen und im Skalieren. Genau deshalb ist **Booms & Bitner** für moderne Marketer unverzichtbar.
 
 ## Zusammenfassung
 

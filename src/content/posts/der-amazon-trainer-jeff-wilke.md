@@ -60,7 +60,7 @@ Das ist schwierig, wenn man seine Energie aus der Kreativität bezieht, aber es 
 
 ### Single Threaded Inventions
 
-Der Amazon Trainer hatte die Idee, , dass man jemanden, dem man die Verantwortung überträgt, so oft wie möglich mit einem einzigen Thread ausstatten sollte. Dieser arbeitet also nur an einem Thema. Führung aus einem Guss.
+Der Amazon Trainer hatte die Idee, dass man jemanden, dem man die Verantwortung überträgt, so oft wie möglich mit einem einzigen Thread ausstatten sollte. Dieser arbeitet also nur an einem Thema. Führung aus einem Guss.
 
 ### Inputs, not outputs
 

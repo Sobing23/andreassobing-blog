@@ -15,7 +15,7 @@ Du weißt sicher, dass im Marketing und in der Geschäftswelt oft "out of the bo
 
 ## Einleitung
 
-Wir leben in einer Zeit des schnellen Wandels und disruptiver Technologien. Alte Wege funktionieren oft nicht mehr und innovative Ansätze sind gefragter denn je. Hier kommt Lateral Thinking ins Spiel!
+Wir leben in einer Zeit des schnellen Wandels und disruptiver Technologien. Alte Wege funktionieren oft nicht mehr und innovative Ansätze sind gefragter denn je. Hier kommt Lateral Thinking ins Spiel.
 
 ## Definition und Herkunft
 
@@ -25,7 +25,7 @@ Der Begriff wurde in den 1960er Jahren von [Dr. Edward de Bono](/kreativ-dank-de
 
 ## Beispiele aus der Praxis
 
-Stell dir vor, du willst eine Marketingkampagne für einen neuen Schuh entwickeln. Anstatt den konventionellen Weg zu gehen und die Eigenschaften des Schuhs hervorzuheben, gehst du einen Schritt weiter. Du könntest eine Geschichte rund um den Schuh kreieren, ihn in ungewöhnlichen Szenarien präsentieren oder ihn sogar in einem völlig anderen Kontext verwenden, zum Beispiel als Blumentopf. Die Möglichkeiten sind endlos!
+Stell dir vor, du willst eine Marketingkampagne für einen neuen Schuh entwickeln. Anstatt den konventionellen Weg zu gehen und die Eigenschaften des Schuhs hervorzuheben, gehst du einen Schritt weiter. Du könntest eine Geschichte rund um den Schuh kreieren, ihn in ungewöhnlichen Szenarien präsentieren oder ihn sogar in einem völlig anderen Kontext verwenden, zum Beispiel als Blumentopf. Die Möglichkeiten sind endlos.
 
 ## Wie verwenden?
 
@@ -40,4 +40,4 @@ Laut einer Studie von "Creative Business Solutions" setzen 75 % der innovativste
 
 ## Zum Nachdenken
 
-Lateral Thinking kann am Anfang etwas überwältigend sein, besonders wenn du gewohnt bist, linear zu denken. Aber mit der Zeit wirst du merken, dass es eine unschätzbare Fähigkeit ist, besonders in einer Welt, die ständig nach neuen und frischen Ideen verlangt. Trau dich, ausgetretene Pfade zu verlassen und neue Wege zu gehen. Du wirst erstaunt sein, wohin dich das führt!
+Lateral Thinking kann am Anfang etwas überwältigend sein, besonders wenn du gewohnt bist, linear zu denken. Aber mit der Zeit wirst du merken, dass es eine unschätzbare Fähigkeit ist, besonders in einer Welt, die ständig nach neuen und frischen Ideen verlangt. Trau dich, ausgetretene Pfade zu verlassen und neue Wege zu gehen. Du wirst erstaunt sein, wohin dich das führt.

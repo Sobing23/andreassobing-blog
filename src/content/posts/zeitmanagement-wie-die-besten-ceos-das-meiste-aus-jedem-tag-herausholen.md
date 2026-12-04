@@ -15,7 +15,7 @@ Wir alle haben schon einmal das Gefühl gehabt, dass der Tag einfach nicht genug
 
 ## 1. Lerne "Nein" zu sagen
 
-Als Manager oder Unternehmer wird man ständig mit Anfragen, Einladungen und Möglichkeiten bombardiert. Es ist verlockend, zu allem "Ja" zu sagen, besonders wenn du das Gefühl hast, anderen helfen oder eine Chance ergreifen zu müssen. Aber die Wahrheit ist, dass du nicht alles machen kannst. Du musst lernen, "Nein" zu sagen, damit du dich auf das konzentrieren kannst, was wirklich wichtig ist. Und das ist nicht immer leicht. Eine Möglichkeit, dies zu erleichtern, ist die Verwendung von "Nein"-Vorlagen - vorformulierte Antworten, die du in den häufigsten Situationen verwenden kannst, in denen du "Nein" sagen musst.
+Als Manager oder Unternehmer wird man ständig mit Anfragen, Einladungen und Möglichkeiten bombardiert. Es ist verlockend, zu allem "Ja" zu sagen, besonders wenn du das Gefühl hast, anderen helfen oder eine Chance ergreifen zu müssen. Aber die Wahrheit ist, dass du nicht alles machen kannst. Du musst lernen, "Nein" zu sagen, damit du dich auf das konzentrieren kannst, was wirklich wichtig ist. Und das ist nicht immer leicht. Eine Möglichkeit, dies zu erleichtern, ist die Verwendung von "Nein"-Vorlagen: vorformulierte Antworten, die du in den häufigsten Situationen verwenden kannst, in denen du "Nein" sagen musst.
 
 ## 2. Werde zum E-Mail-Ninja
 
@@ -23,7 +23,7 @@ E-Mails können ein großer Zeitfresser sein. Aber mit den richtigen Tools und S
 
 ## 3. Verwalte deine Energie
 
-Wir alle erleben im Laufe des Tages ein Auf und Ab unserer Energie und Produktivität. Es ist wichtig, diese Muster zu erkennen und deinen Tagesablauf entsprechend anzupassen. Nutze die Zeiten, in denen du am energiereichsten und konzentriertesten bist, um deine wichtigsten Aufgaben zu erledigen. Und vergiss nicht, Pausen zu machen und dich zu bewegen - das ist nicht nur gut für deine Gesundheit, sondern auch für deine Produktivität.
+Wir alle erleben im Laufe des Tages ein Auf und Ab unserer Energie und Produktivität. Es ist wichtig, diese Muster zu erkennen und deinen Tagesablauf entsprechend anzupassen. Nutze die Zeiten, in denen du am energiereichsten und konzentriertesten bist, um deine wichtigsten Aufgaben zu erledigen. Und vergiss nicht, Pausen zu machen und dich zu bewegen, das ist nicht nur gut für deine Gesundheit, sondern auch für deine Produktivität.
 
 ## 4. Erstelle Playbooks
 
@@ -35,7 +35,7 @@ Externe Meetings können eine großartige Gelegenheit sein, um Beziehungen aufzu
 
 ## 6. Verbessere deine internen Besprechungen
 
-Interne Meetings können eine wertvolle Gelegenheit sein, um Entscheidungen zu treffen und Fortschritte zu überprüfen. Sie können aber auch viel Zeit in Anspruch nehmen, wenn sie nicht effektiv geleitet werden. Versuche, Entscheidungen schnell zu treffen und unnötige Meetings zu vermeiden. Und denke daran, dass nicht alle Entscheidungen in einem Meeting getroffen werden müssen - viele können per E-Mail oder über andere Kommunikationskanäle getroffen werden.
+Interne Meetings können eine wertvolle Gelegenheit sein, um Entscheidungen zu treffen und Fortschritte zu überprüfen. Sie können aber auch viel Zeit in Anspruch nehmen, wenn sie nicht effektiv geleitet werden. Versuche, Entscheidungen schnell zu treffen und unnötige Meetings zu vermeiden. Und denke daran, dass nicht alle Entscheidungen in einem Meeting getroffen werden müssen, viele können per E-Mail oder über andere Kommunikationskanäle getroffen werden.
 
 ## 7) Assistenten nutzen
 

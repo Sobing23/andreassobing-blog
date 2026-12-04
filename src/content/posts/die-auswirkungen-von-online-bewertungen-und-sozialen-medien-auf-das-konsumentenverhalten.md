@@ -59,7 +59,7 @@ Eine Kosmetikmarke schickt ihre neuen Produkte an eine bekannte Beauty-Influence
 
 ### **Social Proof und FOMO (Fear of Missing Out)**
 
-Soziale Medien erzeugen oft das Gefühl von [**Social Proof**](/social-proof-der-unsichtbare-einfluss-auf-deine-kundenentscheidungen/) – also der Bestätigung durch die Masse. Wenn viele Menschen ein Produkt kaufen oder positiv darüber berichten, fühlen sich andere ermutigt, es ebenfalls zu kaufen. Dies hängt eng mit dem Konzept von [**FOMO** (Fear of Missing Out)](/die-sieben-prinzipien-des-ueberzeugens/) zusammen, also der Angst, etwas zu verpassen, das andere bereits genießen.
+Soziale Medien erzeugen oft das Gefühl von [**Social Proof**](/social-proof-der-unsichtbare-einfluss-auf-deine-kundenentscheidungen/), also der Bestätigung durch die Masse. Wenn viele Menschen ein Produkt kaufen oder positiv darüber berichten, fühlen sich andere ermutigt, es ebenfalls zu kaufen. Dies hängt eng mit dem Konzept von [**FOMO** (Fear of Missing Out)](/die-sieben-prinzipien-des-ueberzeugens/) zusammen, also der Angst, etwas zu verpassen, das andere bereits genießen.
 
 **Beispiel**:
 Ein viraler Trend auf TikTok zeigt ein bestimmtes Küchengerät, das einfache und schnelle Mahlzeiten ermöglicht. Immer mehr Nutzer posten Videos, wie sie das Gerät verwenden, was bei vielen anderen das Gefühl weckt, dass sie das Gerät auch haben müssen, um „dazuzugehören“.
@@ -70,7 +70,7 @@ Die **psychologischen Mechanismen** hinter Online-Bewertungen und sozialen Medie
 
 ### **Kognitive Verzerrungen**
 
-Menschen neigen dazu, Informationen aus Bewertungen und sozialen Medien stärker zu gewichten, weil sie sich auf Erfahrungen anderer verlassen können. Eine häufige **kognitive Verzerrung** ist die sogenannte **Verfügbarkeitsheuristik** – Menschen bewerten Informationen als wichtiger, die leicht zugänglich oder kürzlich gesehen wurden, wie zum Beispiel eine Online-Bewertung oder ein viraler Post.
+Menschen neigen dazu, Informationen aus Bewertungen und sozialen Medien stärker zu gewichten, weil sie sich auf Erfahrungen anderer verlassen können. Eine häufige **kognitive Verzerrung** ist die sogenannte **Verfügbarkeitsheuristik**, Menschen bewerten Informationen als wichtiger, die leicht zugänglich oder kürzlich gesehen wurden, wie zum Beispiel eine Online-Bewertung oder ein viraler Post.
 
 ### **Das Prinzip der sozialen Bewährtheit**
 

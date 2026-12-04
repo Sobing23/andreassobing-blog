@@ -165,6 +165,6 @@ Weitere Infos und andere klasse Artikel findest Du bei [NFX.com](https://www.nfx
 
 [NFX Podcas](https://podcast.nfx.com/episodes/hamilton-helmer-jeff-lawson?_ga=2.206355475.1490550569.1631702751-1025908074.1631602081)t: The 7 Powers with Hamilton Helmer & Jeff Lawson
 
-[Podcast Invest Like the Best](https://www.joincolossus.com/episodes/20771807/helmer-power-business) Hamilton Helmer - Power + Business
+[Podcast Invest Like the Best](https://www.joincolossus.com/episodes/20771807/helmer-power-business) Hamilton Helmer: Power + Business
 
 Grafik Header/Titelbild : [Joincolossus.com](https://www.joincolossus.com/episodes/20771807/helmer-power-business?tab=mentionedcontent)

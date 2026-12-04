@@ -43,6 +43,6 @@ Diese Beispiele zeigen, wie Unternehmen ihr Wertversprechen nutzen, um den Kunde
 
 ## Fazit
 
-Eine starke Value Proposition ist ein kraftvolles Marketinginstrument. Sie hilft dir, dich von deiner Konkurrenz abzuheben und deine Kunden davon zu überzeugen, dass dein Produkt oder deine Dienstleistung die beste Wahl ist. Denke daran, dass der Wert, den du bietest, über das Produkt hinausgeht. Es geht darum, wie du die Probleme deiner Kunden löst und ihr Leben verbesserst. Nimm dir also die Zeit, ein unwiderstehliches Wertangebot zu entwickeln. Es wird sich auszahlen!
+Eine starke Value Proposition ist ein kraftvolles Marketinginstrument. Sie hilft dir, dich von deiner Konkurrenz abzuheben und deine Kunden davon zu überzeugen, dass dein Produkt oder deine Dienstleistung die beste Wahl ist. Denke daran, dass der Wert, den du bietest, über das Produkt hinausgeht. Es geht darum, wie du die Probleme deiner Kunden löst und ihr Leben verbesserst. Nimm dir also die Zeit, ein unwiderstehliches Wertangebot zu entwickeln. Es wird sich auszahlen.
 
 Hier einmal für dich ein englischsprachiger [Artikel von Drip zum Thema](https://www.drip.com/blog/e-commerce-value-proposition). Und sieh dir einen Artikel von mir zu [Value Proposition](/mit-dem-value-proposition-canvas-besser-kunden-gewinnen/) an.

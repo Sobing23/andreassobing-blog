@@ -43,7 +43,7 @@ Eine Studie von "Sales and Marketing Management" zeigt, dass Unternehmen mit ein
 
 ## Zitat
 
-> "Absatzmarketing ist nicht nur das Verkaufen von Produkten, es ist die Kunst, Kundenbedürfnisse zu verstehen und zu befriedigen." - [Philip Kotler](https://de.wikipedia.org/wiki/Philip_Kotler), Marketingexperte
+> "Absatzmarketing ist nicht nur das Verkaufen von Produkten, es ist die Kunst, Kundenbedürfnisse zu verstehen und zu befriedigen.", [Philip Kotler](https://de.wikipedia.org/wiki/Philip_Kotler), Marketingexperte
 
 ## Tabelle: Die vier Säulen des Absatz Marketings
 

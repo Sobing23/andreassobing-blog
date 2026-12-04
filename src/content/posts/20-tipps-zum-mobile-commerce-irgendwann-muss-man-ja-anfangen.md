@@ -1,5 +1,5 @@
 ---
-title: "20 Tipps zum Mobile Commerce - irgendwann muss man ja anfangen"
+title: "20 Tipps zum Mobile Commerce: irgendwann muss man ja anfangen"
 slug: "20-tipps-zum-mobile-commerce-irgendwann-muss-man-ja-anfangen"
 date: 2012-05-03T12:11:42
 updated: 2015-03-10T17:16:44

@@ -1,5 +1,5 @@
 ---
-title: "Königsdiziplin Social Media - Der lange Weg"
+title: "Königsdiziplin Social Media: Der lange Weg"
 slug: "konigsdiziplin-social-media-der-lange-weg"
 date: 2010-04-22T23:17:52
 updated: 2015-03-10T17:16:33
@@ -39,7 +39,7 @@ Zum Abschluß noch zusammengefasst 10 Tipps zum Einsatz von Social Media für Gr
 
 Weitere Beiträge zum Thema Social Media:
 
-#### Twitter, Twitter, Popitter – 140 Tipps
+#### Twitter, Twitter, Popitter: 140 Tipps
 
 #### Best Practise Facebook Marketing
 

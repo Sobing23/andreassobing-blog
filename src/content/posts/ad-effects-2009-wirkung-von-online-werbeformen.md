@@ -1,5 +1,5 @@
 ---
-title: "Ad Effects 2009 - Wirkung von Online Werbeformen"
+title: "Ad Effects 2009: Wirkung von Online Werbeformen"
 slug: "ad-effects-2009-wirkung-von-online-werbeformen"
 date: 2009-06-15T04:11:14
 updated: 2022-08-08T16:50:59

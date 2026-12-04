@@ -24,7 +24,7 @@ Es ist heute sehr einfach im Internet Feedback von seinen Kunden zu erhalten und
 
 Zur Frage 4 hatte ich schon einmal etwas gepostet:
 
-#### [Zufriedenheit der Kunden messen – Net Promoter Score](../zufriedenheit-der-kunden-messen-net-promoter-score/407/ "Permanent-Link zu Zufriedenheit der Kunden messen – Net Promoter Score")
+#### [Zufriedenheit der Kunden messen: Net Promoter Score](../zufriedenheit-der-kunden-messen-net-promoter-score/407/ "Permanent-Link zu Zufriedenheit der Kunden messen: Net Promoter Score")
 
 Dieses Konzept fasziniert auf den ersten Blick durch seine Einfachheit und scheinbar damit verbundenen geringen Kosten und hat in den letzten Jahren in vielen Unternehmen die klassische prozessorientierte Kundenzufriedenheitsmessung abgelöst. Es wird jedoch oft falsch oder zumindest unvollständig verwendet. Mit der Messung des Net Promoter Score beginnt laut Reichheld ein langer und teilweise komplizierter Prozess, dessen Kern darin besteht, im Rahmen von (vielen) Fokusgruppen die Antworten auf nachfolgende „Warum“-Fragen zu analysieren. Nur in diesen Fokusgruppen lässt sich feststellen, wo die tatsächlichen Gründe für hohe bzw. niedrige Empfehlungen liegen und mit welchen Maßnahmen die Weiterempfehlungsrate gesteigert werden kann. Letztlich sollte die Berechnung des Netto-Empfehlungswertes aus reiner Kostensicht nicht viel günstiger sein als die klassische Kundenzufriedenheitsmessung.
 

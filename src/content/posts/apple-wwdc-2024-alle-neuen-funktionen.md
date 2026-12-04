@@ -1,5 +1,5 @@
 ---
-title: "Apple WWDC 2024 - alle neuen Funktionen"
+title: "Apple WWDC 2024: alle neuen Funktionen"
 slug: "apple-wwdc-2024-alle-neuen-funktionen"
 date: 2024-06-17T10:52:59
 updated: 2024-06-17T11:46:07

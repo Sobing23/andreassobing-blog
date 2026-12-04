@@ -18,7 +18,7 @@ Wir verbringen Zehntausende von Stunden an unserem Schreibtisch. Während dieser
 
 Die Antwort lautet: An zwei Schreibtischen gelingt uns dies. Mir ist klar dass nicht jeder den Platz für zwei Schreibtische hat. Aber auch in Büros könnte dies durch einen gemeinsamen zusätzlichen Schreibtisch für mehrere Mitarbeiter verwirklicht werden.
 
-Aber wodurch unterscheiden sich die beiden Schreibtische und wie gestaltet sich die Trennung dieser? Ganz einfach - es gibt den analogen und den digitalen Schreibtisch.
+Aber wodurch unterscheiden sich die beiden Schreibtische und wie gestaltet sich die Trennung dieser? Ganz einfach, es gibt den analogen und den digitalen Schreibtisch.
 
 **Analoger Schreibtisch**
 

@@ -71,7 +71,7 @@ Damit hältst du den Dialog offen. Und du bekommst Infos für deinen Anker.
 
 Damit du nicht „nach Gefühl“ nachgibst, nutze eine simple Kennzahl:
 
-Rabattquote = (Listenpreis – Endpreis) / Listenpreis
+Rabattquote = (Listenpreis − Endpreis) / Listenpreis
 
 Damit siehst du sofort, ob du gerade zu weit runtergehst. Das ist besonders hilfreich im Sales und im Einkauf.
 

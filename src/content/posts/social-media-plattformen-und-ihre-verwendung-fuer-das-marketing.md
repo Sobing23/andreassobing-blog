@@ -23,7 +23,7 @@ Für BWL- und VWL-Studierende ist es besonders interessant zu sehen, wie Social 
 
 Es gibt viele verschiedene Social Media Plattformen, aber nicht jede Plattform eignet sich für jede Art von Marketing. Hier sind die wichtigsten Plattformen und wie sie am besten genutzt werden können:
 
-#### 1. **Facebook** – Die Allrounder-Plattform
+#### 1. **Facebook**: Die Allrounder-Plattform
 
 **Überblick:**
 Facebook ist eine der ältesten und größten Social Media Plattformen weltweit. Es bietet Unternehmen zahlreiche Möglichkeiten, mit ihren Kunden in Kontakt zu treten und Werbung zu schalten.
@@ -37,7 +37,7 @@ Facebook ist eine der ältesten und größten Social Media Plattformen weltweit.
 **Beispiel:**
 Ein kleines Modegeschäft könnte Facebook nutzen, um seine neuesten Kollektionen zu präsentieren. Durch gezielte Werbung könnten sie potenzielle Kunden in ihrer Region ansprechen und sie zu einem Besuch im Laden oder auf der Website motivieren.
 
-#### 2. **Instagram** – Die visuelle Plattform
+#### 2. **Instagram**: Die visuelle Plattform
 
 **Überblick:**
 Instagram ist eine Plattform, die sich auf das Teilen von Fotos und Videos spezialisiert hat. Sie ist besonders bei jüngeren Nutzern beliebt.
@@ -51,7 +51,7 @@ Instagram ist eine Plattform, die sich auf das Teilen von Fotos und Videos spezi
 **Beispiel:**
 Ein Restaurant könnte Instagram nutzen, um appetitliche Fotos von Gerichten zu posten. Durch die Zusammenarbeit mit lokalen Food-Influencern könnten sie neue Kunden gewinnen und ihre Marke bekannter machen.
 
-#### 3. **Twitter** – Die Plattform für kurze Nachrichten
+#### 3. **Twitter**: Die Plattform für kurze Nachrichten
 
 **Überblick:**
 Twitter ist bekannt für seine kurzen, prägnanten Nachrichten. Unternehmen nutzen Twitter oft, um schnell mit ihrer Zielgruppe zu kommunizieren und auf aktuelle Ereignisse zu reagieren.
@@ -65,7 +65,7 @@ Twitter ist bekannt für seine kurzen, prägnanten Nachrichten. Unternehmen nutz
 **Beispiel:**
 Ein Technologieunternehmen könnte Twitter nutzen, um Updates zu neuen Produkten zu teilen und auf Fragen von Kunden zu antworten. Durch die Verwendung von Hashtags wie #TechNews könnten sie ihre Reichweite erhöhen.
 
-#### 4. **LinkedIn** – Die professionelle Plattform
+#### 4. **LinkedIn**: Die professionelle Plattform
 
 **Überblick:**
 LinkedIn ist das führende soziale Netzwerk für berufliche Kontakte und wird von Unternehmen genutzt, um sich zu vernetzen, Stellenangebote zu posten und ihre Marke zu stärken.
@@ -79,7 +79,7 @@ LinkedIn ist das führende soziale Netzwerk für berufliche Kontakte und wird vo
 **Beispiel:**
 Eine Beratungsfirma könnte LinkedIn nutzen, um Artikel über aktuelle Trends in der Wirtschaft zu veröffentlichen. Dadurch können sie sich als Experten in ihrem Bereich positionieren und potenzielle Geschäftspartner anziehen.
 
-#### 5. **YouTube** – Die Videoplattform
+#### 5. **YouTube**: Die Videoplattform
 
 **Überblick:**
 YouTube ist die größte Plattform für Video-Content und eignet sich hervorragend für Unternehmen, die komplexe Informationen oder Tutorials in Videoform anbieten möchten.

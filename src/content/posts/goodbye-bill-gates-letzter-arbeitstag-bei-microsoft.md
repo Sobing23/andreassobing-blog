@@ -1,5 +1,5 @@
 ---
-title: "Goodbye Bill Gates - Letzter Arbeitstag bei Microsoft"
+title: "Goodbye Bill Gates: Letzter Arbeitstag bei Microsoft"
 slug: "goodbye-bill-gates-letzter-arbeitstag-bei-microsoft"
 date: 2011-02-15T11:47:14
 updated: 2018-02-12T16:34:57

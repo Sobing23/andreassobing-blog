@@ -59,7 +59,7 @@ Ein kurzes Menü findet man schneller. Tiefe Kaskadenmenüs sind fehleranfällig
 
 Grenzen setzen
 
-- Maximal 7–9 sichtbare Einträge
+- Maximal 7 bis 9 sichtbare Einträge
 - Höchstens eine Submenü-Ebene
 - Kein Scrollen im Menü, wenn vermeidbar
 - Seltene Funktionen hinter „Mehr“
@@ -214,7 +214,7 @@ Kontextmenüs sind stark, wenn sie kurz, klar und kontextbezogen sind. Setze nur
 | Bereich | Empfehlung | Ziel |
 | --- | --- | --- |
 | Struktur | Wichtiges oben, seltenes nach hinten | Schnellere Auswahl |
-| Länge | 7–9 Einträge, max. eine Ebene tief | Weniger Fehlklicks |
+| Länge | 7 bis 9 Einträge, max. eine Ebene tief | Weniger Fehlklicks |
 | Wortwahl | Verben zuerst, Klartext, eindeutige Icons | Bessere Verständlichkeit |
 | Verhalten | Am Objekt ankern, klare Fokus-Logik | Stabilere Interaktion |
 | A11y | Tastatur, Screenreader, Zielgrößen | Inklusive Bedienung |

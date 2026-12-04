@@ -2,18 +2,18 @@
 title: "Strategy Choice Cascade: Klarer Weg zum Erfolg"
 slug: "strategy-choice-cascade-klarer-weg-zum-erfolg"
 date: 2025-06-25T16:28:16
-description: "Entdecke das Strategy Choice Cascade-Modell! Lerne, wie du mit klaren Entscheidungen deine Unternehmensstrategie schärfst."
+description: "Entdecke das Strategy Choice Cascade-Modell. Lerne, wie du mit klaren Entscheidungen deine Unternehmensstrategie schärfst."
 image: "/wp-content/uploads/2025/06/men-4365289_6401.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/fb0df94cc057438b802ac6b27696c102"
 wpId: 6767
 ---
 
-Entdecke das Strategy Choice Cascade-Modell von Lafley & Martin! Lerne, wie du mit fünf klaren Entscheidungen deine Unternehmensstrategie schärfst und Wettbewerbsvorteile sicherst.
+Entdecke das Strategy Choice Cascade-Modell von Lafley & Martin. Lerne, wie du mit fünf klaren Entscheidungen deine Unternehmensstrategie schärfst und Wettbewerbsvorteile sicherst.
 
 ## Einleitung Strategy Choice Cascade-Modell
 
-Die **Strategy Choice Cascade** ist ein vielfach erprobtes Framework, das dir hilft, strategische Entscheidungen strukturiert zu treffen. Anders als klassische Planungsprozesse zwingt dich das Modell, fünf aufeinander­aufbauende Fragen zu beantworten – in einfacher Sprache, aber mit großer Wirkung. In den nächsten Absätzen erfährst du, warum die Cascade entstanden ist, wie du sie anwendest und welche Fallstricke du vermeiden solltest.
+Die **Strategy Choice Cascade** ist ein vielfach erprobtes Framework, das dir hilft, strategische Entscheidungen strukturiert zu treffen. Anders als klassische Planungsprozesse zwingt dich das Modell, fünf aufeinander­aufbauende Fragen zu beantworten, in einfacher Sprache, aber mit großer Wirkung. In den nächsten Absätzen erfährst du, warum die Cascade entstanden ist, wie du sie anwendest und welche Fallstricke du vermeiden solltest.
 
 ## Was ist die Strategy Choice Cascade?
 
@@ -27,13 +27,13 @@ Die Strategy Choice Cascade (SCC) wurde 2013 von [**A. G. Lafley**](https://de.w
 4. **Core Capabilities (Schlüssel­fähigkeiten)**
 5. **Management Systems (Steuerung)**
 
-Jede Antwort baut auf der vorigen auf – wie eine Kaskade.
+Jede Antwort baut auf der vorigen auf, wie eine Kaskade.
 
-## 1. Winning Aspiration – Warum existierst du?
+## 1. Winning Aspiration: Warum existierst du?
 
 ### Definition
 
-Die Winning Aspiration beschreibt – in einem Satz – welchen Wert du für Kunden stiften und wie du den Wettbewerb schlagen willst.
+Die Winning Aspiration beschreibt, in einem Satz, welchen Wert du für Kunden stiften und wie du den Wettbewerb schlagen willst.
 
 ### Merkmale einer starken Aspiration
 
@@ -45,7 +45,7 @@ Die Winning Aspiration beschreibt – in einem Satz – welchen Wert du für Kun
 
 „Wir wollen die bevorzugte Marke für nachhaltige Sportkleidung von Millennials in Europa werden.“
 
-## 2. Where to Play – Wo willst du antreten?
+## 2. Where to Play: Wo willst du antreten?
 
 ### Wichtige Dimensionen
 
@@ -62,7 +62,7 @@ Die Winning Aspiration beschreibt – in einem Satz – welchen Wert du für Kun
 
 **Tipp:** Fokussiere dich auf Märkte, in denen du relativ schnell Skalen- oder Lern­effekte erzielen kannst.
 
-## 3. How to Win – Wie schlägst du deine Konkurrenz?
+## 3. How to Win: Wie schlägst du deine Konkurrenz?
 
 Hier beschreibst du dein Differenzierungs­versprechen. Laut Lafley & Martin gibt es zwei Kernpfade:
 
@@ -75,7 +75,7 @@ Hier beschreibst du dein Differenzierungs­versprechen. Laut Lafley & Martin gib
 - Vorteil schwer imitierbar
 - Wirtschaftlich tragfähig
 
-## 4. Core Capabilities – Welche Stärken brauchst du?
+## 4. Core Capabilities: Welche Stärken brauchst du?
 
 Core Capabilities sind die Fähigkeiten, die dein How to Win ermöglichen. Sie müssen selten, wertvoll und nicht kopierbar sein.
 
@@ -85,14 +85,14 @@ Core Capabilities sind die Fähigkeiten, die dein How to Win ermöglichen. Sie m
 - Vertriebs­partnerschaften mit Exklusiv­rechten
 - Patentgeschütztes Herstellungs­verfahren
 
-## 5. Management Systems – Wie sicherst du die Umsetzung?
+## 5. Management Systems: Wie sicherst du die Umsetzung?
 
 Ohne Prozesse, KPIs und Kultur bleibt jede Strategie ein Wunschzettel. Management Systems umfassen:
 
-1. **Strukturen** – Rollen, Teams, Governance
-2. **Kennzahlen** – [OKR](/was-sind-okrs/), [Balanced Scorecard](/balanced-scorecard-einfach-erklaert/)
-3. **Feedback-Loops** – Retros, Sprint-Reviews
-4. **Anreiz­systeme** – Boni, Lernbudgets
+1. **Strukturen**: Rollen, Teams, Governance
+2. **Kennzahlen**: [OKR](/was-sind-okrs/), [Balanced Scorecard](/balanced-scorecard-einfach-erklaert/)
+3. **Feedback-Loops**: Retros, Sprint-Reviews
+4. **Anreiz­systeme**: Boni, Lernbudgets
 
 ## Warum ist die Cascade so mächtig?
 
@@ -105,8 +105,8 @@ Ohne Prozesse, KPIs und Kultur bleibt jede Strategie ein Wunschzettel. Managemen
 
 ## Schritt-für-Schritt-Leitfaden
 
-1. **Workshop ansetzen** (max. 1 Tag, 6–8 Personen).
-2. **Winning Aspiration formulieren** – 30 Min. Diskussion, dann Abstimmung.
+1. **Workshop ansetzen** (max. 1 Tag, 6 bis 8 Personen).
+2. **Winning Aspiration formulieren**: 30 Min. Diskussion, dann Abstimmung.
 3. **Where-to-Play-Optionen** via Post-its clustern, Top-3 auswählen.
 4. **How to Win** für jede Option skizzieren, Realitäts-Check mit Zahlen.
 5. **Core Capabilities** als Lücke oder Stärke markieren.
@@ -176,10 +176,10 @@ Doch Interviews mit P&G-Managern zeigen, dass gerade die Simplizität schnelles 
 
 ## Fazit
 
-Die **Strategy Choice Cascade** ist dein roter Faden von Vision bis Umsetzung. Wenn du jede der fünf Fragen prägnant beantwortest, entsteht eine klare Strategie, die alle verstehen und leben können. Halte deine Antworten aktuell, prüfe sie halbjährlich – und du wirst sehen, wie die Cascade dich systematisch zum Erfolg führt. **Strategy Choice Cascade**.
+Die **Strategy Choice Cascade** ist dein roter Faden von Vision bis Umsetzung. Wenn du jede der fünf Fragen prägnant beantwortest, entsteht eine klare Strategie, die alle verstehen und leben können. Halte deine Antworten aktuell, prüfe sie halbjährlich und du wirst sehen, wie die Cascade dich systematisch zum Erfolg führt. **Strategy Choice Cascade**.
 
 ## Quellenangaben
 
-- Lafley, A. G. & Martin, R. L. (2013): *Playing to Win – How Strategy Really Works*.
+- Lafley, A. G. & Martin, R. L. (2013): *Playing to Win, How Strategy Really Works*.
 - Harvard Business Review (2017): „The 5 Questions Every Company Should Ask“.
 - P&G Annual Report 2024: CEO-Letter zu Strategy Choice Cascade.

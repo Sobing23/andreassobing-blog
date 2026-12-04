@@ -83,7 +83,7 @@ Hier werden die Werte und die Persönlichkeit der Marke beschrieben. Diese sollt
 
 Die Kernidee fasst alle Elemente zusammen und bildet die zentrale Aussage deiner Marke. Sie sollte einfach und aussagekräftig sein.
 
-**Beispiel**: "Dove - Echte Schönheit für echte Frauen".
+**Beispiel**: "Dove: Echte Schönheit für echte Frauen".
 
 ## 3. Anwendung des Unilever Brand Key in der Praxis
 
@@ -184,7 +184,7 @@ Hier sind konkrete Beispiele, die dir helfen, den Unilever Brand Key besser zu v
 
 **Beispiel:** Domestos
 
-**Kern-Gedanke:** "Domestos – für ein hygienisch sauberes Zuhause."
+**Kern-Gedanke:** "Domestos: für ein hygienisch sauberes Zuhause."
 
 **Erklärung:** Domestos fasst die Essenz der Marke in einem einfachen, klaren Satz zusammen, der das Hauptversprechen der Marke widerspiegelt.
 

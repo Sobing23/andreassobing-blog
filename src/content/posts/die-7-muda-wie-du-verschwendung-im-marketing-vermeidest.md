@@ -41,6 +41,6 @@ Die gute Nachricht ist, dass es viele Möglichkeiten gibt, Muda im Marketing zu 
 
 Die 7 Muda sind ein mächtiges Werkzeug, um Verschwendung im Marketing zu identifizieren und zu eliminieren. Wenn du diese sieben Arten von Verschwendung im Auge behältst und ständig nach Möglichkeiten suchst, sie zu reduzieren, kannst du dein Marketing effizienter, effektiver und erfolgreicher machen.
 
-Vergiss nicht, dass es bei der Vermeidung von Muda nicht nur darum geht, Kosten zu sparen. Es geht auch darum, eine bessere Erfahrung für deine Kunden zu schaffen. Denn wenn du Verschwendung eliminierst, kannst du sicherstellen, dass alle deine Ressourcen darauf ausgerichtet sind, Wert zu schaffen - für dein Unternehmen und für deine Kunden.
+Vergiss nicht, dass es bei der Vermeidung von Muda nicht nur darum geht, Kosten zu sparen. Es geht auch darum, eine bessere Erfahrung für deine Kunden zu schaffen. Denn wenn du Verschwendung eliminierst, kannst du sicherstellen, dass alle deine Ressourcen darauf ausgerichtet sind, Wert zu schaffen, für dein Unternehmen und für deine Kunden.
 
 Sieh dir auch meinen Beitrag zum Thema [Paradox of Choice](/das-paradox-of-choice-und-die-kunst-der-beschraenkung/) an und finde heraus, warum weniger mehr ist.

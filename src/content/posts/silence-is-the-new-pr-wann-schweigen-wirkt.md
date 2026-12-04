@@ -2,28 +2,28 @@
 title: "Silence is the new PR: Wann Schweigen wirkt"
 slug: "silence-is-the-new-pr-wann-schweigen-wirkt"
 date: 2025-10-06T11:21:45
-description: "Silence is the new PR: Erfahre 5 Situationen, in denen Schweigen Marken stärkt – inkl. Krisen-Checkliste, Timing-Regeln."
+description: "Silence is the new PR: Erfahre 5 Situationen, in denen Schweigen Marken stärkt, inkl. Krisen-Checkliste, Timing-Regeln."
 image: "/wp-content/uploads/2025/10/man-3077831_640.jpg"
 category: "marke"
 vgwort: "https://vg06.met.vgwort.de/na/5f1e1e9b5f4948bf971fb80e43fcfb9e"
 wpId: 6914
 ---
 
-Silence is the new PR: Erfahre 5 Situationen, in denen Schweigen Marken stärkt – inkl. Krisen-Checkliste, Timing-Regeln, Entscheidungs-Formel und Praxisbeispielen.
+Silence is the new PR: Erfahre 5 Situationen, in denen Schweigen Marken stärkt, inkl. Krisen-Checkliste, Timing-Regeln, Entscheidungs-Formel und Praxisbeispielen.
 
 ## Einleitung: Warum Schweigen oft lauter klingt
 
-„Silence is the new PR“ klingt kontraintuitiv. Doch in hektischen Newszyklen ist nicht jede Antwort klug. Manchmal schützt dich Stille. Sie verhindert Fehlschlüsse, vermeidet Overexposure und erhöht die Wirkung deines nächsten Statements. In diesem Leitfaden lernst du, wann du bewusst **nichts** sagst – und wie du damit Vertrauen und Wirkung steigerst.
+„Silence is the new PR“ klingt kontraintuitiv. Doch in hektischen Newszyklen ist nicht jede Antwort klug. Manchmal schützt dich Stille. Sie verhindert Fehlschlüsse, vermeidet Overexposure und erhöht die Wirkung deines nächsten Statements. In diesem Leitfaden lernst du, wann du bewusst **nichts** sagst und wie du damit Vertrauen und Wirkung steigerst.
 
 ## Was bedeutet „Silence is the new PR“?
 
-Die Idee: Gute PR heißt nicht, *immer* zu sprechen. Gute PR bedeutet, **richtig** zu sprechen – **zum richtigen Zeitpunkt**, mit **der richtigen Botschaft**, und **nicht** zu sprechen, wenn Worte schaden würden. Hier sind fünf typische Momente, in denen Zurückhaltung Marken stärkt.
+Die Idee: Gute PR heißt nicht, *immer* zu sprechen. Gute PR bedeutet, **richtig** zu sprechen, **zum richtigen Zeitpunkt**, mit **der richtigen Botschaft**, und **nicht** zu sprechen, wenn Worte schaden würden. Hier sind fünf typische Momente, in denen Zurückhaltung Marken stärkt.
 
 ## Die 5 Momente, in denen Schweigen deine Marke stärkt
 
 ### 1) Irrelevante Pitches vermeiden
 
-Zu viele, schwache Story-Pitches „trainieren“ Redaktionen, deine Mails zu ignorieren. Wer regelmäßig Unpassendes schickt, verliert Öffnungsraten – auch bei später starken Themen. **Besser:** selektieren und nur wirklich nützliche Stories senden. Qualität schlägt Frequenz.
+Zu viele, schwache Story-Pitches „trainieren“ Redaktionen, deine Mails zu ignorieren. Wer regelmäßig Unpassendes schickt, verliert Öffnungsraten, auch bei später starken Themen. **Besser:** selektieren und nur wirklich nützliche Stories senden. Qualität schlägt Frequenz.
 
 **Kurz-Check:**
 
@@ -33,7 +33,7 @@ Zu viele, schwache Story-Pitches „trainieren“ Redaktionen, deine Mails zu ig
 
 ### 2) Krise? Erst klären, dann reden
 
-Vorschnelle Statements verlängern oft die Story und liefern neue Aufhänger. Eine **kurze, strategische Pause** schafft Raum für Faktenprüfung, Tonalität und Abstimmung. Dann wirkt dein Statement glaubwürdiger – und beruhigt eher als es befeuert.
+Vorschnelle Statements verlängern oft die Story und liefern neue Aufhänger. Eine **kurze, strategische Pause** schafft Raum für Faktenprüfung, Tonalität und Abstimmung. Dann wirkt dein Statement glaubwürdiger und beruhigt eher als es befeuert.
 
 **Was tun statt Reflex-PR:**
 
@@ -47,7 +47,7 @@ Wer dauernd kommentiert, erzeugt „Inbox Noise“. Besonders bei Trendthemen fi
 
 ### 4) Timing schlägt Lautstärke
 
-Die beste Idee kann im falschen Moment verpuffen. Umgekehrt kann eine einfache Aktion im „ruhigen Fenster“ dominieren. Beispiel: Ein Retailer lanciert einen kleinen, witzigen Stunt im Sommerloch – und bekommt überproportional viel Berichterstattung. **Lektion:** Lies den Newszyklus, wähle dein Fenster.
+Die beste Idee kann im falschen Moment verpuffen. Umgekehrt kann eine einfache Aktion im „ruhigen Fenster“ dominieren. Beispiel: Ein Retailer lanciert einen kleinen, witzigen Stunt im Sommerloch und bekommt überproportional viel Berichterstattung. **Lektion:** Lies den Newszyklus, wähle dein Fenster.
 
 ### 5) Weniger Worte, klarere Story
 
@@ -66,7 +66,7 @@ Schweigen in der Krise ist kein Wegducken, sondern **kontrollierte Verzögerung*
 
 ## Entscheidungs-Formel: Sprechen oder schweigen?
 
-Nutze diese einfache Heuristik (0–5 Punkte je Faktor):
+Nutze diese einfache Heuristik (0 bis 5 Punkte je Faktor):
 
 - **Klarheit:** Wie sicher sind Fakten & Botschaft?
 - **Relevanz:** Hat die Zielgruppe *jetzt* echten Nutzen?
@@ -105,11 +105,11 @@ Nutze diese einfache Heuristik (0–5 Punkte je Faktor):
 
 - **Datenfenster statt Pressesturm:** Wähle ruhige Tage/Wochen für Soft News (Studien-Snippets, kreative Stunts). Das erhöht die Chance auf Platzierung.
 - **„Seltene Stimme“-Strategie:** Baue Reputation, indem du *nicht* jedes Mal kommentierst, sondern nur bei echtem Mehrwert. Redaktionen merken sich Quellen, die die Inbox respektieren.
-- **Krisen-Q&A intern vorbereiten:** FAQs mit Szenarien, Quellen, Ansprechpartnern – bevor etwas passiert. So verkürzt du die Pause, ohne zu überstürzen.
+- **Krisen-Q&A intern vorbereiten:** FAQs mit Szenarien, Quellen, Ansprechpartnern, bevor etwas passiert. So verkürzt du die Pause, ohne zu überstürzen.
 
 ## Fazit: Stille als strategisches Werkzeug
 
-**Silence is the new PR** bedeutet: Du wählst Sendezeitpunkt und Inhalt bewusst. Du pitchst selektiv, nutzt Timing-Fenster, schweigst in Krisen, bis du Qualität sichern kannst, und sagst dann **klar** und **kurz**, was zählt. So baust du Glaubwürdigkeit auf – und erhöhst die Wirkung jeder einzelnen Botschaft.
+**Silence is the new PR** bedeutet: Du wählst Sendezeitpunkt und Inhalt bewusst. Du pitchst selektiv, nutzt Timing-Fenster, schweigst in Krisen, bis du Qualität sichern kannst, und sagst dann **klar** und **kurz**, was zählt. So baust du Glaubwürdigkeit auf und erhöhst die Wirkung jeder einzelnen Botschaft.
 
 ## Zusammenfassung (Tabelle)
 

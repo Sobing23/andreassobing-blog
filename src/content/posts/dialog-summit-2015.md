@@ -20,7 +20,7 @@ Beim [DialogSummit 2015](http://www.dialogsummit.de/home.html "Dialog Summit 201
 
 **Datenbasiertes Marketing** steht ganz oben auf der Aktivitätenliste vieler Marketingabteilungen. Dies ist das Ergebnis einer weltweiten Umfrage unter 6.000 Marketingverantwortlichen.
 
-Im Zentrum stehen Inspiration und Motivation zu neuen Initiativen, Programmen und Projekten rund um **Omnichannel Customer Engagement, Echtzeit-Personalisierung und Lifecycle Marketing Automation.****All Marketing will be data driven!**
+Im Zentrum stehen Inspiration und Motivation zu neuen Initiativen, Programmen und Projekten rund um **Omnichannel Customer Engagement, Echtzeit-Personalisierung und Lifecycle Marketing Automation.****All Marketing will be data driven.**
 
 Markenerlebnisse mit Relevanz: daran gewöhnt, dass Unternehmen ihre Vorlieben kennen und entsprechend handeln, erwarten und fordern Kunden heute individualisiertes Marketing. Falsche Informationen über den Kunden oder inkonsistente Interaktionen an den Kontaktpunkten verursachen gesteigerte Frustrationen, die bis zum Abbruch einer Geschäftsbeziehung führen können.
 

@@ -15,11 +15,11 @@ Die Laffer-Kurve ist ein wichtiges wirtschaftliches Konzept, das sowohl in der B
 
 Die Laffer-Kurve zeigt den Zusammenhang zwischen dem Steuersatz und den Steuereinnahmen eines Staates. Sie wurde von dem amerikanischen Ökonomen Arthur Laffer entwickelt und basiert auf der Idee, dass es einen optimalen Steuersatz gibt, bei dem die Staatseinnahmen maximiert werden.
 
-Die Grundidee ist einfach: Bei einem Steuersatz von 0 % nimmt der Staat keine Steuern ein, weil niemand etwas zahlen muss. Aber auch bei einem Steuersatz von 100 % nimmt der Staat keine Steuern ein, weil niemand arbeiten oder investieren würde, wenn der gesamte Verdienst an den Staat abgegeben werden müsste. Irgendwo dazwischen – bei einem moderaten Steuersatz – liegt der Punkt, an dem die Einnahmen für den Staat am höchsten sind.
+Die Grundidee ist einfach: Bei einem Steuersatz von 0 % nimmt der Staat keine Steuern ein, weil niemand etwas zahlen muss. Aber auch bei einem Steuersatz von 100 % nimmt der Staat keine Steuern ein, weil niemand arbeiten oder investieren würde, wenn der gesamte Verdienst an den Staat abgegeben werden müsste. Irgendwo dazwischen, bei einem moderaten Steuersatz, liegt der Punkt, an dem die Einnahmen für den Staat am höchsten sind.
 
 ## Der Verlauf der Laffer-Kurve
 
-Die Laffer-Kurve hat eine bogenförmige Struktur. Auf der linken Seite steigen die Staatseinnahmen mit zunehmendem Steuersatz an. Ab einem bestimmten Punkt – dem Höhepunkt der Kurve – beginnen die Staatseinnahmen jedoch zu sinken, wenn der Steuersatz weiter erhöht wird. Dies liegt daran, dass hohe Steuersätze Menschen und Unternehmen dazu anregen könnten, weniger zu arbeiten, weniger zu investieren oder Steuern zu hinterziehen.
+Die Laffer-Kurve hat eine bogenförmige Struktur. Auf der linken Seite steigen die Staatseinnahmen mit zunehmendem Steuersatz an. Ab einem bestimmten Punkt, dem Höhepunkt der Kurve, beginnen die Staatseinnahmen jedoch zu sinken, wenn der Steuersatz weiter erhöht wird. Dies liegt daran, dass hohe Steuersätze Menschen und Unternehmen dazu anregen könnten, weniger zu arbeiten, weniger zu investieren oder Steuern zu hinterziehen.
 
 **Hier ist eine einfache grafische Darstellung**
 
@@ -79,6 +79,6 @@ Die Laffer-Kurve ist ein einfaches, aber mächtiges Konzept, das zeigt, dass es 
 
 Für Studierende der BWL und VWL ist es wichtig, dieses Konzept zu verstehen, da es häufig in politischen und wirtschaftlichen Diskussionen über Steuerpolitik verwendet wird. Die Laffer-Kurve ist ein nützliches Werkzeug, um die Auswirkungen von Steuersätzen auf die Wirtschaft zu analysieren, aber sie sollte immer im Kontext anderer wirtschaftlicher Faktoren betrachtet werden.
 
-Zusammengefasst zeigt die Laffer-Kurve, dass Steuerpolitik nicht einfach ist – der richtige Steuersatz hängt von vielen Faktoren ab. Aber mit einem grundlegenden Verständnis dieses Modells kannst du die wirtschaftlichen Auswirkungen von Steuern besser nachvollziehen und möglicherweise sogar bei der Lösung realer wirtschaftlicher Probleme mithelfen.
+Zusammengefasst zeigt die Laffer-Kurve, dass Steuerpolitik nicht einfach ist, der richtige Steuersatz hängt von vielen Faktoren ab. Aber mit einem grundlegenden Verständnis dieses Modells kannst du die wirtschaftlichen Auswirkungen von Steuern besser nachvollziehen und möglicherweise sogar bei der Lösung realer wirtschaftlicher Probleme mithelfen.
 
 Bei [Wikipedia](https://de.wikipedia.org/wiki/Laffer-Kurve) findest du noch weitere infos zu dem Thema. Sieh dir auch diesen Beitrag von mir an: [Die besten Ideen für Empfehlungsprogramme](/die-besten-ideen-fuer-empfehlungsprogramme/)

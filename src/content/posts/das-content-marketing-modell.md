@@ -38,7 +38,7 @@ Auch wenn der Begriff "Content Marketing" in den letzten Jahren an Popularität 
 
 ## Worauf solltest Du achten?
 
-Das Wichtigste beim Content Marketing ist die Relevanz. Dein Content muss für deine Zielgruppe relevant und wertvoll sein. Außerdem sollte er authentisch und einzigartig sein. Kopieren bringt nichts!
+Das Wichtigste beim Content Marketing ist die Relevanz. Dein Content muss für deine Zielgruppe relevant und wertvoll sein. Außerdem sollte er authentisch und einzigartig sein. Kopieren bringt nichts.
 
 ## Statistik-Auszug
 
@@ -46,7 +46,7 @@ Laut einer Studie des Content Marketing Institutes setzen 91% der B2B Marketer C
 
 ## Zitat
 
-> "Content-Marketing ist kein Sprint, sondern ein Marathon." - Joe Pulizzi, Gründer des Content Marketing Institute
+> "Content-Marketing ist kein Sprint, sondern ein Marathon.". Joe Pulizzi, Gründer des Content Marketing Institute
 
 ### Tabelle: Die vier Säulen des Content-Marketing-Modells
 

@@ -9,7 +9,7 @@ vgwort: "https://vg08.met.vgwort.de/na/8daf474057fd41aca7767212f0211076"
 wpId: 6276
 ---
 
-Objektive und Schlüsselergebnisse (OKRs) sind ein mächtiges Werkzeug, um die Ziele deines Unternehmens zu definieren und zu erreichen. Sie helfen, den Fokus auf das Wesentliche zu legen und die Arbeit aller auf gemeinsame Ziele auszurichten. In diesem Artikel erfährst du alles, was du über OKR-Objektive wissen musst – einfach erklärt und direkt anwendbar.
+Objektive und Schlüsselergebnisse (OKRs) sind ein mächtiges Werkzeug, um die Ziele deines Unternehmens zu definieren und zu erreichen. Sie helfen, den Fokus auf das Wesentliche zu legen und die Arbeit aller auf gemeinsame Ziele auszurichten. In diesem Artikel erfährst du alles, was du über OKR-Objektive wissen musst, einfach erklärt und direkt anwendbar.
 
 ## Was sind OKR-Objektive?
 

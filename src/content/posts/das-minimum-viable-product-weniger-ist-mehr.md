@@ -12,7 +12,7 @@ wpId: 4653
 
 Hast du schon einmal von einem Minimum Viable Product (MVP) gehört? Wenn nicht, dann bist du hier genau richtig. Diese leistungsstarke Methode kann dir helfen, schneller auf den Markt zu kommen, dein Risiko zu verringern und dein Produkt effektiver zu machen. Klingt gut, oder? Lass uns genauer hinsehen.
 
-Das MVP-Konzept wurde erstmals von [Frank Robinson](https://www.productboard.com/glossary/minimum-viable-product-mvp/) formuliert und später von Steve Blank und Eric Ries in der Lean-Startup-Bewegung populär gemacht. Es geht darum, das "minimal lebensfähige" Produkt zu schaffen - das einfachste Produkt, mit dem man seine Grundidee ausdrücken und den Markt testen kann.
+Das MVP-Konzept wurde erstmals von [Frank Robinson](https://www.productboard.com/glossary/minimum-viable-product-mvp/) formuliert und später von Steve Blank und Eric Ries in der Lean-Startup-Bewegung populär gemacht. Es geht darum, das "minimal lebensfähige" Produkt zu schaffen, das einfachste Produkt, mit dem man seine Grundidee ausdrücken und den Markt testen kann.
 
 <div class="video" data-provider="youtube" data-id="uT6OssCvi9U"></div>
 
@@ -33,6 +33,6 @@ Es gibt verschiedene Methoden, um ein MVP zu erstellen, von der Entwicklung eine
 - Nimm Kundenfeedback ernst: Das Feedback deiner Kunden ist das Herzstück des MVP-Konzepts. Höre zu, lerne und passe dein Produkt entsprechend an.
 - Sei flexibel: Sei bereit, deine Pläne zu ändern und dein Produkt anzupassen, basierend auf dem, was du aus deinem MVP lernst.
 
-Das MVP-Konzept ist ein mächtiges Werkzeug für jeden Unternehmer. Indem du dich auf das Wesentliche konzentrierst, Feedback einholst und kontinuierlich lernst, kannst du ein erfolgreiches Produkt auf den Markt bringen, das deinen Kunden einen echten Mehrwert bietet. Probiere es aus und erlebe, wie das MVP-Konzept dein Unternehmen verändern kann!
+Das MVP-Konzept ist ein mächtiges Werkzeug für jeden Unternehmer. Indem du dich auf das Wesentliche konzentrierst, Feedback einholst und kontinuierlich lernst, kannst du ein erfolgreiches Produkt auf den Markt bringen, das deinen Kunden einen echten Mehrwert bietet. Probiere es aus und erlebe, wie das MVP-Konzept dein Unternehmen verändern kann.
 
 Kennst du bereits [Scrum](/scrum-methode-wie-startest-du/)? Dann erfahre in meinem Artikel, warum es die Zusammenarbeit verbessert.

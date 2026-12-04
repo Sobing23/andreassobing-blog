@@ -38,7 +38,7 @@ Werbung und Markenkommunikation zielen oft darauf ab, bei Konsumenten bestimmte 
 Emotionen beeinflussen auch den Entscheidungsprozess des Konsumenten. Das sogenannte **affektive System** (emotionales System) ist oft schneller als das rationale Denken. Das bedeutet, dass Konsumenten Entscheidungen treffen können, die auf Gefühlen beruhen, bevor sie rationale Überlegungen anstellen.
 
 **Beispiel**:
-In einem Modegeschäft könnte ein Kunde spontan ein Kleidungsstück kaufen, weil es ihn sofort begeistert und ein Gefühl von „Besonderheit“ oder „Stil“ vermittelt – selbst wenn er es rational gesehen vielleicht gar nicht braucht.
+In einem Modegeschäft könnte ein Kunde spontan ein Kleidungsstück kaufen, weil es ihn sofort begeistert und ein Gefühl von „Besonderheit“ oder „Stil“ vermittelt, selbst wenn er es rational gesehen vielleicht gar nicht braucht.
 
 ### **Die Rolle der Farben und Musik**
 
@@ -72,7 +72,7 @@ Die **kognitive Dissonanz** beschreibt das Gefühl von Unbehagen, das Konsumente
 Unternehmen versuchen, diese Unsicherheit zu reduzieren, indem sie den Kunden nach dem Kauf bestätigen, dass sie die richtige Wahl getroffen haben.
 
 **Beispiel**:
-Ein Autohersteller könnte nach dem Kauf eine E-Mail mit dem Titel „Herzlichen Glückwunsch zu Ihrer großartigen Entscheidung!“ versenden, um den Käufer in seiner Entscheidung zu bestärken und kognitive Dissonanz zu reduzieren.
+Ein Autohersteller könnte nach dem Kauf eine E-Mail mit dem Titel „Herzlichen Glückwunsch zu Ihrer großartigen Entscheidung.“ versenden, um den Käufer in seiner Entscheidung zu bestärken und kognitive Dissonanz zu reduzieren.
 
 ## Die Beziehung zwischen Emotionen und Einstellungen
 

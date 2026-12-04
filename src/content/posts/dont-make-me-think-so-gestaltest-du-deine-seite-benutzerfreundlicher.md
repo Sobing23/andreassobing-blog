@@ -1,5 +1,5 @@
 ---
-title: "Don´t make me think - so gestaltest du deine Seite benutzerfreundlicher"
+title: "Don´t make me think: so gestaltest du deine Seite benutzerfreundlicher"
 seoTitle: "Don't Make Me Think: Benutzerfreundliche Websites"
 slug: "dont-make-me-think-so-gestaltest-du-deine-seite-benutzerfreundlicher"
 date: 2020-10-08T03:59:04
@@ -13,7 +13,7 @@ wpId: 2262
 
 ![Don´t make me think](/wp-content/uploads/2020/10/brain.jpg)
 
-Wie gestaltest du deine Seite und vieles mehr benutzerfreundlicher? Die Besonderheit: Gute Benutzerfreundlichkeit (Usability) wird in der Regel gar nicht explizit wahrgenommen, schlechte hingegen schon. Steve Krug erklärt in seinem Buch Don't make me think! wie Websites wirklich benutzt werden und gerne wieder von den Usern besucht werden.
+Wie gestaltest du deine Seite und vieles mehr benutzerfreundlicher? Die Besonderheit: Gute Benutzerfreundlichkeit (Usability) wird in der Regel gar nicht explizit wahrgenommen, schlechte hingegen schon. Steve Krug erklärt in seinem Buch Don't make me think. wie Websites wirklich benutzt werden und gerne wieder von den Usern besucht werden.
 
 ## Was ist Usability?
 
@@ -33,7 +33,7 @@ Laut Steve Krug hat die Usability **folgende Eigenschaften**:
 
 Steve beobachtet, wie User mit einer Website umgehen und welche Hindernisse sich ihnen bei der Informationssuche in den Weg stellen. Krugs **Usability-Prinzipien** dienen als Leitfaden für die eigene Arbeit. Mit einfachen Tests kann jeder seine Website ohne viel Aufwand so optimieren, dass sie den Usability-Kriterien entspricht und sich intuitiv anwenden lässt. Seine Erkenntnisse beruhen auf über zwanzig Jahren Erfahrung, die er bei Kunden wie Apple gesammelt hat.
 
-### Erstes Gesetz der Usability - Don´t make me think
+### Erstes Gesetz der Usability: Don´t make me think
 
 Das bedeutet, dass eine Webseite klar sien sollte. Naheliegend. Selbsterklärend. Ich verstehen was die Seite darstellt und was man mit ihr machen kann, ohne lange überlegen zu müssen. Die Leute mögen es nicht drüber nachzudenken wie man etwas macht. Daher muss man die **Fragezeichen** eliminieren.
 
@@ -45,7 +45,7 @@ Das bedeutet, dass eine Webseite klar sien sollte. Naheliegend. Selbsterklärend
 
 #### Wir treffen keine optimale Wahl
 
-Meist wählen die Leute nicht die beste Option - wir wählen die erste annehmbare Option, eine Strategie, die als [Satisficing](https://de.wikipedia.org/wiki/Satisficing) bekannt ist.
+Meist wählen die Leute nicht die beste Option, wir wählen die erste annehmbare Option, eine Strategie, die als [Satisficing](https://de.wikipedia.org/wiki/Satisficing) bekannt ist.
 
 Warum suchen Web-User also nicht nach der besten Auswahl?
 
@@ -69,7 +69,7 @@ Lass keinen Zweifel darüber was anklickbar ist.
 
 Minimiere das Rauschen.
 
-- Lärm: Viele Kaufeinladungen, Ausrufezeichen, Farben - es kann nicht alles wichtig sein.
+- Lärm: Viele Kaufeinladungen, Ausrufezeichen, Farben, es kann nicht alles wichtig sein.
 - Unordnung: Verwendung eines Rasters um Elemente auf einer Seite auszurichten.
 - Hintergrundrauschen: Speziell auf Startseiten sieht man viele verschiedene Inhalte.
 
@@ -80,7 +80,7 @@ Formatiere den Inhalt, damit er sich leichter überfliegen lässt.
 - Liste mit Gliederungspunkten
 - Schlüsselbegriffe hervorheben
 
-### Zweites Gesetz der Usability - Warum User einen gedankenlose Auswahl schätzen
+### Zweites Gesetz der Usability: Warum User einen gedankenlose Auswahl schätzen
 
 Damit Hilfestellungen für die User funktionieren, ist diese am besten...
 
@@ -106,7 +106,7 @@ Bei einer Usability-Test beobachtet man nur jeweils einen Anwender, wie er versu
 - Sag dem User, was er wissen will.
 - Ersparen sie dem User Schritte, wo du nur kannst.
 - Kläre im Vorfeld, welche Fragen der User wahrscheinlich haben wird, und beantworte diese (FAQ).
-- Mach es dem User so leicht wie möglich..
+- Mach es dem User so leicht wie möglich.
 - Erleichtere es dem Userm sich nach einem Fehler wieder zurechtzufinden.
 
 Grafik: CC0 Creative Commons pixabay johnhain

@@ -40,7 +40,7 @@ Auf diese Frage gibt es keine eindeutige Antwort. Das hängt von deinem Unterneh
 
 Marketing- und Vertriebsorientierung sind zwei unterschiedliche Ansätze, die du in deinem Unternehmen anwenden kannst. Beide haben ihre Vor- und Nachteile und die beste Wahl hängt von deiner spezifischen Situation ab.
 
-Wie auch immer du dich entscheidest, denk daran, dass der Schlüssel zum Erfolg darin liegt, deine Kunden zu verstehen und ihnen Werte zu bieten, die sie schätzen. Ob du dich auf die Bedürfnisse deiner Kunden konzentrierst und Produkte entwickelst, die diese Bedürfnisse erfüllen, oder ob du dich darauf konzentrierst, dein Produkt zu verkaufen und deine Kunden davon zu überzeugen, dass sie es brauchen - beide Wege können zum Erfolg führen.
+Wie auch immer du dich entscheidest, denk daran, dass der Schlüssel zum Erfolg darin liegt, deine Kunden zu verstehen und ihnen Werte zu bieten, die sie schätzen. Ob du dich auf die Bedürfnisse deiner Kunden konzentrierst und Produkte entwickelst, die diese Bedürfnisse erfüllen, oder ob du dich darauf konzentrierst, dein Produkt zu verkaufen und deine Kunden davon zu überzeugen, dass sie es brauchen, beide Wege können zum Erfolg führen.
 
 Letztendlich kommt es darauf an, eine Strategie zu wählen, die zu deinem Unternehmen passt und dir hilft, deine Ziele zu erreichen.
 

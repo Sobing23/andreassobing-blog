@@ -1,5 +1,5 @@
 ---
-title: "Mozilla präsentiert Firefox 3.5: das Web voranbringen!"
+title: "Mozilla präsentiert Firefox 3.5: das Web voranbringen."
 slug: "mozilla-prasentiert-firefox-3-5-das-web-voranbringen"
 date: 2009-07-03T13:31:40
 updated: 2015-03-10T17:16:26

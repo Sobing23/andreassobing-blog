@@ -1,5 +1,5 @@
 ---
-title: "Personalisierung heute - Trink ne Coke mit..."
+title: "Personalisierung heute: Trink ne Coke mit..."
 slug: "personalisierung-heute-trink-ne-coke-mit"
 date: 2013-10-17T12:00:01
 updated: 2023-10-02T10:08:39
@@ -14,7 +14,7 @@ wpId: 1031
 noindex: true
 ---
 
-<figure><img src="/wp-content/uploads/2013/10/werbe_effekt_deutsche_trinken_mehr_coca_cola_evo_580x3261.jpg" alt="Personalisierung heute - Trink ne Coke mit" loading="lazy"><figcaption>Kampagne "Share a Coke" Bild von W&V © Foto:Coca-Cola</figcaption></figure>
+<figure><img src="/wp-content/uploads/2013/10/werbe_effekt_deutsche_trinken_mehr_coca_cola_evo_580x3261.jpg" alt="Personalisierung heute: Trink ne Coke mit" loading="lazy"><figcaption>Kampagne "Share a Coke" Bild von W&V © Foto:Coca-Cola</figcaption></figure>
 
 Nichts hören und lesen wir lieber als unseren eigenen Namen. Coca-Cola erweiterte diese Erkenntnis um den Punkt der Viralität (Share/Like) und den Aspekt der Freundschaft. Eine klasse Kampagne unter dem Namen "Share a coke with" ist das Ergebnis.
 

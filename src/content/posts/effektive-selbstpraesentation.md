@@ -3,14 +3,14 @@ title: "Effektive Selbstpräsentation"
 slug: "effektive-selbstpraesentation"
 date: 2023-12-27T16:18:43
 updated: 2023-12-27T16:19:54
-description: "Ob in einem Online-Meeting oder am Konferenztisch - eine gute Selbstpräsentation kann Türen öffnen und den Grundstein legen."
+description: "Ob in einem Online-Meeting oder am Konferenztisch, eine gute Selbstpräsentation kann Türen öffnen und den Grundstein legen."
 image: "/wp-content/uploads/2023/12/introduction-3195427_640.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg01.met.vgwort.de/na/6c1711ac41b04116973ef87a2b088208"
 wpId: 5967
 ---
 
-Ob in einem Online-Meeting oder am Konferenztisch - eine gute Selbstpräsentation kann Türen öffnen und den Grundstein für erfolgreiche Beziehungen legen. In diesem Artikel erfährst du, wie du dich mit Hilfe des von Andrea Wojnicki in der Harvard Business Review vorgestellten Rahmens - Gegenwart, Vergangenheit und Zukunft - selbstbewusst und wirkungsvoll präsentieren kannst.
+Ob in einem Online-Meeting oder am Konferenztisch, eine gute Selbstpräsentation kann Türen öffnen und den Grundstein für erfolgreiche Beziehungen legen. In diesem Artikel erfährst du, wie du dich mit Hilfe des von Andrea Wojnicki in der Harvard Business Review vorgestellten Rahmens, Gegenwart, Vergangenheit und Zukunft, selbstbewusst und wirkungsvoll präsentieren kannst.
 
 ## Die Herausforderung der Selbstpräsentation
 
@@ -37,7 +37,7 @@ Eine effektive Selbstpräsentation ist ein wesentlicher Bestandteil professionel
 ### Wichtige Punkte des Artikels:
 
 1. **Selbstvorstellung als Herausforderung**: Viele Menschen empfinden die Selbstvorstellung als stressig und herausfordernd.
-2. **Praktischer Rahmen zur Selbstvorstellung**: Der Artikel schlägt vor, sich in drei Teilen vorzustellen - Gegenwart, Vergangenheit und Zukunft.
+2. **Praktischer Rahmen zur Selbstvorstellung**: Der Artikel schlägt vor, sich in drei Teilen vorzustellen, Gegenwart, Vergangenheit und Zukunft.
 3. **Anpassung an den Kontext**: Dieser Rahmen kann individuell und je nach Situation angepasst werden.
 4. **Fokus auf andere**: Durch die Verwendung dieses Rahmens kann man sich besser auf die Vorstellungen anderer konzentrieren.
 

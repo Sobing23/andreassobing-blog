@@ -69,7 +69,7 @@ Schreibe Texte, die leicht zu zitieren und schwer zu vergessen sind.
 
 ### 14. Zeige deine Persönlichkeit
 
-Der beste Weg, um aus der Masse herauszustechen, ist das zu sein, was man nicht kopieren kann - man selbst.
+Der beste Weg, um aus der Masse herauszustechen, ist das zu sein, was man nicht kopieren kann, man selbst.
 
 ### 15. Breche Muster, um Langeweile zu vermeiden.
 

@@ -32,7 +32,7 @@ Menschen haben ein starkes Bedürfnis nach Zugehörigkeit und Liebe. Marken, die
 Anerkennung und Respekt durch andere sind wichtig. Produkte, die Status und Prestige vermitteln, zielen auf diese Ebene.
 Selbstverwirklichung
 
-Das höchste Bedürfnis ist die **Selbstverwirklichung** - die Verwirklichung des eigenen Potenzials. Produkte, die das persönliche Wachstum fördern, sprechen dieses Bedürfnis an.
+Das höchste Bedürfnis ist die **Selbstverwirklichung**, die Verwirklichung des eigenen Potenzials. Produkte, die das persönliche Wachstum fördern, sprechen dieses Bedürfnis an.
 
 ## Anwendung in der Marketing-Strategie
 

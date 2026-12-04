@@ -17,10 +17,10 @@ Jedes Produkt durchläuft verschiedene Phasen seines Lebenszyklus: Einführung, 
 
 ### **Vorteile einer längeren Produktlebensdauer:**
 
-- **Stabilere Umsätze** – Das Produkt bleibt länger profitabel.
-- **Bessere Marktposition** – Das Unternehmen kann sich länger gegen Wettbewerber behaupten.
-- **Weniger Kosten für neue Produkte** – Statt Neuentwicklungen kann man bestehende Produkte optimieren.
-- **Stärkere Kundenbindung** – Bestehende Kunden bleiben dem Produkt länger treu.
+- **Stabilere Umsätze**: Das Produkt bleibt länger profitabel.
+- **Bessere Marktposition**: Das Unternehmen kann sich länger gegen Wettbewerber behaupten.
+- **Weniger Kosten für neue Produkte**: Statt Neuentwicklungen kann man bestehende Produkte optimieren.
+- **Stärkere Kundenbindung**: Bestehende Kunden bleiben dem Produkt länger treu.
 
 ## **Strategien zur Verlängerung des Produktlebenszyklus**
 
@@ -28,39 +28,39 @@ Es gibt verschiedene bewährte Methoden, um die Lebensdauer eines Produkts zu ve
 
 ### **1. Produktvariation & Produktpflege**
 
-- **Neue Farben, Designs oder Materialien** – Apple bringt iPhones in neuen Farben heraus.
-- **Verbesserte Funktionen** – Automarken bringen jährlich neue Modellversionen mit technischen Updates.
-- **Nachhaltige Materialien** – Unternehmen wie Patagonia setzen auf Recycling, um Produkte attraktiver zu machen.
+- **Neue Farben, Designs oder Materialien**: Apple bringt iPhones in neuen Farben heraus.
+- **Verbesserte Funktionen**: Automarken bringen jährlich neue Modellversionen mit technischen Updates.
+- **Nachhaltige Materialien**: Unternehmen wie Patagonia setzen auf Recycling, um Produkte attraktiver zu machen.
 
 ### **2. Markterweiterung & neue Zielgruppen**
 
-- **Internationalisierung** – Ein Produkt wird in neuen Ländern eingeführt.
-- **Neue Kundensegmente** – Eine Produktversion für Kinder oder Senioren wird entwickelt.
-- **Geänderte Anwendungsmöglichkeiten** – Backpulver wird z. B. nicht nur zum Backen, sondern auch als Reinigungsmittel vermarktet.
+- **Internationalisierung**: Ein Produkt wird in neuen Ländern eingeführt.
+- **Neue Kundensegmente**: Eine Produktversion für Kinder oder Senioren wird entwickelt.
+- **Geänderte Anwendungsmöglichkeiten**: Backpulver wird z. B. nicht nur zum Backen, sondern auch als Reinigungsmittel vermarktet.
 
 ### **3. Preisstrategien anpassen**
 
-- **Rabattaktionen & Sonderangebote** – Ältere Produktversionen werden günstiger angeboten.
-- **Einführung von Premium- oder Economy-Versionen** – Automarken bieten Basis- und Luxusmodelle an.
-- **Abo-Modelle** – Softwarefirmen wechseln von Einmalkauf zu Abonnements (z. B. Adobe Creative Cloud).
+- **Rabattaktionen & Sonderangebote**: Ältere Produktversionen werden günstiger angeboten.
+- **Einführung von Premium- oder Economy-Versionen**: Automarken bieten Basis- und Luxusmodelle an.
+- **Abo-Modelle**: Softwarefirmen wechseln von Einmalkauf zu Abonnements (z. B. Adobe Creative Cloud).
 
 ### **4. Relaunch & Rebranding**
 
-- **Neues Verpackungsdesign** – Pepsi hat sein Logo über die Jahre mehrfach modernisiert.
-- **Überarbeitete Markenkommunikation** – Ein Produkt wird mit einer neuen Kampagne beworben.
-- **Retro-Trends nutzen** – Modefirmen bringen beliebte Designs aus früheren Jahrzehnten zurück.
+- **Neues Verpackungsdesign**: Pepsi hat sein Logo über die Jahre mehrfach modernisiert.
+- **Überarbeitete Markenkommunikation**: Ein Produkt wird mit einer neuen Kampagne beworben.
+- **Retro-Trends nutzen**: Modefirmen bringen beliebte Designs aus früheren Jahrzehnten zurück.
 
 ### **5. Verbesserung des Kundenservices & Zusatzleistungen**
 
-- **Garantien verlängern** – Samsung bietet längere Garantiezeiten für bestimmte Geräte.
-- **Kundensupport ausbauen** – Apple bietet Support & Schulungen für seine Geräte an.
-- **Zusätzliche Services** – Autohersteller bieten kostenlose Inspektionen oder Wartungsverträge.
+- **Garantien verlängern**: Samsung bietet längere Garantiezeiten für bestimmte Geräte.
+- **Kundensupport ausbauen**: Apple bietet Support & Schulungen für seine Geräte an.
+- **Zusätzliche Services**: Autohersteller bieten kostenlose Inspektionen oder Wartungsverträge.
 
 ### **6. Nachhaltigkeit & Umweltfreundlichkeit fördern**
 
-- **Recycling-Programme** – Nike recycelt alte Schuhe für neue Produkte.
-- **Nachhaltige Produktion** – Mehr Unternehmen setzen auf umweltfreundliche Verpackungen.
-- **Energieeffizienz steigern** – Neue Gerätegenerationen verbrauchen weniger Strom.
+- **Recycling-Programme**: Nike recycelt alte Schuhe für neue Produkte.
+- **Nachhaltige Produktion**: Mehr Unternehmen setzen auf umweltfreundliche Verpackungen.
+- **Energieeffizienz steigern**: Neue Gerätegenerationen verbrauchen weniger Strom.
 
 ## **Erfolgreiche Beispiele für die Verlängerung des Produktlebenszyklus**
 

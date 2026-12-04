@@ -14,7 +14,7 @@ Heute nehmen wir dich mit auf eine Reise in die Vergangenheit und erkunden die G
 
 ## Vom Spiel zum Kommunikationstool
 
-Stell dir vor, du arbeitest an einem Online-Spiel und plötzlich wird dir klar, dass das Spiel vielleicht doch nicht das nächste große Ding wird. Was würdest du tun? Für Stewart Butterfield, Mitbegründer von Slack, war die Antwort klar: Er nutzte die Technologie hinter dem Spiel, um ein völlig neues Produkt zu entwickeln - Slack.
+Stell dir vor, du arbeitest an einem Online-Spiel und plötzlich wird dir klar, dass das Spiel vielleicht doch nicht das nächste große Ding wird. Was würdest du tun? Für Stewart Butterfield, Mitbegründer von Slack, war die Antwort klar: Er nutzte die Technologie hinter dem Spiel, um ein völlig neues Produkt zu entwickeln, Slack.
 
 ## Die Anfänge von Slack
 
@@ -38,6 +38,6 @@ Slack hat sich von einem kleinen internen Tool zu einem globalen Phänomen entwi
 
 ## Fazit
 
-Die Geschichte von Slack ist sehr inspirierend. Sie zeigt, dass mit einer guten Idee, harter Arbeit und einem engagierten Team alles möglich ist. Wenn du also das nächste Mal vor einer Herausforderung stehst, denke an Slack und lass dich inspirieren!
+Die Geschichte von Slack ist sehr inspirierend. Sie zeigt, dass mit einer guten Idee, harter Arbeit und einem engagierten Team alles möglich ist. Wenn du also das nächste Mal vor einer Herausforderung stehst, denke an Slack und lass dich inspirieren.
 
 Inspiriert wurde ich durch den [Artikel vom Nira Blog](https://nira.com/slack-history/). Kennst du bereits die [Eat-the-Frog Methode](/befreie-deinen-tag-mit-der-eat-the-frog-technik/) und wie diese dir bei deinen täglichen Aufgaben hilft?

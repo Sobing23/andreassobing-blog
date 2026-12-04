@@ -1,5 +1,5 @@
 ---
-title: "Bleibt hungrig! Bleibt verrückt!"
+title: "Bleibt hungrig. Bleibt verrückt."
 slug: "bleibt-hungrig-bleibt-verruckt"
 date: 2011-10-14T13:02:42
 updated: 2021-10-09T23:44:53
@@ -37,6 +37,6 @@ Weitere interessante Beiträge:
 
 ### [Apple wird durch Microsoft gerettet](../apple-wird-durch-microsoft-gerettet/536/ "Permanent-Link zu Apple wird durch Microsoft gerettet")
 
-### [IPhone – Die vierte Generation](../iphone-die-vierte-generation/165/ "Permanent-Link zu IPhone – Die vierte Generation")
+### [IPhone: Die vierte Generation](../iphone-die-vierte-generation/165/ "Permanent-Link zu IPhone: Die vierte Generation")
 
 1976 gründete er Apple zusammen mit Steve Wozniak und Ron Wayne und trug dazu bei, das Konzept von Heimcomputern und später von Smartphones und Tablets populär zu machen. Zudem spielte er mit dem Macintosh eine wichtige Rolle bei der Einführung von Personal Computern mit grafischer Benutzeroberfläche nach 1984 und setzte mit dem iTunes Store und den iPod Media Playern einen wichtigen Meilenstein für den Erfolg des digitalen Musik-Download-Marktes in Anfang 2000. Jobs ist auch Geschäftsführer und Hauptaktionär der Pixar Animation Studios und wurde nach der Fusion der größte Einzelaktionär der Walt Disney Company. Im März 2011 schätzte das Forbes Magazine sein Nettovermögen auf 8,3 Milliarden US-Dollar.

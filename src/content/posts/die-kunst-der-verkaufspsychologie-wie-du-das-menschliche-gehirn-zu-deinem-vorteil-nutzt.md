@@ -16,7 +16,7 @@ Hast du schon einmal darüber nachgedacht, warum du manchmal impulsiv Dinge kauf
 
 ## Einführung
 
-Jeder, der etwas verkauft - ob Produkte, Dienstleistungen oder Ideen - wendet bewusst oder unbewusst Prinzipien der Verkaufspsychologie an. Wer diese Prinzipien versteht und geschickt einsetzt, kann seine Verkaufszahlen in die Höhe treiben.
+Jeder, der etwas verkauft, ob Produkte, Dienstleistungen oder Ideen, wendet bewusst oder unbewusst Prinzipien der Verkaufspsychologie an. Wer diese Prinzipien versteht und geschickt einsetzt, kann seine Verkaufszahlen in die Höhe treiben.
 
 ## Definition und Ursprung
 
@@ -41,7 +41,7 @@ Laut einer Studie von "Consumer Insights" sind Kunden, die sich während des Kau
 
 ## Zitate
 
-> "Menschen kaufen nicht, was du tust, sondern warum du es tust". - Simon Sinek
+> "Menschen kaufen nicht, was du tust, sondern warum du es tust"., Simon Sinek
 
 
 ## Fazit

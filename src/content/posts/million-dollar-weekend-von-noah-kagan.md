@@ -75,7 +75,7 @@ Werde ein dokumentierender „Leader“, indem du deine Reise teilst, statt als 
 
 ## E-Mail-Marketing: Dein stärkster Vertriebskanal
 
-E-Mails bieten dir die direkte Kontrolle über deine Kommunikation – unabhängig von Plattformalgorithmen.
+E-Mails bieten dir die direkte Kontrolle über deine Kommunikation, unabhängig von Plattformalgorithmen.
 
 ### E-Mail-Marketing in 3 Schritten:
 
@@ -99,7 +99,7 @@ Der Fokus liegt darauf, die ersten 100 Kunden zu begeistern und deren Feedback a
 
 ## Dein ideales Unternehmerleben gestalten
 
-Unternehmertum bedeutet Freiheit – aber nur, wenn du es bewusst gestaltest.
+Unternehmertum bedeutet Freiheit, aber nur, wenn du es bewusst gestaltest.
 
 ### So erreichst du Balance:
 
@@ -121,6 +121,6 @@ Unternehmertum bedeutet Freiheit – aber nur, wenn du es bewusst gestaltest.
 | **Marketing-Experimente** | Testen, analysieren, optimieren. |
 | **Unternehmerleben gestalten** | Traumjahr planen, Balance finden, Netzwerk aufbauen. |
 
-Mit diesen Strategien schaffst du es, dein Unternehmen erfolgreich zu starten und ein erfülltes Leben zu führen!
+Mit diesen Strategien schaffst du es, dein Unternehmen erfolgreich zu starten und ein erfülltes Leben zu führen.
 
 Sieh dir auch diesen Beitrag von mir an: [12 Tipps für ein erfolgreiches Startup von Bill Gross](/12-tipps-fur-ein-erfolgreiches-startup-von-bill-gross/)

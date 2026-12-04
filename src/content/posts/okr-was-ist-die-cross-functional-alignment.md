@@ -2,7 +2,7 @@
 title: "OKR: Was ist cross functional alignment?"
 slug: "okr-was-ist-die-cross-functional-alignment"
 date: 2023-11-14T16:54:50
-description: "Steigere die Effizienz, Innovation und das Engagement, indem Du änderst wie Teams zusammenarbeiten - Cross functional alignment."
+description: "Steigere die Effizienz, Innovation und das Engagement, indem Du änderst wie Teams zusammenarbeiten, Cross functional alignment."
 image: "/wp-content/uploads/2023/11/pedestrians-400811_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/ebec878933684b63a07a958a81d63268"

@@ -86,11 +86,11 @@ Diese Muster verlängern Lead Times, obwohl sie „busy“ aussehen:
 
 Ausgangslage: 15 parallele Tasks, Durchsatz 12/Woche, Cycle Time 6 Tage.  
 Maßnahme: Gesamt-WIP-Limit 8, Review-Slot täglich, Swarming auf Blocker.  
-Ergebnis nach 3 Wochen: Durchsatz stabil 14/Woche, Cycle Time 3–4 Tage, weniger Nacharbeit. Mini-Formel wirkt: **Cycle Time = WIP ÷ Durchsatz**.
+Ergebnis nach 3 Wochen: Durchsatz stabil 14/Woche, Cycle Time 3 bis 4 Tage, weniger Nacharbeit. Mini-Formel wirkt: **Cycle Time = WIP ÷ Durchsatz**.
 
 ## Resourcing: Wie groß darf WIP pro Person sein?
 
-Als Faustregel gilt: **1–2 aktive Items pro Person**. Mehr erhöht Kontextwechsel. Ergänze Rollenfokus:
+Als Faustregel gilt: **1 bis 2 aktive Items pro Person**. Mehr erhöht Kontextwechsel. Ergänze Rollenfokus:
 
 - Creator: maximal 2 kreative Arbeiten parallel.
 - Analyst: 1 tiefes Analyse-Item plus 1 schnelles Reporting.
@@ -110,10 +110,10 @@ Beide teilen das Prinzip „Bestand bindet Zeit und Kapital“. In der Bilanz bi
 ## Kapazität planen: So rechnest du WIP vorausschauend
 
 - **Kapazität (Tickets/Woche) ≈ verfügbare Teamtage ÷ durchschnittliche Ticket-Tage**
-- **Empfohlenes Gesamt-WIP ≈ 1–1,5 × Teamgröße** (Startwert)
-- **Puffer** für Ungeplantes: 10–15 % des WIP als „Fast Lane“
+- **Empfohlenes Gesamt-WIP ≈ 1 bis 1,5 × Teamgröße** (Startwert)
+- **Puffer** für Ungeplantes: 10 bis 15 % des WIP als „Fast Lane“
 
-Beispiel: 6 Personen, Ticket-Durchschnitt 2 Tage, 5 Arbeitstage/Woche → Kapazität ≈ (6×5) ÷ 2 = **15 Tickets/Woche**. Starte mit Gesamt-WIP **6–9**.
+Beispiel: 6 Personen, Ticket-Durchschnitt 2 Tage, 5 Arbeitstage/Woche → Kapazität ≈ (6×5) ÷ 2 = **15 Tickets/Woche**. Starte mit Gesamt-WIP **6 bis 9**.
 
 ## WIP sichtbar machen: Board-Design und Policies
 
@@ -163,16 +163,16 @@ Sieh dir auch diesne Beitrag von mir an: [Was ist First Principle Thinking und w
 | Bereich | Kernaussage | Formel/Heuristik | Nächster Schritt |
 | --- | --- | --- | --- |
 | Little’s Law | WIP steuert Zeit | WIP = Durchsatz × Cycle Time | Ziel-Cycle-Time festlegen |
-| Limits | Fokus statt Hopping | 1–2 Items pro Person | Spaltenlimits einführen |
+| Limits | Fokus statt Hopping | 1 bis 2 Items pro Person | Spaltenlimits einführen |
 | Swarming | Engpässe räumen | Keine neuen Starts bei vollem WIP | Daily-Review der Blocker |
 | Metriken | Fluss sichtbar machen | Durchsatz, CT, WIP, Blockerzeit | Wöchentliches Flow-Review |
 | Planung | Realistische Kapazität | Kapazität ≈ Teamtage ÷ Ticket-Tage | Fast Lane strikt begrenzen |
 
 ## Quellen / weiterführende Links
 
-- Ohno, T.: Toyota Production System – Beyond Large-Scale Production.
-- Anderson, D. J.: Kanban – Successful Evolutionary Change for Your Technology Business.
+- Ohno, T.: Toyota Production System, Beyond Large-Scale Production.
+- Anderson, D. J.: Kanban, Successful Evolutionary Change for Your Technology Business.
 - Little, J. D. C. (1961): A Proof for the Queueing Formula L = λW, Operations Research.
 - Reinertsen, D.: The Principles of Product Development Flow.
-- Kanban University – Kanban Guide und Policies.
-- Lean Enterprise Institute – Grundlagen zu Flow und Verschwendung.
+- Kanban University: Kanban Guide und Policies.
+- Lean Enterprise Institute: Grundlagen zu Flow und Verschwendung.

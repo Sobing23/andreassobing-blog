@@ -16,7 +16,7 @@ Du willst schneller bessere Verkaufstexte schreiben? Dann ist die **PAS Formel**
 
 ## PAS Formel Bedeutung: Was heißt PAS?
 
-PAS steht für **Problem – Agitate – Solution**. Auf Deutsch: **Problem benennen, Druck verstärken, Lösung anbieten**. Du nutzt damit ein Muster, das Menschen intuitiv verstehen.
+PAS steht für **Problem, Agitate, Solution**. Auf Deutsch: **Problem benennen, Druck verstärken, Lösung anbieten**. Du nutzt damit ein Muster, das Menschen intuitiv verstehen.
 
 So wirkt die PAS Formel:
 

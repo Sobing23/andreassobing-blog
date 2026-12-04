@@ -23,6 +23,6 @@ Die ALPEN-Methode hat keine festen Regeln oder Methoden, abgesehen von den grund
 
 Aber Vorsicht: Die ALPEN-Methode funktioniert am besten, wenn du realistisch und ehrlich zu dir selbst bist. Überschätze nicht, was du an einem Tag schaffen kannst und plane genügend Pufferzeit für Unvorhergesehenes ein.
 
-Bist du bereit, die ALPEN-Methode auszuprobieren? Zerlege deine Aufgaben in Einzelteile, schätze die Zeit ein, plane Puffer ein, treffe Entscheidungen und überprüfe deine Leistung. Du wirst erstaunt sein, wie produktiv du sein kannst, wenn du deine Zeit effektiv nutzt. Viel Erfolg!
+Bist du bereit, die ALPEN-Methode auszuprobieren? Zerlege deine Aufgaben in Einzelteile, schätze die Zeit ein, plane Puffer ein, treffe Entscheidungen und überprüfe deine Leistung. Du wirst erstaunt sein, wie produktiv du sein kannst, wenn du deine Zeit effektiv nutzt. Viel Erfolg.
 
 Es gibt noch weitere Modelle für das Zeitmanagement. Hast du schon einmal vom [Timeboxing](/zeitblockierung-zur-steigerung-der-produktivitaet/) gehört

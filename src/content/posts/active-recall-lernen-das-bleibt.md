@@ -126,7 +126,7 @@ Du brauchst wenige, klare Kennzahlen.
 - **Recall Score** pro Fach.
 - **Zeit je Karte** in Sekunden.
 - **Retention nach 7 Tagen** in %.
-- **Leitner-Effizienz** = Karten in Box 4–5 ÷ Gesamt.
+- **Leitner-Effizienz** = Karten in Box 4 bis 5 ÷ Gesamt.
 
 Ziel: Recall Score ↑, Zeit je Karte ↓, Box-4/5-Anteil ↑.
 
@@ -185,7 +185,7 @@ Du brauchst keine große Technik. Karteikarten reichen. Digitale Tools helfen be
 ## Mini-FAQ
 
 **Wie viele Karten pro Tag?**  
-10–30 Karten sind realistisch. Qualität vor Menge.
+10 bis 30 Karten sind realistisch. Qualität vor Menge.
 
 **Wann wiederholen?**  
 Morgens oder nachmittags. Halte Zeiten konstant.

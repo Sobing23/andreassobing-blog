@@ -84,6 +84,6 @@ Wichtig bei beiden Methoden: realistisch planen, Puffer und Pausen einbauen und 
 
 ## Fazit
 
-Zeitblockierung ist ein mächtiges Werkzeug, das, wenn es richtig eingesetzt wird, dazu beitragen kann, deine Produktivität erheblich zu steigern und gleichzeitig Stress abzubauen. Durch die bewusste Zuweisung von Zeit für bestimmte Aufgaben und Ziele kannst du sicherstellen, dass deine wertvollste Ressource - Zeit - effizient genutzt wird.
+Zeitblockierung ist ein mächtiges Werkzeug, das, wenn es richtig eingesetzt wird, dazu beitragen kann, deine Produktivität erheblich zu steigern und gleichzeitig Stress abzubauen. Durch die bewusste Zuweisung von Zeit für bestimmte Aufgaben und Ziele kannst du sicherstellen, dass deine wertvollste Ressource, Zeit, effizient genutzt wird.
 
 Sieh dir auch diesen Artikel von mir an: [Kotters 8-Schritte-Modell zur Steuerung der Marketingveränderungen](/kotters-8-stufen-modell/)

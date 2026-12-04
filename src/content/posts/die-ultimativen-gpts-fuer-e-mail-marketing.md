@@ -14,7 +14,7 @@ Die ultimativen GPTs für E-Mail-Marketing: In der Welt von ChatGPT und den unz�
 
 ## Navigieren im GPT-Dschungel
 
-Mit über 500.000 verfügbaren GPTs im Store kann man schnell den Überblick verlieren. Meine Tabelle erleichtert dir die Auswahl enorm. Sie bietet eine kuratierte Liste von über 400 deutschsprachigen GPTs, speziell ausgewählt für diverse Bedürfnisse – darunter natürlich auch für E-Mail-Marketing.
+Mit über 500.000 verfügbaren GPTs im Store kann man schnell den Überblick verlieren. Meine Tabelle erleichtert dir die Auswahl enorm. Sie bietet eine kuratierte Liste von über 400 deutschsprachigen GPTs, speziell ausgewählt für diverse Bedürfnisse, darunter natürlich auch für E-Mail-Marketing.
 
 ## Video zu: Die ultimativen GPTs für E-Mail-Marketing
 

@@ -30,7 +30,7 @@ Je länger die E-Mail, desto später eine Antwort.
 
 Am besten wirkt sehr knapp dosierte Höflichkeit in der E-Mail, und zwar in Form abgegriffener Floskeln, die niemand so meint und keiner mehr Ernst nimmt.
 
-Alle zwei bis drei Sätze einen Absatz in den Artikel einfügen. Mails mit Absätzen werden seltener überflogen und eher zu Ende gelesen - dadurch werden sie verständlicher.
+Alle zwei bis drei Sätze einen Absatz in den Artikel einfügen. Mails mit Absätzen werden seltener überflogen und eher zu Ende gelesen, dadurch werden sie verständlicher.
 
 **6. Betreff**
 
@@ -42,7 +42,7 @@ Die Einstellung "Mail-Priorität" hat keinerlei Auswirkungen, und zwar auf gar n
 
 **8. Zitation**
 
-Eine E-Mail wirkt umso hermetischer, je besser sie für sich allein stehen kann. Deshalb lohnt es sich bei jeder Antwort, die Kernpunkte des Gegenübers zu wiederholen und direkt darauf zu reagieren. Allerdings nur die Kernpunkte - zitiert man zuviel, wirkt es, als sei man ernsthaft am Dialog interessiert.
+Eine E-Mail wirkt umso hermetischer, je besser sie für sich allein stehen kann. Deshalb lohnt es sich bei jeder Antwort, die Kernpunkte des Gegenübers zu wiederholen und direkt darauf zu reagieren. Allerdings nur die Kernpunkte, zitiert man zuviel, wirkt es, als sei man ernsthaft am Dialog interessiert.
 
 **9. Empfänger-Hygiene**
 
@@ -78,4 +78,4 @@ Smileys  führen zu Exzessen der kommunikativen Geselligkeit.
 
 **17. Schlussformeltaktik**
 
-Die Schlussformel in Mails ist entscheidend - hier wird der im Fließtext aufgebaute Eindruck bestätigt oder aufgehoben. Die Schlussformel sollte so uninspirierend wie möglich daherkommen: "mit freundlichen Grüßen".
+Die Schlussformel in Mails ist entscheidend, hier wird der im Fließtext aufgebaute Eindruck bestätigt oder aufgehoben. Die Schlussformel sollte so uninspirierend wie möglich daherkommen: "mit freundlichen Grüßen".

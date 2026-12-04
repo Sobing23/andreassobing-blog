@@ -2,7 +2,7 @@
 title: "Kundentypen Online Shopping: Wer kauft?"
 slug: "kundentypen-online-shopping-wer-kauft"
 date: 2026-03-18T14:36:00
-description: "Optimiere deinen Shop! Kenne die Kundentypen im Online Shopping und steigere deine Umsätze. Verstehe Emotionen und Kaufmotive."
+description: "Optimiere deinen Shop. Kenne die Kundentypen im Online Shopping und steigere deine Umsätze. Verstehe Emotionen und Kaufmotive."
 image: "/wp-content/uploads/2026/03/jarmoluk-fish-market-428058_6402.jpg"
 category: "marketing"
 vgwort: "https://vg09.met.vgwort.de/na/8f750c9ce7a049ecb90fb3de904ec2b4"

@@ -13,7 +13,7 @@ Das CLEAR-Modell ist ein leistungsfähiges Instrument, das vor allem in der Unte
 
 ## Was ist das CLEAR-Modell?
 
-Der genaue Ursprung des Modells ist schwer zu bestimmen, da es sich im Laufe der Jahre aus verschiedenen Ansätzen der Organisationsentwicklung entwickelt hat. Aber keine Sorge, die genaue Herkunft ist weniger wichtig als das Verständnis und die Anwendung des Modells. Und genau darauf werden wir uns jetzt konzentrieren!
+Der genaue Ursprung des Modells ist schwer zu bestimmen, da es sich im Laufe der Jahre aus verschiedenen Ansätzen der Organisationsentwicklung entwickelt hat. Aber keine Sorge, die genaue Herkunft ist weniger wichtig als das Verständnis und die Anwendung des Modells. Und genau darauf werden wir uns jetzt konzentrieren.
 
 ## Wie wird das CLEAR-Modell angewendet?
 

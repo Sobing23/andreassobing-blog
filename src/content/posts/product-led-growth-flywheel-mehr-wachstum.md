@@ -9,7 +9,7 @@ vgwort: "https://vg06.met.vgwort.de/na/9a8115e264a64188b5943f8c17224e52"
 wpId: 6977
 ---
 
-Entdecke das Product-Led Growth Flywheel und verwandle Nutzer in loyale Fans. Mehr Aktivierung, Retention und Expansion – mit klaren Schritten zum Wachstum.
+Entdecke das Product-Led Growth Flywheel und verwandle Nutzer in loyale Fans. Mehr Aktivierung, Retention und Expansion, mit klaren Schritten zum Wachstum.
 
 Du hörst überall von Product-Led Growth, aber fragst dich, wie du das konkret aufbauen kannst? Dann hilft dir das Product-Led Growth Flywheel. Es zeigt dir, wie du mit deinem Produkt einen selbstverstärkenden Growth-Loop baust, statt in einem starren Funnel zu denken.
 
@@ -80,7 +80,7 @@ Viele Varianten nutzen ähnliche Stufen. Eine verbreitete Form des Product-Led G
 
 Dazu kommen oft typische Nutzerrollen wie Stranger, Explorer, Beginner, Regular, Champion. Du musst diese Begriffe nicht eins zu eins übernehmen, aber das Prinzip verstehen.
 
-### Phase 1: Evaluate – Nutzer entdecken dein Produkt
+### Phase 1: Evaluate: Nutzer entdecken dein Produkt
 
 In der Evaluate-Phase werden Fremde zu Explorern. Sie testen dein Produkt zum ersten Mal. Das kann über Freemium, Free Trial oder Sandbox passieren.
 
@@ -96,7 +96,7 @@ Konkrete Hebel:
 - Friction-loser Sign-up (SSO, wenige Felder)
 - Smarte Voreinstellungen im Produkt
 
-### Phase 2: Activate – Nutzer erleben den ersten Value
+### Phase 2: Activate: Nutzer erleben den ersten Value
 
 Activation bedeutet: Nutzer haben einen klaren Moment, in dem sie wirklichen Wert spüren. Das ist mehr als Login. Es ist der Punkt, an dem sie denken: „Ah, dafür lohnt sich das“.
 
@@ -114,7 +114,7 @@ Deine Aufgaben in dieser Phase:
 
 Je besser die Activation, desto schneller fängt dein Product-Led Growth Flywheel an, sich zu drehen.
 
-### Phase 3: Adopt – Nutzung wird zum Alltag
+### Phase 3: Adopt: Nutzung wird zum Alltag
 
 In der Adopt-Phase wirst du Teil der täglichen oder wöchentlichen Routine. Nutzer werden von Beginnern zu Regulars.
 
@@ -132,7 +132,7 @@ Hier geht es um:
 
 Für dein Product-Led Growth Flywheel ist die Adopt-Phase entscheidend. Ohne Adoption bricht das Flywheel, bevor es richtig in Fahrt kommt.
 
-### Phase 4: Expand – mehr Seats, mehr Use Cases, mehr Umsatz
+### Phase 4: Expand: mehr Seats, mehr Use Cases, mehr Umsatz
 
 Expand bedeutet: Kunden sehen genug Wert, um mehr zu zahlen. Das kann über:
 
@@ -150,7 +150,7 @@ Deine Hebel für Expansion im Product-Led Growth Flywheel:
 
 Im PLG-Kontext spricht man oft von „Product-Led Sales“. Sales greift dort ein, wo das Produkt zündet und Expansion möglich wird.
 
-### Phase 5: Advocate – Nutzer werden Botschafter
+### Phase 5: Advocate: Nutzer werden Botschafter
 
 In der Advocate-Phase werden Champions aktiv. Sie empfehlen dich, geben Bewertungen ab, sprechen intern und extern über dein Produkt.
 

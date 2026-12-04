@@ -85,7 +85,7 @@ Beispiele für Stärken im Marketing:
 
 ### Aufmerksamkeit: Wo sehen dich die richtigen Menschen?
 
-Ohne Sichtbarkeit keine Reputation. Der Trick ist Fokus: Lieber 1–2 Kanäle sauber bespielen, als überall halb.
+Ohne Sichtbarkeit keine Reputation. Der Trick ist Fokus: Lieber 1 bis 2 Kanäle sauber bespielen, als überall halb.
 
 Ein einfacher Startplan:
 
@@ -212,4 +212,4 @@ Anfrage-Rate = Anfragen / Profilbesuche
 
  
 Weitere Informationen findest du bei [The Futur](https://www.thefutur.com/content/what-is-personal-branding).
-Sieh dir auch diesen Beitrag von mir an: [Was erfolgreiche Marken auszeichnet – 4 Erfolgsfaktoren für starkes Branding](/was-erfolgreiche-marken-auszeichnet-4-erfolgsfaktoren-fuer-starkes-branding/)
+Sieh dir auch diesen Beitrag von mir an: [Was erfolgreiche Marken auszeichnet: 4 Erfolgsfaktoren für starkes Branding](/was-erfolgreiche-marken-auszeichnet-4-erfolgsfaktoren-fuer-starkes-branding/)

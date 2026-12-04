@@ -27,7 +27,7 @@ In einer Welt, in der die Aufmerksamkeitsspanne immer kürzer wird, ist es für 
 
 ## Neurorhetorik und User Experience (UX)
 
-Warum ist Aufmerksamkeit für Websites so wichtig? Beim Lesen eines Buches, eines Whitepapers oder einer Zeitschrift hat der Leser bereits entschieden, dem Text seine Aufmerksamkeit zu schenken! Beim Betrachten einer Website muss dies für jede einzelne Seite wiederholt werden! Ein Großteil der Besucher einer Website verlässt diese bereits nach der ersten Seite. Mit jeder weiteren Seite verliert man mehr und mehr Nutzer. Die Neurorhetorik ist somit ein integraler Bestandteil der User Experience und es ergeben sich zahlreiche Überschneidungen und Synergien aus den Erkenntnissen.
+Warum ist Aufmerksamkeit für Websites so wichtig? Beim Lesen eines Buches, eines Whitepapers oder einer Zeitschrift hat der Leser bereits entschieden, dem Text seine Aufmerksamkeit zu schenken. Beim Betrachten einer Website muss dies für jede einzelne Seite wiederholt werden. Ein Großteil der Besucher einer Website verlässt diese bereits nach der ersten Seite. Mit jeder weiteren Seite verliert man mehr und mehr Nutzer. Die Neurorhetorik ist somit ein integraler Bestandteil der User Experience und es ergeben sich zahlreiche Überschneidungen und Synergien aus den Erkenntnissen.
 
 Den Text neurorhetorisch optimieren.
 

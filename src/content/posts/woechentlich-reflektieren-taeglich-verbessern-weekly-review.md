@@ -21,4 +21,4 @@ Es gibt viele Möglichkeiten, eine Weekly Review durchzuführen. Einige bevorzug
 
 Es gibt jedoch einige Punkte, die du beachten solltest. Eine Wochenübersicht sollte nicht zum Aufschieben führen. Es ist ein Instrument zur Selbstreflexion und Verbesserung, nicht eine weitere Aufgabe auf deiner To-Do-Liste. Versuche, eine konstante Routine zu entwickeln und das Review zur gleichen Zeit und am gleichen Ort durchzuführen. Und vergiss nicht: Sei ehrlich zu dir selbst. Es geht darum, dein Arbeitsverhalten zu verstehen und zu verbessern, nicht darum, dich selbst zu kritisieren.
 
-Eine Wochenübersicht kann ein mächtiges Werkzeug sein, um dein Arbeitsleben zu verändern. Du wirst nicht nur produktiver, sondern auch zufriedener, weil du einen klaren Überblick über deine Fortschritte und Ziele hast. Gib ihr eine Chance und sieh, wie sie deine Produktivität steigern kann!
+Eine Wochenübersicht kann ein mächtiges Werkzeug sein, um dein Arbeitsleben zu verändern. Du wirst nicht nur produktiver, sondern auch zufriedener, weil du einen klaren Überblick über deine Fortschritte und Ziele hast. Gib ihr eine Chance und sieh, wie sie deine Produktivität steigern kann.

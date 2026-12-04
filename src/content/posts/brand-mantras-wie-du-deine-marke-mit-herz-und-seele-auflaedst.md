@@ -47,9 +47,9 @@ Diese Mantras fassen nicht nur zusammen, wofür die Marken stehen, sondern diene
 
 ## Weitere Beispiele für Brand Mantras
 
-- **Amazon**: "Kundenbesessenheit" – Dieses Mantra fasst Amazons Engagement zusammen, Entscheidungen im Sinne der Kunden zu treffen und ein umfassendes Einkaufserlebnis zu bieten.
-- **BMW**: "Freude am Fahren" – BMWs Mantra konzentriert sich auf das einzigartige Fahrerlebnis und die Emotionen, die die Marke durch ihre Produkte vermitteln möchte.
-- **Coca-Cola**: "Freude teilen" – Coca-Cola verwendet ein Mantra, das die Marke als Quelle von Positivität und gemeinsamen glücklichen Momenten positioniert.
+- **Amazon**: "Kundenbesessenheit". Dieses Mantra fasst Amazons Engagement zusammen, Entscheidungen im Sinne der Kunden zu treffen und ein umfassendes Einkaufserlebnis zu bieten.
+- **BMW**: "Freude am Fahren". BMWs Mantra konzentriert sich auf das einzigartige Fahrerlebnis und die Emotionen, die die Marke durch ihre Produkte vermitteln möchte.
+- **Coca-Cola**: "Freude teilen". Coca-Cola verwendet ein Mantra, das die Marke als Quelle von Positivität und gemeinsamen glücklichen Momenten positioniert.
 
 ## Nützliche Informationen zur Anwendung
 
@@ -64,7 +64,7 @@ Diese Mantras fassen nicht nur zusammen, wofür die Marken stehen, sondern diene
 ## Praktische Umsetzung
 
 - **Storytelling**: Nutze das Brand Mantra, um authentische Geschichten rund um die Marke zu erzählen. Diese Geschichten sollten die Werte und die Persönlichkeit der Marke widerspiegeln und eine emotionale Verbindung zum Publikum aufbauen.
-- **Visuelle Identität**: Die visuelle Darstellung der Marke – von der Website bis zu Werbematerialien – sollte das Brand Mantra und die damit verbundenen Werte widerspiegeln. Farben, Schriftarten und Bilder spielen eine wichtige Rolle dabei, die Essenz der Marke visuell zu kommunizieren.
+- **Visuelle Identität**: Die visuelle Darstellung der Marke, von der Website bis zu Werbematerialien, sollte das Brand Mantra und die damit verbundenen Werte widerspiegeln. Farben, Schriftarten und Bilder spielen eine wichtige Rolle dabei, die Essenz der Marke visuell zu kommunizieren.
 - **Kundenfeedback**: Höre aktiv auf das Feedback Deiner Kunden, um zu verstehen, wie sie die Marke und das Brand Mantra wahrnehmen. Dies kann wertvolle Einblicke liefern, um das Mantra und die Markenstrategie weiter zu schärfen.
 
 ## Fazit

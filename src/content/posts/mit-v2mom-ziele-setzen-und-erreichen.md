@@ -52,4 +52,4 @@ Das V2MOM-Modell ist nicht nur ein theoretisches Konzept, sondern wird auch in d
 
 Unabhängig davon, ob man ein Unternehmen gründet oder eine Führungsposition in Vertrieb oder Marketing anstrebt, sollte jeder Mitarbeiter, vom Geschäftsführer bis zum jüngsten Praktikanten, diese Übung mindestens einmal im Quartal durchführen. Es hilft, Visionen, Werte und Ziele zu verfolgen.
 
-Also, probiere das V2MOM-Modell aus! Es kann dir helfen, deine Ziele zu erreichen und deine Visionen zu verwirklichen. Lerne auch wie du die [richtigen Ziele setzt](/die-richtigen-ziele-setzen/).
+Also, probiere das V2MOM-Modell aus. Es kann dir helfen, deine Ziele zu erreichen und deine Visionen zu verwirklichen. Lerne auch wie du die [richtigen Ziele setzt](/die-richtigen-ziele-setzen/).

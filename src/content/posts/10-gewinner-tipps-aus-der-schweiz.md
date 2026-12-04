@@ -19,7 +19,7 @@ Der [Swiss E-Commerce-Award](http://www.ecommerce-award.ch/ "Swiss Ecommerce Awa
 
 2. Relevant sein durch Übereinstimmung des Erwarteten mit dem Gefundenen.
 
-3. Orientierung geben - dem Besucher aufzeigen wo es lang geht und was er machen soll (klare Handlungsaufforderungen).
+3. Orientierung geben, dem Besucher aufzeigen wo es lang geht und was er machen soll (klare Handlungsaufforderungen).
 
 4. Raum für Emotionen schaffen durch Analyse der Kundenemotionen. Es gilt die richtigen Bilder zu zeigen und die richtige Ansprache zu verwenden.
 

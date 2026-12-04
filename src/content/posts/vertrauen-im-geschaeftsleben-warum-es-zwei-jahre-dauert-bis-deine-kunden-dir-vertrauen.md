@@ -11,7 +11,7 @@ vgwort: "https://vg05.met.vgwort.de/na/7e0f04c92e9440c6983976beae0d562d"
 wpId: 4952
 ---
 
-Vertrauen ist ein zerbrechliches Gut. Es ist das unsichtbare Band, das uns mit unseren Kunden verbindet und das Fundament jeder erfolgreichen Geschäftsbeziehung. Doch wie lange dauert es, bis Vertrauen aufgebaut ist? Laut einer Studie des Kundenbindungsunternehmens SDL sind es rund zwei Jahre. Ja, richtig gelesen - ganze zwei Jahre, bis deine Kunden deiner Marke vertrauen.
+Vertrauen ist ein zerbrechliches Gut. Es ist das unsichtbare Band, das uns mit unseren Kunden verbindet und das Fundament jeder erfolgreichen Geschäftsbeziehung. Doch wie lange dauert es, bis Vertrauen aufgebaut ist? Laut einer Studie des Kundenbindungsunternehmens SDL sind es rund zwei Jahre. Ja, richtig gelesen, ganze zwei Jahre, bis deine Kunden deiner Marke vertrauen.
 
 ## Der lange Weg
 
@@ -19,11 +19,11 @@ Es mag entmutigend klingen, zwei Jahre auf das Vertrauen deiner Kunden zu warten
 
 ## Die Macht des Vertrauens
 
-Vertrauen ist nicht nur ein nettes Extra, sondern das, was dich von deinen Mitbewerbern unterscheidet. Wenn du das Vertrauen deiner Kunden gewinnst, baust du einen loyalen Kundenstamm auf, der wahrscheinlich mehr Weiterempfehlungen und mehr Umsatz generiert. Aber das ist noch nicht alles. Laut SDL dauert es mehr als doppelt so lange, bis der Umsatz-Tipping-Point erreicht ist - der Punkt, an dem deine Kunden tatsächlich mehr Geld für deine Marke ausgeben als für konkurrierende Marken.
+Vertrauen ist nicht nur ein nettes Extra, sondern das, was dich von deinen Mitbewerbern unterscheidet. Wenn du das Vertrauen deiner Kunden gewinnst, baust du einen loyalen Kundenstamm auf, der wahrscheinlich mehr Weiterempfehlungen und mehr Umsatz generiert. Aber das ist noch nicht alles. Laut SDL dauert es mehr als doppelt so lange, bis der Umsatz-Tipping-Point erreicht ist, der Punkt, an dem deine Kunden tatsächlich mehr Geld für deine Marke ausgeben als für konkurrierende Marken.
 
 ## Kommunikation ist der Schlüssel
 
-Eine Möglichkeit, das Vertrauen deiner Kunden zu gewinnen, besteht darin, effektiv mit ihnen zu kommunizieren. Das bedeutet nicht nur, regelmäßig mit ihnen in Kontakt zu treten, sondern auch, ihre bevorzugten Kommunikationskanäle zu berücksichtigen. Ob Twitter-Feeds, Online-Kunden-Communities, Facebook-Seiten, mobile Websites, Online-Chats oder Kundenhotlines - du musst dort sein, wo deine Kunden sind.
+Eine Möglichkeit, das Vertrauen deiner Kunden zu gewinnen, besteht darin, effektiv mit ihnen zu kommunizieren. Das bedeutet nicht nur, regelmäßig mit ihnen in Kontakt zu treten, sondern auch, ihre bevorzugten Kommunikationskanäle zu berücksichtigen. Ob Twitter-Feeds, Online-Kunden-Communities, Facebook-Seiten, mobile Websites, Online-Chats oder Kundenhotlines, du musst dort sein, wo deine Kunden sind.
 
 ## Schlussfolgerung
 

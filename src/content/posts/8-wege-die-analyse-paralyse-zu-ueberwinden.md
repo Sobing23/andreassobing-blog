@@ -15,7 +15,7 @@ Hast du jemals das Gef체hl gehabt, dass du dich in einer endlosen Schleife von �
 
 ## Treffpunkt: Meetings
 
-[Linda Quarles berichtet](https://www.frog.co/designmind/8-ways-to-hack-analysis-paralysis) von einem Kunden, der sich bessere Entscheidungsprozesse in seiner Organisation w체nschte. Als sie dann jedoch 체ber die Gestaltung von Besprechungen sprach, wurde der Kunde frustriert. Warum? Weil Entscheidungen oft in Besprechungen getroffen werden und es dabei auf Ort und Methode ankommt. Vor, w채hrend oder nach einer Besprechung - die Art und Weise, wie Entscheidungen getroffen werden, ist entscheidend.
+[Linda Quarles berichtet](https://www.frog.co/designmind/8-ways-to-hack-analysis-paralysis) von einem Kunden, der sich bessere Entscheidungsprozesse in seiner Organisation w체nschte. Als sie dann jedoch 체ber die Gestaltung von Besprechungen sprach, wurde der Kunde frustriert. Warum? Weil Entscheidungen oft in Besprechungen getroffen werden und es dabei auf Ort und Methode ankommt. Vor, w채hrend oder nach einer Besprechung, die Art und Weise, wie Entscheidungen getroffen werden, ist entscheidend.
 
 ## Die Herausforderung liegt also in der Entscheidungsfindung
 

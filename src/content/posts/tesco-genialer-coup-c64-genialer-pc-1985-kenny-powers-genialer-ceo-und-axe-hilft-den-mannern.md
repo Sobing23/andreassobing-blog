@@ -1,5 +1,5 @@
 ---
-title: "Tesco - genialer Coup, C64 - genialer PC 1985, Kenny Powers - genialer CEO und Axe hilft den Männern"
+title: "Tesco: genialer Coup, C64, genialer PC 1985, Kenny Powers, genialer CEO und Axe hilft den Männern"
 seoTitle: "Fundstücke: Tesco, C64, Kenny Powers und Axe"
 slug: "tesco-genialer-coup-c64-genialer-pc-1985-kenny-powers-genialer-ceo-und-axe-hilft-den-mannern"
 date: 2011-11-18T18:47:54
@@ -19,7 +19,7 @@ Für alle Nostalgiker unter uns einmal ein genialer PC. [Der Commodore C64](http
 
 <div class="video" data-provider="youtube" data-id="D_f3uIzEIxo"></div>
 
-Hier noch fix eine neue Werbekampagne von Axe. Das neue AXE DRY Full Control - Stoppt vorzeitigen Schweißerguss! Mit AXE DRY Full Control hast du alles unter Kontrolle. So kommst Du selbst beim heißesten Flirt nicht zu früh ins Schwitzen! Wer kennt das Problem nicht von uns Männern?
+Hier noch fix eine neue Werbekampagne von Axe. Das neue AXE DRY Full Control, Stoppt vorzeitigen Schweißerguss. Mit AXE DRY Full Control hast du alles unter Kontrolle. So kommst Du selbst beim heißesten Flirt nicht zu früh ins Schwitzen. Wer kennt das Problem nicht von uns Männern?
 
 <div class="video" data-provider="youtube" data-id="UhoWbHww5Kw"></div>
 
@@ -29,7 +29,7 @@ Und zu guter Letzt der neue CEO von K-Swiss Kenny Powers. Hilarious. Kenny Powe
 
 Weitere tolle Spots findet Ihr hier:
 
-### [Commercial Masterpieces – VW Darth Vadder](../commercial-masterpieces-vw-darth-vadder/546/ "Permanent-Link zu Commercial Masterpieces – VW Darth Vadder")
+### [Commercial Masterpieces: VW Darth Vadder](../commercial-masterpieces-vw-darth-vadder/546/ "Permanent-Link zu Commercial Masterpieces: VW Darth Vadder")
 
 ### [Commercial Masterpieces](../commercial-masterpieces-2/374/ "Permanent-Link zu Commercial Masterpieces")
 

@@ -36,12 +36,12 @@ Es beinhaltet sechs verschiedenfarbige Hüte. Ein Ausgangspunkt der Methode lieg
 
 Die einzelnen Hüte stehen für:
 
-- **blau**: ordnendes, moderierendes Denken: Überblick über die Prozesse (,Big Picture‘: der blaue Himmel) - **Wie setzten wir die anderen Hüte am besten ein?**
-- **weiß**: analytisches Denken: Konzentration auf Tatsachen, Anforderungen und wie sie erreicht werden können (objektiv: das weiße Blatt) - **Welche Fakten liegen uns vor?**
-- **rot**: emotionales Denken, Empfinden: Konzentration auf Gefühle und Meinungen (subjektiv: Feuer und Wärme) - **Wie fühle ich und andere zu dem Thema?**
-- **schwarz**: kritisches Denken: Risikobetrachtung, Probleme, Skepsis, Kritik und Ängste mitteilen (kritisch: Schwarzmalerei) - **Welche Probleme können auftreten?**
-- **gelb**: optimistisches Denken: was ist das Best-Case Szenario (spekulativ: Sonnenschein) - **Wie sieht die bestmögliche Endsituation aus?**
-- **grün**: kreatives, assoziatives Denken: neue Ideen, Kreativität (konstruktiv: Wachstum) - **Welche alternativen Lösungen gibt es, an die wir noch nicht gedacht haben?**
+- **blau**: ordnendes, moderierendes Denken: Überblick über die Prozesse (,Big Picture‘: der blaue Himmel), **Wie setzten wir die anderen Hüte am besten ein?**
+- **weiß**: analytisches Denken: Konzentration auf Tatsachen, Anforderungen und wie sie erreicht werden können (objektiv: das weiße Blatt), **Welche Fakten liegen uns vor?**
+- **rot**: emotionales Denken, Empfinden: Konzentration auf Gefühle und Meinungen (subjektiv: Feuer und Wärme), **Wie fühle ich und andere zu dem Thema?**
+- **schwarz**: kritisches Denken: Risikobetrachtung, Probleme, Skepsis, Kritik und Ängste mitteilen (kritisch: Schwarzmalerei), **Welche Probleme können auftreten?**
+- **gelb**: optimistisches Denken: was ist das Best-Case Szenario (spekulativ: Sonnenschein), **Wie sieht die bestmögliche Endsituation aus?**
+- **grün**: kreatives, assoziatives Denken: neue Ideen, Kreativität (konstruktiv: Wachstum), **Welche alternativen Lösungen gibt es, an die wir noch nicht gedacht haben?**
 
 <div class="video" data-provider="youtube" data-id="la19ZNyvfLA"></div>
 

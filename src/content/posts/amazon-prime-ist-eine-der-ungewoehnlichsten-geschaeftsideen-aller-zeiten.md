@@ -33,17 +33,17 @@ Der Marketingprofessor Scott Galloway hat in seinem Buch „The Four“ (2017) z
 
 ## Was sind die Herausforderungen?
 
-Amazon Prime trägt auch zu den größten Ausgaben von Amazon bei - der **Logistik**. Die Versandkosten gehören zu den größten Kostenblöcken des Konzerns und wachsen mit Prime weiter. Dies ist einer der Gründe, warum Amazon Flex, Prime Now und Flugzeuge in Angriff nimmt. Amazon *kann es sich nicht leisten*, Prime wegzunehmen, da diese Kunden evtl. zu anderen Marktplätzen oder Online-Händlern abwandern könnten.
+Amazon Prime trägt auch zu den größten Ausgaben von Amazon bei, der **Logistik**. Die Versandkosten gehören zu den größten Kostenblöcken des Konzerns und wachsen mit Prime weiter. Dies ist einer der Gründe, warum Amazon Flex, Prime Now und Flugzeuge in Angriff nimmt. Amazon *kann es sich nicht leisten*, Prime wegzunehmen, da diese Kunden evtl. zu anderen Marktplätzen oder Online-Händlern abwandern könnten.
 
 ## Was beinhaltet die Mitgliedschaft?
 
 In den ersten sechs Jahren ging es bei Prime um den Versand. Dann, im Jahr 2011, beschloss Amazon, einen Service hinzuzufügen, der überhaupt nichts mit dem Versand zu tun hatte: Unbegrenztes Video-Streaming wurde eine weitere Vergünstigung von Prime.
 
-Stattdessen war diese seltsame Kombination - die inzwischen auch Musik-Streaming, eine E-Book-Bibliothek und Fotospeicher umfasst - ein ungeschminkter Erfolg. Neu ist ebenfalls Prime Gaming im Angebot. Das scheinbar zufällige Sammelsurium von Prime ist, wie sich herausstellt, ein fein abgestimmter Motor, der den Konsum von physischen und digitalen Gütern in einem scheinbar unaufhaltsamen Kreislauf antreibt.
+Stattdessen war diese seltsame Kombination, die inzwischen auch Musik-Streaming, eine E-Book-Bibliothek und Fotospeicher umfasst, ein ungeschminkter Erfolg. Neu ist ebenfalls Prime Gaming im Angebot. Das scheinbar zufällige Sammelsurium von Prime ist, wie sich herausstellt, ein fein abgestimmter Motor, der den Konsum von physischen und digitalen Gütern in einem scheinbar unaufhaltsamen Kreislauf antreibt.
 
 Aber die zusätzlichen Prime-Dienste scheinen mittlerweile mehr zu sein als ein Treiber für die Leute, mehr physische Dinge auf Amazon zu kaufen. Nicht zu vergessen sind die Artikel welche mit Prime kompatibel sind, wie z.b. der Fire Stick.
 
-Netflix produziert Originalsendungen und -filme, um mehr Leute dazu zu bringen, für das Ansehen seiner Videos zu bezahlen. Amazon produziert Original-Sendungen und -Filme, um mehr Leute dazu zu bringen, für das Ansehen seiner Videos zu bezahlen - und um sie dazu zu bringen, eher Klobürsten, Waschmittel, Schuhe und Windeln zu kaufen.
+Netflix produziert Originalsendungen und -filme, um mehr Leute dazu zu bringen, für das Ansehen seiner Videos zu bezahlen. Amazon produziert Original-Sendungen und -Filme, um mehr Leute dazu zu bringen, für das Ansehen seiner Videos zu bezahlen und um sie dazu zu bringen, eher Klobürsten, Waschmittel, Schuhe und Windeln zu kaufen.
 
 ## Wie werden die Inhalte wahrgenommen?
 
@@ -51,8 +51,8 @@ Jeder Dienst einzeln betrachtet, stellt einen gewissen Wert dar und sorgt für e
 
 ## Die Geburtsstunde von Amazon Prime
 
-Im Jahr 2005 kündigte Jeff Bezos Amazon Prime an. "Es ist ganz einfach", schrieb er in einem Brief, der auf Amazon.com veröffentlicht wurde. "Für eine pauschale jährliche Mitgliedsgebühr erhalten Sie unbegrenzten Zwei-Tage-Versand kostenlos." Es ist witzig, wenn man zurückblickt und sieht, wie Bezos einen kleinen Marketing-Trick direkt in die Produkteinführung eingebaut hat - der Versand ist schließlich nicht wirklich kostenlos, wenn man eine Gebühr bezahlt.
+Im Jahr 2005 kündigte Jeff Bezos Amazon Prime an. "Es ist ganz einfach", schrieb er in einem Brief, der auf Amazon.com veröffentlicht wurde. "Für eine pauschale jährliche Mitgliedsgebühr erhalten Sie unbegrenzten Zwei-Tage-Versand kostenlos." Es ist witzig, wenn man zurückblickt und sieht, wie Bezos einen kleinen Marketing-Trick direkt in die Produkteinführung eingebaut hat, der Versand ist schließlich nicht wirklich kostenlos, wenn man eine Gebühr bezahlt.
 
-Amazon Prime trug anfangs den Codenamen Futurama. Und es begann mit der Frustration des Software-Ingenieurs Charlie Ward, dem Amazons kostenloses Versandangebot - damals Super Saver Shipping genannt - ärgerlich komplex war, sowohl im Backend als auch für die Kunden, die bei jeder Bestellung einen Mindestbetrag von 25 Dollar erreichen mussten, um sich für die Vergünstigung zu qualifizieren, und dann acht bis zehn Werktage auf ihre Lieferung warten mussten.
+Amazon Prime trug anfangs den Codenamen Futurama. Und es begann mit der Frustration des Software-Ingenieurs Charlie Ward, dem Amazons kostenloses Versandangebot, damals Super Saver Shipping genannt, ärgerlich komplex war, sowohl im Backend als auch für die Kunden, die bei jeder Bestellung einen Mindestbetrag von 25 Dollar erreichen mussten, um sich für die Vergünstigung zu qualifizieren, und dann acht bis zehn Werktage auf ihre Lieferung warten mussten.
 
 Grafik: CC0 Creative Commons pixabay geralt

@@ -1,5 +1,5 @@
 ---
-title: "Jobmotor Internet - Turbo Boost für deutsche Gründer"
+title: "Jobmotor Internet: Turbo Boost für deutsche Gründer"
 slug: "jobmotor-internet-turbo-boost-fur-deutsche-grunder"
 date: 2012-06-21T11:08:14
 updated: 2023-10-04T14:42:04
@@ -10,7 +10,7 @@ wpId: 775
 noindex: true
 ---
 
-![Jobmotor Internet - Turbo Boost für deutsche Gründer](/wp-content/uploads/2012/06/5795638505_0b5b3f5c0d_z2.jpg)
+![Jobmotor Internet: Turbo Boost für deutsche Gründer](/wp-content/uploads/2012/06/5795638505_0b5b3f5c0d_z2.jpg)
 
 Viele Leute kennen Sie. Die Erfolgsstorys von Apple, Google oder Facebook aus dem Silicon Valley. Deutschland gilt in diesem Zusammenhang noch als digitales Entwicklungsland. Aber auch hierzulande ist in letzter Zeit ein regelrechter Gründungsboom dank kreativer Köpfe und risikoliebenden Investoren entstanden. Die Frage nach dem "The next big think made in Germany" steht schon seit längerem im Raum. "Rund um Apps, Internetplattformen und Social Networks entstehen neue Berufe und ganze Branchen, die zum Industriezweig der Zukunft avancieren könnten." Phoenix hat zum Thema "Jobmotor Internet" eine tolle Reportage heraus gebracht.
 

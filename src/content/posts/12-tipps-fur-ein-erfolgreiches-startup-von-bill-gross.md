@@ -19,12 +19,12 @@ noindex: true
 1. Marktmacht ist toll. Finde einen Markt, auf dem du dich ausbreiten kannst und dann tue das.
 2. Werde ein Meister deines Fachs. Lerne zu präsentieren, dein Produkt und dein Geschäft zu verkaufen.
 3. Folge deiner Leidenschaft. Nur dann wirst du mit dem Herzen bei der Sache sein.
-4. Fokussiert euch (Original: focus, focus, focus!). Macht weniger Dinge und diese außergewöhnlich gut.
-5. Finde deine Stärken. Baue diese aus, erweitere angrenzende Fähigkeiten – und such die Leute, die das lösen können, was du nicht kannst.
+4. Fokussiert euch (Original: focus, focus, focus.). Macht weniger Dinge und diese außergewöhnlich gut.
+5. Finde deine Stärken. Baue diese aus, erweitere angrenzende Fähigkeiten und such die Leute, die das lösen können, was du nicht kannst.
 6. Lass dein Unternehmen nicht zu schnell zu groß werden. Wachse lieber langsam, bevor du wieder schrumpfst und Leute entlassen musst.
 7. Überlebe, bis der Markt so weit ist. Wenn du der Zeit voraus bist, sammele alle deine Kräfte und halte durch.
 8. Teste, Teste, Teste. Warte nicht zu lange, wenn du unsicher bist, sondern bring dein Produkt schnell auf den Markt.
-9. Bleib dabei! Wenn die Idee gut ist und du davon überzeugt bist, dann höre nicht darauf, was die Kritiker sagen.
+9. Bleib dabei. Wenn die Idee gut ist und du davon überzeugt bist, dann höre nicht darauf, was die Kritiker sagen.
 10. Finde gute, passende, verlässliche Partner. Du kannst nicht alles alleine umsetzen.
 11. Nutze die Leidenschaft deiner Nutzer.
 12. Jede Wahrheit geht über drei Bühnen: Deine Idee wird erst ausgelacht werden, dann wird dagegen opponiert und später wird sie selbstverständlich. Wer diese drei Bühnen überlebt, hat es geschafft.

@@ -31,7 +31,7 @@ Auch die Ablader sind sehr auf Ordnung in Ihrem Postfach bedacht. Für werbliche
 
 ### [Die verschiedenen Spieler Typen erreichen](../die-verschiedenen-spieler-typen-erreichen/558/ "Permanent-Link zu Die verschiedenen Spieler Typen erreichen")
 
-### [Stop – Keine blockierten Bilder](../stop-keine-blockierten-bilder/462/ "Permanent-Link zu Stop – Keine blockierten Bilder")
+### [Stop: Keine blockierten Bilder](../stop-keine-blockierten-bilder/462/ "Permanent-Link zu Stop: Keine blockierten Bilder")
 
 ### [5 Tipps für erfolgreiches E-Mail Marketing](../5-tips-fur-erfolgreiches-e-mail-marketing/457/ "Permanent-Link zu 5 Tipps für erfolgreiches E-Mail Marketing")
 

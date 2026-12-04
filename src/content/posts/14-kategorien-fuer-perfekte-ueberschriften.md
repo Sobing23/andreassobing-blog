@@ -25,7 +25,7 @@ Schauen wir uns einmal die 14 Kategorien für perfekte Überschriften an. Ich er
    ```
 2. ```
    Den Leser auffordern
-   Finde den Fehler bei dieser Lego Burg!
+   Finde den Fehler bei dieser Lego Burg
    ```
 3. ```
    Zahlen und Stastik einbauen
@@ -69,7 +69,7 @@ Schauen wir uns einmal die 14 Kategorien für perfekte Überschriften an. Ich er
     ```
 13. ```
     Mit Widersprüchen arbeiten
-    Keine Wartezeit im Legoland - ohne Extrakosten
+    Keine Wartezeit im Legoland, ohne Extrakosten
     ```
 14. ```
     Mit einer Auflistung locken

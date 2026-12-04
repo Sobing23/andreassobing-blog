@@ -1,5 +1,5 @@
 ---
-title: "Zalando-Infografik – 9 erstaunliche Zalando-Fakten"
+title: "Zalando-Infografik: 9 erstaunliche Zalando-Fakten"
 slug: "zalando-infografik-9-erstaunliche-zalando-fakten"
 date: 2012-04-10T12:33:15
 updated: 2015-03-10T17:15:04

@@ -1,5 +1,5 @@
 ---
-title: "Über uns Seite - Erzähl mehr von Dir"
+title: "Über uns Seite: Erzähl mehr von Dir"
 slug: "uber-uns-seite-erzahl-mehr-von-dir"
 date: 2012-01-12T15:25:41
 updated: 2023-10-02T13:14:26
@@ -13,7 +13,7 @@ wpId: 660
 noindex: true
 ---
 
-<figure><img src="https://horstva.files.wordpress.com/2010/08/schattenmann.jpg?w=500" alt="Über uns Seite - Erzähl mehr von Dir" loading="lazy"><figcaption>Quelle: Horstva's Blog</figcaption></figure>
+<figure><img src="https://horstva.files.wordpress.com/2010/08/schattenmann.jpg?w=500" alt="Über uns Seite: Erzähl mehr von Dir" loading="lazy"><figcaption>Quelle: Horstva's Blog</figcaption></figure>
 
 Seit heute gibt es eine neue Kategorie [CRO (Conversion Rate Optimization)](http://de.wikipedia.org/wiki/Conversion_Rate "Definition CRO"). "Mit Conversionrates wird im Online Marketing die Effizienz von Werbemitteln, Websites, Online-Shops, etc. beschrieben. Ziel ist es, die Wandlungsquote zu steigern, um ein Maximum aus Kampagnen und folglich Marketing-Budgets herauszuholen."
 
@@ -29,12 +29,12 @@ Hier einmal die 10 wichtigsten Aspekte, welche das Vertrauen zu Websites stärke
 4. **Highlight the expertise in your organization**
 5. **Show that honest and trustworthy people stand behind your site**
 6. Make it easy to contact you
-7. Make your site easy to use – and useful
+7. Make your site easy to use, and useful
 8. Update your site’s content often
 9. Use restraints with any promotional content
-10. Avoid errors of all types – no matter how small they may seem
+10. Avoid errors of all types, no matter how small they may seem
 
-Die Punkte 3,4 und 5 lassen sich alle in der Über uns Seite unterbringen. Bei der Überuuns Seite steht der Anbieter bzw. das Unternehmen im Fokus und nicht der Besucher wie sonst auf allen anderen Seiten. "Deshalb sollten auch nur hier „wir..“-Aussagen (engl. We-We Copy) eingesetzt werden. Betritt der Besucher die „Über uns“ Seite, hat er dem Anbieter damit hingegen die Erlaubnis dazu gegeben, über sich zu sprechen."
+Die Punkte 3,4 und 5 lassen sich alle in der Über uns Seite unterbringen. Bei der Überuuns Seite steht der Anbieter bzw. das Unternehmen im Fokus und nicht der Besucher wie sonst auf allen anderen Seiten. "Deshalb sollten auch nur hier „wir.“-Aussagen (engl. We-We Copy) eingesetzt werden. Betritt der Besucher die „Über uns“ Seite, hat er dem Anbieter damit hingegen die Erlaubnis dazu gegeben, über sich zu sprechen."
 
 Hier einmal die häufigsten Fehler auf einer Über uns Seite (Quelle Konversionskraft)
 

@@ -36,6 +36,6 @@ Eine erfolgreiche Mentoring-Beziehung basiert auf gegenseitigem Respekt, Vertrau
 - Sei proaktiv: Warte nicht darauf, dass dein Mentor dir sagt, was du tun sollst. Sei proaktiv, stelle Fragen und suche nach Möglichkeiten zu lernen und dich weiterzuentwickeln.
 - Gib Feedback: Lass deinen Mentor wissen, was hilfreich ist und was nicht. Feedback ist wichtig, um die Beziehung zu verbessern und sicherzustellen, dass beide Seiten davon profitieren.
 
-Ein Mentor kann einen großen Unterschied für deine Karriere machen. Mit der richtigen Strategie und Einstellung kannst du jemanden finden, der dir hilft, deine Ziele zu erreichen und dein volles Potenzial auszuschöpfen. Worauf wartest du also noch? Beginne noch heute mit der Suche!
+Ein Mentor kann einen großen Unterschied für deine Karriere machen. Mit der richtigen Strategie und Einstellung kannst du jemanden finden, der dir hilft, deine Ziele zu erreichen und dein volles Potenzial auszuschöpfen. Worauf wartest du also noch? Beginne noch heute mit der Suche.
 
 Sieh dir auch an warum du [B2B Marketing in den Fokus](/b2b-marketing-im-fokus/) rücken solltest,

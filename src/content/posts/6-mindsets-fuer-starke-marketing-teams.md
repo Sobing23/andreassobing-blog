@@ -22,8 +22,8 @@ Aktivität ist nicht Wirkung. Dein Team braucht ein **schriftliches Ziel**, das 
 Mini-Frameworks:
 
 - **North-Star Metric:** eine Kennzahl, die echten Wert für Nutzer zeigt (z. B. aktive Accounts/Woche).
-- **OKR-Light:** [*Objective*](/was-sind-okrs/) (Richtung) + 2–3 *Key Results* (messbar).
-- [**ICE-Score**](/priorisieren-mit-der-ice-bewertungsmethode/) zur Priorisierung: **Impact × Confidence × Ease** (je 1–10). Höchste Summe gewinnt.  
+- **OKR-Light:** [*Objective*](/was-sind-okrs/) (Richtung) + 2 bis 3 *Key Results* (messbar).
+- [**ICE-Score**](/priorisieren-mit-der-ice-bewertungsmethode/) zur Priorisierung: **Impact × Confidence × Ease** (je 1 bis 10). Höchste Summe gewinnt.  
   Meeting-Ritual: Starte jedes Weekly mit dem Ziel in **einem Satz**. Alles, was nicht einzahlt, wird geparkt.
 
 ## 2. Eigenes Profil schärfen: Dein „Tilt“ finden
@@ -31,7 +31,7 @@ Mini-Frameworks:
 Wer aussieht wie alle, wird übersehen. Definiere, **für wen** du da bist und **wodurch** du dich unterscheidest.  
 So findest du deinen Tilt:
 
-- Schreibe eine **Ein-Satz-Mission**: „Wir helfen [Zielgruppe], [Ergebnis] zu erreichen – ohne [Hürde].“
+- Schreibe eine **Ein-Satz-Mission**: „Wir helfen [Zielgruppe], [Ergebnis] zu erreichen, ohne [Hürde].“
 - Lege 3 Tonalitätsanker fest (z. B. „präzise, pragmatisch, menschlich“).
 - Halte ein **No-List** fest: Themen/Formate, die ihr **nicht** bedient.  
   Praxis: Brief jedes externen Creators startet mit Mission, Zielgruppe, No-List. So bleibt dein Content wiedererkennbar.
@@ -52,7 +52,7 @@ Konkrete Schritte:
 Viele Teams starten im Sog aus Mails und Feeds. Dreh die Reihenfolge um.  
 Team-Rituale:
 
-- **First Hour Create:** Die erste Stunde gehört Entwurf, Konzept, Analyse – kein Slack, kein Postfach.
+- **First Hour Create:** Die erste Stunde gehört Entwurf, Konzept, Analyse, kein Slack, kein Postfach.
 - **Montags-Deep-Work:** 60 Minuten für Cornerstone-Content oder Kampagnen-Mechanik.
 - **Dashboards später:** Reporting hat Slot, aber nicht den Morgen.  
   Praktischer Effekt: Du produzierst, bevor du reagierst. Das erhöht Qualität und senkt Stress.
@@ -70,13 +70,13 @@ Dein Netzwerk setzt die Decke. Stelle dir gezielt fünf Rollen zusammen, intern 
 
 ## 6. Jeden Tag verkaufen: Wert tauschen, nicht pushen
 
-„Verkaufen“ heißt nicht Hard Sell. Es heißt, **immer einen nächsten Schritt** anzubieten – passend zum Moment.  
+„Verkaufen“ heißt nicht Hard Sell. Es heißt, **immer einen nächsten Schritt** anzubieten, passend zum Moment.  
 Dein Daily-Value-Play:
 
 - Content endet mit **klarem CTA** (Guide laden, Webinar sichern, Trial starten, Expert:in sprechen).
 - Microcopy senkt Hürden: „ohne Karte“, „in 60 Sek.“, „jederzeit kündbar“.
 - Reporting achtet auf **CTA-Click-Rate** und **Conversion-Rate**, nicht nur auf Views.  
-  Grundsatz: Wenn du an deinen Wert glaubst, erleichtere den Zugang – jeden Tag.
+  Grundsatz: Wenn du an deinen Wert glaubst, erleichtere den Zugang, jeden Tag.
 
 ## Umsetzung: 30-Tage-Playbook für dein Team
 
@@ -96,7 +96,7 @@ Woche 4
 
 - **North-Star Metric** (eine, teamweit sichtbar)
 - **ICE-Score-Durchschnitt** der Roadmap (steigt = Fokus besser)
-- **Message Consistency Rate**: Anteil der Pieces, die 1–3 Kernbotschaften nutzen
+- **Message Consistency Rate**: Anteil der Pieces, die 1 bis 3 Kernbotschaften nutzen
 - **CTA-Click-Rate** und **Conversion-Rate** je Format
 - **Creation Ratio**: Erstellzeit ÷ Konsumzeit (Ziel > 1)
 
@@ -111,28 +111,28 @@ Woche 4
 ## Vorlagen, die du sofort nutzen kannst
 
 Ein-Satz-Mission  
-„Wir helfen [Zielgruppe], [Ergebnis] zu erreichen – ohne [Hürde], mit [Ansatz].“
+„Wir helfen [Zielgruppe], [Ergebnis] zu erreichen, ohne [Hürde], mit [Ansatz].“
 
 Kernbotschaften (3er-Set)
 
-1. [Wert 1 in 6–10 Wörtern]
-2. [Wert 2 in 6–10 Wörtern]
-3. [Wert 3 in 6–10 Wörtern]
+1. [Wert 1 in 6 bis 10 Wörtern]
+2. [Wert 2 in 6 bis 10 Wörtern]
+3. [Wert 3 in 6 bis 10 Wörtern]
 
 CTA-Bibliothek (Beispiele)
 
-- „Kostenlos starten – jederzeit kündbar“
-- „Leitfaden laden – 12 Seiten Praxis“
-- „Termin heute sichern – 15 Min Kurzcheck“
-- „Bestseller shoppen – nur wenige Stücke“
-- „Mit Expert:in sprechen – Rückruf in 2 Std.“
+- „Kostenlos starten: jederzeit kündbar“
+- „Leitfaden laden: 12 Seiten Praxis“
+- „Termin heute sichern: 15 Min Kurzcheck“
+- „Bestseller shoppen: nur wenige Stücke“
+- „Mit Expert:in sprechen: Rückruf in 2 Std.“
 
 Message-Matrix (Kurzformat)  
 Botschaft A × Kanal: Hook, Beweis, CTA  
 Botschaft B × Kanal: Hook, Beweis, CTA  
 Botschaft C × Kanal: Hook, Beweis, CTA
 
-## Häufige Stolpersteine – und wie du sie vermeidest
+## Häufige Stolpersteine und wie du sie vermeidest
 
 - **Ziel-Drift:** Jede Woche Ziel-Satz laut lesen. Wenn eine Maßnahme nicht einzahlt, parken.
 - **Feature-Overload:** Tilt klärt, was du **nicht** tust.

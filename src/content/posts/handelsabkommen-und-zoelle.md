@@ -125,7 +125,7 @@ Handelsabkommen und Zölle haben tiefgreifende Auswirkungen auf das internationa
 **Quellen:**
 
 - [Europäische Kommission](http://www.europa.eu)
-- [WTO – World Trade Organization](http://www.wto.org)
+- [WTO: World Trade Organization](http://www.wto.org)
 - [USMCA-Handelsabkommen](http://www.trade.gov/usmca)
 
 Sieh dir auch diesen Beitrag von mir an: [Die Sozialen Charaktertypen von Riesman im Marketing](/die-sozialen-charaktertypen-von-riesman-im-marketing/)

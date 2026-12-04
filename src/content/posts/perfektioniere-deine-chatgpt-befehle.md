@@ -26,7 +26,7 @@ Die vierte und letzte Komponente sind die Einschränkungen. Hier kannst du spezi
 
 Mit diesen vier Komponenten kannst du effektive Befehle in ChatGPT formulieren. Aber denke daran, dass Übung den Meister macht. Je mehr du mit ChatGPT arbeitest, desto besser wirst du darin, die perfekten Befehle zu formulieren.
 
-Ich hoffe, dieser Leitfaden hilft dir dabei, das Potenzial von ChatGPT voll auszuschöpfen. Viel Erfolg bei deinen nächsten Befehlen!
+Ich hoffe, dieser Leitfaden hilft dir dabei, das Potenzial von ChatGPT voll auszuschöpfen. Viel Erfolg bei deinen nächsten Befehlen.
 
 In diesem [Artikel](/chatgpt-worauf-muss-man-bei-prompts-achten/) kannst du  ebenfalls etwas über ChatGPT Befehle lernen.
 

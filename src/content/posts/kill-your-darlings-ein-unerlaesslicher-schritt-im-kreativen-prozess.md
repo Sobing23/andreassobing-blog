@@ -15,7 +15,7 @@ Es mag auf den ersten Blick etwas brutal klingen: "Kill your darlings". Aber kei
 
 ## Was bedeutet "Kill your darlings"?
 
-"Kill your darlings" ist ein Ausdruck, der ursprünglich von Schriftstellern verwendet wurde und auf den berühmten Schriftsteller [William Faulkner](https://de.wikipedia.org/wiki/William_Faulkner) zurückgeht. Dahinter verbirgt sich der Rat, selbst die Lieblingsstücke der eigenen Arbeit - die so genannten "Darlings" - zu eliminieren, wenn sie das Gesamtwerk nicht voranbringen.
+"Kill your darlings" ist ein Ausdruck, der ursprünglich von Schriftstellern verwendet wurde und auf den berühmten Schriftsteller [William Faulkner](https://de.wikipedia.org/wiki/William_Faulkner) zurückgeht. Dahinter verbirgt sich der Rat, selbst die Lieblingsstücke der eigenen Arbeit, die so genannten "Darlings", zu eliminieren, wenn sie das Gesamtwerk nicht voranbringen.
 
 ## Video zu Kill your Darlings
 
@@ -27,7 +27,7 @@ Es mag auf den ersten Blick etwas brutal klingen: "Kill your darlings". Aber kei
 
 ## Ein Beispiel für "Kill your darlings
 
-Angenommen, du bist Designer und arbeitest an einem neuen Logo für ein Unternehmen. Du hast eine bestimmte Designidee, die dir besonders gut gefällt - das ist dein "Darling". Aber jedes Mal, wenn du das Design testest, bekommt es negative Bewertungen. In diesem Fall wäre es klug, deinen "Darling" zu "töten" und ein neues Design zu entwickeln, das den Bedürfnissen und Erwartungen des Unternehmens besser entspricht.
+Angenommen, du bist Designer und arbeitest an einem neuen Logo für ein Unternehmen. Du hast eine bestimmte Designidee, die dir besonders gut gefällt, das ist dein "Darling". Aber jedes Mal, wenn du das Design testest, bekommt es negative Bewertungen. In diesem Fall wäre es klug, deinen "Darling" zu "töten" und ein neues Design zu entwickeln, das den Bedürfnissen und Erwartungen des Unternehmens besser entspricht.
 
 ## Welche Methoden gibt es im "Kill your darlings"-Prozess?
 

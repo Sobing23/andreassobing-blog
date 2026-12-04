@@ -10,18 +10,18 @@ vgwort: "https://vg05.met.vgwort.de/na/a398ec246ccd415a8fd0e894b18b2723"
 wpId: 5451
 ---
 
-Du möchtest dein Marketing auf die nächste Stufe heben? Dann lass uns gemeinsam in die Welt des SOSTAC-Modells eintauchen. Das von [PR Smith](https://www.smartinsights.com/digital-marketing-strategy/sostac-model/) in den 1990er Jahren entwickelte Modell hat sich als unverzichtbares Werkzeug für Marketingstrategen und -planer etabliert. Warum? Weil es einfach, einprägsam und unglaublich wirkungsvoll ist!
+Du möchtest dein Marketing auf die nächste Stufe heben? Dann lass uns gemeinsam in die Welt des SOSTAC-Modells eintauchen. Das von [PR Smith](https://www.smartinsights.com/digital-marketing-strategy/sostac-model/) in den 1990er Jahren entwickelte Modell hat sich als unverzichtbares Werkzeug für Marketingstrategen und -planer etabliert. Warum? Weil es einfach, einprägsam und unglaublich wirkungsvoll ist.
 
 Was ist das SOSTAC-Modell?
 
 Es ist ein Akronym, das für die sechs Hauptphasen des Modells steht:
 
-- **Situation** - Wo stehen wir heute?
-- **Ziele** - Wo wollen wir hin?
-- **Strategie** - Wie erreichen wir unser Ziel?
-- **Tactics** - Welche konkreten Maßnahmen setzen wir ein?
-- **Aktion** - Wie sieht unser Plan aus?
-- **Kontrolle** - Haben wir unser Ziel erreicht?
+- **Situation**: Wo stehen wir heute?
+- **Ziele**: Wo wollen wir hin?
+- **Strategie**: Wie erreichen wir unser Ziel?
+- **Tactics**: Welche konkreten Maßnahmen setzen wir ein?
+- **Aktion**: Wie sieht unser Plan aus?
+- **Kontrolle**: Haben wir unser Ziel erreicht?
 
 Das Schöne ist seine Vielseitigkeit. Egal, ob es um die Entwicklung einer umfassenden Marketingstrategie oder um spezifische Taktiken für SEO oder E-Mail-Marketing geht, SOSTAC ist ein zuverlässiger Begleiter.
 

@@ -50,9 +50,9 @@ Die UVP kann auch auf einer emotionalen Ebene angesprochen werden. Indem man die
 
 ## Beispiele für erfolgreiche Marken-UVPs
 
-- **Apple**: "Think Different" - die UVP von Apple hebt die Einfachheit und Innovation der Produkte hervor und spricht das Bedürfnis der Kunden an, sich von der Masse abzuheben.
-- **Nike**: "Just Do It" - die Nike-UVP hebt die Motivation und das Durchhaltevermögen der Kunden hervor und spricht ihre Bedürfnisse an, sich fit zu halten und ihre sportlichen Ziele zu erreichen.
-- **Coca-Cola**: "Enjoy" - die UVP von Coca-Cola betont den Spaß und die Freude, die der Kunde mit dem Produkt haben kann.
+- **Apple**: "Think Different", die UVP von Apple hebt die Einfachheit und Innovation der Produkte hervor und spricht das Bedürfnis der Kunden an, sich von der Masse abzuheben.
+- **Nike**: "Just Do It", die Nike-UVP hebt die Motivation und das Durchhaltevermögen der Kunden hervor und spricht ihre Bedürfnisse an, sich fit zu halten und ihre sportlichen Ziele zu erreichen.
+- **Coca-Cola**: "Enjoy", die UVP von Coca-Cola betont den Spaß und die Freude, die der Kunde mit dem Produkt haben kann.
 
 ## Formulierung von Alleinstellungsmerkmalen mit MVP-Ketten
 

@@ -10,7 +10,7 @@ noindex: true
 
 [Arnold Schwarzenegger](http://de.wikipedia.org/wiki/Arnold_Schwarzenegger "Wikipedia Arnold Schwarzenegger"), Ex Gouverneur von Kalifornien und aktuell wieder zurück im Filmbusiness gibt seine 6 Wege zum Erfolg preis.
 
-1. Trust yourself - no matter what anyone else thinks
+1. Trust yourself, no matter what anyone else thinks
 2. Break the rules
 3. Don't be afraid to fail
 4. Don't listen to the nay sayers

@@ -46,7 +46,7 @@ Um eine erfolgreiche Google Ads-Kampagne zu starten, müssen mehrere Elemente so
 
 ### Beispiel einer gelungenen Kampagne
 
-Ein Buchladen möchte seine Verkaufszahlen für ein neues Buch steigern. Er wählt Keywords wie "neues Bestseller-Buch" und "Buch online kaufen". Der Anzeigentext könnte lauten: „Entdecke den neuen Bestseller – Jetzt online kaufen und sparen!“ Die Zielseite zeigt das Buch mit einer kurzen Beschreibung und einer klaren Kaufoption. Wenn alles gut zusammenpasst, sehen die Nutzer die Anzeige, klicken darauf, und viele von ihnen kaufen das Buch.
+Ein Buchladen möchte seine Verkaufszahlen für ein neues Buch steigern. Er wählt Keywords wie "neues Bestseller-Buch" und "Buch online kaufen". Der Anzeigentext könnte lauten: „Entdecke den neuen Bestseller: Jetzt online kaufen und sparen.“ Die Zielseite zeigt das Buch mit einer kurzen Beschreibung und einer klaren Kaufoption. Wenn alles gut zusammenpasst, sehen die Nutzer die Anzeige, klicken darauf, und viele von ihnen kaufen das Buch.
 
 ## Warum ist Google Ads für Unternehmen wichtig?
 
@@ -64,7 +64,7 @@ Durch das Einrichten von Conversion Tracking können Unternehmen genau nachvollz
 
 Google Ads ist ein leistungsstarkes Werkzeug im Online-Marketing, das Unternehmen hilft, ihre Zielgruppen effektiv zu erreichen und ihre Umsätze zu steigern. Für Studierende der BWL und VWL bietet die Beschäftigung mit Google Ads wertvolle Einblicke in die moderne Marketingpraxis und zeigt, wie wichtig es ist, digitale Tools in die Unternehmensstrategie zu integrieren.
 
-Indem du lernst, wie Google Ads funktioniert und wie du es effektiv einsetzen kannst, erhältst du nicht nur theoretisches Wissen, sondern auch praktische Fähigkeiten, die in der heutigen Arbeitswelt sehr gefragt sind. Egal ob du in einem großen Unternehmen arbeitest oder ein eigenes kleines Business startest – das Wissen um Suchmaschinenwerbung kann den Unterschied zwischen Erfolg und Misserfolg ausmachen.
+Indem du lernst, wie Google Ads funktioniert und wie du es effektiv einsetzen kannst, erhältst du nicht nur theoretisches Wissen, sondern auch praktische Fähigkeiten, die in der heutigen Arbeitswelt sehr gefragt sind. Egal ob du in einem großen Unternehmen arbeitest oder ein eigenes kleines Business startest, das Wissen um Suchmaschinenwerbung kann den Unterschied zwischen Erfolg und Misserfolg ausmachen.
 
 ## Praktische Beispiele aus der Realität
 

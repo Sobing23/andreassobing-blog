@@ -1,5 +1,5 @@
 ---
-title: "Composable Commerce - Dein Baukasten für den modernen E-Commerce"
+title: "Composable Commerce: Dein Baukasten für den modernen E-Commerce"
 seoTitle: "Composable Commerce: Der Baukasten für modernen E-Commerce"
 slug: "composable-commerce-dein-baukasten-fuer-den-modernen-e-commerce"
 date: 2023-06-20T11:47:43
@@ -13,7 +13,7 @@ noindex: true
 
 Composable Commerce ist ein Ansatz, bei dem Geschäftsanwendungen aus unabhängigen, austauschbaren Komponenten bestehen. Dies ist eine Abkehr von monolithischen Systemen, die schwerfällig und unflexibel sein können. Es gibt keinen bestimmten "Erfinder" von Composable Commerce, es ist vielmehr das Ergebnis einer technologischen Evolution als Reaktion auf sich schnell ändernde Marktanforderungen.
 
-Die Anwendung von Composable Commerce erfordert eine Microservices-Architektur. Jede Funktion des E-Commerce-Ökosystems - wie Produktinformationen, Kundenmanagement oder Zahlungsgateways - wird durch einzelne Services abgedeckt. Diese Services können unabhängig voneinander entwickelt, aktualisiert und skaliert werden. So kannst du dein System individuell anpassen und bei Bedarf schnell ändern.
+Die Anwendung von Composable Commerce erfordert eine Microservices-Architektur. Jede Funktion des E-Commerce-Ökosystems, wie Produktinformationen, Kundenmanagement oder Zahlungsgateways, wird durch einzelne Services abgedeckt. Diese Services können unabhängig voneinander entwickelt, aktualisiert und skaliert werden. So kannst du dein System individuell anpassen und bei Bedarf schnell ändern.
 
 ## Betrachten wir ein Beispiel
 

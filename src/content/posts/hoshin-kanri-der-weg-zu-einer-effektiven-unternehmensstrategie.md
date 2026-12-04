@@ -62,7 +62,7 @@ Ausgehend von diesen Zielen könnten die Jahresziele für das erste Jahr lauten
 | Jährliches Ziel | Ziel für das kommende Jahr | Verträge mit 200 Geschäften abschließen |
 | Maßnahme | Konkrete Aktion zur Zielerreichung | Vertriebsteam aufbauen; Verkaufsgespräche führen |
 
-Hoshin Kanri ist eine leistungsstarke Methode, um sicherzustellen, dass dein Unternehmen auf Kurs bleibt und seine langfristigen Ziele erreicht. Es erfordert sorgfältige Planung und regelmäßige Überprüfung, aber die Ergebnisse können beeindruckend sein. Wenn du also das Gefühl hast, dass dein Unternehmen manchmal vom Kurs abkommt oder nicht alle an einem Strang ziehen, könnte Hoshin Kanri genau das Richtige für dich sein!
+Hoshin Kanri ist eine leistungsstarke Methode, um sicherzustellen, dass dein Unternehmen auf Kurs bleibt und seine langfristigen Ziele erreicht. Es erfordert sorgfältige Planung und regelmäßige Überprüfung, aber die Ergebnisse können beeindruckend sein. Wenn du also das Gefühl hast, dass dein Unternehmen manchmal vom Kurs abkommt oder nicht alle an einem Strang ziehen, könnte Hoshin Kanri genau das Richtige für dich sein.
 
 Weitere Informationen erhältst du bei [Impulse](https://www.impulse.de/strategie/hoshin-kanri/7608058.html) oder auch beim [Blog von Daniela Kudernatsch](https://www.kudernatsch.com/veroeffentlichungen/blog/)
 

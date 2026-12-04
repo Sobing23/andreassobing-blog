@@ -11,7 +11,7 @@ vgwort: "https://vg09.met.vgwort.de/na/5a38ca1f162c42069575c9080dc6fd2f"
 wpId: 7062
 ---
 
-Die "Rule of 100" (Regel der 100) ist ein extrem cleverer und erprobter Trick aus der Verkaufspsychologie. Sie hilft dir im Marketing und E-Commerce dabei, eine ganz entscheidende Frage zu beantworten: **Gebe ich meinen Rabatt in Prozent (%) oder als festen Betrag (€) an?** Das Ziel dieser Regel ist simpel: Der Rabatt soll für den Kunden so massiv und attraktiv wie möglich wirken – selbst wenn der tatsächliche Preisnachlass in der Kasse exakt der gleiche ist.
+Die "Rule of 100" (Regel der 100) ist ein extrem cleverer und erprobter Trick aus der Verkaufspsychologie. Sie hilft dir im Marketing und E-Commerce dabei, eine ganz entscheidende Frage zu beantworten: **Gebe ich meinen Rabatt in Prozent (%) oder als festen Betrag (€) an?** Das Ziel dieser Regel ist simpel: Der Rabatt soll für den Kunden so massiv und attraktiv wie möglich wirken, selbst wenn der tatsächliche Preisnachlass in der Kasse exakt der gleiche ist.
 
 ## Wie wendest du die Rule of 100 in der Praxis an?
 

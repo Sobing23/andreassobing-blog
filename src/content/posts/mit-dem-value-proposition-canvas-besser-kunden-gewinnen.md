@@ -20,7 +20,7 @@ Das Value Proposition Canvas ist ein Werkzeug, das Unternehmen dabei hilft, ihr 
 
 Auf der einen Seite des Canvas befindet sich das Kundenprofil. Hier erfährst du, wer deine Kunden sind und welche Aufgaben, Probleme und Vorteile sie haben. Wenn du deine Kunden verstehst, kannst du gezielte Lösungen anbieten, die ihnen helfen, ihre Aufgaben zu erfüllen, ihre Probleme zu lösen und Gewinne zu erzielen.
 
-Du fragst dich vielleicht, wie du an diese Informationen kommst. Die Antwort ist einfach: Sprich mit deinen Kunden! Durch direkte Gespräche, Umfragen oder andere Formen der Marktforschung kannst du herausfinden, welche Aufgaben deine Kunden erledigen müssen, welche Probleme sie haben und welchen Nutzen sie sich erhoffen.
+Du fragst dich vielleicht, wie du an diese Informationen kommst. Die Antwort ist einfach: Sprich mit deinen Kunden. Durch direkte Gespräche, Umfragen oder andere Formen der Marktforschung kannst du herausfinden, welche Aufgaben deine Kunden erledigen müssen, welche Probleme sie haben und welchen Nutzen sie sich erhoffen.
 
 ### Die Value Map
 

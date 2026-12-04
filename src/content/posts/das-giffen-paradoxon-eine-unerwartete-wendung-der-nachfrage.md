@@ -1,5 +1,5 @@
 ---
-title: "Das Giffen-Paradoxon - eine unerwartete Wendung der Nachfrage"
+title: "Das Giffen-Paradoxon: eine unerwartete Wendung der Nachfrage"
 seoTitle: "Giffen-Paradoxon: Wenn höhere Preise die Nachfrage steigern"
 slug: "das-giffen-paradoxon-eine-unerwartete-wendung-der-nachfrage"
 date: 2024-02-20T16:17:27
@@ -10,7 +10,7 @@ vgwort: "https://vg01.met.vgwort.de/na/d1ae31e963794bc08ab9cfd5989bcaf4"
 wpId: 6168
 ---
 
-Im Marketing geht es darum, zu verstehen, wie Kunden denken und handeln. Doch was passiert, wenn alles, was wir zu wissen glauben, auf den Kopf gestellt wird? Hier kommt das Giffen-Paradox ins Spiel - ein Phänomen, das die klassischen Gesetze der Ökonomie in Frage stellt und uns zwingt, unsere Marketingstrategien neu zu überdenken.
+Im Marketing geht es darum, zu verstehen, wie Kunden denken und handeln. Doch was passiert, wenn alles, was wir zu wissen glauben, auf den Kopf gestellt wird? Hier kommt das Giffen-Paradox ins Spiel, ein Phänomen, das die klassischen Gesetze der Ökonomie in Frage stellt und uns zwingt, unsere Marketingstrategien neu zu überdenken.
 
 ## Was ist das Giffen-Paradox?
 

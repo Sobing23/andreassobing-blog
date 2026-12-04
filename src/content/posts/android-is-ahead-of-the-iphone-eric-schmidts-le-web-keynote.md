@@ -25,6 +25,6 @@ Ich hatte ja schon vorgestern von der LeWeb 2011 Konferenz in Paris (07.12.-09.1
 
 <div class="video" data-provider="youtube" data-id="t02iJn5Ypio"></div>
 
-## [Le Web 2011 – Das Who is Who der Internetbranche](../le-web-2011-das-who-is-who-der-internetbranche/620/ "Permanent-Link zu Le Web 2011 – Das Who is Who der Internetbranche")
+## [Le Web 2011: Das Who is Who der Internetbranche](../le-web-2011-das-who-is-who-der-internetbranche/620/ "Permanent-Link zu Le Web 2011: Das Who is Who der Internetbranche")
 
 Im ersten Quartal 2010 übertrafen die Verkäufe von Android-Handys in den USA erstmals die von iPhones. Im Berichtszeitraum betrug der Marktanteil der neuen Geräte von Google 28%, von Apple 21%. Seit Juli 2014 ist Android das führende Smartphone-Betriebssystem für den Internetzugang. Im September 2013 gab Sundar Pichai bekannt, dass bis heute eine Milliarde Geräte aktiviert wurden. Im Jahr 2014 betrug der Absatz von Android-Geräten etwa 1 Milliarde Einheiten. Als Smartphone-Betriebssystem betrug der Weltmarktanteil von Android im dritten Quartal 2016 87,5%, verglichen mit 84,6% im zweiten Quartal 2014 und 79,3% im zweiten Quartal 2013, 68,1% im zweiten Quartal 2012 und 68,1 % im Jahr 2011. Im dritten Quartal waren es 52,5% und im dritten Quartal 2010 25,5%. Die Entscheidung von Google, sein Betriebssystem kostenlos zur Verfügung zu stellen, hat es bei Endgeräteherstellern beliebt gemacht.

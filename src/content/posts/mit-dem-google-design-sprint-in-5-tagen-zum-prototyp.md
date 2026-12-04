@@ -13,7 +13,7 @@ tags:
 wpId: 2232
 ---
 
-[![Isometrische Grafik: Laptop steuert Arduino mit LED-Matrix, die HACK! anzeigt](/wp-content/uploads/2019/07/hack.jpg)](/wp-content/uploads/2019/07/hack.jpg)
+[![Isometrische Grafik: Laptop steuert Arduino mit LED-Matrix, die HACK. anzeigt](/wp-content/uploads/2019/07/hack.jpg)](/wp-content/uploads/2019/07/hack.jpg)
 
 Häufig wird eine lange Zeit für Konzepte verwendet und Cases erstellt. Allerdings fehlen hier Live-Daten sowie das Feedback der User. Daher möchte ich dir heute eine Alternative, nämlich den Design Sprint von Google, vorstellen. Damit ist es möglich in fünf Tagen einen Prototyp zu erstellen und Benutzer diesen testen zu lassen.
 
@@ -31,11 +31,11 @@ Der Design Sprint ist eine bewährte Methode zur Lösung von Problemen durch Ent
 
 ## Warum einen Design Sprint machen?
 
-Der Sprint ist ein fünftägiger Prozess zur Beantwortung kritischer Geschäftsfragen durch Design, Prototyping und Testen von Ideen mit Kunden. Geschäftsstrategie, Innovation, Verhaltensforschung, Design Thinking und vielem mehr - in einem kampferprobten Prozess, den jedes Team anwenden kann. Es ist wie ein schneller Vorlauf in die Zukunft, sodass du sehen kannst, wie Kunden reagieren, bevor du Zeit und Kosten für die Entwicklung eines echten Produkts aufwendest.
+Der Sprint ist ein fünftägiger Prozess zur Beantwortung kritischer Geschäftsfragen durch Design, Prototyping und Testen von Ideen mit Kunden. Geschäftsstrategie, Innovation, Verhaltensforschung, Design Thinking und vielem mehr, in einem kampferprobten Prozess, den jedes Team anwenden kann. Es ist wie ein schneller Vorlauf in die Zukunft, sodass du sehen kannst, wie Kunden reagieren, bevor du Zeit und Kosten für die Entwicklung eines echten Produkts aufwendest.
 
 <figure><img src="/wp-content/uploads/2019/07/sprint-diagram.png" alt="Google Design Sprint" loading="lazy"><figcaption>The sprint gives teams a shortcut to learning without building and launching.</figcaption></figure>
 
-Beim Design Sprint geht es jedoch nicht nur um Effizienz. Es ist auch eine hervorragende Möglichkeit, die alten Standardeinstellungen der Büroarbeit aufzuhalten und sie durch eine intelligentere, respektvollere und effektivere Methode zur Lösung von Problemen zu ersetzen, die die besten Beiträge aller im Team - einschließlich des Entscheidungsträgers - hervorhebt. Wie der Sprint zu verwandten Modellen steht, zeige ich im Artikel zum [Double Diamond](/double-diamond-erst-das-richtige-problem/).
+Beim Design Sprint geht es jedoch nicht nur um Effizienz. Es ist auch eine hervorragende Möglichkeit, die alten Standardeinstellungen der Büroarbeit aufzuhalten und sie durch eine intelligentere, respektvollere und effektivere Methode zur Lösung von Problemen zu ersetzen, die die besten Beiträge aller im Team, einschließlich des Entscheidungsträgers, hervorhebt. Wie der Sprint zu verwandten Modellen steht, zeige ich im Artikel zum [Double Diamond](/double-diamond-erst-das-richtige-problem/).
 
 In einem Design Sprint kannst du in Zusammenarbeit den endlosen Debattenzyklus verkürzen und Monate in einer einzigen Woche zusammenfassen. Anstatt auf die Einführung eines Minimalprodukts zu warten, um zu verstehen, ob eine Idee gut ist, erhältst du klare Daten von einem realistischen Prototyp.
 
@@ -59,7 +59,7 @@ Nach einem vollen Tag, an dem du das Problem verstanden und ein Ziel für den De
 
 ## Mittwoch
 
-Am Mittwochmorgen hast du und dein Team eine Reihe von Lösungen. Das ist großartig, aber auch ein Problem. Du kannst nicht alle Prototypen erstellen und testen - du benötigst einen soliden Plan. Am Morgen wird jede Lösung kritisiert und entschieden, welche die besten Chancen haben, das langfristiges Ziel zu erreichen. Am Nachmittag nimmst du dann die Gewinner-Szenen aus deinen Skizzen und integrierst diese in ein Storyboard: einen Schritt-für-Schritt-Plan für deinen Prototyp.
+Am Mittwochmorgen hast du und dein Team eine Reihe von Lösungen. Das ist großartig, aber auch ein Problem. Du kannst nicht alle Prototypen erstellen und testen, du benötigst einen soliden Plan. Am Morgen wird jede Lösung kritisiert und entschieden, welche die besten Chancen haben, das langfristiges Ziel zu erreichen. Am Nachmittag nimmst du dann die Gewinner-Szenen aus deinen Skizzen und integrierst diese in ein Storyboard: einen Schritt-für-Schritt-Plan für deinen Prototyp.
 
 <div class="video" data-provider="youtube" data-id="7BKBFOOKbNo"></div>
 

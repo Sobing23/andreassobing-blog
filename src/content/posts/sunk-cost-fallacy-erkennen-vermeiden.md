@@ -10,7 +10,7 @@ vgwort: "https://vg06.met.vgwort.de/na/937120901109464fa201cd962c75ef48"
 wpId: 6927
 ---
 
-Sunk Cost Fallacy einfach erklärt: Erkenne versunkene Kosten, stoppe Eskalation, triff bessere Go/No-Go-Entscheidungen – mit Formeln, Checklisten und Praxisbeispielen.
+Sunk Cost Fallacy einfach erklärt: Erkenne versunkene Kosten, stoppe Eskalation, triff bessere Go/No-Go-Entscheidungen, mit Formeln, Checklisten und Praxisbeispielen.
 
 ## Einleitung: Trenne dich von teuren Vergangenheiten
 
@@ -28,7 +28,7 @@ Synonyme und nahe Konzepte:
 
 ## Kurzgeschichte & Forschungs-Roots
 
-Die Idee ist alt, die psychologische Erklärung ist jung. In der Verhaltensökonomik haben Arbeiten von **Arkes & Blumer** den „Sunk Cost Effect“ populär gemacht. **Kahneman & Tversky** erklärten mit **Prospect Theory** und **Loss Aversion**, warum wir Verluste stärker gewichten als Gewinne. Für dich heißt das: Du willst „alte Verluste“ unbewusst wiedergutmachen – und investierst dadurch **noch mehr**.
+Die Idee ist alt, die psychologische Erklärung ist jung. In der Verhaltensökonomik haben Arbeiten von **Arkes & Blumer** den „Sunk Cost Effect“ populär gemacht. **Kahneman & Tversky** erklärten mit **Prospect Theory** und **Loss Aversion**, warum wir Verluste stärker gewichten als Gewinne. Für dich heißt das: Du willst „alte Verluste“ unbewusst wiedergutmachen und investierst dadurch **noch mehr**.
 
 ## Entscheidungs-Regel: Future-Only statt Vergangenheit
 
@@ -41,13 +41,13 @@ Der Kern ist simpel: Vergangene Kosten sind **irrelevant**. Entscheide mit einem
 
 ### Kapitalwert-Variante (NPV)
 
-> **NPV\_Zukunft = Σ[t=1..T] (Cashflow\_t / (1+r)^t) − Invest\_Zukunft**  
+> **NPV\_Zukunft = Σ[t=1.T] (Cashflow\_t / (1+r)^t) − Invest\_Zukunft**  
 > Nur wenn **NPV\_Zukunft ≥ 0**, lohnt sich das Weitermachen. Sunk Costs gehören **nicht** in die Formel.
 
 ### Break-even ohne Vergangenheit
 
 > **Zusatznutzen\_Zukunft ≥ Zusatzkosten\_Zukunft**  
-> Vergangene Ausgaben streichst du aus der Gleichung. Sie sind bereits bezahlt – egal, was du jetzt tust.
+> Vergangene Ausgaben streichst du aus der Gleichung. Sie sind bereits bezahlt, egal, was du jetzt tust.
 
 ## Warum wir in die Sunk Cost Fallacy tappen
 
@@ -63,14 +63,14 @@ Der Kern ist simpel: Vergangene Kosten sind **irrelevant**. Entscheide mit einem
 2. **Event-Serie** mit wenig Leads: Du buchst weitere Termine, um die „Lernkurve zu nutzen“, statt das Format zu ändern.
 3. **Feature-Entwicklung** zieht sich: Du baust weiter, weil 70 % fertig sind, obwohl Nutzer kein Problem sehen.
 4. **Rebranding** ohne Lift: Du kaufst noch mehr Media „damit es sich auszahlt“, statt das Messaging zu korrigieren.
-5. **Tool-Verträge**: Du verlängerst Jahresabos, weil Onboarding aufwendig war – obwohl die Nutzung gering ist.
+5. **Tool-Verträge**: Du verlängerst Jahresabos, weil Onboarding aufwendig war, obwohl die Nutzung gering ist.
 
 ## Diagnosetests: So entlarvst du Sunk Costs sofort
 
 - **Blanko-Start-Frage:** „Würde ich **heute** bei Null wieder starten?“
-- **Budget-Neuzuteilung:** „Mit neuem Budget morgen – wähle ich **dieses** Projekt?“
+- **Budget-Neuzuteilung:** „Mit neuem Budget morgen: wähle ich **dieses** Projekt?“
 - **Bester Alternativwert:** „Welche Option bringt **heute** den höchsten Grenznutzen?“
-- **Stopplinien-Test:** „Welche **Kill-Kriterien** waren definiert – sind sie erreicht?“
+- **Stopplinien-Test:** „Welche **Kill-Kriterien** waren definiert: sind sie erreicht?“
 - **Externe Perspektive:** „Was würde eine neutrale Person tun?“
 
 ## Kill-Kriterien & Stop-Loss: Schutz vor Eskalation
@@ -139,7 +139,7 @@ Feature A zu 80 % fertig. Research zeigt geringe Relevanz. Feature B verspricht 
 
 ### Case 3: Eventreihe
 
-Event 1–3 generierten 40 Leads, 0 Abschlüsse. Kill-Kriterium war „≥ 1 Abschluss nach Event 2“.  
+Event 1 bis 3 generierten 40 Leads, 0 Abschlüsse. Kill-Kriterium war „≥ 1 Abschluss nach Event 2“.  
 Kriterium gerissen → **Reihe beenden**, Content recyclen, Webinar-Format testen.
 
 ## Anti-Patterns: Daran erkennst du Eskalation
@@ -167,7 +167,7 @@ Kriterium gerissen → **Reihe beenden**, Content recyclen, Webinar-Format teste
 
 ## Fazit: Stärke beginnt beim Stopp
 
-Die **Sunk Cost Fallacy** endet, wenn du Vergangenheit loslässt und Zukunft bewertest. Entscheide mit EV/NPV, arbeite mit marginalen KPIs, setze Kill-Kriterien und schreibe Entscheidungen auf. So beendest du teure Eskalationen – und finanzierst die Ideen, die wirklich wirken. Genau hier liegt dein Wettbewerbsvorteil: **Fokus**.
+Die **Sunk Cost Fallacy** endet, wenn du Vergangenheit loslässt und Zukunft bewertest. Entscheide mit EV/NPV, arbeite mit marginalen KPIs, setze Kill-Kriterien und schreibe Entscheidungen auf. So beendest du teure Eskalationen und finanzierst die Ideen, die wirklich wirken. Genau hier liegt dein Wettbewerbsvorteil: **Fokus**.
 
 ## Zusammenfassung
 
@@ -181,7 +181,7 @@ Die **Sunk Cost Fallacy** endet, wenn du Vergangenheit loslässt und Zukunft bew
 
 ## Quellen
 
-[Wikipedia – Sunk cost](https://de.wikipedia.org/wiki/Versunkene_Kosten)  
+[Wikipedia: Sunk cost](https://de.wikipedia.org/wiki/Versunkene_Kosten)  
 Arkes, H. R., & Blumer, C. (1985): The Psychology of Sunk Cost  
 Kahneman, D. (2011): Thinking, Fast and Slow  
 Brockner, J. (1992): The Escalation of Commitment to a Failing Course of Action

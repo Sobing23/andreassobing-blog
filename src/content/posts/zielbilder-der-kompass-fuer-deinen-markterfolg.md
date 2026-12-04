@@ -13,7 +13,7 @@ Jeder von uns hat Träume und Ziele, sowohl privat als auch beruflich. Doch wie 
 
 ## Einleitung
 
-Stell dir vor, du baust ein Haus. Ohne Bauplan? Undenkbar! Genauso ist es im Marketing: Ohne eine klare Vorstellung, wohin die Reise gehen soll, ist Erfolg fast unmöglich. Diese Klarheit schafft das Zielbild.
+Stell dir vor, du baust ein Haus. Ohne Bauplan? Undenkbar. Genauso ist es im Marketing: Ohne eine klare Vorstellung, wohin die Reise gehen soll, ist Erfolg fast unmöglich. Diese Klarheit schafft das Zielbild.
 
 ## Was ist ein Zielbild?
 

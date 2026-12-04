@@ -11,7 +11,7 @@ vgwort: "https://vg08.met.vgwort.de/na/55031515f4bf4f3ab2ac5174454950c8"
 wpId: 5536
 ---
 
-Du bist hier, weil du wissen möchtest, wie man effektiv verkauft, richtig? Nun, du bist am richtigen Ort. Heute werde ich dir einige Geheimnisse enthüllen, die dir helfen werden, alles an jeden zu verkaufen. Klingt spannend? Dann lass uns eintauchen!
+Du bist hier, weil du wissen möchtest, wie man effektiv verkauft, richtig? Nun, du bist am richtigen Ort. Heute werde ich dir einige Geheimnisse enthüllen, die dir helfen werden, alles an jeden zu verkaufen. Klingt spannend? Dann lass uns eintauchen.
 
 ### Einführung alles an jeden zu verkaufen
 

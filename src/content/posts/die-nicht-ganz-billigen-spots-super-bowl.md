@@ -1,5 +1,5 @@
 ---
-title: "Die nicht ganz billigen Spots - Super Bowl"
+title: "Die nicht ganz billigen Spots: Super Bowl"
 slug: "die-nicht-ganz-billigen-spots-super-bowl"
 date: 2012-02-02T18:35:30
 updated: 2015-03-10T17:16:44

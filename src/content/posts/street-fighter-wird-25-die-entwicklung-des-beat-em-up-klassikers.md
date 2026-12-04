@@ -1,5 +1,5 @@
 ---
-title: "Street Fighter wird 25 - Die Entwicklung des Beat em up Klassikers"
+title: "Street Fighter wird 25: Die Entwicklung des Beat em up Klassikers"
 slug: "street-fighter-wird-25-die-entwicklung-des-beat-em-up-klassikers"
 date: 2013-11-04T12:47:40
 updated: 2017-11-02T10:29:12

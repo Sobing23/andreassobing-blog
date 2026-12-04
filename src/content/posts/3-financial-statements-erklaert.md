@@ -13,9 +13,9 @@ wpId: 6760
 
 ## Einleitung
 
-Die **3 Financial Statements** bilden das Herz jeder Unternehmensanalyse. Sie zeigen dir Vermögen, Ertrag und Liquidität – also alles, was du brauchst, um fundierte Entscheidungen zu treffen. In diesem Leitfaden erfährst du, wie Bilanz, Gewinn- und Verlustrechnung (GuV) sowie Cashflow-Statement aufgebaut sind, wie sie zusammen­hängen und welche Kennzahlen du daraus ableitest.
+Die **3 Financial Statements** bilden das Herz jeder Unternehmensanalyse. Sie zeigen dir Vermögen, Ertrag und Liquidität, also alles, was du brauchst, um fundierte Entscheidungen zu treffen. In diesem Leitfaden erfährst du, wie Bilanz, Gewinn- und Verlustrechnung (GuV) sowie Cashflow-Statement aufgebaut sind, wie sie zusammen­hängen und welche Kennzahlen du daraus ableitest.
 
-## 1. Bilanz – das finanzielle Standbild
+## 1. Bilanz: das finanzielle Standbild
 
 ### 1.1 Definition und Ziel
 
@@ -57,7 +57,7 @@ Aktiva=Eigenkapital+Fremdkapital\text{Aktiva} = \text{Eigenkapital} + \text{Frem
 
   Umlaufvermögen/kurzfr. Fremdkapital
 
-  ## 2. Gewinn- und Verlustrechnung – das Erfolgs­protokoll
+  ## 2. Gewinn- und Verlustrechnung, das Erfolgs­protokoll
 
   ### 2.1 Zweck der GuV
 
@@ -66,13 +66,13 @@ Aktiva=Eigenkapital+Fremdkapital\text{Aktiva} = \text{Eigenkapital} + \text{Frem
   ### 2.2 Schematischer Aufbau
 
   1. **Umsatzerlöse**
-  2. **– Herstellkosten**
+  2. **- Herstellkosten**
   3. **= Bruttoergebnis**
-  4. **– Vertriebs- & Verwaltungskosten**
+  4. **- Vertriebs- & Verwaltungskosten**
   5. **= Betriebsergebnis (EBIT)**
   6. **± Finanzergebnis**
   7. **= Ergebnis vor Steuern (EBT)**
-  8. **– Steuern**
+  8. **- Steuern**
   9. **= Jahresüberschuss / -fehlbetrag**
 
   ### 2.3 Kernaussagen
@@ -89,7 +89,7 @@ Aktiva=Eigenkapital+Fremdkapital\text{Aktiva} = \text{Eigenkapital} + \text{Frem
 - **EBIT-Marge**EBIT/Umsatzerlöse​
 - **Net Profit Margin**Jahresüberschuss/Umsatzerlöse
 
-## 3. Cashflow-Statement – der Liquiditäts­navigator
+## 3. Cashflow-Statement: der Liquiditäts­navigator
 
 ### 3.1 Aufgabe
 
@@ -123,7 +123,7 @@ Gewinne können buchhalterisch entstehen, Cash jedoch nicht. Ein positiver Free 
 ## 4. Wie hängen die 3 Financial Statements zusammen?
 
 1. **Ergebnisübertrag**: GuV-Gewinn fließt in die Passivseite der Bilanz (Eigenkapital).
-2. **Abschreibungen**: Aufwand der GuV, aber zahlungs­unwirksam – tauchen im Cashflow als Plus auf.
+2. **Abschreibungen**: Aufwand der GuV, aber zahlungs­unwirksam, tauchen im Cashflow als Plus auf.
 3. **Investitionen**: Reduzieren liquide Mittel (ICF) und erhöhen Anlagevermögen (Bilanz).
 
 > **Merke**: Ein Fehler in einem Statement zieht zwangsläufig Unstimmigkeiten in den anderen nach sich.
@@ -145,7 +145,7 @@ Gewinne können buchhalterisch entstehen, Cash jedoch nicht. Ein positiver Free 
 - **DCF-Bewertung**: Free Cashflows diskontieren.
 - **Safety-Checks**: Verschuldungs­grad, Zinsdeckungs­grad.
 
-## 6. Häufige Fehler – und wie du sie vermeidest
+## 6. Häufige Fehler und wie du sie vermeidest
 
 - **Gewinn mit Cash verwechseln**  
   → Immer Cashflow-Statement heranziehen.
@@ -165,7 +165,7 @@ Gewinne können buchhalterisch entstehen, Cash jedoch nicht. Ein positiver Free 
 | **Summe** | 70 k | **Summe** | 70 k |
 
 **2. GuV (Jahr)**  
-Umsatz 120 k – Kosten 100 k = Gewinn 20 k
+Umsatz 120 k − Kosten 100 k = Gewinn 20 k
 
 **3. Cashflow**  
 OCF 25 k, ICF −10 k, FCF 15 k
@@ -184,10 +184,10 @@ Erkenntnis: Gewinn kleiner als OCF, Free Cashflow positiv → finanziell solide.
 | Statement | Fokus | Kernformel | Wichtigste Kennzahl |
 | --- | --- | --- | --- |
 | Bilanz | Vermögen & Kapital | Aktiva = EK + FK | Eigenkapitalquote |
-| GuV | Periodenerfolg | Umsatz – Kosten | EBIT-Marge |
-| Cashflow | Liquiditätsströme | Free CF = OCF – ICF | Cash Conversion |
+| GuV | Periodenerfolg | Umsatz − Kosten | EBIT-Marge |
+| Cashflow | Liquiditätsströme | Free CF = OCF − ICF | Cash Conversion |
 
 ## Fazit
 
-Die **3 Financial Statements** liefern zusammen ein ganzheitliches Bild der Unternehmens­lage. Wer Bilanz, GuV und Cashflow-Statement beherrscht, erkennt Risiken früh, nutzt Chancen besser und trifft daten­basierte Entscheidungen – ein Muss für Controller, Investoren und Studierende. **3 Financial Statements**.
+Die **3 Financial Statements** liefern zusammen ein ganzheitliches Bild der Unternehmens­lage. Wer Bilanz, GuV und Cashflow-Statement beherrscht, erkennt Risiken früh, nutzt Chancen besser und trifft daten­basierte Entscheidungen, ein Muss für Controller, Investoren und Studierende. **3 Financial Statements**.
 Sieh dir auch diesen Beitrag von mir an: [Herausforderungen der Red Ocean Strategie](/herausforderungen-der-red-ocean-strategie/)

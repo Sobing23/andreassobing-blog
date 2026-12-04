@@ -19,7 +19,7 @@ Kurz und knapp: Nein. Der Kauf von E-Mail-Listen ist ein absolutes No-Go. Warum?
 
 ## 2. Wie baue ich meine Verteilerliste organisch auf?
 
-Der Schlüssel liegt im Mehrwert. Erstelle Inhalte oder Angebote, die so interessant sind, dass Menschen bereit sind, ihre E-Mail-Adresse dafür zu hinterlassen. Denk an E-Books, Webinare oder exklusive Rabatte - sei kreativ! Hier ein [Artikel von mir zum Verteileraufbau](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/).
+Der Schlüssel liegt im Mehrwert. Erstelle Inhalte oder Angebote, die so interessant sind, dass Menschen bereit sind, ihre E-Mail-Adresse dafür zu hinterlassen. Denk an E-Books, Webinare oder exklusive Rabatte, sei kreativ. Hier ein [Artikel von mir zum Verteileraufbau](/der-richtige-aufbau-des-verteilers-fuer-deine-newsletter/).
 
 ## 3. Welche Rolle spielt der E-Mail-Newsletter?
 

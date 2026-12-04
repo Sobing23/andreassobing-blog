@@ -2,7 +2,7 @@
 title: "Die Gründermentalität: Ein Schlüssel zum nachhaltigen Erfolg"
 slug: "die-gruendermentalitaet-ein-schluessel-zum-nachhaltigen-erfolg"
 date: 2023-09-26T15:29:33
-description: "Wenn der visionäre Gründer eines Unternehmens weiterzieht, kann dies unweigerlich Besorgnis auslösen - die Gründermentalität."
+description: "Wenn der visionäre Gründer eines Unternehmens weiterzieht, kann dies unweigerlich Besorgnis auslösen, die Gründermentalität."
 image: "/wp-content/uploads/2023/09/workstation-405768_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/475437c98c05481b992bff59c8be1b45"
@@ -10,7 +10,7 @@ wpId: 5462
 noindex: true
 ---
 
-Wenn der visionäre Gründer eines Unternehmens weiterzieht, kann dies bei den Zurückgebliebenen unweigerlich Besorgnis auslösen - die Gründermentalität. Ein Kunde von frog drückte kürzlich eine Sorge aus, die viele reife Unternehmen nach dem Ausscheiden ihres Gründers haben. Es handelt sich um ein außerordentlich erfolgreiches Multi-Milliarden-Dollar-Unternehmen, das jahrelang profitabel gewachsen ist. Dennoch haben sie in letzter Zeit Chancen auf ihrem Markt verpasst - große Chancen.
+Wenn der visionäre Gründer eines Unternehmens weiterzieht, kann dies bei den Zurückgebliebenen unweigerlich Besorgnis auslösen, die Gründermentalität. Ein Kunde von frog drückte kürzlich eine Sorge aus, die viele reife Unternehmen nach dem Ausscheiden ihres Gründers haben. Es handelt sich um ein außerordentlich erfolgreiches Multi-Milliarden-Dollar-Unternehmen, das jahrelang profitabel gewachsen ist. Dennoch haben sie in letzter Zeit Chancen auf ihrem Markt verpasst, große Chancen.
 
 ## Das Erbe der Gründer
 

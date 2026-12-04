@@ -1,5 +1,5 @@
 ---
-title: "Unternehmensphilosophie - Leitbild des Unternehmens"
+title: "Unternehmensphilosophie: Leitbild des Unternehmens"
 slug: "unternehmensphilosophie-leitbild-des-unternehmens"
 date: 2010-02-08T18:56:09
 updated: 2026-10-10T12:00:00

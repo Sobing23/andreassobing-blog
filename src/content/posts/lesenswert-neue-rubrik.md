@@ -1,5 +1,5 @@
 ---
-title: "Lesenswert - \"Stars des Internets\" von Torsten Oelke"
+title: "Lesenswert: \"Stars des Internets\" von Torsten Oelke"
 slug: "lesenswert-neue-rubrik"
 date: 2009-06-07T19:11:20
 updated: 2021-10-11T06:15:04
@@ -17,7 +17,7 @@ Es ist eine weitere Rubrik hinzu gekommen. In Lesenswert stelle ich Bücher vor,
 Den Anfang macht ["Stars des Internets": Erfolgreiche Web-Unternehmer und ihre Geschichte von Torsten Oelke.](http://www.amazon.de/Stars-Internets-Erfolgreiche-Web-Unternehmer-Geschichte/dp/3868810013/ref=sr_1_1?ie=UTF8&s=books&qid=1244398630&sr=1-1 "Strs des Internets Buch Amazon")
 
 **Kurzbeschreibung**
-Das Internet bietet nahezu unerschöpfliche Möglichkeiten, um neue Geschäftsideen und Produkte zu entwickeln. Nur wenige Ideen schaffen es jedoch bis zur Marktreife - und noch weniger Unternehmen überleben die ersten Jahre. Doch es gibt sie, die Start-ups, die zu Top-Unternehmen wurden! In 13 Portraits stellt Torsten Oelke die erfolgreichsten vor: Er beschreibt die Motivation der Gründer, die Leidenschaft, mit denen sie ihre Ziele verfolgten, die oft bewegten ersten Jahre und zeigt, was ausschlaggebend für ihren Erfolg war. Erfahren Sie die Geschichte hinter XING, GetAbstract, DaWanda, Tipp24, Intershop und vielen anderen. Ein Buch, das Lust macht, die eigenen Ideen endlich zu realisieren.
+Das Internet bietet nahezu unerschöpfliche Möglichkeiten, um neue Geschäftsideen und Produkte zu entwickeln. Nur wenige Ideen schaffen es jedoch bis zur Marktreife und noch weniger Unternehmen überleben die ersten Jahre. Doch es gibt sie, die Start-ups, die zu Top-Unternehmen wurden. In 13 Portraits stellt Torsten Oelke die erfolgreichsten vor: Er beschreibt die Motivation der Gründer, die Leidenschaft, mit denen sie ihre Ziele verfolgten, die oft bewegten ersten Jahre und zeigt, was ausschlaggebend für ihren Erfolg war. Erfahren Sie die Geschichte hinter XING, GetAbstract, DaWanda, Tipp24, Intershop und vielen anderen. Ein Buch, das Lust macht, die eigenen Ideen endlich zu realisieren.
 
 Unten seht Ihr noch ein kurzes Interview mit dem Autor. [Lesenswert und informativ ist auch die Website deutsche-startups.de zum Thema Startups.](http://www.deutsche-startups.de/ "Deutsche-Startups.de Homepage")
 

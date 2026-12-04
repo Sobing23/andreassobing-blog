@@ -45,4 +45,4 @@ Wichtig ist, authentisch zu bleiben. Die "Love"-Phase kann nur erreicht werden, 
 
 ## Schlussfolgerung
 
-Das AISDALSLove-Modell bietet einen umfassenden Überblick über die Customer Journey im digitalen Zeitalter. Durch die Integration dieses Modells in den Marketingansatz kann nicht nur der Umsatz, sondern auch die Loyalität und Weiterempfehlung gesteigert werden. Es ist Zeit, sich zu verlieben - in AISDALSLove!
+Das AISDALSLove-Modell bietet einen umfassenden Überblick über die Customer Journey im digitalen Zeitalter. Durch die Integration dieses Modells in den Marketingansatz kann nicht nur der Umsatz, sondern auch die Loyalität und Weiterempfehlung gesteigert werden. Es ist Zeit, sich zu verlieben, in AISDALSLove.

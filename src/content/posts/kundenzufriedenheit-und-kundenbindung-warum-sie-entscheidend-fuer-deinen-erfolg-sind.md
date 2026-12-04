@@ -97,6 +97,6 @@ Fördere die Interaktion in sozialen Netzwerken oder Veranstaltungen, um eine em
 
 Kundenzufriedenheit und Kundenbindung sind keine separaten Ziele, sondern eng miteinander verbunden. Zufriedene Kunden sind die Basis für eine starke Bindung, und treue Kunden sichern langfristig den Erfolg deines Unternehmens.
 
-Indem du die Erwartungen deiner Kunden erfüllst, konstant hohe Qualität lieferst und eine emotionale Bindung aufbaust, hebst du dich von der Konkurrenz ab. Denke daran: Ein zufriedener Kunde ist gut – ein loyaler Kunde ist besser.
+Indem du die Erwartungen deiner Kunden erfüllst, konstant hohe Qualität lieferst und eine emotionale Bindung aufbaust, hebst du dich von der Konkurrenz ab. Denke daran: Ein zufriedener Kunde ist gut, ein loyaler Kunde ist besser.
 
 Sieh dir auch diesen Beitrag von mir an: [Die 20 häufigsten Fehler bei OKRs und wie man sie vermeidet](/die-20-haeufigsten-fehler-bei-okrs-und-wie-man-sie-vermeidet/)

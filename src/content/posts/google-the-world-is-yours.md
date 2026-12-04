@@ -1,5 +1,5 @@
 ---
-title: "Google - The world is yours"
+title: "Google: The world is yours"
 slug: "google-the-world-is-yours"
 date: 2009-07-09T21:32:04
 updated: 2015-03-10T17:14:27

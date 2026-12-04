@@ -14,7 +14,7 @@ Die 90-90-1-Regel hilft dir deinen Arbeitstag zu strukturieren und Deine Ziele z
 
 ## Was ist die 90-90-1 Regel?
 
-Die 90-90-1 Regel besagt, dass Du 90 Tage lang die ersten 90 Minuten Deines Arbeitstages einer einzigen Aufgabe widmen solltest - der wichtigsten Aufgabe, die den größten Einfluss auf Deine Arbeit oder Dein Leben hat. Diese einfache, aber effektive Methode bringt Klarheit und Fokus in Deinen Tag und fördert so eine tiefere Konzentration und Produktivität.
+Die 90-90-1 Regel besagt, dass Du 90 Tage lang die ersten 90 Minuten Deines Arbeitstages einer einzigen Aufgabe widmen solltest, der wichtigsten Aufgabe, die den größten Einfluss auf Deine Arbeit oder Dein Leben hat. Diese einfache, aber effektive Methode bringt Klarheit und Fokus in Deinen Tag und fördert so eine tiefere Konzentration und Produktivität.
 
 ## Video zu 90-90-1 Regel
 

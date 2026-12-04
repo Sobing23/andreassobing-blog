@@ -1,5 +1,5 @@
 ---
-title: "Mediale Fundstücke - Wer hat Angst vor Google"
+title: "Mediale Fundstücke: Wer hat Angst vor Google"
 slug: "mediale-fundstucke-wer-hat-angst-vor-google"
 date: 2009-11-30T20:22:48
 updated: 2017-12-06T16:22:14

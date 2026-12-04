@@ -1,5 +1,5 @@
 ---
-title: "Verklag einfach jeden! - Geniales Marketing für die Serie Better Call Saul"
+title: "Verklag einfach jeden. Geniales Marketing für die Serie Better Call Saul"
 seoTitle: "Better Call Saul: Geniales Serienmarketing"
 slug: "verklag-einfach-jeden-geniales-marketing-fuer-die-serie-better-call-saul"
 date: 2015-03-09T10:50:42

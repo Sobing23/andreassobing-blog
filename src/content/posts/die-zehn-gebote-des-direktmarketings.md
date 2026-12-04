@@ -14,10 +14,10 @@ Als [**Direktmarketing**](http://de.wikipedia.org/wiki/Direktmarketing "Definiti
 
 In der [ibusiness](http://www.ibusiness.de/ "Homepage ibusiness HighText Verlag") habe ich diese zehn Direktmarketingregeln gefunden, die jeder Onlinemarketer kennen sollte:
 
-1. [KISS - Keep it simple and stupid](http://de.wikipedia.org/wiki/KISS-Prinzip "Definition Kiss") (Werbung muss einfach zu verstehen sein)
+1. [KISS: Keep it simple and stupid](http://de.wikipedia.org/wiki/KISS-Prinzip "Definition Kiss") (Werbung muss einfach zu verstehen sein)
 2. Gewinnspiele veranstalten (Trafficmagnete mit geringer Konversionsrate)
 3. Tell the user what he has to do (Der dümmste anzunehmende Nutzer)
-4. RFM - Recency-Frequency-Monetaryvalue (Grundlegendes vertriebsorientiertes Kennzahlensystem)
+4. RFM: Recency-Frequency-Monetaryvalue (Grundlegendes vertriebsorientiertes Kennzahlensystem)
 5. [AIDA Action-Interest-Desire-Action](http://de.wikipedia.org/wiki/AIDA-Modell "AIDA Definition") (Idealtypisches Werbewirkunksprinzip)
 6. Fordern SIe den Nutzer zum Handeln auf (Klicken Sie hier...)
 7. Grafik schlägt Text (Besonderheiten wie Sonderpreis oder Produktdetails werden unter Berücksichtigung der Spamvermeidung grafisch hervorgehoben)

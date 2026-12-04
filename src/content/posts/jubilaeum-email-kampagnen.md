@@ -1,5 +1,5 @@
 ---
-title: "Jubiläum - feiere dein Unternehmen und die Kunden"
+title: "Jubiläum: feiere dein Unternehmen und die Kunden"
 slug: "jubilaeum-email-kampagnen"
 date: 2022-09-20T14:44:16
 updated: 2022-09-20T15:36:32

@@ -71,9 +71,9 @@ In der zweiten Phase wechseln die Teilnehmer in den Bereich des Realisten. Dort 
 
 In der letzten Phase schlüpfen die Mitspieler in die Rolle des Kritikers und fühlen den erarbeiteten Vorschlägen auf den Zahn.
 
-Die so aufgezeigten Schwachpunkte und Fragestellungen können in einer zweiten Runde durch die verschiedenen Phasen bearbeitet werden. Dabei werden die Ideen immer weiter verfeinert und weitergegeben – so lange, bis alle Teilnehmer mit der Lösung zufrieden sind.
+Die so aufgezeigten Schwachpunkte und Fragestellungen können in einer zweiten Runde durch die verschiedenen Phasen bearbeitet werden. Dabei werden die Ideen immer weiter verfeinert und weitergegeben, so lange, bis alle Teilnehmer mit der Lösung zufrieden sind.
 
-Disney unterstützte das Rollenspiel, indem er für jede einzelne Rolle - die des Träumers, des Realisten und des Kritikers – sogar jeweils einen eigenen Raum in seiner Firma schuf, der entsprechend der Rollen eingerichtet war. Es müssen aber nicht zwingend einzelne Räume sein, es reichen zum Beispiel auch schon drei Stühle, die in verschiedenen Ecken eines Raumes gestellt werden.
+Disney unterstützte das Rollenspiel, indem er für jede einzelne Rolle, die des Träumers, des Realisten und des Kritikers, sogar jeweils einen eigenen Raum in seiner Firma schuf, der entsprechend der Rollen eingerichtet war. Es müssen aber nicht zwingend einzelne Räume sein, es reichen zum Beispiel auch schon drei Stühle, die in verschiedenen Ecken eines Raumes gestellt werden.
 
 Wird die Methode im Team durchgeführt, sollte jeder Teilnehmer jede Rolle einmal einnehmen, um eine möglichst umfassende Beurteilung zum Sachverhalt zu erhalten.
 
@@ -91,6 +91,6 @@ Welche Macher-Schritte sollten als nächstes angegangen werden?
 
 ### Auf die Ohren
 
-Und noch einmal Infos in Podcast Form: [Design Thinking - Die Disney Methode von Ingrid Gerstbach](https://ingridgerstbach.com/podcast/dt07-die-disney-methode)
+Und noch einmal Infos in Podcast Form: [Design Thinking: Die Disney Methode von Ingrid Gerstbach](https://ingridgerstbach.com/podcast/dt07-die-disney-methode)
 
 Grafik 1: CC0 Creative Commons pixabay Skitterphoto

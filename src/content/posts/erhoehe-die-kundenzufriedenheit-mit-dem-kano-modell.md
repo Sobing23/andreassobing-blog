@@ -44,7 +44,7 @@ Differenziert zu sehen ist der Umstand, dass die Beurteilung von Produkteigensch
 
 Über die Zeit gesehen verändern sich die Eigenschaften, da ein **Gewöhnungseffekt** entsteht. Ein Begeisterungs-Merkmal kann zu einem Leistungs- und später zu einem Basis-Merkmal werden.
 
-<figure><img src="/wp-content/uploads/2019/07/Kano_Modell_allgemein.png" alt="Kano-Modell" loading="lazy"><figcaption>Von Original uploader was Trappatoni at de.wikipedia - Neugezeichnetes Diagramm, selbst erstellt, CC BY-SA 3.0, Quelle: https://de.wikipedia.org/w/index.php?curid=3539699</figcaption></figure>
+<figure><img src="/wp-content/uploads/2019/07/Kano_Modell_allgemein.png" alt="Kano-Modell" loading="lazy"><figcaption>Von Original uploader was Trappatoni at de.wikipedia, Neugezeichnetes Diagramm, selbst erstellt, CC BY-SA 3.0, Quelle: https://de.wikipedia.org/w/index.php?curid=3539699</figcaption></figure>
 
 ## Wie werden Ergebniss im Kano-Modell erhoben?
 

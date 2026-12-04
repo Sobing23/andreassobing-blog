@@ -20,8 +20,8 @@ Kostenloser Download des eBooks Internetrecht
 
 **Weitere Themen aus der Kategorie Download**
 
-##### [Download – Kostenlos Shopbetreiber Magazin, Googles SEO Report und Internetworld](../download-kostenlos-shopbetreiber-magazin-googles-seo-report-und-internetworld/503/ "Permanent Link to Download – Kostenlos Shopbetreiber Magazin, Googles SEO Report und Internetworld")
+##### [Download: Kostenlos Shopbetreiber Magazin, Googles SEO Report und Internetworld](../download-kostenlos-shopbetreiber-magazin-googles-seo-report-und-internetworld/503/ "Permanent Link to Download: Kostenlos Shopbetreiber Magazin, Googles SEO Report und Internetworld")
 
-##### [Lesenswert – Chris Anderson Free](../chris-anderson-free/452/ "Permanent Link to Lesenswert – Chris Anderson Free")
+##### [Lesenswert: Chris Anderson Free](../chris-anderson-free/452/ "Permanent Link to Lesenswert: Chris Anderson Free")
 
 ##### [Relevanz von Gütesiegeln](../relevanz-von-gutesiegeln/290/ "Permanent Link to Relevanz von Gütesiegeln")

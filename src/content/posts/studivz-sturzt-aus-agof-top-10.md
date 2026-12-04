@@ -21,7 +21,7 @@ noindex: true
 | 1 | T-Online | 36,9 | 15,39 |
 | 2 | Web.de | 30,9 | 12,89 |
 | 3 | MSN.de | 25,4 | 10,59 |
-| 4 | Yahoo! Deutschland | 24,6 | 10,25 |
+| 4 | Yahoo. Deutschland | 24,6 | 10,25 |
 | 5 | GMX | 20,2 | 8,45 |
 | 6 | MyVideo | 16,8 | 7,01 |
 | 7 | CHIP Online | 14,0 | 5,86 |

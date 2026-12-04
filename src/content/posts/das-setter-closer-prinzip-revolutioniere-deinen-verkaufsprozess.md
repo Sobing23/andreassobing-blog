@@ -67,7 +67,7 @@ Das Setter-Closer-Prinzip ist eine leistungsstarke Strategie, um Deinen Verkaufs
 | **Anwendungsbereiche** | Vielseitig einsetzbar in verschiedenen Branchen. |
 | **Umgang mit Einwänden** | Effektive Strategien zum Lösen von Kundenbedenken. |
 
-### Zusammenfassung des Artikels "Das Setter-Closer-Prinzip - 3 Tipps um effizienter zu verkaufen"
+### Zusammenfassung des Artikels "Das Setter-Closer-Prinzip: 3 Tipps um effizienter zu verkaufen"
 
 Der [Artikel von Markus Baulig auf der Webseite von Andreas Baulig](https://www.andreasbaulig.de/blog/das-setter-closer-prinzip-3-tipps-um-effizienter-zu-verkaufen) bietet eine detaillierte Erklärung des Setter-Closer-Prinzips, einer effektiven Vertriebsstrategie, die in zwei Phasen unterteilt ist: dem Setter Call und dem Closer Call. Dieses Prinzip zielt darauf ab, potenzielle Kunden zu qualifizieren und anschließend erfolgreich zu verkaufen.
 

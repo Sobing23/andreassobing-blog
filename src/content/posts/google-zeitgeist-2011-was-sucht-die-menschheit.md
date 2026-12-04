@@ -1,5 +1,5 @@
 ---
-title: "Google Zeitgeist 2011 - was sucht die Menschheit"
+title: "Google Zeitgeist 2011: was sucht die Menschheit"
 slug: "google-zeitgeist-2011-was-sucht-die-menschheit"
 date: 2011-12-15T16:23:46
 updated: 2021-12-27T11:58:03
@@ -18,7 +18,7 @@ Zeitgeist basiert auf der Analyse der Milliarden von Suchanfragen, die in diesem
 
 [Hier findet Ihr einmal den Zeitgeist von 2010 für Deutschland sowie weltweit.](http://www.google.de/intl/de/press/zeitgeist2010/ "Zeitgeist 2010 Google")
 
-Und hier noch ein wunderbares Video zu Google Street View. Story: A lonely desk toy longs for escape from the dark confines of the office, so he takes a cross country road trip to the Pacific Coast in the only way he can – using a toy car and Google Maps Street View.
+Und hier noch ein wunderbares Video zu Google Street View. Story: A lonely desk toy longs for escape from the dark confines of the office, so he takes a cross country road trip to the Pacific Coast in the only way he can, using a toy car and Google Maps Street View.
 
 <div class="video" data-provider="vimeo" data-id="32397612"></div>
 

@@ -53,7 +53,7 @@ Statt Gefühle oder Gedanken seiner Figuren direkt auszusprechen, ließ Hemingwa
 
 ### Beispiel: **"Hills Like White Elephants"**
 
-In dieser Kurzgeschichte sprechen ein Mann und eine Frau in einem Bahnhof über ein scheinbar triviales Thema. Doch unter der Oberfläche offenbart sich ein emotionaler Konflikt über eine Abtreibung. Hemingway erwähnt das Thema nie direkt – der Subtext vermittelt alles.
+In dieser Kurzgeschichte sprechen ein Mann und eine Frau in einem Bahnhof über ein scheinbar triviales Thema. Doch unter der Oberfläche offenbart sich ein emotionaler Konflikt über eine Abtreibung. Hemingway erwähnt das Thema nie direkt, der Subtext vermittelt alles.
 
 ## Warum ist die Eisberg-Theorie so wirkungsvoll?
 
@@ -85,7 +85,7 @@ Wie kannst du die Eisberg-Theorie in deinem eigenen Schreiben anwenden?
 Obwohl Hemingways Ansatz bewundert wird, gibt es auch Kritik:
 
 - Manche Leser empfinden die Reduktion als zu karg.
-- Die Theorie setzt voraus, dass Leser bereit sind, aktiv zu interpretieren – nicht alle tun dies.
+- Die Theorie setzt voraus, dass Leser bereit sind, aktiv zu interpretieren, nicht alle tun dies.
 - Der Stil kann in manchen Kontexten als unpassend empfunden werden, etwa wenn detaillierte Beschreibungen notwendig sind.
 
 ## Fazit

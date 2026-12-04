@@ -14,7 +14,7 @@ Zwei der am häufigsten genutzten Ansätze sind **Direktmarketing** und **Online
 
 ## Was ist Direktmarketing?
 
-**Direktmarketing** ist eine Marketingstrategie, bei der Unternehmen ihre Produkte und Dienstleistungen direkt an potenzielle Kunden vermarkten, ohne auf Zwischenhändler oder Massenmedien zurückzugreifen. Ziel des Direktmarketings ist es, eine unmittelbare Reaktion vom Kunden zu erzielen – sei es ein Kauf, eine Anmeldung oder eine Anfrage.
+**Direktmarketing** ist eine Marketingstrategie, bei der Unternehmen ihre Produkte und Dienstleistungen direkt an potenzielle Kunden vermarkten, ohne auf Zwischenhändler oder Massenmedien zurückzugreifen. Ziel des Direktmarketings ist es, eine unmittelbare Reaktion vom Kunden zu erzielen, sei es ein Kauf, eine Anmeldung oder eine Anfrage.
 
 ### Wichtige Merkmale des Direktmarketings
 
@@ -108,7 +108,7 @@ SEO zielt darauf ab, die Sichtbarkeit einer Website in den organischen (unbezahl
 
 Online-Marketing bietet eine Vielzahl von Vorteilen, die es besonders attraktiv machen:
 
-- **Weite Reichweite**: Online-Marketing ermöglicht es Unternehmen, eine große Zielgruppe zu erreichen – oft auch international.
+- **Weite Reichweite**: Online-Marketing ermöglicht es Unternehmen, eine große Zielgruppe zu erreichen, oft auch international.
 - **Gezielte Ansprache**: Durch gezielte Werbung (z. B. basierend auf Interessen, Alter oder Standort) können Unternehmen ihre Kampagnen präzise auf bestimmte Kundengruppen zuschneiden.
 - **Interaktivität**: Online-Marketing ermöglicht es, direkt mit der Zielgruppe zu interagieren und Feedback in Echtzeit zu erhalten.
 

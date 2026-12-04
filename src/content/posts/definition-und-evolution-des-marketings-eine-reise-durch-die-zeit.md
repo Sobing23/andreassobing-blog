@@ -10,7 +10,7 @@ vgwort: "https://vg09.met.vgwort.de/na/f41230b66a844e3fa6be926687e9a2d5"
 wpId: 4827
 ---
 
-Definition und Evolution des Marketings: Wahrscheinlich hast du das Wort "Marketing" schon oft gehört, aber hast du dich schon einmal gefragt, was es eigentlich bedeutet und wie es sich im Laufe der Zeit entwickelt hat? Finden wir es gemeinsam heraus!
+Definition und Evolution des Marketings: Wahrscheinlich hast du das Wort "Marketing" schon oft gehört, aber hast du dich schon einmal gefragt, was es eigentlich bedeutet und wie es sich im Laufe der Zeit entwickelt hat? Finden wir es gemeinsam heraus.
 
 ## Was ist Marketing?
 

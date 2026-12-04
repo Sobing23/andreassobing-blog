@@ -30,9 +30,9 @@ Im Gegensatz dazu ist es im Online-Handel schwieriger, die Bedürfnisse und Wün
 
 Ein guter Ausgangspunkt ist die Recherche zu den so genannten W-Fragen. Tools wie answerthepublic.com zeigen nach Eingabe eines Oberbegriffs, was Menschen im Netz dazu fragen. Wie weit reicht eine kabellose Maus? Wie wird sie installiert? Wie lange halten die Batterien? Fachleute kommen oft gar nicht auf die Idee, dass Laien solche Dinge nicht wissen könnten. Die Recherche holt einen auf den Boden der Tatsachen, des Nichtwissens zurück.
 
-Ein weiterer wichtiger Schritt ist die Web-Analyse. Welche Produktseiten sind besonders häufig sogenannte Ausstiegsseiten, d.h. auf welchen Produktseiten brechen die Besucher ab? Woran kann das liegen? Suche aktiv nach möglichen Gründen - es muss welche geben, sonst gäbe es die Abbrüche nicht!
+Ein weiterer wichtiger Schritt ist die Web-Analyse. Welche Produktseiten sind besonders häufig sogenannte Ausstiegsseiten, d.h. auf welchen Produktseiten brechen die Besucher ab? Woran kann das liegen? Suche aktiv nach möglichen Gründen, es muss welche geben, sonst gäbe es die Abbrüche nicht.
 
-Analysiere auch die Gründe für Retouren und suche bei offensichtlichen Fehlkäufen nach dem Grund, warum der Kunde etwas bestellt hat, das offensichtlich nicht seinen Erwartungen entspricht. Jeder Grund, den du finden und abstellen kannst, kann viel Geld sparen, denn Retouren sind in der Regel sehr teuer für das Unternehmen! Oft war es am Ende vielleicht nur eine fehlende, falsche oder ungenaue Größenangabe?
+Analysiere auch die Gründe für Retouren und suche bei offensichtlichen Fehlkäufen nach dem Grund, warum der Kunde etwas bestellt hat, das offensichtlich nicht seinen Erwartungen entspricht. Jeder Grund, den du finden und abstellen kannst, kann viel Geld sparen, denn Retouren sind in der Regel sehr teuer für das Unternehmen. Oft war es am Ende vielleicht nur eine fehlende, falsche oder ungenaue Größenangabe?
 
 ## Fazit Online-Kaufgewohnheiten
 

@@ -11,7 +11,7 @@ wpId: 4631
 noindex: true
 ---
 
-Shared Links in ChatGPT ermöglichen es euch, einzigartige URLs für bestimmte ChatGPT-Konversationen zu erstellen und zu teilen. Stellt euch vor, ihr habt eine besonders nützliche oder aufschlussreiche Konversation mit ChatGPT geführt und möchtet diese mit euren Kollegen oder Freunden teilen. Mit Shared Links ist das jetzt möglich!
+Shared Links in ChatGPT ermöglichen es euch, einzigartige URLs für bestimmte ChatGPT-Konversationen zu erstellen und zu teilen. Stellt euch vor, ihr habt eine besonders nützliche oder aufschlussreiche Konversation mit ChatGPT geführt und möchtet diese mit euren Kollegen oder Freunden teilen. Mit Shared Links ist das jetzt möglich.
 
 Die Erstellung eines Shared Links ist einfach. Ihr geht einfach auf eine bestimmte Konversation in eurer Chat-Historie und klickt auf das neue "Shared Link"-Symbol. Von dort aus könnt ihr den Link kopieren und mit anderen teilen. Ihr könnt sogar den Namen des Chats ändern oder den Chat löschen, wenn ihr das möchtet.
 

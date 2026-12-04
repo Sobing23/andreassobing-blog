@@ -29,7 +29,7 @@ SEO ist ein entscheidender Aspekt des digitalen Marketings und RBV kann Dir helf
 ## Beispiele für RBV im Marketing
 
 1. **Apple's Designfähigkeiten**: Apple ist bekannt für sein herausragendes Produktdesign, das als wesentliche Ressource betrachtet werden kann. Diese Designfähigkeit ermöglicht es Apple, Produkte zu schaffen, die sich deutlich von denen der Konkurrenz unterscheiden und eine starke Markenloyalität aufbauen.
-2. **Amazon's Logistiksystem**: Amazons hochentwickeltes Logistik- und Distributionsnetzwerk ist eine Schlüsselressource, die dem Unternehmen ermöglicht, schnelle Lieferzeiten und eine effiziente Auftragsabwicklung zu bieten – ein klarer Wettbewerbsvorteil im E-Commerce.
+2. **Amazon's Logistiksystem**: Amazons hochentwickeltes Logistik- und Distributionsnetzwerk ist eine Schlüsselressource, die dem Unternehmen ermöglicht, schnelle Lieferzeiten und eine effiziente Auftragsabwicklung zu bieten, ein klarer Wettbewerbsvorteil im E-Commerce.
 3. **Google's Suchalgorithmus**: Googles Fähigkeit, relevante Suchergebnisse durch seinen fortschrittlichen Algorithmus zu liefern, ist eine einzigartige Ressource, die das Rückgrat des Unternehmenserfolgs bildet.
 
 ### Weitere nützliche Infos

@@ -1,9 +1,9 @@
 ---
-title: "Personalsuche 2.0 - 5 Recruiting Tipps"
+title: "Personalsuche 2.0 bis 5 Recruiting Tipps"
 slug: "personalsuche-2-0-5-recruiting-tipps"
 date: 2012-06-13T12:26:27
 updated: 2023-10-04T13:36:17
-description: "Personalsuche 2.0 - 5 Recruiting Tipps: Gutes Personal ist heute schwierig zu finden. Daher muss man kreativ sein auf der Suche."
+description: "Personalsuche 2.0 bis 5 Recruiting Tipps: Gutes Personal ist heute schwierig zu finden. Daher muss man kreativ sein auf der Suche."
 image: "/wp-content/uploads/2012/06/4935752263_8b7fbea07c_z1.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/828dde9284784cada6490491b3c9a79b"
@@ -27,7 +27,7 @@ In manchen Online-Stellenbörsen kann man mittlerweile sogar kostenfrei Stellena
 
 ## Tipp 2: Attraktivität ausstrahlen
 
-Genauso werden potenzielle Bewerber durch eine attraktive Außendarstellung auf ein Unternehmen aufmerksam. Wichtig ist vor allem, Leute zu begeistern. Überall, wo ein Startup präsent ist – sei es auf Veranstaltungen, bei einem Interview oder auf den Social-Media-Kanälen – gilt es, Leidenschaft auszustrahlen. Es ist wichtig mit anderen Werten wie flexibler Arbeitszeit, Eigenverantwortung, Teamgeist, lockerer Arbeitsatmosphäre oder Chancen einer schnellen Weiterentwicklung zu überzeugen.
+Genauso werden potenzielle Bewerber durch eine attraktive Außendarstellung auf ein Unternehmen aufmerksam. Wichtig ist vor allem, Leute zu begeistern. Überall, wo ein Startup präsent ist, sei es auf Veranstaltungen, bei einem Interview oder auf den Social-Media-Kanälen, gilt es, Leidenschaft auszustrahlen. Es ist wichtig mit anderen Werten wie flexibler Arbeitszeit, Eigenverantwortung, Teamgeist, lockerer Arbeitsatmosphäre oder Chancen einer schnellen Weiterentwicklung zu überzeugen.
 
 ## Tipp 3: Social-Media-Kanäle
 
@@ -41,6 +41,6 @@ Warum nicht die eigenen Mitarbeiter zur Personalsuche motivieren? Diese kennen s
 ## Tipp 5: Gezielte Suche
 
 [Über ein](http://www.gruenderszene.de/hr/monitoring-issue-tracking "Monitoring und Issue-Tracking") Social-Media-Monitoring [lassen sich Spezial-Foren oder Blogs identifizieren](http://www.gruenderszene.de/hr/monitoring-issue-tracking "Monitoring und Issue-Tracking"), in denen über die jeweilige Branche des Startups diskutiert wird. Dort können nicht nur Stellenanzeigen platziert werden, es finden sich oft auch Meinungsführer oder andere interessante Nutzer, die für das eigene Unternehmen direkt geworben werden können.
-Abschließend ist es entscheidend, den Bewerbungsprozess möglichst schlank zu gestalten, um den Bewerbern und sich selbst unnötigen Zeitaufwand zu ersparen. Eine Vorstellung per Mail sollte genügen – so kann auf langwierige Formulare verzichtet werden.
+Abschließend ist es entscheidend, den Bewerbungsprozess möglichst schlank zu gestalten, um den Bewerbern und sich selbst unnötigen Zeitaufwand zu ersparen. Eine Vorstellung per Mail sollte genügen, so kann auf langwierige Formulare verzichtet werden.
 Text: [Gründerszene.de](http://www.gruenderszene.de/ "Gründerszene Homepage")
 Foto: Carlo CrippaSieh dir auch 11 Tipps an um [Kosten beim E-Mail Marketing](/11-tipps-um-kosten-beim-e-mail-marketing-zu-sparen/) zu sparen.

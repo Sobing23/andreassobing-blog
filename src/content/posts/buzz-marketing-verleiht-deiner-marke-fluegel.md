@@ -19,7 +19,7 @@ Buzz Marketing ist nicht wirklich neu und kein einzelner Erfinder kann dafür be
 
 - **Identifiziere deine Zielgruppe**: Wer sind die Menschen, die du erreichen willst? Was sind ihre Interessen, Vorlieben und Gewohnheiten?
 - **Schaffe eine interessante Geschichte:** Menschen lieben Geschichten. Entwickle eine fesselnde Geschichte rund um dein Produkt oder deine Dienstleistung, die Menschen teilen wollen.
-- **Finde die richtigen Multiplikatoren**: Ob Influencer, Blogger oder Prominente - finde die Menschen, die deine Zielgruppe am meisten beeinflussen können und arbeite mit ihnen zusammen.
+- **Finde die richtigen Multiplikatoren**: Ob Influencer, Blogger oder Prominente, finde die Menschen, die deine Zielgruppe am meisten beeinflussen können und arbeite mit ihnen zusammen.
 - **Buzz erzeugen**: Nutze Social Media und andere Kanäle, um dein Produkt oder deine Dienstleistung bekannt zu machen und eine Diskussion in Gang zu setzen.
 
 Es gibt verschiedene Methoden des Buzz-Marketings, von der Erstellung viraler Inhalte über Influencer-Marketing bis hin zu Guerilla-Marketing-Aktionen. Der Schlüssel liegt darin, kreativ zu sein und Wege zu finden, die Zielgruppe auf eine Weise zu erreichen, die sie zum Sprechen bringt.
@@ -32,6 +32,6 @@ b. **Sei nicht aufdringlich**: Niemand wird gerne mit Werbung bombardiert. Achte
 
 c. **Achte auf negative Reaktionen**: Buzz kann sowohl positiv als auch negativ sein. Behalte die Reaktionen deiner Zielgruppe im Auge und sei bereit, schnell auf negatives Feedback zu reagieren.
 
-Buzz Marketing kann eine effektive Strategie sein, um deine Marke bekannt zu machen und deine Zielgruppe zu erreichen. Aber wie bei jeder Marketingstrategie liegt der Schlüssel zum Erfolg in der Planung, Umsetzung und Überwachung deiner Kampagne. Also, los geht's!
+Buzz Marketing kann eine effektive Strategie sein, um deine Marke bekannt zu machen und deine Zielgruppe zu erreichen. Aber wie bei jeder Marketingstrategie liegt der Schlüssel zum Erfolg in der Planung, Umsetzung und Überwachung deiner Kampagne. Also, los geht's.
 
 Kennst du die 9 Elemente vom [Personal Branding Canvas](/personal-branding-canvas-9-elemente-fuer-deine-erfolgreiche-marke/)?

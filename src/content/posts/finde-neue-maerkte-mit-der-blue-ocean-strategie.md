@@ -79,7 +79,7 @@ Die folgenden Fragen helfen bei der Blue Ocean Strategie dabei
 - Welche funktionalen oder emotionalen Kaufmotive sind relevant?
 - Existieren nachhaltige Trends?
 
-### Circue du Soleil und Nintendo - Meister der Blue Ocean Strategie
+### Circue du Soleil und Nintendo: Meister der Blue Ocean Strategie
 
 <div class="video" data-provider="youtube" data-id="sYdaa02CS5E"></div>
 

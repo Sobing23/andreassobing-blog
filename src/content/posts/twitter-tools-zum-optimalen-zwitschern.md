@@ -28,10 +28,10 @@ Von [Brian Solis das Twitter-Verse](http://www.briansolis.com/2011/02/click-your
 
 ### [Twitter: Zeitfresser oder Geldmaschine?](../twitter-zeitfresser-oder-geldmaschine/109/ "Permanent-Link zu Twitter: Zeitfresser oder Geldmaschine?")
 
-### [Twitter, Twitter, Popitter – 140 Tipps](../twitter-twitter-popitter-140-tipps/467/ "Permanent-Link zu Twitter, Twitter, Popitter – 140 Tipps")
+### [Twitter, Twitter, Popitter: 140 Tipps](../twitter-twitter-popitter-140-tipps/467/ "Permanent-Link zu Twitter, Twitter, Popitter: 140 Tipps")
 
 Kommunikationstechnologien wie SMS (nur USA, Kanada und Indien) stehen den Benutzern zur Verfügung. Im August 2008 stellte Twitter den Versand von SMS-Textnachrichten an Regionen außerhalb der USA, Kanadas und Indiens ein. Eine einfache Eingabehilfe erhalten Sie auch über die Twitter-Website (RSS) oder Desktop-Software.
 
-Twitterwall kann für Events verwendet werden - eine "Wall", bei der Tweets auf vordefinierte standardisierte Hashtags projiziert werden, damit jeder sie lesen kann. Seit Mai 2012 können Ihnen die besten Tweets der Woche per E-Mail zugeschickt werden. Auf diese Weise kann sich der Nutzer einen Überblick über die relevantesten Tweets der von ihm verfolgten Accounts oder Accounts verschaffen, die von abonnierten Accounts besonders häufig geteilt oder kommentiert werden.
+Twitterwall kann für Events verwendet werden, eine "Wall", bei der Tweets auf vordefinierte standardisierte Hashtags projiziert werden, damit jeder sie lesen kann. Seit Mai 2012 können Ihnen die besten Tweets der Woche per E-Mail zugeschickt werden. Auf diese Weise kann sich der Nutzer einen Überblick über die relevantesten Tweets der von ihm verfolgten Accounts oder Accounts verschaffen, die von abonnierten Accounts besonders häufig geteilt oder kommentiert werden.
 
 Im Juni 2012 wussten die Leute, dass Links aus verschiedenen Medien in Tweets in Zukunft Vorschauen und Bilder enthalten würden.

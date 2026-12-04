@@ -3,7 +3,7 @@ title: "Big Mac Index: Was zeigt der Burger?"
 slug: "big-mac-index-was-zeigt-der-burger"
 date: 2026-03-26T06:16:00
 updated: 2026-06-01T13:30:39
-description: "Entdecke die Geheimnisse der Burgernomics! Nutze den Big Mac Index, um Kaufkraft und Währungen weltweit genial einfach zu vergleichen."
+description: "Entdecke die Geheimnisse der Burgernomics. Nutze den Big Mac Index, um Kaufkraft und Währungen weltweit genial einfach zu vergleichen."
 image: "/wp-content/uploads/2024/09/archive-1850170_6401.jpg"
 category: "strategie"
 vgwort: "https://vg09.met.vgwort.de/na/065aff78d4a345448d69042a5569766c"

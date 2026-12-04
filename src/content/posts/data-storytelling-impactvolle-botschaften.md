@@ -111,7 +111,7 @@ Wichtig ist: Du brauchst eine saubere Datenbasis. Wenn die Zahlen wackeln, brich
 
 ## Beispiel: Aus Parkplatzdaten wird ein Kunden-Case
 
-Ein starkes Muster ist das „Problem–Insight–Empfehlung“-Format. Du startest mit dem Ziel des Kunden. Dann zeigst du das entscheidende Muster. Danach lieferst du konkrete Empfehlungen.
+Ein starkes Muster ist das „Problem-Insight-Empfehlung“-Format. Du startest mit dem Ziel des Kunden. Dann zeigst du das entscheidende Muster. Danach lieferst du konkrete Empfehlungen.
 
 So kann das aussehen:
 

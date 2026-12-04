@@ -11,7 +11,7 @@ wpId: 6283
 noindex: true
 ---
 
-Willkommen in der faszinierenden Welt von DALLE 3 in Kombination mit ChatGPT, einer Innovation, die die Landschaft der digitalen Kunst und Bildgenerierung revolutioniert. Hast du jemals davon geträumt, aus einem einfachen Text eine lebendige, realistische Grafik zu erschaffen? Jetzt ist es möglich, und wir führen dich durch dieses aufregende Abenteuer. Mach dich bereit, die Grenzen deiner Kreativität zu sprengen!
+Willkommen in der faszinierenden Welt von DALLE 3 in Kombination mit ChatGPT, einer Innovation, die die Landschaft der digitalen Kunst und Bildgenerierung revolutioniert. Hast du jemals davon geträumt, aus einem einfachen Text eine lebendige, realistische Grafik zu erschaffen? Jetzt ist es möglich, und wir führen dich durch dieses aufregende Abenteuer. Mach dich bereit, die Grenzen deiner Kreativität zu sprengen.
 
 ### Was genau ist die Faszination?
 
@@ -27,7 +27,7 @@ Um in den Genuss dieser Innovation zu kommen, benötigst du allerdings die Premi
 
 ### Der kreative Prozess
 
-Alles beginnt mit einem einfachen Textbefehl: Ein Bild eines Hundes erstellen. DALLE 3 nimmt diese Herausforderung an und zaubert ein Bild, das deine Erwartungen übertrifft. Doch es endet nicht hier. Du hast die Freiheit, dieses Bild zu bearbeiten. Füge eine Sonnenbrille hinzu oder lass den Hund einen Hut tragen – alles mit einfachen Textbefehlen und Auswahlwerkzeugen.
+Alles beginnt mit einem einfachen Textbefehl: Ein Bild eines Hundes erstellen. DALLE 3 nimmt diese Herausforderung an und zaubert ein Bild, das deine Erwartungen übertrifft. Doch es endet nicht hier. Du hast die Freiheit, dieses Bild zu bearbeiten. Füge eine Sonnenbrille hinzu oder lass den Hund einen Hut tragen, alles mit einfachen Textbefehlen und Auswahlwerkzeugen.
 
 ### Deine Kreationen weiterentwickeln
 
@@ -35,7 +35,7 @@ Was, wenn die Sonnenbrille nicht ganz deinen Vorstellungen entspricht? Kein Prob
 
 ### Ein Universum der Möglichkeiten
 
-Dieses Duo öffnet die Tür zu einem Universum, in dem deine Vorstellungskraft die einzige Grenze ist. Von realistischen Tierbildern bis hin zu fantastischen Landschaften – alles, was du dir vorstellen kannst, kann Wirklichkeit werden.
+Dieses Duo öffnet die Tür zu einem Universum, in dem deine Vorstellungskraft die einzige Grenze ist. Von realistischen Tierbildern bis hin zu fantastischen Landschaften, alles, was du dir vorstellen kannst, kann Wirklichkeit werden.
 
 ### Die Herausforderung der Konsistenz
 

@@ -80,7 +80,7 @@ Wie kannst Du die 10 Rockefeller Regeln umsetzen? Es gibt keine Reihenfolge bei 
 
 ☐ Ein Team aus dem mittleren Management ist accountable für die Implementierung der Hinweise aus den Kundenfeedbacks.
 
-### ***7. Allen ist klar „wie wir ticken”, welche Einstellung wir haben bzw. welche Haltung erwartet wird –und leben diese.***
+### ***7. Allen ist klar „wie wir ticken”, welche Einstellung wir haben bzw. welche Haltung erwartet wird -und leben diese.***
 
 ☐ Um eine klare Orientierung zu geben, wissen alle im Unternehmen „wie wir ticken” und was der Unternehmens-Sinn ist.
 
@@ -93,13 +93,13 @@ Orientierung, Beurteilung, Anerkennung, etc.).
 
 ### ***8. Mitarbeiter können die wichtigsten Komponenten der Unternehmensstrategie korrekt wiedergeben.***
 
-☐ Großes, verwegenes Ziel (BHAG®) – Fortschritte werden gemessen und visualisiert.
+☐ Großes, verwegenes Ziel (BHAG®), Fortschritte werden gemessen und visualisiert.
 
 ☐ Kernkunde(n) können mit höchstens 25 Worten beschrieben werden.
 
-☐ 3 Nutzenversprechen – sowie das Wochenergebnis der entsprechenden Kennzahlen zu den Nutzenversprechen.
+☐ 3 Nutzenversprechen, sowie das Wochenergebnis der entsprechenden Kennzahlen zu den Nutzenversprechen.
 
-☐ Elevator Pitch – eine einheitliche und überzeugende Antwort auf die Frage „Was tut Ihr Unternehmen?“.
+☐ Elevator Pitch, eine einheitliche und überzeugende Antwort auf die Frage „Was tut Ihr Unternehmen?“.
 
 ### ***9. Alle Mitarbeiter können anhand von Kennziffern darlegen, ob sie einen guten Tag/eine gute Woche hatten oder nicht.***
 

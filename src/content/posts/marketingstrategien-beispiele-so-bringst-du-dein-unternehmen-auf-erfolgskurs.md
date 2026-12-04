@@ -39,7 +39,7 @@ Laut einer Studie des Content Marketing Institute (2019) setzen **91 Prozent der
 
 1. Ziele setzen: Bevor man beginnt, sollte man wissen, was man erreichen will. Mehr Verkäufe? Mehr Sichtbarkeit?
 2. Zielgruppe kennen: Wer sind sie? Was wollen sie?
-3. Budget planen: Jede Strategie hat ihren Preis. Klug planen!
+3. Budget planen: Jede Strategie hat ihren Preis. Klug planen.
 4. Erfolg messen: Nur so weißt du, ob deine Strategie funktioniert.
 
 ### **Tabelle: Vor- und Nachteile von Marketingstrategien**
@@ -52,7 +52,7 @@ Laut einer Studie des Content Marketing Institute (2019) setzen **91 Prozent der
 
 ## Zitat
 
-> *"Gutes Marketing macht das Unternehmen smart, großartiges Marketing macht den Kunden smart."* – Joe Chernov
+> *"Gutes Marketing macht das Unternehmen smart, großartiges Marketing macht den Kunden smart."* (Joe Chernov)
 
 ## Schlussfolgerung
 

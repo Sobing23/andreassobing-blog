@@ -52,7 +52,7 @@ Verwende konsistente Terminologie und Stile über das gesamte Produkt hinweg. Di
 
 Denke aus der Perspektive der Nutzer. Verwende eine freundliche und verständnisvolle Sprache, die den Nutzern hilft und sie nicht frustriert.
 
-**Beispiel:** Statt "Fehler 404" schreibe "Ups! Diese Seite wurde nicht gefunden."
+**Beispiel:** Statt "Fehler 404" schreibe "Ups. Diese Seite wurde nicht gefunden."
 
 ### Kürze
 
@@ -108,7 +108,7 @@ Viele erfolgreiche Unternehmen setzen auf exzellentes UX Writing, um die Nutzere
 | --- | --- | --- |
 | **Klarheit** | Texte sollten einfach und verständlich sein | "Anmelden" statt "Authentifizieren" |
 | **Konsistenz** | Verwende dieselbe Terminologie und Stil durchgängig | "Konto erstellen" statt "Registrieren" |
-| **Empathie** | Denke aus der Perspektive der Nutzer | "Ups! Diese Seite wurde nicht gefunden" |
+| **Empathie** | Denke aus der Perspektive der Nutzer | "Ups. Diese Seite wurde nicht gefunden" |
 | **Kürze** | Halte Texte kurz und prägnant | "Kreditkarteninformationen eingeben" |
 | **Aktiv** | Verwende aktive Sprache | "Erstelle ein Konto" |
 

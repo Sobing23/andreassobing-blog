@@ -68,4 +68,4 @@ Möchtest du, dass wir gemeinsam eine konkrete Rabatt-Kampagne für deinen eigen
 | **FOMO** | Die große Angst der Kunden, ein zeitlich begrenztes Angebot für immer zu verpassen. |
 
  
-Weitere iNformationen findest du bei [Shopify](https://www.shopify.com/blog/discounts-and-coupons#) auf deren Blog. Sieh dir auch diesen Beitrag von mir an: [Skaleneffekte – Wie nutzt du sie effizient?](/skaleneffekte-wie-nutzt-du-sie-effizient/)
+Weitere iNformationen findest du bei [Shopify](https://www.shopify.com/blog/discounts-and-coupons#) auf deren Blog. Sieh dir auch diesen Beitrag von mir an: [Skaleneffekte: Wie nutzt du sie effizient?](/skaleneffekte-wie-nutzt-du-sie-effizient/)

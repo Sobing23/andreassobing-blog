@@ -10,11 +10,11 @@ wpId: 224
 noindex: true
 ---
 
-ibi research stellt den [kostenlosen E-Commerce-Leitfaden in einer überarbeiteten Version zum Download bereit.](http://www.ecommerce-leitfaden.de/neuer-e-commerce-leitfaden-da.html "E-Commerce Leitfaden Download") Dabei wurden die Schwerpunkte der ersten Auflage - Shop-Systeme, rechtliche Fragen, Zahlungsabwicklung, Risiko- und Forderungsmanagement - aktualisiert und wesentlich erweitert.
+ibi research stellt den [kostenlosen E-Commerce-Leitfaden in einer überarbeiteten Version zum Download bereit.](http://www.ecommerce-leitfaden.de/neuer-e-commerce-leitfaden-da.html "E-Commerce Leitfaden Download") Dabei wurden die Schwerpunkte der ersten Auflage, Shop-Systeme, rechtliche Fragen, Zahlungsabwicklung, Risiko- und Forderungsmanagement, aktualisiert und wesentlich erweitert.
 
 „Die Gespräche mit Onlinehändlern und Experten haben uns gezeigt, dass insbesondere mobiles Bezahlen, Prävention von Zahlungsausfällen und Ermittlung unbekannt verzogener Schuldner wichtige Themen sind. Hier haben wir die Leitfadeninhalte ergänzt und überarbeitet", erklärt Dieter Bartmann von ibi research an der Universität Regensburg, dessen Team den E-Commerce-Leitfaden federführend entwickelt hat.
 
-Eine weitere wesentliche Ergänzung gab es auch im Kapitel „Geschäfte ohne Grenzen - im Ausland verkaufen". Im neuen Leitfaden wird jetzt ausführlicher auf die Single Euro Payments Area (SEPA) und die daraus resultierenden Vorteile und Herausforderungen für Onlinehändler eingegangen.
+Eine weitere wesentliche Ergänzung gab es auch im Kapitel „Geschäfte ohne Grenzen: im Ausland verkaufen". Im neuen Leitfaden wird jetzt ausführlicher auf die Single Euro Payments Area (SEPA) und die daraus resultierenden Vorteile und Herausforderungen für Onlinehändler eingegangen.
 
 Neben diesen Erweiterungen wurden auch zwei vollständig neue Kapitel aufgenommen. Das eine befasst sich mit der Frage, wie mithilfe von Web-Controlling die Nutzerfreundlichkeit des Web-Shops und die Effizienz der Marketing-Ausgaben systematisch verbessert werden können. Das andere zeigt, wie sich durch innovative Möglichkeiten der Versandabwicklung Kosten sparen und Mehrwerte für die Kunden schaffen lassen.
 

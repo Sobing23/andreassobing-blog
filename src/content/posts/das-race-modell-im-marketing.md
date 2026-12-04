@@ -43,7 +43,7 @@ Laut einer Studie des "Digital Marketing Institute" setzen 78% der Unternehmen d
 
 ## Zitat
 
-"Das RACE-Modell gibt Marketern einen klaren Fahrplan in der oft chaotischen Welt des digitalen Marketings." - Dr. Dave Chaffey
+"Das RACE-Modell gibt Marketern einen klaren Fahrplan in der oft chaotischen Welt des digitalen Marketings.". Dr. Dave Chaffey
 
 ### Tabelle: Die vier Phasen des RACE-Modells
 

@@ -13,7 +13,7 @@ Die **Tulpenkrise** ist eines der bekanntesten Beispiele für eine Spekulationsb
 
 ## Was war die Tulpenkrise?
 
-Die Tulpenkrise – auch als **"Tulpenmanie"** bekannt – ereignete sich in den Niederlanden zwischen **1634 und 1637**. Während dieser Zeit stiegen die Preise für Tulpenzwiebeln in astronomische Höhen, bevor sie plötzlich zusammenbrachen.
+Die Tulpenkrise, auch als **"Tulpenmanie"** bekannt, ereignete sich in den Niederlanden zwischen **1634 und 1637**. Während dieser Zeit stiegen die Preise für Tulpenzwiebeln in astronomische Höhen, bevor sie plötzlich zusammenbrachen.
 
 ### Warum Tulpen?
 
@@ -30,7 +30,7 @@ Die Nachfrage nach seltenen Tulpenzwiebeln wuchs, insbesondere unter Händlern u
 - Tulpen wurden nicht mehr nur als Zierpflanzen, sondern als **Investitionsobjekte** gehandelt.
 - Der Handel verlagerte sich zunehmend auf **Terminkontrakte**: Zukünftige Lieferungen von Tulpenzwiebeln wurden zu immer höheren Preisen verkauft.
 
-Ein Beispiel: Eine einzige Tulpenzwiebel konnte für den Gegenwert eines Hauses gehandelt werden!
+Ein Beispiel: Eine einzige Tulpenzwiebel konnte für den Gegenwert eines Hauses gehandelt werden.
 
 ### 2. **Spekulative Übertreibung**
 
@@ -91,7 +91,7 @@ Sieh dir auch diesen Beitrag von mri an: [Die Macht der zielgerichteten Markenbi
 
 | **Aspekt** | **Details** |
 | --- | --- |
-| **Zeitraum** | 1634–1637 |
+| **Zeitraum** | 1634 bis 1637 |
 | **Grund** | Übermäßige Spekulation mit Tulpenzwiebeln |
 | **Höhepunkt** | Einzelne Zwiebeln wurden für den Gegenwert eines Hauses gehandelt |
 | **Zusammenbruch** | Preise fielen um über 90 % innerhalb weniger Tage |

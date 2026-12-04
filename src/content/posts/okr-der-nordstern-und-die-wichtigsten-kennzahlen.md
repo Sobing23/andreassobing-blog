@@ -13,7 +13,7 @@ Hast du dich jemals gefragt, wie Unternehmen wie Facebook, Airbnb, Amazon und Sp
 
 ## Was ist der Nordstern?
 
-Der Nordstern ist mehr als nur eine Kennzahl, er ist ein Leitbild, das jedem im Unternehmen eine Richtung vorgibt. Während viele Organisationen den Umsatz als wichtigste Metrik betrachten, ermutigen wir dazu, einen Nordstern zu identifizieren, der nicht auf dem Umsatz basiert. Ein solcher Ansatz fördert nicht nur das Zugehörigkeitsgefühl und die Sinnhaftigkeit aller Mitarbeiter, sondern unterstützt paradoxerweise auch das Umsatzwachstum - ein echter Gewinn für alle.
+Der Nordstern ist mehr als nur eine Kennzahl, er ist ein Leitbild, das jedem im Unternehmen eine Richtung vorgibt. Während viele Organisationen den Umsatz als wichtigste Metrik betrachten, ermutigen wir dazu, einen Nordstern zu identifizieren, der nicht auf dem Umsatz basiert. Ein solcher Ansatz fördert nicht nur das Zugehörigkeitsgefühl und die Sinnhaftigkeit aller Mitarbeiter, sondern unterstützt paradoxerweise auch das Umsatzwachstum, ein echter Gewinn für alle.
 
 ## Die wichtigsten Kennzahlen
 

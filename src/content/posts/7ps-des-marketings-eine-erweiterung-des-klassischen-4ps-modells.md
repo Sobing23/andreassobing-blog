@@ -15,7 +15,7 @@ Hast du schon einmal von den 7Ps des Marketings gehört? Wenn nicht, ist das auc
 
 ## Ursprünge des 7Ps Marketing
 
-Die Ursprünge des 7Ps Marketing Modells gehen auf das Jahr 1981 zurück. [Booms und Bitner](https://www.toolshero.com/marketing/service-marketing-mix-7ps/) erweiterten das traditionelle 4Ps Modell (**Product, Price, Place, Promotion**) um drei weitere Ps - People (**Menschen), Process (Prozesse) und Physical Evidence (physische Beweise**) - um besser auf Dienstleistungsunternehmen eingehen zu können.
+Die Ursprünge des 7Ps Marketing Modells gehen auf das Jahr 1981 zurück. [Booms und Bitner](https://www.toolshero.com/marketing/service-marketing-mix-7ps/) erweiterten das traditionelle 4Ps Modell (**Product, Price, Place, Promotion**) um drei weitere Ps, People (**Menschen), Process (Prozesse) und Physical Evidence (physische Beweise**), um besser auf Dienstleistungsunternehmen eingehen zu können.
 
 ## Anwendung des 7P-Marketing-Modells
 

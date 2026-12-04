@@ -26,7 +26,7 @@ Das Problem mit aufgabenbasierten Systemen ist, dass sie am besten für vorherse
 
 ## Warum brauchen Vermarkter den Minimum Viable Test (MVT)?
 
-Die Lösung, bei der das Ergebnis unvorhersehbar ist, ist ein agilerer Ansatz, und das ist der Minimum Viable Test. Alle diese Methoden beschreiben im Wesentlichen dasselbe - einen inkrementellen und iterativen Ansatz zur Projektlieferung, bei dem die Annahmen so schnell wie möglich getestet werden.
+Die Lösung, bei der das Ergebnis unvorhersehbar ist, ist ein agilerer Ansatz, und das ist der Minimum Viable Test. Alle diese Methoden beschreiben im Wesentlichen dasselbe, einen inkrementellen und iterativen Ansatz zur Projektlieferung, bei dem die Annahmen so schnell wie möglich getestet werden.
 
 ## Wie startet man einen Minimum Viable Test?
 

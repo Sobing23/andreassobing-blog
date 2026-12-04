@@ -13,7 +13,7 @@ Qualitative und quantitative Forschung unterscheiden sich in Methode und Ziel. E
 
 ## Einleitung
 
-Ob in der Wissenschaft, im Marketing oder in der Marktforschung – qualitative und quantitative Forschung sind essenzielle Methoden zur Gewinnung und Analyse von Daten. Während die qualitative Forschung tiefgehende Einblicke in menschliches Verhalten und Motive liefert, ermöglicht die quantitative Forschung messbare, statistisch auswertbare Ergebnisse. Doch welche Methode eignet sich für welchen Zweck? In diesem Artikel erfährst du die Unterschiede, Methoden und Einsatzgebiete beider Ansätze.
+Ob in der Wissenschaft, im Marketing oder in der Marktforschung, qualitative und quantitative Forschung sind essenzielle Methoden zur Gewinnung und Analyse von Daten. Während die qualitative Forschung tiefgehende Einblicke in menschliches Verhalten und Motive liefert, ermöglicht die quantitative Forschung messbare, statistisch auswertbare Ergebnisse. Doch welche Methode eignet sich für welchen Zweck? In diesem Artikel erfährst du die Unterschiede, Methoden und Einsatzgebiete beider Ansätze.
 
 ## Was ist qualitative Forschung?
 
@@ -28,10 +28,10 @@ Die qualitative Forschung konzentriert sich auf die Untersuchung von subjektiven
 
 ### Methoden der qualitativen Forschung
 
-1. **Interviews** – Offene oder halbstrukturierte Gespräche mit Einzelpersonen.
-2. **Gruppendiskussionen (Focus Groups)** – Diskussionen mit mehreren Teilnehmenden, um Meinungen zu erfassen.
-3. **Beobachtungen** – Direkte Analyse von Verhalten in natürlichen oder experimentellen Umgebungen.
-4. **Dokumenten- und Inhaltsanalyse** – Auswertung von Texten, Bildern oder Videos auf Muster und Bedeutungen.
+1. **Interviews**: Offene oder halbstrukturierte Gespräche mit Einzelpersonen.
+2. **Gruppendiskussionen (Focus Groups)**: Diskussionen mit mehreren Teilnehmenden, um Meinungen zu erfassen.
+3. **Beobachtungen**: Direkte Analyse von Verhalten in natürlichen oder experimentellen Umgebungen.
+4. **Dokumenten- und Inhaltsanalyse**: Auswertung von Texten, Bildern oder Videos auf Muster und Bedeutungen.
 
 ### Vorteile der qualitativen Forschung
 
@@ -58,10 +58,10 @@ Die quantitative Forschung basiert auf numerischen Daten und statistischen Metho
 
 ### Methoden der quantitativen Forschung
 
-1. **Umfragen und Fragebögen** – Standardisierte Fragen zur Erhebung großer Datenmengen.
-2. **Experimente** – Kontrollierte Tests zur Untersuchung von Ursache-Wirkungs-Beziehungen.
-3. **Sekundäranalyse** – Auswertung bereits vorhandener statistischer Daten (z. B. amtliche Statistiken).
-4. **Big-Data-Analysen** – Nutzung großer Datenmengen zur Identifikation von Trends und Mustern.
+1. **Umfragen und Fragebögen**: Standardisierte Fragen zur Erhebung großer Datenmengen.
+2. **Experimente**: Kontrollierte Tests zur Untersuchung von Ursache-Wirkungs-Beziehungen.
+3. **Sekundäranalyse**: Auswertung bereits vorhandener statistischer Daten (z. B. amtliche Statistiken).
+4. **Big-Data-Analysen**: Nutzung großer Datenmengen zur Identifikation von Trends und Mustern.
 
 ### Vorteile der quantitativen Forschung
 
@@ -102,7 +102,7 @@ Die Wahl zwischen qualitativer und quantitativer Forschung hängt von deinem For
   - du objektive, statistisch belegbare Ergebnisse benötigst.
   - du eine große Gruppe untersuchen willst.
 
-### Kombination beider Methoden – Mixed-Methods-Ansatz
+### Kombination beider Methoden: Mixed-Methods-Ansatz
 
 Viele Studien kombinieren qualitative und quantitative Ansätze, um umfassendere Erkenntnisse zu gewinnen. Dieser Ansatz nutzt qualitative Methoden zur Hypothesenbildung und quantitative Methoden zur Überprüfung.
 

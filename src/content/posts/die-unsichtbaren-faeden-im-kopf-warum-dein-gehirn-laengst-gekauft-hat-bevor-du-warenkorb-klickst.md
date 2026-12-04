@@ -14,7 +14,7 @@ Die unsichtbaren Fäden im Kopf: Warum dein Gehirn längst gekauft hat, bevor du
 
 ## **Einleitung: Warum kaufst du eigentlich, was du kaufst?**
 
-Stell dir vor, du stehst vor dem Regal oder scrollst durch einen Online-Shop, um einen neuen Laptop zu suchen. Vielleicht ist es auch nur der schnelle Espresso am Morgen. Hast du dich schon mal gefragt, warum du dich genau für dieses Modell oder diese spezielle Röstung entschieden hast?Wir Strategen wissen: Hinter jedem deiner Einkäufe steckt ein unsichtbarer Prozess, den du meist gar nicht bewusst bemerkst. Das ist der **Kaufentscheidungsprozess** – die komplette Reise vom ersten Impuls bis weit nach der Zahlung. Es ist kein Zufall, sondern Psychologie.
+Stell dir vor, du stehst vor dem Regal oder scrollst durch einen Online-Shop, um einen neuen Laptop zu suchen. Vielleicht ist es auch nur der schnelle Espresso am Morgen. Hast du dich schon mal gefragt, warum du dich genau für dieses Modell oder diese spezielle Röstung entschieden hast?Wir Strategen wissen: Hinter jedem deiner Einkäufe steckt ein unsichtbarer Prozess, den du meist gar nicht bewusst bemerkst. Das ist der **Kaufentscheidungsprozess**, die komplette Reise vom ersten Impuls bis weit nach der Zahlung. Es ist kein Zufall, sondern Psychologie.
 
 ## **Der Klassiker: Die 5 Phasen, die jeder durchläuft**
 
@@ -40,4 +40,4 @@ Im B2C entscheidest du oft emotional und allein. Im B2B-Bereich ist das völlig 
 
 ## **Fazit: Der Kauf ist erst der Anfang**
 
-Der Klick auf „Kaufen“ ist nicht das Ende, sondern nur ein Etappenziel. Dein Job als Marketer ist es, den Kunden durch das Chaos der „Messy Middle“ zu führen und Dissonanzen zu verhindern.Denk daran: Das Nachkaufverhalten von heute ist die Bedarfserkennung von morgen. Nur wer die Reise ganzheitlich versteht, verwandelt Einmalkäufer in loyale Fans.*Wann hast du das letzte Mal etwas gekauft, nur weil es „fast ausverkauft“ war – und war es im Nachhinein wirklich die richtige Entscheidung?*Sieh dir auch diesen Beitrag von mir an: [Die Customer Journey: Der Schlüssel zum besseren Verständnis deiner Kunden](/die-customer-journey/)
+Der Klick auf „Kaufen“ ist nicht das Ende, sondern nur ein Etappenziel. Dein Job als Marketer ist es, den Kunden durch das Chaos der „Messy Middle“ zu führen und Dissonanzen zu verhindern. Denk daran: Das Nachkaufverhalten von heute ist die Bedarfserkennung von morgen. Nur wer die Reise ganzheitlich versteht, verwandelt Einmalkäufer in loyale Fans.*Wann hast du das letzte Mal etwas gekauft, nur weil es „fast ausverkauft“ war und war es im Nachhinein wirklich die richtige Entscheidung?*Sieh dir auch diesen Beitrag von mir an: [Die Customer Journey: Der Schlüssel zum besseren Verständnis deiner Kunden](/die-customer-journey/)

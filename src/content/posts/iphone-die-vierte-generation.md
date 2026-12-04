@@ -1,5 +1,5 @@
 ---
-title: "IPhone - Die vierte Generation"
+title: "IPhone: Die vierte Generation"
 slug: "iphone-die-vierte-generation"
 date: 2009-04-13T09:38:33
 updated: 2015-03-10T17:14:18

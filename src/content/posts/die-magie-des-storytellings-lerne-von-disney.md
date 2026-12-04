@@ -24,7 +24,7 @@ Disney-Filme folgen einer bestimmten Struktur, die sich in sechs Abschnitte glie
 
 Ein gutes Beispiel ist der Film "Alles steht Kopf", in dem die Hauptfigur Riley durch verschiedene Emotionen navigiert, um ihre Probleme zu lösen.
 
-Die Welt, in der Riley lebt, wird zu Beginn des Films zusammen mit den Hauptfiguren - ihren Emotionen - vorgestellt. Als Riley umzieht, ändert sich alles für sie. Die Emotionen Freude und Trauer werden aus der Kommandozentrale herauskatapultiert und müssen ihren Weg zurück finden, was die Konfrontation mit dem Problem darstellt. Sie versuchen und scheitern mehrmals, bis sie schließlich die Lösung finden und erkennen, dass jede Emotion ihre Berechtigung hat.
+Die Welt, in der Riley lebt, wird zu Beginn des Films zusammen mit den Hauptfiguren, ihren Emotionen, vorgestellt. Als Riley umzieht, ändert sich alles für sie. Die Emotionen Freude und Trauer werden aus der Kommandozentrale herauskatapultiert und müssen ihren Weg zurück finden, was die Konfrontation mit dem Problem darstellt. Sie versuchen und scheitern mehrmals, bis sie schließlich die Lösung finden und erkennen, dass jede Emotion ihre Berechtigung hat.
 
 Nun fragst du dich vielleicht, wie du diese Formel auf dein Unternehmen anwenden kannst. Hier sind einige Schritte, die du befolgen kannst:
 

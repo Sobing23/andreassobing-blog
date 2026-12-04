@@ -25,7 +25,7 @@ Die "That's Not All"-Technik folgt einem einfachen, aber effektiven Ablauf:
 2. **Verbesserung:** Bevor der Kunde eine Entscheidung trifft, verbesserst du das Angebot, indem du zusätzliche Vorteile hinzufügst.
 3. **Wiederholung:** Diesen Schritt wiederholst du, um den wahrgenommenen Wert des Angebots weiter zu steigern.
 
-**Beispiel:** "Für nur 19,99 € erhältst du dieses großartige Küchenmesser. Aber das ist noch nicht alles! Wenn du jetzt bestellst, legen wir dir zusätzlich ein Schälmesser und ein Schneidebrett kostenlos dazu. Und das ist noch nicht alles! Du bekommst auch eine fünfjährige Garantie ohne zusätzliche Kosten."
+**Beispiel:** "Für nur 19,99 € erhältst du dieses großartige Küchenmesser. Aber das ist noch nicht alles. Wenn du jetzt bestellst, legen wir dir zusätzlich ein Schälmesser und ein Schneidebrett kostenlos dazu. Und das ist noch nicht alles. Du bekommst auch eine fünfjährige Garantie ohne zusätzliche Kosten."
 
 ## Die Psychologie hinter der "That's Not All"-Technik
 

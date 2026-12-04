@@ -1,5 +1,5 @@
 ---
-title: "Interview - Philipp Schindler, Google"
+title: "Interview: Philipp Schindler, Google"
 slug: "interview-philipp-schindler-google"
 date: 2010-03-24T23:40:18
 updated: 2015-03-10T17:16:33

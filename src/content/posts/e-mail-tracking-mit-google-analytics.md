@@ -49,7 +49,7 @@ Diese Tracking Parameter sind für die Klicks also die Aktionen der Empfänger. 
 
 Das Measurement Protocol ruft die eingebundene Bild-Datei auf den Google Analytics Servern auf. Google erhält mithilfe der URL-Parameter Informationen darüber, in welches Profil welche Daten getrackt werden sollen. Dabei werden keine persönlich identifizierbaren Daten übertragen.
 
-Email Tracking - Measurement Protocol: <https://developers.google.com/analytics/devguides/collection/protocol/v1/email?hl=de>
+Email Tracking: Measurement Protocol: <https://developers.google.com/analytics/devguides/collection/protocol/v1/email?hl=de>
 
 ## Aktualisierung Oktober 2026
 

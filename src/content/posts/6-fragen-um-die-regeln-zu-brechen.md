@@ -25,7 +25,7 @@ Hier geht es in erster Linie darum sich anders als z.B. die Mitbewerber zu verha
 
 **Nr. 2: Was würde ich tun, wenn ich nur zwei Stunden pro Woche in meinem Unternehmen arbeiten könnte?**
 
-Hier steht der Fokus im Sinne des [Paretoprinzips](https://de.wikipedia.org/wiki/Paretoprinzip) auf die wichtigsten Aufgaben, Produkte und Kunden im Vordergrund. Das Paretoprinzip, benannt nach Vilfredo Pareto (1848–1923), auch Pareto-Effekt oder 80-zu-20-Regel genannt, besagt, dass 80 % der Ergebnisse mit 20 % des Gesamtaufwandes erreicht werden. Die verbleibenden 20 % der Ergebnisse benötigen mit 80 % die meiste Arbeit.
+Hier steht der Fokus im Sinne des [Paretoprinzips](https://de.wikipedia.org/wiki/Paretoprinzip) auf die wichtigsten Aufgaben, Produkte und Kunden im Vordergrund. Das Paretoprinzip, benannt nach Vilfredo Pareto (1848 bis 1923), auch Pareto-Effekt oder 80-zu-20-Regel genannt, besagt, dass 80 % der Ergebnisse mit 20 % des Gesamtaufwandes erreicht werden. Die verbleibenden 20 % der Ergebnisse benötigen mit 80 % die meiste Arbeit.
 
 **Nr. 3: Was wäre wenn ich meine Mitarbeiter Entscheidungen treffen lasse?**
 

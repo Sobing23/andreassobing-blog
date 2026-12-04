@@ -9,7 +9,7 @@ vgwort: "https://vg06.met.vgwort.de/na/2f1a750993e344e2ab50100a25696554"
 wpId: 6941
 ---
 
-Marketing-Management und -Planung verständlich: Von Analyse bis ROMI. Mit SOSTAC, STP, 7Ps, Budgetformeln, KPI-Set und 90-Tage-Plan – kompakt und praxisnah.
+Marketing-Management und -Planung verständlich: Von Analyse bis ROMI. Mit SOSTAC, STP, 7Ps, Budgetformeln, KPI-Set und 90-Tage-Plan, kompakt und praxisnah.
 
 ## Einleitung: Klarer Plan statt Zufall
 
@@ -68,7 +68,7 @@ Wenige, messbare Ziele. Schreibe sie aus Nutzersicht.
 **STP** = Segmentierung, Targeting, Positionierung.
 
 - **Segmentierung:** nach Nutzen, Verhalten, Anlass
-- **Targeting:** 1–2 Kernsegmente priorisieren
+- **Targeting:** 1 bis 2 Kernsegmente priorisieren
 - **Positionierung:** „Für [Segment] ist [Marke] die [Kategorie], die [Nutzen] liefert, weil [Beweis].“
 
 **Ansoff für Wachstum**
@@ -192,19 +192,19 @@ Notiere Annahmen. Lege **Kill-Kriterien** fest. Stoppe, wenn sie reißen.
 
 ## 90-Tage-Plan: Von 0 auf Wirkung
 
-**Woche 1–2**  
+**Woche 1 bis 2**  
 Situation, Ziele, STP. Kernbotschaften fixieren. KPI-Set festlegen.
 
-**Woche 3–4**  
+**Woche 3 bis 4**  
 7Ps justieren. Redaktionsplan starten. Tracking prüfen.
 
-**Woche 5–8**  
+**Woche 5 bis 8**  
 Kampagnen live. Zwei A/B-Streams: **Angebot** und **Creative**. Weekly-Reviews.
 
-**Woche 9–10**  
+**Woche 9 bis 10**  
 Budget zu Gewinnern schieben. Kill-Kriterien anwenden.
 
-**Woche 11–12**  
+**Woche 11 bis 12**  
 ROMI-Review. Plan für Q2. Playbook aktualisieren.
 
 ## Vorlagen zum direkten Start
@@ -221,9 +221,9 @@ Ziel, Insight, Angebot, Botschaft, Format, CTA, KPI, Owner, Deadline.
 **RACI-Kurz**  
 Owner (A), Umsetzer (R), Beirat (C), Informierte (I).
 
-## Häufige Fehler – und klare Gegenmittel
+## Häufige Fehler und klare Gegenmittel
 
-- **Zu viele Ziele.** Konzentriere dich auf 1–3 Kennzahlen.
+- **Zu viele Ziele.** Konzentriere dich auf 1 bis 3 Kennzahlen.
 - **Kanal-Hopping.** Baue je Kanal einen unfairen Vorteil auf.
 - **Kein CTA.** Jeder Inhalt braucht einen nächsten Schritt.
 - **Reporting-Overkill.** Max. 10 Metriken im Dashboard.
@@ -239,14 +239,14 @@ Control: iROAS, Payback, CLV. Ergebnis nach 90 Tagen: +28 % Leads, CAC −12 %. 
 
 ## Fazit: Planung schafft Freiheit
 
-**Marketing-Management und -Planung** geben dir Klarheit, Tempo und Messbarkeit. Du wählst Ziele, fokussierst Segmente, testest Angebote und verteilst Budgets dorthin, wo ROMI steigt. Starte mit SOSTAC, halte die KPIs schlank und entscheide mutig nach Daten. So wächst Wirkung – planbar und nachhaltig.
+**Marketing-Management und -Planung** geben dir Klarheit, Tempo und Messbarkeit. Du wählst Ziele, fokussierst Segmente, testest Angebote und verteilst Budgets dorthin, wo ROMI steigt. Starte mit SOSTAC, halte die KPIs schlank und entscheide mutig nach Daten. So wächst Wirkung, planbar und nachhaltig.
 
 ## Zusammenfassung
 
 | Bereich | Kernaussage | Formel/Tool | Next Step |
 | --- | --- | --- | --- |
 | Ziele | Wenige, messbare KPIs | ROMI, CAC, CLV | Ein-Satz-Ziel schreiben |
-| Strategie | STP & Positionierung | Ansoff, Value-Prop | 1–2 Kernsegmente wählen |
+| Strategie | STP & Positionierung | Ansoff, Value-Prop | 1 bis 2 Kernsegmente wählen |
 | Taktik | 7Ps schärfen | Preis/Angebot/Proof | Message-Matrix bauen |
 | Action | Klarer Ablauf | RACI, Sprints | 1-Pager-Briefings nutzen |
 | Control | Schlankes Controlling | iROAS, Payback | Weekly/Monthly/Quarterly Reviews |

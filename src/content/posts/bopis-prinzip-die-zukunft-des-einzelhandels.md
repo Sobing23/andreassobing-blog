@@ -17,7 +17,7 @@ BOPIS steht für "Buy Online, Pick-Up In Store". Es ist ein neues Konzept im Ein
 
 ## Anwendungen im Einzelhandel
 
-Das BOPIS-Prinzip kann in verschiedenen Einzelhandelskategorien angewendet werden. Von Lebensmitteln bis zu Elektronik, Kleidung und Schuhen - das BOPIS-Prinzip ist in nahezu jeder Kategorie vertreten. Einzelhändler, die das BOPIS-Prinzip anwenden, bieten eine nahtlose Verbindung zwischen ihrem Online- und ihrem Offline-Geschäft.
+Das BOPIS-Prinzip kann in verschiedenen Einzelhandelskategorien angewendet werden. Von Lebensmitteln bis zu Elektronik, Kleidung und Schuhen, das BOPIS-Prinzip ist in nahezu jeder Kategorie vertreten. Einzelhändler, die das BOPIS-Prinzip anwenden, bieten eine nahtlose Verbindung zwischen ihrem Online- und ihrem Offline-Geschäft.
 
 ## Vorteile BOPIS-Prinzip
 

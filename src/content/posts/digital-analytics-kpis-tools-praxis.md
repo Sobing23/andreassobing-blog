@@ -14,7 +14,7 @@ Digital Analytics einfach erklärt: Lerne KPIs, Tracking-Setups, Tools und Daten
 
 ## Einleitung: Digital Analytics macht Marketing steuerbar
 
-Digital Analytics zeigt dir, was wirkt und was nicht. Du misst Kanäle, Kampagnen und Inhalte. So triffst du bessere Entscheidungen und steigerst Ertrag und Effizienz. Digital Analytics ist damit dein Hebel für fokussiertes Wachstum – ohne Rätselraten.
+Digital Analytics zeigt dir, was wirkt und was nicht. Du misst Kanäle, Kampagnen und Inhalte. So triffst du bessere Entscheidungen und steigerst Ertrag und Effizienz. Digital Analytics ist damit dein Hebel für fokussiertes Wachstum, ohne Rätselraten.
 
 ## Digital Analytics Grundlagen: Was du wirklich messen solltest
 
@@ -91,15 +91,15 @@ Diese Formeln sind simpel. Die Kunst liegt in sauberem Tracking und klaren Ziele
 
 ## Datenschutz: Was du rechtlich beachten musst
 
-Sobald personenbezogene Daten betroffen sind, brauchst du klare Information und oft Opt-out bzw. Opt-in – abhängig vom Use Case. Für beliebte Tools wie Google Analytics: Datenschutzhinweis, Opt-out-Möglichkeit und Auftragsverarbeitungsvertrag. Für personengebundene Automationscases (z. B. Reaktivierungs-E-Mails) ist in der Regel ein **Opt-in** nötig. B2B ist **nicht** privilegiert.
+Sobald personenbezogene Daten betroffen sind, brauchst du klare Information und oft Opt-out bzw. Opt-in, abhängig vom Use Case. Für beliebte Tools wie Google Analytics: Datenschutzhinweis, Opt-out-Möglichkeit und Auftragsverarbeitungsvertrag. Für personengebundene Automationscases (z. B. Reaktivierungs-E-Mails) ist in der Regel ein **Opt-in** nötig. B2B ist **nicht** privilegiert.
 
 **Praxis-Merker:**
 
-- Keine direkt identifizierenden Daten an Analytics senden (keine E-Mails im Tracking!).
+- Keine direkt identifizierenden Daten an Analytics senden (keine E-Mails im Tracking.).
 - User-ID nur pseudonym.
-- Erhebe nur, was du wirklich nutzt – und erkläre es verständlich.
+- Erhebe nur, was du wirklich nutzt und erkläre es verständlich.
 
-## Häufige Fehler – und wie du sie vermeidest
+## Häufige Fehler und wie du sie vermeidest
 
 - **Garbage in, garbage out:** Falsche UTM-Parameter zerstören Attribution. Standardisiere.
 - **Nur auf Klicks schauen:** CTR ohne Viewability, Bounce und CR ist blind.
@@ -119,7 +119,7 @@ Sobald personenbezogene Daten betroffen sind, brauchst du klare Information und 
 
 ## Fazit: Mache Daten zu Entscheidungen
 
-Digital Analytics ist kein Zahlenfriedhof. Es ist ein Entscheidungssystem. Wenn du Ziele scharf definierst, sauber misst und konsequent testest, wächst du kontrolliert. Fang klein an, halte deine Kennzahlen schlank, dokumentiere sauber – und verbessere jede Woche ein Element deines Funnels. So schließt du den Kreis aus Daten, Einsicht und Wirkung. Und damit holst du das Maximum aus **Digital Analytics** heraus.
+Digital Analytics ist kein Zahlenfriedhof. Es ist ein Entscheidungssystem. Wenn du Ziele scharf definierst, sauber misst und konsequent testest, wächst du kontrolliert. Fang klein an, halte deine Kennzahlen schlank, dokumentiere sauber und verbessere jede Woche ein Element deines Funnels. So schließt du den Kreis aus Daten, Einsicht und Wirkung. Und damit holst du das Maximum aus **Digital Analytics** heraus.
 
 ## Zusammenfassung
 
@@ -140,6 +140,6 @@ Enhanced E-Commerce war eine Funktion von Universal Analytics, das am 1. Juli 20
 
 ## Quellen / weiterführende Links
 
-[Online Marketing Rockstars – *Digital Analytics: From Data to Decision* (Report)](https://education.omr.com/collections/omr-report)
+[Online Marketing Rockstars: *Digital Analytics: From Data to Decision* (Report)](https://education.omr.com/collections/omr-report)
 [Google Campaign URL Builder](https://ga-dev-tools.google/campaign-url-builder/)
 [Facebook Brand Lift (Hilfe-Center)](https://www.facebook.com/business/help/1693381447650068)

@@ -3,7 +3,7 @@ title: "Politik 2.0 im Superwahljahr 2009"
 slug: "politik-20"
 date: 2009-04-24T09:15:32
 updated: 2021-10-14T05:43:42
-description: "Barack Obama hat es im US Wahlkampf vorgemacht wie das Internet als Marketing - und Entscheidungswerkzeug funktionieren kann."
+description: "Barack Obama hat es im US Wahlkampf vorgemacht wie das Internet als Marketing und Entscheidungswerkzeug funktionieren kann."
 image: "/wp-content/uploads/2026/11/titel/politik-20.jpg"
 category: "marketing"
 vgwort: "https://vg09.met.vgwort.de/na/937aa0e3439f49818766a99ff41671a2"
@@ -11,7 +11,7 @@ wpId: 180
 noindex: true
 ---
 
-[Barack Obama](http://de.wikipedia.org/wiki/Barack_Obama "Barack Obama Definition") hat es im US Wahlkampf vorgemacht wie das Internet als Marketing - und Entscheidungswerkzeug funktionieren kann. Die deutschen Politiker wollen im Superwahljahr 2009 auch ein Stück vom Kuchen. Die Parteien werden aktiver im Netz.
+[Barack Obama](http://de.wikipedia.org/wiki/Barack_Obama "Barack Obama Definition") hat es im US Wahlkampf vorgemacht wie das Internet als Marketing und Entscheidungswerkzeug funktionieren kann. Die deutschen Politiker wollen im Superwahljahr 2009 auch ein Stück vom Kuchen. Die Parteien werden aktiver im Netz.
 
 Politiker verfügen bei [Facebook](http://www.facebook.com/ "Facebook Homepage"), Studivz und Twitter über eigene Profile. Jedoch gibt es bei diesen Auftritten einige Probleme:
 

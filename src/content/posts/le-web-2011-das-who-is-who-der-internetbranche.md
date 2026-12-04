@@ -1,5 +1,5 @@
 ---
-title: "Le Web 2011 - Das Who is Who der Internetbranche"
+title: "Le Web 2011: Das Who is Who der Internetbranche"
 slug: "le-web-2011-das-who-is-who-der-internetbranche"
 date: 2011-11-30T13:26:55
 updated: 2022-09-23T10:19:47

@@ -27,11 +27,11 @@ berücksichtigt, um den optimalen Preis festzulegen. Ziel ist es, **Umsatz und G
 
 ## **Warum dynamische Preisgestaltung einsetzen?**
 
-- **Maximierung von Umsatz und Gewinn** – Durch flexible Preisgestaltung kann das volle Umsatzpotenzial ausgeschöpft werden.
-- **Optimale Anpassung an die Nachfrage** – Preise können in Echtzeit auf Nachfrageschwankungen reagieren.
-- **Wettbewerbsvorteil** – Schnelle Preisänderungen ermöglichen eine flexible Reaktion auf Konkurrenzangebote.
-- **Gezielte Kundenansprache** – Unterschiedliche Zielgruppen können mit angepassten Preisen angesprochen werden.
-- **Effiziente Lagerverwaltung** – Überbestände können gezielt abverkauft und Engpässe durch Preisanpassungen vermieden werden.
+- **Maximierung von Umsatz und Gewinn**: Durch flexible Preisgestaltung kann das volle Umsatzpotenzial ausgeschöpft werden.
+- **Optimale Anpassung an die Nachfrage**: Preise können in Echtzeit auf Nachfrageschwankungen reagieren.
+- **Wettbewerbsvorteil**: Schnelle Preisänderungen ermöglichen eine flexible Reaktion auf Konkurrenzangebote.
+- **Gezielte Kundenansprache**: Unterschiedliche Zielgruppen können mit angepassten Preisen angesprochen werden.
+- **Effiziente Lagerverwaltung**: Überbestände können gezielt abverkauft und Engpässe durch Preisanpassungen vermieden werden.
 
 ## **Wie funktioniert dynamische Preisgestaltung?**
 
@@ -119,17 +119,17 @@ Verwende psychologische Preisschwellen (z. B. 9,99 € statt 10 €) und zeitlic
 
 ## **Vorteile der dynamischen Preisgestaltung**
 
-- **Umsatzsteigerung und höhere Gewinnmargen** – Preise werden stets an die Marktnachfrage angepasst.
-- **Effektive Lagerverwaltung** – Überbestände können gezielt abverkauft und Engpässe durch Preisanpassungen vermieden werden.
-- **Bessere Kundenansprache** – Preise können an unterschiedliche Zielgruppen angepasst werden.
-- **Flexibilität und Wettbewerbsfähigkeit** – Schnelle Reaktion auf Marktveränderungen und Konkurrenzpreise.
+- **Umsatzsteigerung und höhere Gewinnmargen**: Preise werden stets an die Marktnachfrage angepasst.
+- **Effektive Lagerverwaltung**: Überbestände können gezielt abverkauft und Engpässe durch Preisanpassungen vermieden werden.
+- **Bessere Kundenansprache**: Preise können an unterschiedliche Zielgruppen angepasst werden.
+- **Flexibilität und Wettbewerbsfähigkeit**: Schnelle Reaktion auf Marktveränderungen und Konkurrenzpreise.
 
 ## **Herausforderungen und Risiken der dynamischen Preisgestaltung**
 
-- **Komplexität und Datenbedarf** – Effektive Dynamic Pricing benötigt umfassende Datenanalysen und moderne Algorithmen.
-- **Gefahr der Preiswahrnehmung** – Kunden könnten dynamische Preise als unfair empfinden.
-- **Konkurrenzdruck und Preiskampf** – Zu starke Preisänderungen können zu einem ruinösen Wettbewerb führen.
-- **Rechtliche Aspekte** – In einigen Ländern gibt es strenge Vorschriften zur Preistransparenz.
+- **Komplexität und Datenbedarf**: Effektive Dynamic Pricing benötigt umfassende Datenanalysen und moderne Algorithmen.
+- **Gefahr der Preiswahrnehmung**: Kunden könnten dynamische Preise als unfair empfinden.
+- **Konkurrenzdruck und Preiskampf**: Zu starke Preisänderungen können zu einem ruinösen Wettbewerb führen.
+- **Rechtliche Aspekte**: In einigen Ländern gibt es strenge Vorschriften zur Preistransparenz.
 
 ## **Erfolgreiche Beispiele für dynamische Preisgestaltung**
 
@@ -143,11 +143,11 @@ Verwende psychologische Preisschwellen (z. B. 9,99 € statt 10 €) und zeitlic
 
 ## **Best Practices für dynamische Preisgestaltung**
 
-1. **Kundendaten sorgfältig analysieren** – Verstehe das Kaufverhalten und die Preissensibilität.
-2. **Automatisierte Tools und KI nutzen** – Nutze moderne Preisoptimierungstools zur Echtzeit-Anpassung.
-3. **Preise transparent kommunizieren** – Schaffe Vertrauen durch nachvollziehbare Preisänderungen.
-4. **Regelmäßiges Monitoring und Optimierung** – Überwache die Preisstrategie kontinuierlich und passe sie an.
-5. **Preisgrenzen definieren** – Vermeide zu extreme Schwankungen, um Kunden nicht zu verärgern.
+1. **Kundendaten sorgfältig analysieren**: Verstehe das Kaufverhalten und die Preissensibilität.
+2. **Automatisierte Tools und KI nutzen**: Nutze moderne Preisoptimierungstools zur Echtzeit-Anpassung.
+3. **Preise transparent kommunizieren**: Schaffe Vertrauen durch nachvollziehbare Preisänderungen.
+4. **Regelmäßiges Monitoring und Optimierung**: Überwache die Preisstrategie kontinuierlich und passe sie an.
+5. **Preisgrenzen definieren**: Vermeide zu extreme Schwankungen, um Kunden nicht zu verärgern.
 
 ## **Fazit: Dynamische Preisgestaltung als Erfolgsstrategie**
 

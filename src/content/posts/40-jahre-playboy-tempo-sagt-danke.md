@@ -1,5 +1,5 @@
 ---
-title: "40 Jahre Playboy - Tempo sagt danke"
+title: "40 Jahre Playboy: Tempo sagt danke"
 slug: "40-jahre-playboy-tempo-sagt-danke"
 date: 2012-12-21T00:31:28
 updated: 2017-12-06T16:22:14
@@ -18,4 +18,4 @@ Und gehört für mich mit dieser Kampagne zu den smarten Gratulanten. Offensicht
 
 Vielleicht auch interessant?
 
-# [Tesco – genialer Coup, C64 – genialer PC 1985, Kenny Powers – genialer CEO und Axe hilft den Männern](/tesco-genialer-coup-c64-genialer-pc-1985-kenny-powers-genialer-ceo-und-axe-hilft-den-mannern/ "Permalink to Tesco – genialer Coup, C64 – genialer PC 1985, Kenny Powers – genialer CEO und Axe hilft den Männern")
+# [Tesco: genialer Coup, C64, genialer PC 1985, Kenny Powers, genialer CEO und Axe hilft den Männern](/tesco-genialer-coup-c64-genialer-pc-1985-kenny-powers-genialer-ceo-und-axe-hilft-den-mannern/ "Permalink to Tesco: genialer Coup, C64: genialer PC 1985, Kenny Powers: genialer CEO und Axe hilft den Männern")

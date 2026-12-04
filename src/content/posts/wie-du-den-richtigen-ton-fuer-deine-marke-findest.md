@@ -10,7 +10,7 @@ vgwort: "https://vg05.met.vgwort.de/na/43b6af68e71e4f52bc68d447d9e7d874"
 wpId: 5296
 ---
 
-Der Ton macht die Musik - das gilt auch für Deine Marke. Wie Du auftrittst, wie Du kommunizierst und wie Du Deine Botschaften vermittelst, all das beeinflusst, wie Deine Marke von Deiner Zielgruppe wahrgenommen wird. In diesem Blogbeitrag erfährst Du, wie Du den richtigen Ton für Deine Marke findest und warum das so wichtig ist.
+Der Ton macht die Musik, das gilt auch für Deine Marke. Wie Du auftrittst, wie Du kommunizierst und wie Du Deine Botschaften vermittelst, all das beeinflusst, wie Deine Marke von Deiner Zielgruppe wahrgenommen wird. In diesem Blogbeitrag erfährst Du, wie Du den richtigen Ton für Deine Marke findest und warum das so wichtig ist.
 
 ## Warum ist der Ton so wichtig?
 

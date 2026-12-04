@@ -43,7 +43,7 @@ Eine der effektivsten [Strategien](/die-kunst-einer-effektiven-strategie-im-mark
 
 ### Markentreue erhalten
 
-Die Aufrechterhaltung der Markentreue ist ein kontinuierlicher Prozess. Man muss ständig gute Arbeit leisten, vor allem im Kundenservice. Eine weitere Möglichkeit, Markentreue aufrechtzuerhalten, ist die Bereitstellung hochwertiger Inhalte. Blogs, Videos, Podcasts - all das kann dazu beitragen, dass deine Kunden immer wieder auf deine Website zurückkehren.
+Die Aufrechterhaltung der Markentreue ist ein kontinuierlicher Prozess. Man muss ständig gute Arbeit leisten, vor allem im Kundenservice. Eine weitere Möglichkeit, Markentreue aufrechtzuerhalten, ist die Bereitstellung hochwertiger Inhalte. Blogs, Videos, Podcasts, all das kann dazu beitragen, dass deine Kunden immer wieder auf deine Website zurückkehren.
 
 ## Beispiele für erfolgreiche Markenbindung
 

@@ -67,7 +67,7 @@ Wähle Kriterien, die Verhalten wirklich erklären. Denke vom Problem aus, nicht
 
 Bewerte Segmente mit einem einfachen Score. So wird die Auswahl transparent.
 
-**Segment-Score (1–5 je Faktor)**
+**Segment-Score (1 bis 5 je Faktor)**
 
 > **Score = 0,35×Attraktivität + 0,30×Strategischer Fit + 0,20×Erreichbarkeit + 0,15×Wirtschaftlichkeit**
 
@@ -76,7 +76,7 @@ Bewerte Segmente mit einem einfachen Score. So wird die Auswahl transparent.
 - **Erreichbarkeit:** Media-Kosten, Targeting-Genauigkeit
 - **Wirtschaftlichkeit:** erwarteter CLV, Marge, Payback
 
-Wähle 1–2 Kernsegmente. Lege ein **Explorationssegment** für Tests fest. Formuliere Annahmen und **Kill-Kriterien** (z. B. Payback > 6 Monate → stoppen).
+Wähle 1 bis 2 Kernsegmente. Lege ein **Explorationssegment** für Tests fest. Formuliere Annahmen und **Kill-Kriterien** (z. B. Payback > 6 Monate → stoppen).
 
 **Kernformeln für die Wirtschaftlichkeit**
 
@@ -92,7 +92,7 @@ Positionierung ist die Spitze des Speers. Sie sagt, wofür du stehst und warum m
 **Bausteine der Positionierung**
 
 - **Frame of Reference:** In welcher Kategorie spielst du?
-- **Points of Difference:** Welche 1–3 Vorteile sind einzigartig?
+- **Points of Difference:** Welche 1 bis 3 Vorteile sind einzigartig?
 - **Points of Parity:** Was erfüllst du mindestens wie der Markt?
 - **Reason to Believe:** Beweise, Daten, Zertifikate, Cases
 
@@ -108,13 +108,13 @@ Lege zwei Achsen fest (z. B. Preis vs. Service). Trage Wettbewerber ein. Suche e
 **B2C: Premium-Kaffee-Abo**
 
 - **Segmentierung:** urbane Genießer, „Home-Barista“, hohe Qualitätsorientierung
-- **Targeting:** Kernsegment „Home-Barista 25–40“ mit AOV > 25 €
+- **Targeting:** Kernsegment „Home-Barista 25 bis 40“ mit AOV > 25 €
 - **Positionierung:** „Für Home-Baristas ist RoasteryX das Abo, das Café-Qualität zuhause liefert, weil wir Single-Origin frisch rösten und 48-h-Lieferung garantieren.“
 - **Beweise:** SCA-Scores, Röst-Transparenz, Barista-Siegel
 
 **B2B: Controlling-SaaS für KMU**
 
-- **Segmentierung:** 10–200 MA, DACH, Buchhaltung intern
+- **Segmentierung:** 10 bis 200 MA, DACH, Buchhaltung intern
 - **Targeting:** Steuerkanzlei-verbundene KMU mit Cloud-ERP
 - **Positionierung:** „Für KMU mit Cloud-ERP ist FinSight das Controlling-Tool, das Monatsabschlüsse in 2 Tagen statt 10 liefert, weil es Bank, ERP und Payroll automatisch abgleicht.“
 - **Beweise:** Benchmarks, Wirtschaftsprüfer-Zertifikat, Fallstudien
@@ -144,32 +144,32 @@ Halte die Kennzahlen schlank. Prüfe wöchentlich, vertiefe monatlich.
 > **SOV-Lücke ≈ SoM-Ziel**  
 > Liegt dein Share of Voice im Segment 5 Punkte unter deinem Share of Market-Ziel, erhöhe gezielt den Druck in diesem Segment.
 
-## Häufige STP-Fehler – und wie du sie vermeidest
+## Häufige STP-Fehler und wie du sie vermeidest
 
 - **Zu grob segmentiert:** Keine echten Unterschiede → nachschärfen.
-- **Zu viele Segmente:** Streuung statt Fokus → auf 1–2 Kerne runter.
+- **Zu viele Segmente:** Streuung statt Fokus → auf 1 bis 2 Kerne runter.
 - **Positionierung mit Floskeln:** Kein Beweis → Daten und Cases voran.
 - **Preis passt nicht zur Story:** Premium-Claim ohne Premium-Signal → anpassen.
 - **Kein Kill-Kriterium:** Projekte laufen endlos → Stop-Regeln setzen.
 
 ## 90-Tage-Plan: STP von Null auf Wirkung
 
-**Woche 1–2**  
+**Woche 1 bis 2**  
 Research, Interviews, Daten sichten. Erste Segment-Hypothesen. Kriterien festlegen.
 
-**Woche 3–4**  
-Score-Modell bauen. 1–2 Kernsegmente wählen. Kill-Kriterien definieren.
+**Woche 3 bis 4**  
+Score-Modell bauen. 1 bis 2 Kernsegmente wählen. Kill-Kriterien definieren.
 
-**Woche 5–6**  
+**Woche 5 bis 6**  
 Positionierungs-Statement schreiben. Perzeptionskarte erstellen. Proof sammeln.
 
-**Woche 7–8**  
+**Woche 7 bis 8**  
 [Landingpages](/landing-page-aufbau-beispiele-checkliste/) je Segment. Angebote paketieren. Preis- und CTA-Tests starten.
 
-**Woche 9–10**  
+**Woche 9 bis 10**  
 Kampagnen live. Zwei A/B-Streams: Botschaft und Beweis.
 
-**Woche 11–12**  
+**Woche 11 bis 12**  
 KPIs prüfen. Budget zu Gewinnern schieben. Statement und Proof verfeinern.
 
 ## Vorlagen zum direkten Start
@@ -184,10 +184,10 @@ KPIs prüfen. Budget zu Gewinnern schieben. Statement und Proof verfeinern.
 
 **Score-Sheet (Beispiel)**
 
-- Attraktivität (1–5)
-- Strategischer Fit (1–5)
-- Erreichbarkeit (1–5)
-- Wirtschaftlichkeit (1–5)
+- Attraktivität (1 bis 5)
+- Strategischer Fit (1 bis 5)
+- Erreichbarkeit (1 bis 5)
+- Wirtschaftlichkeit (1 bis 5)
 - Gesamtscore berechnen und ranken
 
 **Positionierungs-Check**
@@ -209,7 +209,7 @@ Nur wenn die Segmente getrennte Journeys haben. Sonst verwässert es.
 Mindestens einmal pro Quartal oder bei großen Marktveränderungen.
 
 **Wie verbinde ich STP mit OKRs?**  
-Lege pro Quartal 1–2 STP-Hebel als Key Results fest, z. B. Payback ≤ 4 Monate im Kernsegment.
+Lege pro Quartal 1 bis 2 STP-Hebel als Key Results fest, z. B. Payback ≤ 4 Monate im Kernsegment.
 
 ## Fazit: STP macht Marketing planbar
 
@@ -220,7 +220,7 @@ STP richtet dein Marketing auf Wirkung aus. Du segmentierst klug, zielst präzis
 | Bereich | Kernaussage | Tool/Formel | Nächster Schritt |
 | --- | --- | --- | --- |
 | Segmentierung | Markt sinnvoll teilen | Kriterien-Set, SOM | Segment-Steckbrief bauen |
-| Targeting | Beste Segmente wählen | Score-Formel, CLV/CAC | 1–2 Kerne festlegen |
+| Targeting | Beste Segmente wählen | Score-Formel, CLV/CAC | 1 bis 2 Kerne festlegen |
 | Positionierung | Nutzen + Beweis verankern | Statement-Vorlage, Map | Proof sammeln |
 | Mix-Fit | 7Ps auf Segment ausrichten | Paket + Preis + Proof | Segment-LP live |
 | Kontrolle | Wirkung messen & shiften | ROMI, Payback, SoS | Budget zu Gewinnern |

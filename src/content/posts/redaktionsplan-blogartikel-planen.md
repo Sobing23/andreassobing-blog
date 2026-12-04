@@ -92,4 +92,4 @@ Mach es lieber einfach. Fünf Spalten reichen: Datum, Thema, Format, Abgabe und 
 
 Du planst Newsletter statt Blogartikel? Dann lies auch, wie du einen [Redaktionsplan für dein E-Mail-Marketing](/redaktionsplan-erstellen/) erstellst.
 
-*Quelle und weiterführend: [HubSpot – Der Redaktionsplan für Ihr Content-Marketing](https://blog.hubspot.de/marketing/der-redaktionsplan-fuer-ihr-content-marketing)*
+*Quelle und weiterführend: [HubSpot: Der Redaktionsplan für Ihr Content-Marketing](https://blog.hubspot.de/marketing/der-redaktionsplan-fuer-ihr-content-marketing)*

@@ -1,5 +1,5 @@
 ---
-title: "Kostenloses Whitepaper für Online Händler - E-Mail Marketing"
+title: "Kostenloses Whitepaper für Online Händler: E-Mail Marketing"
 slug: "kostenloses-whitepaper-fur-online-handler-e-mail-marketing"
 date: 2012-03-07T11:29:20
 updated: 2023-10-17T17:19:48
@@ -15,7 +15,7 @@ noindex: true
 
 [Deutsche-Startups. de](http://www.deutsche-startups.de/ "Deutsche Startups Homepage") hat [hier](http://www.deutsche-startups.de/2012/03/06/white-paper-e-mail-marketing/ "Whitepaper Deutsche-Startups E-Mail Marketing") einmal ein Whitepaper, gemeinsam mit der Cloud-Emailing-Plattform mailjet ([www.mailjet.com](https://www.mailjet.com/)), für das E-Mail Marketing für Online Händler zum kostenlosen Download zur Verfügung gestellt. Es geht speziell um die Themen Zustellbarkeit und Optimierung.
 
-"Dieses PDF-Dokument ist an alle E-Händler bzw. an alle, die sich für E-Mailing interessieren, gerichtet: Es sind keine technischen oder Codierungskenntnisse notwendig! Ziel ist es, Schlüssel zur simplen und schnellen E-Mailing-Optimierungen zu vermitteln. Denn: E-Mails sind unter allen Werkzeugen, die Online-Händler nutze, noch immer eines der Beliebtesten." (Text deutsche-startups.de)
+"Dieses PDF-Dokument ist an alle E-Händler bzw. an alle, die sich für E-Mailing interessieren, gerichtet: Es sind keine technischen oder Codierungskenntnisse notwendig. Ziel ist es, Schlüssel zur simplen und schnellen E-Mailing-Optimierungen zu vermitteln. Denn: E-Mails sind unter allen Werkzeugen, die Online-Händler nutze, noch immer eines der Beliebtesten." (Text deutsche-startups.de)
 
 **Hier das “E-Mail-Marketing”-White Paper kostenlos als PDF herunterladen**
 

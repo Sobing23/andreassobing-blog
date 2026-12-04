@@ -11,7 +11,7 @@ wpId: 4576
 noindex: true
 ---
 
-Hast du schon von Google Bard gehört? Es ist eine neue KI von Google, die dir bei einer Vielzahl von Aufgaben helfen kann. Von der Recherche über das Schreiben von Artikeln bis hin zu kreativen Projekten - Google Bard ist dein neuer [digitaler Assistent](https://bard.google.com/?hl=en).
+Hast du schon von Google Bard gehört? Es ist eine neue KI von Google, die dir bei einer Vielzahl von Aufgaben helfen kann. Von der Recherche über das Schreiben von Artikeln bis hin zu kreativen Projekten, Google Bard ist dein neuer [digitaler Assistent](https://bard.google.com/?hl=en).
 
 Stell dir vor, du brauchst einen Code für ein Kontaktformular auf deiner Website. Kein Problem. Gib einfach deine Anforderung ein und die KI generiert den Code für dich. Aber das ist noch nicht alles. Es kann auch Tabellen erstellen. Brauchst du eine Übersicht über die besten Nintendo N64-Spiele? Google Bard liefert dir eine Tabelle mit den Spielen, den Entwicklern und dem Veröffentlichungsdatum.
 

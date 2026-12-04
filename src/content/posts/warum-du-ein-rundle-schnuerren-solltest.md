@@ -3,7 +3,7 @@ title: "Warum du ein Rundle schnüren solltest"
 slug: "warum-du-ein-rundle-schnuerren-solltest"
 date: 2021-01-12T17:08:28
 updated: 2022-10-08T23:06:03
-description: "Die meisten Unternehmen besitzen ein Transaktionsmodell. Allerdings ist ein Wechsel zum wiederkehrenden Umsatz interessant. Finde heraus wie!"
+description: "Die meisten Unternehmen besitzen ein Transaktionsmodell. Allerdings ist ein Wechsel zum wiederkehrenden Umsatz interessant. Finde heraus wie."
 image: "/wp-content/uploads/2021/01/bundle-1853667_1280.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/d7c7b1700b824065bed32974f9127344"
@@ -28,7 +28,7 @@ Der Vorteil von Rundle liegt in den vorhersehbaren Einnahmen, die in der Zukunft
 
 [Subscription as a Service](https://en.wikipedia.org/wiki/Subscription_business_model) wird immer populärer sowohl im B2C- als auch im B2B-Umfeld. Es resultiert daraus, dass Verbraucher zunehmend Abonnements gegenüber Einmalzahlungen akzeptieren und den Zugang und die Nutzung gegenüber dem tatsächlichen Besitz bewerten. Laut einer McKinsey-Studie aus dem Jahr 2018, schließen 15 % der Online-Käufer ein oder mehrere Abonnements ab, um Produkte auf wiederkehrender Basis zu erhalten.
 
-[![Rundle](/wp-content/uploads/2021/01/EBITDA_v_Share_Recurring_Revenue_2.png)](/wp-content/uploads/2021/01/EBITDA_v_Share_Recurring_Revenue_2.png)Ein Abo Modell nutzt eine der grundlegenden Schwächen aus, nämlich die Unfähigkeit, Zeit zu registrieren. Die Zeit fliegt - sie vergeht schneller als unser geschätzter Verbrauch eines Produkts in einem bestimmten Zeitraum. Nur 18 % der Mitglieder eines Fitnessstudios gehen konsequent ins Fitnessstudio.
+[![Rundle](/wp-content/uploads/2021/01/EBITDA_v_Share_Recurring_Revenue_2.png)](/wp-content/uploads/2021/01/EBITDA_v_Share_Recurring_Revenue_2.png)Ein Abo Modell nutzt eine der grundlegenden Schwächen aus, nämlich die Unfähigkeit, Zeit zu registrieren. Die Zeit fliegt, sie vergeht schneller als unser geschätzter Verbrauch eines Produkts in einem bestimmten Zeitraum. Nur 18 % der Mitglieder eines Fitnessstudios gehen konsequent ins Fitnessstudio.
 
 Der Schlüssel für Marken liegt darin, ihr aktuelles Geschäftsmodell zu bewerten, um festzustellen, wie Sie einmalige Käufe in ein wiederkehrendes Bezahlmodell umwandeln können. Im Jahr 2018 machte der Abo-Verkauf 86 % des Gesamtumsatzes von Adobe aus und steigerte den Gewinn im Vergleich zum Vorjahr um 77 %.
 
@@ -36,7 +36,7 @@ Der Schlüssel für Marken liegt darin, ihr aktuelles Geschäftsmodell zu bewert
 
 ## Was ist der Unterschied zum Abo Modell?
 
-Wenn man die beiden Konzepte (Abo und Bündelung) miteinander verwebt, entsteht das Rundle - ein Paket mit wiederkehrenden Einnahmen. Dies kann die Art und Weise verändern, wie wir einkaufen und konsumieren.
+Wenn man die beiden Konzepte (Abo und Bündelung) miteinander verwebt, entsteht das Rundle, ein Paket mit wiederkehrenden Einnahmen. Dies kann die Art und Weise verändern, wie wir einkaufen und konsumieren.
 
 Die Wirtschaft hat Auswahl fälschlicherweise für eine gute Sache gehalten. In Wirklichkeit wollen die Verbraucher weniger Auswahl und stattdessen mehr Vertrauen in die wenigen Möglichkeiten, die ihnen präsentiert werden. Bundling löst dieses Problem, indem es Kunden die Möglichkeit gibt, viele ihrer Einkäufe bei einem einzigen Händler oder Dienstleister zu erledigen.  Gleichzeitig wird der durchschnittliche Bestellwert erhöht kann. Marken haben die Möglichkeit, weniger populäre oder neue Produkte zu verkaufen, indem sie diese in den gebündelten Abo-Service aufnehmen.
 

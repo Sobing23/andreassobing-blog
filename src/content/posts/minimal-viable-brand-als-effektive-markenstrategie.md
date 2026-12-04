@@ -126,4 +126,4 @@ Viele erfolgreiche Unternehmen haben das Konzept der Minimal Viable Brand genutz
 
 Die Minimal Viable Brand ist ein effektiver Ansatz, um schnell und effizient eine starke Markenidentität aufzubauen. Durch klare Definition der Kernelemente, kontinuierliches Testen und Anpassen kannst du eine Marke schaffen, die bei deiner Zielgruppe Anklang findet und sich flexibel an Veränderungen anpasst. Nutze diesen Leitfaden, um deine eigene Minimal Viable Brand zu entwickeln und dein Unternehmen erfolgreich zu positionieren.
 
-Sieh dir auch diesen Beitrag von mir an: [Personal Branding Canvas – 9 Elemente für deine erfolgreiche Marke](/personal-branding-canvas-9-elemente-fuer-deine-erfolgreiche-marke/)
+Sieh dir auch diesen Beitrag von mir an: [Personal Branding Canvas: 9 Elemente für deine erfolgreiche Marke](/personal-branding-canvas-9-elemente-fuer-deine-erfolgreiche-marke/)
