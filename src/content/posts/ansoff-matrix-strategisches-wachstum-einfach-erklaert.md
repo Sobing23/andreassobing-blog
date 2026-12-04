@@ -99,7 +99,7 @@ Die Matrix sagt nicht, welche Option die richtige ist. Sie sorgt dafür, dass al
 | Blick | Zukunft | Gegenwart |
 | Ergebnis | Wachstumsrichtung | Verteilung der Ressourcen im Portfolio |
 
-Beide ergänzen sich: Die BCG-Matrix zeigt, welche Produkte Geld liefern, die Ansoff-Matrix, wohin dieses Geld fließen könnte.
+Beide ergänzen sich: Die BCG-Matrix zeigt, welche Produkte Geld liefern, die Ansoff-Matrix, wohin dieses Geld fließen könnte. Wie die BCG-Matrix im Detail funktioniert, erklärt der Artikel [BCG-Matrix](/bcg-matrix/).
 
 ## Grenzen
 
