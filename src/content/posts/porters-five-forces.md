@@ -1,63 +1,111 @@
 ---
-title: "5 Kräfte für deinen Unternehmenserfolg"
+title: "Porters Five Forces: Die fünf Wettbewerbskräfte einfach erklärt"
+seoTitle: "Porters Five Forces einfach erklärt mit Beispiel"
 slug: "porters-five-forces"
 date: 2023-02-28T15:32:33
-description: "Porter's Five Forces ist eine entwickelte Methode zur Analyse und zum Verständnis der Wettbewerbsstruktur eines Marktes."
-image: "/wp-content/uploads/2023/02/startup-ga37d26dbb_6401.jpg"
+updated: 2026-12-05T10:00:00
+description: "Porters Five Forces erklärt: Herkunft 1979, die fünf Kräfte und wann sie stark sind, sieben Eintrittsbarrieren, Faktoren, die keine Kräfte sind, ein Beispiel für Fitnessstudios, Anleitung in sechs Schritten, typische Fehler und Kritik."
+image: "/wp-content/uploads/2026/12/porters-five-forces-titelbild.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/b6429f01293d418eae83a325a77dff3a"
+tags:
+  - "Strategie"
+  - "Wettbewerbsanalyse"
+  - "Branchenanalyse"
 wpId: 4284
 ---
 
-Die Wettbewerbsstruktur eines Marktes ist von entscheidender Bedeutung für den Erfolg eines Unternehmens. Porter's Five Forces ist eine entwickelte Methode zur Analyse und zum Verständnis der Wettbewerbsstruktur eines Marktes. Aber eignet sich diese Strategie für dich und wie wendet man diese an?
+Warum verdienen manche Branchen dauerhaft gut und andere kaum etwas, obwohl die Unternehmen darin ähnlich gut geführt werden? Michael E. Porter, Professor an der Harvard Business School, hat darauf eine Antwort gegeben, die bis heute zum Standard jeder Strategieausbildung gehört: Die Rentabilität einer Branche hängt von **fünf Wettbewerbskräften** ab. Wer sie versteht, sieht, wo in seinem Markt Geld verdient wird, wer es abschöpft und wo es sich lohnt, die eigene Position zu stärken.
 
-## Woher stammt der Begriff?
+## Woher das Modell kommt
 
-Der Name "Porter's Five Forces" leitet sich von dem US-amerikanischen Wirtschaftswissenschaftler [Michael E. Porter](https://de.wikipedia.org/wiki/Michael_E._Porter) ab, der die Methode entwickelt. Erstmals 1980 wurde sie in seinem Buch "Competitive Strategy: Techniques for Analyzing Industries and Competitors" vorgestellt . Die Methode wurde zu einem wichtigen Instrument für Unternehmen, um die Wettbewerbsstruktur in ihrer Branche zu analysieren und fundierte strategische Entscheidungen zu treffen. Diese wird bis heute als Standardmethode für Marktanalysen eingesetzt.
+Porter stellte die fünf Kräfte 1979 in der Harvard Business Review im Artikel „How Competitive Forces Shape Strategy“ vor und baute sie 1980 in seinem Buch „Competitive Strategy“ aus. 2008 veröffentlichte er eine überarbeitete Fassung mit dem Titel „The Five Competitive Forces That Shape Strategy“, die viele Missverständnisse klarstellt.
 
-## Fünf Faktoren für die Marktattraktivität
+Seine Grundidee: Wettbewerb findet nicht nur zwischen den direkten Konkurrenten statt. Auch Kunden, Lieferanten, mögliche neue Anbieter und Ersatzprodukte kämpfen um den Gewinn einer Branche. Wie unterschiedlich das ausgeht, zeigt eine Auswertung in seinem Artikel von 2008: Die durchschnittliche Kapitalrendite von US-Branchen lag zwischen 1992 und 2006 bei 14,9 Prozent. Hersteller von Erfrischungsgetränken und Standardsoftware waren fast sechsmal so rentabel wie Fluggesellschaften.
 
-**Bedrohung durch neue Wettbewerber**: Die Bedrohung durch neue Wettbewerber hängt von den Markteintrittsbarrieren ab. Je höher die Markteintrittsbarrieren sind, desto geringer ist die Bedrohung durch neue Wettbewerber.
+## Die fünf Kräfte
 
-**Verhandlungsmacht der Kunden**: Die Verhandlungsmacht der Kunden beschreibt, wie stark die Kunden in der Lage sind, die Preisgestaltung und die Qualität der Produkte und Dienstleistungen eines Unternehmens zu beeinflussen.
+![Die fünf Kräfte nach Porter: Im Zentrum die Rivalität unter den bestehenden Anbietern, darum die Bedrohung durch neue Anbieter, die Verhandlungsmacht der Lieferanten, die Verhandlungsmacht der Kunden und die Bedrohung durch Ersatzprodukte, jeweils mit den Bedingungen, unter denen sie stark sind.](/wp-content/uploads/2026/12/porters-five-forces-modell.jpg)
 
-**Verhandlungsmacht der Lieferanten**: Die Verhandlungsmacht der Lieferanten beschreibt, wie stark die Lieferanten in der Lage sind, die Preisgestaltung und Qualität der von ihnen gelieferten Produkte oder Dienstleistungen zu beeinflussen.
+### 1. Rivalität unter den bestehenden Anbietern
 
-**Bedrohung durch Substitutionsprodukte**: Die Bedrohung durch Ersatzprodukte beschreibt, wie leicht Kunden auf andere Produkte ausweichen können, die den gleichen Zweck erfüllen.
+Die Rivalität zeigt sich in Preissenkungen, Werbeschlachten, neuen Produkten und besserem Service. Sie ist besonders stark, wenn es viele oder ähnlich große Wettbewerber gibt, die Branche langsam wächst und ein Ausstieg teuer ist. Am gefährlichsten ist ein Wettbewerb über den Preis. Er droht vor allem, wenn sich die Produkte kaum unterscheiden, die Fixkosten hoch sind oder die Ware verderblich ist, wie ein Hotelzimmer, das heute Nacht leer bleibt.
 
-**Wettbewerbsintensität**: Die Wettbewerbsintensität beschreibt, wie stark der Wettbewerb zwischen den vorhandenen Wettbewerbern in einem Markt ist.
+### 2. Bedrohung durch neue Anbieter
 
-## Analyse der Porter's Five Forces
+Neue Anbieter bringen zusätzliche Kapazität und wollen Marktanteile. Schon die bloße Möglichkeit, dass jemand einsteigt, zwingt die etablierten Anbieter, ihre Preise niedrig zu halten oder mehr zu investieren. Wie groß die Bedrohung ist, hängt von den Eintrittsbarrieren ab.
 
-Die Durchführung ist in der Regel ein mehrstufiger Prozess, der die folgenden Schritte umfasst:
+![Sieben Eintrittsbarrieren nach Porter: Skaleneffekte, Netzwerkeffekte, Wechselkosten, Kapitalbedarf, Vorteile der Etablierten, Zugang zum Vertrieb und staatliche Regeln, jeweils mit Erklärung und typischen Branchen.](/wp-content/uploads/2026/12/porters-five-forces-eintrittsbarrieren.jpg)
 
-1. **Identifizierung des relevanten Marktes**: Zunächst musst du den Markt identifizieren, den du analysieren möchtest. Der Markt kann auf verschiedene Weise definiert werden, z.B. nach geografischer Region, Kundensegment oder Produktkategorie.
-2. **Sammeln von Informationen**: Um eine gründliche Analyse durchzuführen, musst du Informationen über die fünf Kräfte sammeln, die die Wettbewerbsintensität in deinem Markt beeinflussen. Dazu kannst du Marktstudien, Branchenanalysen, Kundenumfragen oder Experteninterviews nutzen.
-3. **Bewertung der Kräfte**: Nachdem du die Informationen gesammelt hast, musst du jede der fünf Kräfte bewerten und ihre Auswirkungen auf Ihren Markt beurteilen. Hierbei solltest du die Einflussfaktoren, Stärken und Schwächen jeder Kraft analysieren und ihre relative Bedeutung bestimmen.
-4. **Berechnung des branchenspezifischen Wettbewerbs**: Anhand der Bewertung der fünf Kräfte kannst du die Wettbewerbsintensität in deinemMarkt bestimmen. Hierbei solltest du berücksichtigen, wie stark jede Kraft auf deine Branche wirkt und wie sich die Kräfte gegenseitig beeinflussen.
+Wie du Skaleneffekte gezielt nutzt, beschreibt der Artikel [Skaleneffekte](/skaleneffekte-wie-nutzt-du-sie-effizient/).
 
-## 
+### 3. Verhandlungsmacht der Lieferanten
 
-## Was musst du beachten?
+Starke Lieferanten verlangen höhere Preise, liefern schlechtere Qualität oder geben Kosten weiter. Ihre Macht wächst, wenn es nur wenige von ihnen gibt, ihr Angebot schwer zu ersetzen ist, ein Wechsel teuer wäre oder sie selbst in die Branche einsteigen könnten. Zu den Lieferanten zählen auch Arbeitskräfte: Gut organisierte Berufsgruppen wie Piloten haben in der Luftfahrt erhebliche Macht.
 
-Porter's Five Forces ist keine mathematische Formel, in die man bestimmte Werte eingibt und ein Ergebnis ausrechnet. Sie ist vielmehr ein Konzept zur Analyse und Bewertung der Wettbewerbsintensität und Attraktivität eines Marktes.
+### 4. Verhandlungsmacht der Kunden
 
-Beispielsweise kannst du deine Produktqualität verbessern, deine Preise senken oder die Kundenbindung erhöhen, um dich besser gegenüber deinen Wettbewerbern zu positionieren. Es ist wichtig zu beachten, dass das Ergebnis einer Porter's Five Forces-Analyse nicht absolut ist und von der Branche und dem Zeitpunkt abhängt, zu dem die Analyse durchgeführt wird.
+Mächtige Kunden drücken die Preise und verlangen mehr Leistung. Das gilt, wenn es nur wenige Kunden gibt, die große Mengen abnehmen, die Produkte standardisiert sind, der Wechsel zu einem anderen Anbieter wenig kostet oder Kunden das Produkt selbst herstellen könnten. Porter unterscheidet dabei Macht und Preisempfindlichkeit: Ein Kunde kann wenig Macht haben und trotzdem stark auf den Preis achten, etwa wenn das Produkt einen großen Teil seiner Kosten ausmacht.
 
-## Vorteile von Porter's Five Forces
+### 5. Bedrohung durch Ersatzprodukte
 
-1. Marktanalyse: Porter's Five Forces hilft Unternehmen dabei, die Wettbewerbsstruktur eines Marktes zu verstehen und eine umfassende Marktanalyse durchzuführen.
-2. Strategieentwicklung: Die Methode bietet Unternehmen eine klare Vorstellung davon, welche Strategien sie anwenden können, um im Wettbewerb erfolgreich zu sein. Unternehmen können ihre Strategien entsprechend anpassen.
-3. Risikobewertung: Porter's Five Forces hilft Unternehmen dabei, potenzielle Risiken und Herausforderungen auf dem Markt zu identifizieren.
-4. Wettbewerbsvorteile: Durch eine umfassende Analyse der Wettbewerbsstruktur eines Marktes kann ein Unternehmen seine Wettbewerbsvorteile ermitteln und nutzen.
-5. Entscheidungsfindung: Porter's Five Forces hilft Unternehmen, fundierte Entscheidungen zu treffen, die auf umfassenden Marktanalysen basieren.
+Ersatzprodukte erfüllen denselben Zweck auf andere Weise. Für eine Fluggesellschaft sind das Bahn und Auto, für ein Fitnessstudio auch eine App mit Trainingsplänen. Porter betont, dass Ersatzprodukte den Preis nach oben begrenzen. Sie sind leicht zu übersehen, weil sie oft aus einer ganz anderen Branche kommen. Die Bedrohung ist hoch, wenn der Ersatz ein besseres Preis-Leistungs-Verhältnis bietet oder der Wechsel einfach ist.
 
-## Nachteile von Porter's Five Forces
+## Faktoren, keine Kräfte
 
-1. Einschränkungen: Porter's Five Forces berücksichtigt nicht alle Faktoren, die die Wettbewerbsstruktur eines Marktes beeinflussen können. Es ist wichtig, auch andere Faktoren wie politische, soziale und technologische Aspekte zu berücksichtigen.
-2. Komplexität: Porter's Five Forces erfordert eine umfassende Marktanalyse und kann daher sehr komplex sein.
-3. Fehlende Flexibilität: Die Methode ist nicht immer flexibel genug, um sich schnell verändernden Marktbedingungen anzupassen.
+In der überarbeiteten Fassung von 2008 stellt Porter klar, dass manche Größen keine eigene Kraft sind, sondern über die fünf Kräfte wirken:
 
-Kennst du schon die [7 Kräfte für dauerhafte Renditen](/7-kraefte-fuer-dauerhafte-renditen-und-die-unternehmensverteidigung/) und die Unternehmensverteidigung?
+- **Staat und Regulierung** wirken etwa über Eintrittsbarrieren oder Preisvorgaben.
+- **Technik und Innovation** verändern Kosten, Ersatzprodukte oder Wechselkosten.
+- **Das Wachstum einer Branche** sagt allein wenig über ihre Attraktivität. Schnelles Wachstum lockt oft neue Anbieter an.
+- **Ergänzende Produkte**, etwa Software für Computer, beeinflussen die Kräfte, sind aber keine sechste Kraft.
 
-Welche Strategie du aus der Analyse ableiten kannst, zeigt der Artikel [Porters Wettbewerbsstrategien](/porters-wettbewerbsstrategien/).
+Andere Autoren sehen das anders. Adam Brandenburger und Barry Nalebuff ergänzten 1996 im Buch „Co-opetition“ die Anbieter ergänzender Produkte als eigene Gruppe.
+
+## Ein Beispiel: Fitnessstudios in einer Großstadt
+
+Wie eine Analyse aussehen kann, zeigt eine beispielhafte Einschätzung. Die Bewertungen sind ausgedacht und sollen nur die Vorgehensweise zeigen.
+
+![Beispielhafte Einschätzung der fünf Kräfte für Fitnessstudios in einer Großstadt: Rivalität hoch, Ersatzprodukte und neue Anbieter eher hoch, Macht der Kunden mittel, Macht der Lieferanten eher gering. Daraus folgen Kundenbindung, eine Nische oder konsequente Kostenführerschaft.](/wp-content/uploads/2026/12/porters-five-forces-beispiel-fitnessstudios.jpg)
+
+Das Ergebnis zeigt ein Muster: Der Druck kommt vor allem von der Konkurrenz und von Alternativen außerhalb der Branche, kaum von den Lieferanten. Ein Studio gewinnt deshalb wenig, wenn es mit Geräteherstellern hart verhandelt. Mehr bringt es, Kunden durch Betreuung und Gemeinschaft zu binden, eine Nische zu besetzen oder konsequent der günstigste Anbieter zu werden. Welche dieser Richtungen passt, beschreibt der Artikel [Porters Wettbewerbsstrategien](/porters-wettbewerbsstrategien/).
+
+Zum Vergleich nennt Porter selbst die Luftfahrt als Branche, in der alle fünf Kräfte stark sind: harter Preiswettbewerb, wechselhafte Kunden, mächtige Lieferanten wie die Gewerkschaften der Piloten, ständig neue Anbieter und Ersatz durch Bahn und Auto.
+
+## In sechs Schritten zur eigenen Analyse
+
+1. **Branche abgrenzen.** Welche Produkte gehören dazu, welche Region? Porter rät, die Grenzen nach Produkten und Regionen zu ziehen, in denen sich die Kräfte ähnlich verhalten.
+2. **Beteiligte benennen.** Wer sind die Wettbewerber, Kunden, Lieferanten, möglichen neuen Anbieter und Ersatzprodukte?
+3. **Jede Kraft bewerten.** Nicht nur Stichpunkte sammeln, sondern begründen, warum eine Kraft stark oder schwach ist.
+4. **Die stärksten Kräfte finden.** Sie bestimmen die Rentabilität am meisten und verdienen die meiste Aufmerksamkeit.
+5. **Veränderungen abschätzen.** Wie entwickeln sich die Kräfte in den nächsten Jahren, etwa durch neue Technik oder Regulierung? Hilfreich ist dabei die [PESTEL-Analyse](/pestel-analyse/).
+6. **Strategie ableiten.** Wo kannst du dich vor den Kräften schützen, wo sie zu deinen Gunsten verändern? Die Ergebnisse fließen gut in eine [SWOT-Analyse](/swot-analyse-dein-werkzeug-zur-strategischen-unternehmensplanung/) ein.
+
+## Typische Fehler
+
+Porter selbst nennt in seinem Artikel von 2008 mehrere Fehler, die bei der Anwendung häufig passieren:
+
+- **Branche zu weit oder zu eng abgrenzen.** Dann passen die Ergebnisse auf keinen echten Markt.
+- **Listen statt Analyse.** Eine Aufzählung von Stichpunkten ersetzt nicht die Frage, wie stark eine Kraft wirklich ist.
+- **Alle Kräfte gleich behandeln.** Meist sind ein oder zwei Kräfte entscheidend.
+- **Ursache und Wirkung verwechseln.** Preisempfindliche Kunden sind eine Folge, die Ursache liegt etwa in ihrer Kostenstruktur.
+- **Nur den Ist-Zustand betrachten.** Entscheidend ist, wie sich die Kräfte verändern.
+- **Konjunktur mit Struktur verwechseln.** Ein schwaches Jahr sagt wenig über die Branche.
+- **Branchen als gut oder schlecht abstempeln.** Ziel der Analyse ist nicht ein Urteil, sondern zu verstehen, wo eine starke Position möglich ist.
+
+## Grenzen und Kritik
+
+- **Grenzen von Branchen verschwimmen.** Digitale Plattformen und Ökosysteme passen schwer in das Bild klar getrennter Branchen.
+- **Statische Sicht.** Die Analyse ist eine Momentaufnahme. In schnell wandelnden Märkten veraltet sie rasch.
+- **Fokus auf die Branche statt auf das Unternehmen.** Die fünf Kräfte erklären, warum Branchen unterschiedlich rentabel sind, aber nicht, warum ein einzelnes Unternehmen erfolgreicher ist als seine Nachbarn. Dafür braucht es den Blick auf die eigenen Stärken, etwa mit den [7 Powers nach Hamilton Helmer](/7-kraefte-fuer-dauerhafte-renditen-und-die-unternehmensverteidigung/).
+- **Kooperation fehlt.** Die Kräfte betonen den Kampf um den Gewinn. Partnerschaften mit Lieferanten oder Anbietern ergänzender Produkte kommen zu kurz.
+
+## Was ich davon halte
+
+Die Five Forces gehören für mich zu den wenigen Strategiemodellen, die nach über 45 Jahren kaum an Nutzen verloren haben. Ihr größter Wert liegt in der Blickerweiterung: Die meisten Unternehmen schauen nur auf ihre direkten Konkurrenten und übersehen, dass ein Ersatzprodukt aus einer anderen Branche oder ein mächtiger Kunde viel mehr Gewinn kostet.
+
+In der Praxis werden die Five Forces aber oft schlecht angewendet. Man füllt fünf Kästen mit Stichpunkten und ist fertig. Das ist genau das, wovor Porter selbst warnt. Wer das Modell ernst nimmt, sollte sich auf die ein oder zwei stärksten Kräfte konzentrieren und fragen, wie er sich vor ihnen schützen oder sie verändern kann. Für kleine Unternehmen ist das oft die Frage nach Kundenbindung und Ersatzprodukten, nicht nach der Verhandlungsmacht gegenüber Lieferanten.
+
+Weitere Methoden findest du in den Artikeln [Wettbewerbsanalyse](/wettbewerbsanalyse-strategien-methoden-und-beispiele/) und [BCG-Matrix](/bcg-matrix/) sowie im Handbuch-Kapitel [Strategie und Planung](/thema/strategie/).
+
+*Quellen: Michael E. Porter, „How Competitive Forces Shape Strategy“, Harvard Business Review, 1979; Michael E. Porter, „Competitive Strategy“, 1980; Michael E. Porter, [„The Five Competitive Forces That Shape Strategy“](https://public.dhe.ibm.com/software/data/sw-library/cognos/pdfs/articles/art_the_five_competitive_forces_that_shape_strategy.pdf), Harvard Business Review, Januar 2008; Adam M. Brandenburger und Barry J. Nalebuff, „Co-opetition“, 1996.*
