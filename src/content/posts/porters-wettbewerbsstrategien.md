@@ -24,7 +24,7 @@ Porters Modell beruht auf zwei Entscheidungen:
 
 ![Porters Strategiematrix: Kostenführerschaft und Differenzierung für den gesamten Markt, Kostenfokus und Differenzierungsfokus für ein Segment, mit Beispielen und Risiken. In der Mitte die Warnung vor dem Stuck in the middle.](/wp-content/uploads/2026/12/porter-wettbewerbsstrategien-matrix.jpg)
 
-Die dritte Strategie, der **Fokus**, teilt sich also in zwei Varianten: Kostenfokus und Differenzierungsfokus. In seinem Folgebuch „Competitive Advantage“ von 1985 hat Porter die Strategien weiter ausgearbeitet und mit der Wertkette ein Werkzeug vorgestellt, um die Quellen von Kosten- und Differenzierungsvorteilen im Unternehmen zu finden.
+Die dritte Strategie, der **Fokus**, teilt sich also in zwei Varianten: Kostenfokus und Differenzierungsfokus. In seinem Folgebuch „Competitive Advantage“ von 1985 hat Porter die Strategien weiter ausgearbeitet und mit der [Wertkette](/porters-wertkette/) ein Werkzeug vorgestellt, um die Quellen von Kosten- und Differenzierungsvorteilen im Unternehmen zu finden.
 
 ## Kostenführerschaft
 
