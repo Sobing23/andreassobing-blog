@@ -3,9 +3,9 @@ title: "SWOT-Analyse: Stärken, Schwächen, Chancen und Risiken und was daraus f
 seoTitle: "SWOT-Analyse: Anleitung, Beispiel und TOWS-Matrix"
 slug: "swot-analyse-dein-werkzeug-zur-strategischen-unternehmensplanung"
 date: 2023-09-28T13:00:09
-updated: 2026-12-03T16:50:00
-description: "Die SWOT-Analyse Schritt für Schritt: die vier Felder, Herkunft, Vorgehen mit Datenquellen, ein Beispiel mit einem Café, die TOWS-Matrix für Strategien, Leitfragen, Verbindung zu PESTEL und Five Forces sowie typische Fehler und Grenzen."
-image: "/wp-content/uploads/2023/09/board-4874749_6401.jpg"
+updated: 2026-12-06T10:00:00
+description: "Die SWOT-Analyse Schritt für Schritt: die vier Felder, die wirkliche Herkunft, woher die Punkte kommen, Chancen und Risiken gewichten, die TOWS-Matrix am Beispiel eines Cafés, Leitfragen, typische Fehler und Grenzen."
+image: "/wp-content/uploads/2026/12/swot-analyse-titelbild.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/84b13c74865247039357e462c508db20"
 tags:
@@ -30,16 +30,26 @@ Die wichtigste Unterscheidung ist die zwischen innen und außen. Stärken und Sc
 
 ## Woher die SWOT-Analyse kommt
 
-Die genaue Herkunft ist nicht eindeutig geklärt. Häufig wird sie dem amerikanischen Berater Albert Humphrey zugeschrieben, der in den 1960er Jahren am Stanford Research Institute an Methoden der Unternehmensplanung arbeitete. Ähnliche Gedanken finden sich zur gleichen Zeit in der Lehre der Harvard Business School. Sicher ist, dass sich das Werkzeug seit den 1960er Jahren weltweit verbreitet hat.
+Die Herkunft war lange umstritten. Oft liest man, der Berater Albert Humphrey habe die SWOT erfunden. Andere verweisen auf das Lehrbuch „Business Policy: Text and Cases“ von Edmund Learned, Roland Christensen, Kenneth Andrews und William Guth, das 1965 an der Harvard Business School erschien und die Unterscheidung zwischen inneren Stärken und Schwächen und äußeren Chancen und Risiken beschreibt.
+
+Die bisher gründlichste Untersuchung stammt von Richard Puyt, Finn Lie und Celeste Wilderom. Sie werteten Archive aus und befragten Zeitzeugen. Ihr Ergebnis, veröffentlicht 2023 in der Fachzeitschrift Long Range Planning: Der Ursprung liegt am Stanford Research Institute. Dort entwickelte eine Gruppe um Robert F. Stewart 1965 den Ansatz SOFT, eine Abkürzung für Satisfactory, Opportunity, Fault und Threat. Später wurde er in SWOT umbenannt. Die Herkunft aus Harvard bezeichnen die Autoren als akademische Legende.
 
 ## So gehst du vor
 
 1. **Ziel und Rahmen festlegen.** Für welches Unternehmen, welches Produkt oder welchen Markt? Eine SWOT für „alles“ bleibt allgemein.
 2. **Umfeld analysieren.** Für Chancen und Risiken helfen Werkzeuge wie die [PESTEL-Analyse](/pestel-analyse/) für politische, wirtschaftliche, gesellschaftliche, technologische, ökologische und rechtliche Entwicklungen sowie [Porters Five Forces](/porters-five-forces/) für die Wettbewerbskräfte.
-3. **Unternehmen analysieren.** Für Stärken und Schwächen: Kundenfeedback, Kennzahlen, Vergleich mit Wettbewerbern, Einschätzungen aus verschiedenen Abteilungen.
-4. **Punkte verdichten.** Pro Feld die drei bis fünf wichtigsten, konkret und überprüfbar formuliert.
+3. **Unternehmen analysieren.** Für Stärken und Schwächen: Kundenfeedback, Kennzahlen, Vergleich mit Wettbewerbern, Einschätzungen aus verschiedenen Abteilungen. Wo genau Kosten und Wert entstehen, zeigt die [Wertkette](/porters-wertkette/).
+4. **Punkte gewichten und verdichten.** Pro Feld die drei bis fünf wichtigsten, konkret und überprüfbar formuliert. Wie du gewichtest, steht weiter unten.
 5. **Strategien ableiten** mit der TOWS-Matrix.
 6. **Maßnahmen festlegen** mit Verantwortlichen und Terminen.
+
+## Woher die Punkte kommen
+
+Die meisten schwachen SWOT-Analysen entstehen, weil die Punkte aus dem Bauch kommen. Besser ist es, für jede Seite gezielt Material zu sammeln.
+
+![Woher die Punkte einer SWOT kommen: Stärken und Schwächen aus Wertkette, Kennzahlen, Kundenfeedback und Wettbewerbsvergleich, Chancen und Risiken aus PESTEL-Analyse, Five Forces, Markt- und Trendforschung und Kundenbefragung.](/wp-content/uploads/2026/12/swot-analyse-quellen.jpg)
+
+Wichtig dabei: Stärken und Schwächen sind immer relativ. Eine schnelle Lieferung ist keine Stärke, wenn alle Wettbewerber genauso schnell liefern.
 
 ## Leitfragen
 
@@ -53,8 +63,6 @@ Die genaue Herkunft ist nicht eindeutig geklärt. Häufig wird sie dem amerikani
 ## Von der Analyse zur Strategie: die TOWS-Matrix
 
 Eine SWOT-Analyse ist erst der Anfang. Der Ökonom Heinz Weihrich schlug 1982 vor, die vier Felder miteinander zu kombinieren. So entsteht die TOWS-Matrix mit vier Arten von Strategien:
-
-![SWOT und TOWS am Beispiel eines Cafés: Stärken, Schwächen, Chancen und Risiken mit den Strategien SO, WO, ST und WT](/wp-content/uploads/2026/12/swot-tows-matrix.jpg)
 
 | Strategie | Frage |
 | --- | --- |
@@ -72,7 +80,15 @@ Ein kleines Café in einer Innenstadt:
 - **Chancen:** wachsende Nachfrage nach Bio und fairem Handel, neue Bürogebäude in der Nähe
 - **Risiken:** viele Cafés im Umfeld, steigende Mieten
 
-Daraus abgeleitet: Bio-Kaffee aus eigener Röstung als Marke ausbauen und ein Kaffee-Abo für die neuen Büros anbieten (SO). Coffee to go mit Vorbestellung per App einführen, um trotz kleinem Raum mehr zu verkaufen (WO). Eine Stammkundenkarte und kleine Veranstaltungen, die Gäste binden, statt über den Preis zu konkurrieren (ST). Auf eine teure Vergrößerung verzichten und den Mietvertrag frühzeitig langfristig sichern (WT).
+Bevor daraus Strategien werden, lohnt sich ein Zwischenschritt: die Punkte gewichten. Sonst stehen eine kleine Unannehmlichkeit und eine existenzielle Bedrohung gleichrangig nebeneinander. Ein einfacher Vorschlag: Chancen und Risiken nach Auswirkung und Wahrscheinlichkeit bewerten, Stärken und Schwächen nach ihrer Bedeutung für Kunden und dem Abstand zum Wettbewerb.
+
+![Chancen und Risiken des Cafés gewichtet nach Auswirkung und Wahrscheinlichkeit: neue Bürogebäude 20 Punkte, viele Cafés und steigende Miete je 15, Bio-Nachfrage 12. Daneben die Regeln für die Gewichtung von Chancen und Risiken sowie von Stärken und Schwächen.](/wp-content/uploads/2026/12/swot-chancen-risiken-gewichten.jpg)
+
+Aus den wichtigsten Punkten entstehen mit der TOWS-Matrix vier Arten von Strategien:
+
+![TOWS-Matrix für das Café: SO Bio-Kaffee aus eigener Röstung als Marke und Kaffee-Abo für die Büros, WO Coffee to go mit Vorbestellung per App, ST Stammkundenkarte und Veranstaltungen statt Preiskampf, WT auf Vergrößerung verzichten und Mietvertrag langfristig sichern.](/wp-content/uploads/2026/12/swot-tows-matrix-cafe.jpg)
+
+Welche Richtung grundsätzlich passt, also eher günstig, eher besonders oder eine klare Nische, beschreibt der Artikel [Porters Wettbewerbsstrategien](/porters-wettbewerbsstrategien/).
 
 ## Typische Fehler
 
@@ -84,7 +100,7 @@ Daraus abgeleitet: Bio-Kaffee aus eigener Röstung als Marke ausbauen und ein Ka
 
 ## Grenzen
 
-Die SWOT-Analyse ordnet, bewertet aber nicht. Sie sagt nicht, welche Stärke wichtiger ist als eine andere, und sie gewichtet keine Risiken nach Wahrscheinlichkeit. Für Entscheidungen zwischen konkreten Wachstumsrichtungen hilft die [Ansoff-Matrix](/ansoff-matrix-strategisches-wachstum-einfach-erklaert/), für den Blick auf Wettbewerber die [Wettbewerbsanalyse](/wettbewerbsanalyse-strategien-methoden-und-beispiele/).
+Die SWOT-Analyse ordnet, bewertet aber nicht von selbst. Ohne Gewichtung sagt sie nicht, welche Stärke wichtiger ist als eine andere. Sie betrachtet ein Unternehmen als Ganzes und eignet sich deshalb schlecht, um ein Portfolio aus mehreren Produkten zu beurteilen. Dafür gibt es die [BCG-Matrix](/bcg-matrix/). Für Entscheidungen zwischen konkreten Wachstumsrichtungen hilft die [Ansoff-Matrix](/ansoff-matrix-strategisches-wachstum-einfach-erklaert/), für den Blick auf Wettbewerber die [Wettbewerbsanalyse](/wettbewerbsanalyse-strategien-methoden-und-beispiele/).
 
 ## Was ich davon halte
 
@@ -94,4 +110,4 @@ Deshalb würde ich eine SWOT nie ohne den zweiten Schritt machen. Die TOWS-Matri
 
 Weitere Artikel findest du im Handbuch-Kapitel [Strategie](/thema/strategie/).
 
-*Quellen: Heinz Weihrich, „The TOWS Matrix: A Tool for Situational Analysis“, Long Range Planning, 1982; [British Library: What is SWOT analysis?](https://www.bl.uk/business-and-ip-centre/articles/what-is-swot-analysis)*
+*Quellen: Heinz Weihrich, „The TOWS Matrix: A Tool for Situational Analysis“, Long Range Planning, 1982; Richard W. Puyt, Finn Birger Lie und Celeste P. M. Wilderom, [„The origins of SWOT analysis“](https://research.utwente.nl/en/publications/the-origins-of-swot-analysis/), Long Range Planning, 2023; Edmund P. Learned, C. Roland Christensen, Kenneth R. Andrews und William D. Guth, „Business Policy: Text and Cases“, 1965; [British Library: What is SWOT analysis?](https://www.bl.uk/business-and-ip-centre/articles/what-is-swot-analysis)*
