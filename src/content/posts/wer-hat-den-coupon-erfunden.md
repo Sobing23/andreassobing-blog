@@ -15,6 +15,8 @@ tags:
 
 Ein Rabattcode an der Kasse wirkt wie eine Kleinigkeit. Dahinter steht eine Idee, die rund 140 Jahre alt ist und heute Milliarden bewegt. Sie beginnt in einer Apotheke in Atlanta mit einem Zettel für ein kostenloses Glas **Coca-Cola** und führt bis zu einer Browser-Erweiterung, für die PayPal rund vier Milliarden Dollar bezahlt hat. Dieser Artikel erzählt die Geschichte des Coupons und erklärt, warum er als Marketinginstrument so gut funktioniert.
 
+<div class="video" data-provider="youtube" data-id="PJDixCs_5rg"></div>
+
 ## Ein Apotheker und ein Getränk ohne Kunden
 
 Am Anfang steht John Stith Pemberton, Apotheker und im amerikanischen Bürgerkrieg Offizier der Südstaaten. Im April 1865 wird er bei der Schlacht von Columbus in Georgia durch einen Säbel verwundet. Gegen die Schmerzen bekommt er Morphium und wird davon abhängig.
