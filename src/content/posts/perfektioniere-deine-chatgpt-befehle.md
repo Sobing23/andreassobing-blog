@@ -1,53 +1,79 @@
 ---
-title: "Perfektioniere deine ChatGPT Befehle"
+title: "Bessere ChatGPT-Prompts: Rolle, Ziel, Kontext und Grenzen mit Beispielen"
+seoTitle: "Bessere ChatGPT-Prompts: 4 Bausteine mit Beispielen"
 slug: "perfektioniere-deine-chatgpt-befehle"
 date: 2023-05-26T10:31:02
-updated: 2026-10-10T12:00:00
-description: "Sehr gute ChatGPT Befehle bestehen aus vier Komponenten. Wenn du diese vier richtig einsetzt, kannst du das Potenzial voll ausschöpfen."
+updated: 2026-12-10T13:00:00
+description: "Wie du bessere Prompts für ChatGPT und andere KI-Assistenten schreibst: die vier Bausteine Rolle, Ziel, Kontext und Einschränkungen, ein Vorher-nachher-Beispiel, wie du im Gespräch nachschärfst, Vorlagen speicherst und welche Fehler am häufigsten passieren."
 image: "/wp-content/uploads/2023/05/ai-generated-7963061_6401.jpg"
 category: "ki-tools"
 vgwort: "https://vg05.met.vgwort.de/na/146f90b0d8414a79b680380dc7b4632a"
+tags:
+  - "ChatGPT"
+  - "Prompts"
+  - "KI im Marketing"
 wpId: 4589
 ---
 
-Ein guter Befehl an ChatGPT besteht aus vier essentiellen Komponenten. Wenn du diese vier Komponenten richtig einsetzt, kannst du das Potenzial von ChatGPT voll ausschöpfen. Egal, ob du gerade anfängst oder deine Fähigkeiten verbessern möchtest, diese vier Komponenten werden dir helfen.
-
-Heute möchte ich dir zeigen, wie du die Leistungsfähigkeit von ChatGPT voll ausschöpfen kannst. Es geht darum, wie man die perfekten Befehle formuliert. Lass uns gemeinsam in die faszinierende Welt der KI eintauchen.
+Ein Prompt ist die Anweisung, die du einem KI-Assistenten wie ChatGPT gibst. Je klarer sie ist, desto brauchbarer das Ergebnis. Die Modelle sind in den letzten Jahren deutlich besser darin geworden, auch knappe Anfragen zu verstehen. Trotzdem gilt: Was die KI nicht weiß, kann sie nicht berücksichtigen. Ein gutes Gerüst dafür sind vier Bausteine.
 
 <div class="video" data-provider="youtube" data-id="uOj1xfvb3uU"></div>
 
-Die erste Komponente ist die Rolle von ChatGPT. Du kannst ChatGPT eine Rolle zuweisen, zum Beispiel "Du bist ein Finanzanalyst" oder "Du bist ein Content Creator". Diese Rolle definiert, wie ChatGPT auf deine Befehle reagiert.
+## Die vier Bausteine
 
-Die zweite Komponente ist das Ziel. Was soll ChatGPT in seiner Rolle tun? Soll er einen Blogbeitrag schreiben, einen Text zusammenfassen oder ein Rezept erstellen? Definiere klar, was du von ChatGPT erwartest.
+![Die vier Bausteine eines guten Prompts: Rolle (aus welcher Sicht soll die KI antworten?), Ziel (was soll am Ende herauskommen?), Kontext (welche Informationen braucht sie dafür?) und Einschränkungen (Länge, Ton, Format, was vermieden werden soll).](/wp-content/uploads/2026/12/prompt-vier-bausteine.jpg)
 
-Die dritte Komponente ist der Kontext. Hier kannst du zusätzliche Informationen geben, die ChatGPT benötigt, um deinen Befehl auszuführen. Zum Beispiel könntest du sagen: "Schreibe einen Blogbeitrag über die Geschichte von Alexandria".
+**Rolle.** Aus welcher Sicht soll die KI antworten? „Du bist eine erfahrene Social-Media-Managerin für B2B-Software“ führt zu anderen Texten als „Du bist Werbetexter für eine Jugendmarke“. Die Rolle ist der am wenigsten wichtige Baustein, hilft aber, Ton und Fachsprache zu treffen.
 
-Die vierte und letzte Komponente sind die Einschränkungen. Hier kannst du spezifische Anforderungen oder Einschränkungen für die Aufgabe festlegen. Zum Beispiel könntest du sagen: "Der Blogbeitrag sollte nicht länger als 500 Wörter sein" oder "Verwende keine Fachbegriffe".
+**Ziel.** Was soll am Ende herauskommen? Ein Blogartikel, fünf Betreffzeilen, eine Zusammenfassung, eine Tabelle? Je konkreter, desto besser.
 
-Mit diesen vier Komponenten kannst du effektive Befehle in ChatGPT formulieren. Aber denke daran, dass Übung den Meister macht. Je mehr du mit ChatGPT arbeitest, desto besser wirst du darin, die perfekten Befehle zu formulieren.
+**Kontext.** Welche Informationen braucht die KI? Zielgruppe, Anlass, Produkt, Vorgeschichte, Beispiele. Das ist der wichtigste Baustein und der, der am häufigsten fehlt.
 
-Ich hoffe, dieser Leitfaden hilft dir dabei, das Potenzial von ChatGPT voll auszuschöpfen. Viel Erfolg bei deinen nächsten Befehlen.
+**Einschränkungen.** Länge, Ton, Format und was vermieden werden soll. „Höchstens 600 Zeichen, keine Emojis, keine Superlative.“
 
-In diesem [Artikel](/chatgpt-worauf-muss-man-bei-prompts-achten/) kannst du  ebenfalls etwas über ChatGPT Befehle lernen.
+## Ein Beispiel: vorher und nachher
 
-## Ergänzung Oktober 2026
+**Vorher:**
 
-So sieht ein Prompt aus, der alle vier Komponenten nutzt:
+> Schreib LinkedIn-Posts für unser Webinar.
 
-„Du bist eine erfahrene Social-Media-Managerin für B2B-Software (Rolle). Erstelle fünf LinkedIn-Beiträge, die unser neues Webinar bewerben (Ziel). Das Webinar richtet sich an Personalleitungen in mittelständischen Unternehmen und zeigt, wie sie Bewerbungsprozesse verkürzen. Es findet online statt und dauert 45 Minuten (Kontext). Jeder Beitrag hat höchstens 600 Zeichen, beginnt mit einer Frage und endet mit dem Anmeldelink. Keine Emojis, keine Superlative (Einschränkungen).“
+**Nachher:**
 
-Schritt für Schritt zu besseren Prompts:
+> Du bist eine erfahrene Social-Media-Managerin für B2B-Software. Erstelle fünf LinkedIn-Beiträge, die unser neues Webinar bewerben. Das Webinar richtet sich an Personalleitungen in mittelständischen Unternehmen und zeigt, wie sie Bewerbungsprozesse verkürzen. Es findet online statt und dauert 45 Minuten. Jeder Beitrag hat höchstens 600 Zeichen, beginnt mit einer Frage und endet mit dem Anmeldelink. Keine Emojis, keine Superlative.
 
-1. Schreib den ersten Prompt mit allen vier Komponenten.
-2. Prüfe das Ergebnis. Was fehlt, was stimmt nicht?
-3. Ergänze gezielt. Statt neu anzufangen, gibst du Korrekturen im selben Chat, etwa „Kürzer, und nenne in jedem Beitrag einen konkreten Nutzen“.
-4. Speichere gute Prompts als Vorlage. So musst du Rolle, Kontext und Einschränkungen nicht jedes Mal neu formulieren.
+Das erste Ergebnis wird austauschbar sein. Das zweite kann man nach kleinen Korrekturen verwenden.
 
-Typische Fehler:
+## Im Gespräch nachschärfen
 
-- Der Kontext fehlt. Ohne Zielgruppe und Anlass bekommst du allgemeine Texte.
-- Widersprüchliche Einschränkungen. „Ausführlich, aber höchstens 50 Wörter“ führt zu unklaren Ergebnissen.
-- Zu viele Aufgaben in einem Prompt. Teile große Aufgaben in Schritte, etwa erst die Gliederung, dann die Texte.
-- Ergebnisse ungeprüft übernehmen. Prüfe Fakten, Zahlen und Termine immer selbst.
+Ein Prompt muss nicht beim ersten Mal perfekt sein. Oft ist es schneller, ein Ergebnis zu verbessern, als den perfekten Prompt zu suchen.
 
-Die vier Komponenten sind ein Gerüst, keine starre Formel. Bei einfachen Fragen reichen oft Ziel und Kontext.
+1. **Ersten Prompt mit allen vier Bausteinen schreiben.**
+2. **Ergebnis prüfen.** Was fehlt, was stimmt nicht, was klingt falsch?
+3. **Gezielt korrigieren.** Im selben Chat: „Kürzer, und nenne in jedem Beitrag einen konkreten Nutzen.“
+4. **Gute Prompts speichern.** In einer Notiz, in den Einstellungen für eigene Anweisungen oder in einem Projekt in ChatGPT, damit du Rolle und Kontext nicht jedes Mal neu schreibst.
+
+## Hilfreiche Zusätze
+
+- **Beispiele geben.** Ein Beispieltext im gewünschten Stil wirkt oft stärker als jede Beschreibung.
+- **Nachfragen erlauben.** „Stell mir zuerst die Fragen, die du brauchst, bevor du schreibst.“
+- **In Schritten arbeiten.** Erst die Gliederung, dann die Abschnitte.
+- **Das Format vorgeben.** „Als Tabelle mit den Spalten Thema, Zielgruppe, Kanal.“
+- **Quellen verlangen,** wenn die KI im Web sucht, und die Quellen dann selbst öffnen.
+
+## Typische Fehler
+
+- **Kein Kontext.** Ohne Zielgruppe und Anlass entstehen allgemeine Texte.
+- **Widersprüche.** „Ausführlich, aber höchstens 50 Wörter.“
+- **Zu viel auf einmal.** Eine Kampagne mit Strategie, Texten, Bildern und Zeitplan in einem Prompt. Besser in Schritten.
+- **Ergebnisse ungeprüft übernehmen.** KI-Modelle können Fakten, Zahlen und Quellen erfinden. Alles, was veröffentlicht wird, gehört geprüft.
+- **Vertrauliche Daten eingeben.** Kundendaten und Interna haben in privaten Konten nichts zu suchen. Mehr dazu im Artikel [ChatGPT sicher nutzen](/sicherheit-bei-der-nutzung-von-chatgpt-was-du-wissen-solltest/).
+
+## Was ich davon halte
+
+Prompt-Formeln werden oft überschätzt. Es gibt keinen Zauberbefehl, der aus einer KI einen perfekten Texter macht. Der eigentliche Hebel ist der Kontext: Wer der KI sagt, für wen, wozu und mit welchen Informationen sie schreiben soll, bekommt bessere Ergebnisse als mit jeder Formel.
+
+Die vier Bausteine sind trotzdem nützlich, gerade am Anfang. Sie sind eine Checkliste, die verhindert, dass man das Wichtigste vergisst. Bei einfachen Fragen reichen oft Ziel und Kontext. Weitere Ansätze findest du im Artikel [Worauf man bei Prompts achten muss](/chatgpt-worauf-muss-man-bei-prompts-achten/) und in der [Strategie für Prompt Engineering](/strategie-prompt-engineering-fuer-marketer/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [KI im Marketing](/thema/ki/).
+
+*Quellen: OpenAI, [Prompt engineering best practices for ChatGPT](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt); Anthropic, [Prompt engineering overview](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview).*

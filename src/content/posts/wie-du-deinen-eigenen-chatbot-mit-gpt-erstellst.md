@@ -1,47 +1,69 @@
 ---
-title: "Wie du deinen eigenen Chatbot mit GPT erstellst"
+title: "Eigenen KI-Assistenten erstellen: Was nach dem Ende der Custom GPTs kommt"
+seoTitle: "Eigener KI-Assistent: Custom GPTs, Plugins, Chatbots"
 slug: "wie-du-deinen-eigenen-chatbot-mit-gpt-erstellst"
 date: 2023-11-14T15:00:42
-updated: 2023-11-14T16:30:08
-description: "Wie du deinen eigenen Chatbot mit GPT erstellst: Hast Du schon einmal davon geträumt, Deinen eigenen Chatbot zu erstellen?"
+updated: 2026-12-10T13:00:00
+description: "OpenAI stellt die Custom GPTs am 11. Dezember 2026 ein und ersetzt sie durch Plugins aus Skills, Referenzdateien und Apps. Was das bedeutet, wie du einen eigenen Assistenten heute baust, wann ein Chatbot für die Website die bessere Wahl ist und worauf du achten solltest."
 image: "/wp-content/uploads/2023/11/Design-ohne-Titel11.png"
 category: "ki-tools"
 vgwort: "https://vg08.met.vgwort.de/na/180f339aef2641d28d7a2c408d837979"
+tags:
+  - "ChatGPT"
+  - "Chatbot"
+  - "KI-Assistent"
 wpId: 5772
 ---
 
-Wie du deinen eigenen Chatbot mit GPT erstellst: Hast Du schon einmal davon geträumt, Deinen eigenen Chatbot zu erstellen, aber gedacht, dass es zu kompliziert oder technisch anspruchsvoll ist? Nun, ich habe gute Nachrichten für Dich. Dank der fortschrittlichen GPT-Technologie ist es jetzt einfacher denn je, einen personalisierten Chatbot zu entwickeln, der genau auf Deine Bedürfnisse zugeschnitten ist. In diesem Artikel zeige ich Dir, wie Du mit ein paar einfachen Schritten Deinen eigenen Chatbot erstellen und anpassen kannst.
+Seit November 2023 konnten zahlende Nutzer in ChatGPT eigene Assistenten bauen, die Custom GPTs: eine feste Anleitung, ein paar hochgeladene Dateien und bei Bedarf Verbindungen zu anderen Diensten. Damit war es ohne Programmierung möglich, etwa einen Assistenten für Social-Media-Texte im Stil der eigenen Marke oder für Antworten auf typische Kundenfragen zu bauen.
 
-## Schritt 1: Die Grundlagen Verstehen
-
-Bevor Du beginnst, ist es wichtig, die Grundlagen zu verstehen. GPT, oder Generative Pre-trained Transformer, ist eine Art von KI, die darauf trainiert ist, menschenähnliche Texte zu generieren. Diese Technologie kann für eine Vielzahl von Anwendungen genutzt werden, von der Beantwortung einfacher Fragen bis hin zur Erstellung komplexer Inhalte.
-
-## Video: Wie du deinen eigenen Chatbot mit GPT erstellst
+Diese Zeit geht zu Ende. OpenAI hat im September 2026 angekündigt, die Custom GPTs einzustellen. Der reguläre Termin ist der 11. Dezember 2026. Für bestimmte Unternehmenskonten gilt eine Verlängerung bis Ende Februar 2027. In privaten Konten, also Free, Go, Plus und Pro, lassen sich schon jetzt keine neuen GPTs mehr erstellen.
 
 <div class="video" data-provider="youtube" data-id="QgB7waToTJ8"></div>
 
-## Schritt 2: Deinen Chatbot Erstellen
+Das Video oben zeigt noch den Weg über den GPT-Builder. Das Prinzip dahinter gilt weiter, die Werkzeuge haben sich geändert.
 
-Der erste Schritt zur Erstellung Deines Chatbots ist der Zugang zur GPT-Technologie. Es gibt verschiedene Plattformen, die diese Technologie anbieten, und viele von ihnen sind benutzerfreundlich und erfordern keine fortgeschrittenen Programmierkenntnisse. Du kannst beispielsweise mit einer Plattform wie ChatGPT beginnen, die eine intuitive Benutzeroberfläche bietet.
+## Was an die Stelle der GPTs tritt
 
-## Schritt 3: Deinen Chatbot Personalisieren
+![Aus Custom GPT wird Plugin: Die Anleitung wird zum Skill, hochgeladene Wissensdateien werden zu Referenzdateien, verbundene Dienste werden zu Apps. Eigene Actions müssen neu gebaut werden. Plugins starten privat und lassen sich in Business- und Enterprise-Arbeitsbereichen teilen.](/wp-content/uploads/2026/12/gpt-zu-plugin.jpg)
 
-Sobald Du Zugang hast, ist es Zeit, Deinen Chatbot zu personalisieren. Du kannst entscheiden, welche Art von Informationen oder Diensten Dein Chatbot anbieten soll. Möchtest Du, dass er Fragen zu einem bestimmten Thema beantwortet? Oder soll er als interaktiver Guide für Deine Website dienen? Die Möglichkeiten sind endlos.
+An die Stelle der GPTs treten in ChatGPT sogenannte Plugins. Sie bestehen aus drei Teilen:
 
-## Schritt 4: Quellen und Informationen Hinzufügen
+- **Skills:** wiederverwendbare Anleitungen, also das, was beim GPT die Instructions waren
+- **Referenzdateien:** Dokumente, auf die der Assistent zurückgreift
+- **Apps:** Verbindungen zu anderen Diensten, etwa zu Kalender, Dokumenten oder eigenen Systemen
 
-Ein wichtiger Aspekt bei der Erstellung eines Chatbots ist die Auswahl und Integration von Informationsquellen. Du kannst Deinen Bot so konfigurieren, dass er Informationen von spezifischen Websites oder Datenbanken nutzt. Dies ist besonders nützlich, wenn Du möchtest, dass Dein Chatbot aktuelle und genaue Informationen liefert.
+OpenAI bietet ein Werkzeug an, das bestehende GPTs in Plugins umwandelt. Anleitung, Dateien und verbundene Apps werden übernommen. Eigene Actions, also selbst gebaute Schnittstellen, müssen neu eingerichtet werden. Ein umgewandeltes Plugin startet privat und nutzt das aktuelle Modell von ChatGPT, nicht das, das im GPT eingestellt war. OpenAI empfiehlt deshalb, die Antworten nach der Umwandlung neu zu testen.
 
-## Schritt 5: Testen und Anpassen
+Wichtig ist, dass Plugins nicht wie der frühere GPT Store für alle öffentlich sind. Sie lassen sich in Business- und Enterprise-Arbeitsbereichen mit Kollegen teilen. Eine öffentliche Veröffentlichung braucht eine eigene Prüfung durch OpenAI.
 
-Nachdem Du Deinen Chatbot eingerichtet hast, ist es wichtig, ihn zu testen und anzupassen. Probiere verschiedene Szenarien aus und sieh, wie Dein Bot reagiert. Du kannst Anpassungen vornehmen, um sicherzustellen, dass die Antworten und Interaktionen so sind, wie Du es Dir vorstellst.
+## So baust du heute einen eigenen Assistenten
 
-## Schritt 6: Deinen Chatbot Veröffentlichen
+Die Arbeit vor dem Werkzeug ist dieselbe geblieben und entscheidet über die Qualität:
 
-Sobald Du mit Deinem Chatbot zufrieden bist, ist es Zeit, ihn zu veröffentlichen. Du kannst ihn auf Deiner Website einbinden oder über soziale Medien teilen. Dies ist eine großartige Möglichkeit, Dein Publikum zu engagieren und einen Mehrwert für Deine Community zu schaffen.
+1. **Eine Aufgabe wählen.** Ein Assistent für Produkttexte, einer für Antworten auf Bewerberfragen. Ein Assistent für alles wird mittelmäßig.
+2. **Die Anleitung schreiben.** Wer ist die Zielgruppe, welcher Ton, welches Format, was darf der Assistent nicht? Ein guter Anfang sind die Bausteine aus dem Artikel über [bessere Prompts](/perfektioniere-deine-chatgpt-befehle/).
+3. **Wissen beilegen.** Produktdaten, Styleguide, Beispieltexte, häufige Fragen. Nur Dokumente, die aktuell und für diesen Zweck freigegeben sind.
+4. **Testen.** Zehn typische Anfragen und fünf schwierige. Wo erfindet der Assistent etwas, wo fehlt Wissen?
+5. **Pflegen.** Eine Person ist verantwortlich, Anleitung und Dateien aktuell zu halten.
 
-## Fazit
+Technisch legst du ein Plugin in ChatGPT im Bereich Plugins an. Welche Funktionen dir zur Verfügung stehen, hängt von Tarif und Arbeitsbereich ab.
 
-Die Erstellung eines eigenen Chatbots mit GPT-Technologie ist eine spannende Möglichkeit, die neuesten Fortschritte im Bereich der künstlichen Intelligenz zu nutzen. Ob Du ein Unternehmen führst, eine Community leitest oder einfach nur an Technologie interessiert bist, ein personalisierter Chatbot kann eine wertvolle Ergänzung sein. Mit den oben genannten Schritten kannst Du Deinen eigenen Chatbot erstellen und die Vorteile dieser erstaunlichen Technologie nutzen.
+## Wann ein Chatbot auf der Website die bessere Wahl ist
 
-Sieh dir auch an wie du mit [ChatGPT deine GoogleAds optimieren](/google-ads-optimieren-mit-chatgpt/) kannst.
+Ein Plugin in ChatGPT hilft dir und deinem Team. Wenn Kunden auf deiner Website Fragen stellen sollen, ist das der falsche Ort. Dafür gibt es zwei Wege:
+
+- **Kundenservice-Software mit KI.** Anbieter von Helpdesk- und Chat-Systemen bieten inzwischen KI-Agenten, die aus dem eigenen Hilfe-Center antworten und an Menschen übergeben, wenn sie nicht weiterwissen.
+- **Eigene Lösung über eine Schnittstelle.** Mit den Schnittstellen von OpenAI oder anderen Anbietern lässt sich ein eigener Chatbot bauen. Das braucht Entwicklung, Betrieb und eine saubere Datenschutzprüfung.
+
+Mehr dazu im Artikel über [KI im Unternehmen: Chat, Automatisierung und Agenten](/ki-im-unternehmen-chat-automatisierung-agenten/).
+
+## Was ich davon halte
+
+Die Einstellung der GPTs ist für viele ärgerlich, die sich Assistenten aufgebaut haben, und sie zeigt ein grundsätzliches Risiko: Wer seine Abläufe auf eine Plattform baut, hängt von deren Entscheidungen ab. Ich würde deshalb Anleitungen, Beispieltexte und Wissensdateien immer auch außerhalb von ChatGPT aufbewahren. Dann ist ein Umzug in ein neues Format oder zu einem anderen Anbieter eine Sache von Stunden.
+
+Inhaltlich halte ich den Schritt für nachvollziehbar. Skills, Dateien und Apps sind flexibler als die starren GPTs und lassen sich auch in anderen Werkzeugen von OpenAI nutzen. Für kleine Unternehmen ohne Business-Tarif bleibt aber offen, wie bequem das Teilen von Assistenten künftig ist.
+
+Weitere Artikel findest du im Handbuch-Kapitel [KI im Marketing](/thema/ki/).
+
+*Quellen: OpenAI Help Center, [Creating a GPT](https://help.openai.com/en/articles/8554397-creating-a-custom-gpt), Stand Dezember 2026; Chatthing, [Custom GPTs retire 11 December 2026](https://chatthing.ai/blog/custom-gpts-retiring); SiteSpeakAI, [Custom GPTs retire December 11: how to migrate to plugins](https://sitespeak.ai/blog/custom-gpt-retirement-plugin-migration).*

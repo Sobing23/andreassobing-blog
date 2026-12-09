@@ -1,39 +1,75 @@
 ---
-title: "So nutzt du ChatGPT"
+title: "So nutzt du ChatGPT: Anleitung für Einsteiger mit Funktionen und Tarifen"
+seoTitle: "So nutzt du ChatGPT: Anleitung für Einsteiger"
 slug: "so-nutzt-du-chatgpt"
 date: 2023-05-03T08:16:58
-updated: 2026-10-10T12:00:00
-description: "ChatGPT ist ein künstlicher Intelligenz-basierter Chatbot, der mit Hilfe von GPT-Modellen Antworten auf Fragen und Anfragen generieren kann."
+updated: 2026-12-10T13:00:00
+description: "ChatGPT einfach erklärt: wie du startest, mit und ohne Konto, die wichtigsten Funktionen von Websuche über Dateien und Bilder bis Projekte und Plugins, die Tarife im Überblick, fünf typische Aufgaben aus dem Marketing und was du nicht eingeben solltest."
 image: "/wp-content/uploads/2023/05/ai-generated-g49da403ba_6401.png"
 category: "ki-tools"
 vgwort: "https://vg06.met.vgwort.de/na/626cbc042d1742ce9e092d50e718ad20"
 tags:
   - "ChatGPT"
+  - "KI-Tools"
+  - "Einsteiger"
 wpId: 4504
 ---
 
-Du suchst nach einer Möglichkeit, um deine Produktivität zu steigern und deine Aufgaben schneller zu erledigen? Dann könnte ChatGPT die Lösung für dich sein. ChatGPT ist ein künstlicher Intelligenz-basierter Chatbot, der mit Hilfe von GPT-Modellen Antworten auf Fragen und Anfragen generieren kann.
-
-Das Beste daran? Du musst kein Experte in der künstlichen Intelligenz sein, um ChatGPT zu nutzen. Nach der Anmeldung auf chatgpt.com kannst du ganz einfach eine neue Unterhaltung starten, indem du auf "New Chat" klickst. Dort kannst du dann eine Frage oder Anfrage eingeben, auf die ChatGPT eine Antwort generieren wird.
+ChatGPT ist ein KI-Assistent von OpenAI, mit dem du dich in normaler Sprache unterhalten kannst. Du stellst eine Frage oder gibst eine Aufgabe, und ChatGPT antwortet mit Text, Tabellen, Bildern oder Dateien. Seit dem Start Ende 2022 hat sich der Funktionsumfang stark erweitert. Dieser Artikel zeigt den Stand von Dezember 2026 und wie du ohne Vorwissen anfängst.
 
 <div class="video" data-provider="youtube" data-id="YV9HBUYG4d0"></div>
 
-ChatGPT bietet verschiedene GPT-Modelle an, aus denen du wählen kannst, um die passende Antwort auf deine Fragen zu erhalten. Du kannst auch die Antwort regenerieren lassen, wenn du mit dem Ergebnis nicht zufrieden bist.
+Das Video zeigt die Oberfläche von 2023. Das Prinzip ist gleich geblieben, die Adresse ist heute chatgpt.com, und es gibt deutlich mehr Funktionen.
 
-Neben der Beantwortung von Fragen bietet ChatGPT auch die Möglichkeit, den Chat zu speichern, zu bewerten oder zu löschen. Und falls du Hilfe benötigst, steht dir ein Kundensupport zur Verfügung, der dir bei Abrechnungsproblemen oder anderen Fragen zur Verfügung steht.
+## So startest du
 
-Für Unternehmen bietet ChatGPT auch die Möglichkeit, den Kundensupport zu automatisieren und Kundenfragen in Echtzeit zu beantworten. So kannst du dich auf andere Aufgaben konzentrieren und dennoch den Kunden ein nahtloses Erlebnis bieten.
+1. **chatgpt.com aufrufen** oder die App für Smartphone oder Computer installieren.
+2. **Mit oder ohne Konto.** Seit April 2024 lässt sich ChatGPT auch ohne Anmeldung nutzen, mit eingeschränkten Funktionen. Mit einem kostenlosen Konto bleiben deine Unterhaltungen gespeichert.
+3. **Eine Aufgabe eintippen** und abschicken. Für bessere Ergebnisse gib Kontext mit: für wen, wozu, in welchem Format. Wie das geht, steht im Artikel über [bessere Prompts](/perfektioniere-deine-chatgpt-befehle/).
+4. **Nachfragen und korrigieren.** Das Gespräch ist der Kern: „Kürzer“, „als Tabelle“, „für Einsteiger erklären“.
 
-ChatGPT Plus bietet noch mehr Funktionen wie einen Dunkelmodus, Einstellungen und Abonnementverwaltung. Der Preis für ChatGPT Plus beträgt nur $20 pro Monat, was im Vergleich zu anderen künstlichen Intelligenz-basierten Lösungen ein unschlagbares Angebot ist.
+## Die wichtigsten Funktionen
 
-- Das Video ist ein Tutorial, wie man ChatGPT nach der Anmeldung auf [Chat.OpenAi.com](https://chat.openai.com/) benutzt.
-- Nach der Anmeldung kann man auf "New Chat" klicken, um eine neue Unterhaltung mit einem leeren Raum zu beginnen.
-- Der Benutzer kann ein GPT-Modell auswählen und eine Frage/eine Anfrage eingeben, auf die das Modell eine Antwort generieren wird.
-- Der Benutzer kann die Antwort regenerieren, falls sie unzufrieden damit sind, den Chat speichern, bewerten oder löschen.
-- Weitere Funktionen sind ein Dunkelmodus, Einstellungen, Abonnementverwaltung und Hilfe bei Abrechnungsproblemen. ChatGPT Plus kostet $20 pro Monat.
+![Die wichtigsten Funktionen von ChatGPT im Überblick: Websuche mit Quellen, Dateien und Fotos hochladen, Bilder erzeugen und bearbeiten, Sprachmodus, Projekte für zusammengehörige Unterhaltungen, Erinnerung und Personalisierung sowie Plugins mit Skills und verbundenen Apps.](/wp-content/uploads/2026/12/chatgpt-funktionen.jpg)
 
-Kennst du [7 Möglichkeiten wie du ChatGPT4 kostenlos](/7-moeglichkeiten-chatgpt-4-gratis-nutzen/) nutzen kannst?
+- **Websuche:** ChatGPT kann im Internet nach aktuellen Informationen suchen und Quellen nennen.
+- **Dateien und Fotos:** PDFs, Tabellen, Präsentationen oder Fotos hochladen und dazu Fragen stellen.
+- **Bilder:** Bilder erzeugen und bearbeiten, mehr dazu im Artikel [Bilder mit KI erstellen](/dall-e3-bietet-kostenlose-bildgenerierung/).
+- **Sprachmodus:** Mit ChatGPT sprechen statt tippen.
+- **Projekte:** Zusammengehörige Unterhaltungen, Dateien und Anweisungen an einem Ort.
+- **Erinnerung und Personalisierung:** ChatGPT kann sich Vorlieben merken, und du kannst festlegen, wie es antworten soll.
+- **Plugins:** Wiederverwendbare Anleitungen, Dateien und Verbindungen zu anderen Diensten. Sie lösen die Custom GPTs ab, die am 11. Dezember 2026 eingestellt werden. Mehr dazu im Artikel [Eigenen KI-Assistenten erstellen](/wie-du-deinen-eigenen-chatbot-mit-gpt-erstellst/).
 
-## Aktualisierung Oktober 2026
+Welche Funktionen in welchem Umfang verfügbar sind, hängt vom Tarif ab.
 
-Seit April 2024 kannst du ChatGPT auch ohne Konto nutzen, allerdings mit eingeschränkten Funktionen ([Business Today](https://www.businesstoday.in/technology/news/story/openai-announces-chatgpt-access-now-without-an-account-423842-2024-04-02)). Seit Mai 2024 enthält der kostenlose Tarif zudem Datenanalyse, Datei-Uploads und Zugriff auf GPTs ([OpenAI](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/)). Die Websuche in ChatGPT steht seit Februar 2025 allen offen, auch ohne Anmeldung ([Tom's Guide](https://tomsguide.com/ai/chatgpt-search-is-now-open-to-everyone-no-account-required)).
+## Die Tarife
+
+OpenAI bietet derzeit einen kostenlosen Tarif, die günstigen Tarife Go und Plus, Pro für intensive Nutzung sowie Business und Enterprise für Unternehmen. Plus kostet rund 20 US-Dollar im Monat. Die kostenpflichtigen Tarife bieten vor allem höhere Grenzen, stärkere Modelle und mehr Funktionen. Im kostenlosen Tarif zeigt OpenAI seit 2026 in mehreren Ländern Werbung an. Einen Vergleich findest du im Artikel [ChatGPT Plus und kostenlose Version](/chat-gpt-plus-vs-kostenlose-version/). Für Unternehmen lohnt ein Blick auf die Business-Tarife, weil dort Daten standardmäßig nicht zum Training verwendet werden.
+
+## Fünf typische Aufgaben im Marketing
+
+| Aufgabe | Beispiel |
+| --- | --- |
+| Texte entwerfen | „Schreib drei Varianten einer Betreffzeile für unseren Herbst-Newsletter an Bestandskunden.“ |
+| Zusammenfassen | „Fasse diese Studie in fünf Punkten für die Geschäftsführung zusammen.“ |
+| Ideen sammeln | „20 Themen für Blogartikel zu Energiesparen im Mietshaus.“ |
+| Daten auswerten | „Welche Kampagne hatte die niedrigsten Kosten pro Lead? Hier ist die Tabelle.“ |
+| Recherchieren | „Was hat sich 2026 bei den Regeln für Newsletter in der EU geändert? Mit Quellen.“ |
+
+## Was du nicht eingeben solltest
+
+- Namen, Adressen und Daten von Kunden oder Mitarbeitern
+- vertrauliche Zahlen, Verträge und Strategiepapiere in privaten Konten
+- Passwörter und Zugangsdaten
+
+Worauf du beim Datenschutz achten solltest, steht im Artikel [ChatGPT sicher nutzen](/sicherheit-bei-der-nutzung-von-chatgpt-was-du-wissen-solltest/).
+
+## Was ich davon halte
+
+ChatGPT ist für viele Aufgaben im Marketing ein guter Assistent, vor allem für Entwürfe, Zusammenfassungen und Ideen. Der größte Fehler von Einsteigern ist, die Antworten wie eine Suchmaschine zu nutzen und ungeprüft zu übernehmen. ChatGPT formuliert überzeugend, auch wenn es sich irrt. Bei Fakten, Zahlen und Quellen gehört ein zweiter Blick immer dazu.
+
+Mein Rat für den Anfang: eine wiederkehrende Aufgabe aus dem eigenen Alltag wählen und eine Woche lang konsequent mit ChatGPT bearbeiten. Danach weißt du, wo es dir Zeit spart und wo nicht.
+
+Weitere Artikel findest du im Handbuch-Kapitel [KI im Marketing](/thema/ki/).
+
+*Quellen: OpenAI, [ChatGPT Pricing](https://chatgpt.com/pricing); Wikipedia, [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT); OpenAI Help Center, [Creating a GPT](https://help.openai.com/en/articles/8554397-creating-a-custom-gpt).*

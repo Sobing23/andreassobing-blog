@@ -1,57 +1,74 @@
 ---
-title: "ChatGPT-4 Erstellt Deine Google Ads Kampagne in 10 Minuten"
+title: "Google-Ads-Kampagne mit ChatGPT planen: Was die KI kann und was nicht"
+seoTitle: "Google Ads mit ChatGPT planen: Was die KI kann"
 slug: "chatgpt-4-erstellt-deine-google-ads-kampagne-in-10-minuten"
 date: 2023-08-30T10:02:41
-updated: 2026-10-10T12:00:00
-description: "In diesem Blogbeitrag erfährst du, wie ChatGPT-4 dir helfen kann, eine komplette Google Ads-Kampagne in nur 10 Minuten zu erstellen."
+updated: 2026-12-10T13:00:00
+description: "Wie du ChatGPT bei der Planung einer Google-Ads-Suchkampagne einsetzt: Keyword-Ideen, Struktur, responsive Suchanzeigen mit 15 Titeln und 4 Beschreibungen, Budgetrechnung. Mit Prompts, Beispiel, Grenzen der KI und warum SKAGs heute kaum noch sinnvoll sind."
 image: "/wp-content/uploads/2023/08/finger-769300_640.jpg"
 category: "ki-tools"
 vgwort: "https://vg05.met.vgwort.de/na/13093d39c8394e08a658948d6cc2c849"
+tags:
+  - "Google Ads"
+  - "ChatGPT"
+  - "Suchmaschinenwerbung"
 wpId: 5248
 ---
 
-Du bist nur 10 Minuten von der perfekten Google Ads-Kampagne entfernt. Ja, du hast richtig gehört. In der heutigen digitalen Welt ist es einfacher denn je, eine effektive Werbekampagne zu starten. Und das Beste daran? Du brauchst keinen Marketing-Abschluss oder jahrelange Erfahrung. Alles, was du brauchst, ist ein leistungsstarkes Tool wie ChatGPT-4. In diesem Blogbeitrag erfährst du, wie ChatGPT-4 dir helfen kann, eine komplette Google Ads-Kampagne in nur 10 Minuten zu erstellen.
+Im Video zu diesem Artikel aus dem Jahr 2023 entsteht mit ChatGPT in zehn Minuten eine komplette Google-Ads-Kampagne: Keywords, Anzeigengruppen, Anzeigentexte, Budget. Das war damals beeindruckend und ist auch heute ein guter Startpunkt. Seitdem haben sich aber sowohl die KI-Assistenten als auch Google Ads stark verändert. Dieser Artikel zeigt, wofür ChatGPT bei einer Suchkampagne heute nützlich ist und wo du andere Werkzeuge brauchst.
 
 <div class="video" data-provider="youtube" data-id="fiHElgGH3dM"></div>
 
-## Was ist ChatGPT-4?
+## In fünf Schritten zur Kampagne
 
-Bevor wir uns in die Details stürzen, lass uns kurz klären, was ChatGPT-4 ist. Es handelt sich um eine KI-gesteuerte Software, die darauf trainiert ist, menschenähnliche Texte zu generieren. Von der Erstellung von Werbetexten bis hin zur Planung von Marketingkampagnen kann ChatGPT-4 eine Vielzahl von Aufgaben erledigen, die normalerweise viel Zeit und Mühe erfordern würden.
+![Google-Ads-Suchkampagne mit ChatGPT planen in fünf Schritten: 1 Ziel und Angebot klären, 2 Keyword-Ideen sammeln und im Keyword-Planer prüfen, 3 Kampagne nach Themen strukturieren, 4 responsive Suchanzeigen mit bis zu 15 Titeln und 4 Beschreibungen texten, 5 Budget rechnen und nach dem Start auswerten.](/wp-content/uploads/2026/12/google-ads-chatgpt-schritte.jpg)
 
-## Die Bedeutung von Keywords
+**1. Ziel und Angebot klären.** Was soll passieren, ein Kauf, eine Anfrage, ein Anruf? Für wen, in welcher Region? Je genauer du das ChatGPT mitgibst, desto brauchbarer die Vorschläge.
 
-### Der erste Schritt: Keyword-Recherche
+**2. Keyword-Ideen sammeln.** ChatGPT ist gut darin, Begriffe aus Sicht der Kunden zu finden, auch solche, an die man selbst nicht denkt. Suchvolumen und Kosten kennt es aber nicht zuverlässig. Dafür gibt es den Keyword-Planer in Google Ads.
 
-Der erste Schritt in jeder Google Ads-Kampagne ist die Keyword-Recherche. ChatGPT-4 kann dir dabei helfen, die besten Keywords für deine Kampagne zu finden. Zum Beispiel, wenn du dich auf iPhone-Hüllen spezialisieren möchtest, kann die KI dir verschiedene Keyword-Themen vorschlagen, wie "Brand-Fokus", "Produkteigenschaften", "Kompatibilität" und mehr.
+> Wir sind ein Malerbetrieb in Bremen und wollen Aufträge von Privatkunden für Innenanstriche. Sammle 40 Suchbegriffe, die Menschen bei Google eingeben könnten, gruppiert nach Absicht: Preis, Anbieter in der Nähe, Ratgeber. Markiere Begriffe, die eher nicht zu Aufträgen führen.
 
-### Single Keyword Ad Group Strategie (SKAG)
+**3. Kampagne strukturieren.** Anzeigengruppen nach Themen bilden, etwa „Wohnung streichen“, „Tapezieren“, „Malerbetrieb Bremen“. Ausschließende Keywords wie „selber“, „Anleitung“ oder „Job“ verhindern teure Klicks ohne Kaufabsicht.
 
-ChatGPT-4 empfiehlt die Verwendung der Single Keyword Ad Group (SKAG) Strategie. Diese Strategie ermöglicht es dir, deine Kampagne in verschiedene Ad Groups zu unterteilen, jede mit einem spezifischen Keyword. So kannst du die Leistung jedes Keywords genau verfolgen und deine Kampagne entsprechend anpassen.
+**4. Anzeigen texten.** Responsive Suchanzeigen bestehen aus bis zu 15 Titeln mit je 30 Zeichen und bis zu 4 Beschreibungen mit je 90 Zeichen. Google kombiniert sie automatisch. Hier spart ChatGPT viel Zeit.
 
-## Erstellung von Anzeigen
+> Schreib 15 Anzeigentitel mit höchstens 30 Zeichen und 4 Beschreibungen mit höchstens 90 Zeichen für die Anzeigengruppe „Wohnung streichen Bremen“. Nutzen: Festpreis, Termin in zwei Wochen, Abdeckung der Möbel inklusive. Zähle die Zeichen und kürze, wo nötig.
 
-### Responsive Search Ads
+Die Zeichenzahl solltest du trotzdem selbst prüfen. Google Ads zeigt beim Einfügen an, wenn ein Text zu lang ist.
 
-Nach der Auswahl deiner Keywords ist der nächste Schritt die Erstellung von Anzeigen. ChatGPT-4 kann dir dabei helfen, responsive Search Ads zu erstellen. Diese Anzeigen passen sich automatisch an, um den besten Text für jede Suchanfrage zu zeigen. Du kannst sogar Anzeigen im Stil bekannter Tech-Copywriter erstellen lassen.
+**5. Budget rechnen und auswerten.** ChatGPT kann eine Rechnung aufstellen, wenn du die Zahlen lieferst: Klickpreis aus dem Keyword-Planer, erwartete Conversion Rate, Wert eines Auftrags. Mehr zu den Kennzahlen im Artikel über [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
 
-## Finanzielle Projektionen und ROI
+## Ein Rechenbeispiel
 
-### Kostenschätzung
+| Annahme | Wert |
+| --- | --- |
+| Budget pro Monat | 1.000 € |
+| durchschnittlicher Klickpreis | 2,50 € |
+| Klicks | 400 |
+| Anfragen bei 5 % Conversion Rate | 20 |
+| Aufträge bei 30 % Abschlussquote | 6 |
+| Kosten pro Auftrag | rund 167 € |
 
-ChatGPT-4 kann dir auch bei der finanziellen Planung deiner Kampagne helfen. Basierend auf den ausgewählten Keywords, der Leistung der Anzeigen und der Conversion-Rate deiner [Landing Page](/landing-page-aufbau-beispiele-checkliste/) kann die KI eine Schätzung der Kosten pro Akquisition und des erwarteten ROI liefern.
+Ob sich das lohnt, hängt vom Deckungsbeitrag eines Auftrags ab. Die Zahlen sind ein Beispiel, die echten Werte zeigen sich erst nach einigen Wochen.
 
-## Zusammenfassung und 3-Monats-Strategie
+## Warum SKAGs heute kaum noch sinnvoll sind
 
-Am Ende des Prozesses kann ChatGPT-4 alle Komponenten in eine saubere, kohärente 3-Monats-Strategie einbinden, die du deinen Kunden oder internen Stakeholdern präsentieren kannst. Du erhältst sogar einen 30-Tage-Plan, um deine Kampagne effektiv zu starten.
+Im Video empfiehlt ChatGPT die Struktur mit Single Keyword Ad Groups, also einer Anzeigengruppe pro Keyword. Das war lange eine beliebte Methode, um Anzeigen genau auf eine Suchanfrage zuzuschneiden. Inzwischen spielt Google Anzeigen auch bei ähnlichen Suchanfragen aus, setzt stärker auf weitgehend passende Keywords und automatische Gebote und bietet mit AI Max eigene KI-Funktionen für Suchkampagnen. Feingliedrige Strukturen verteilen die Daten auf zu viele kleine Gruppen. Mehr dazu im Artikel über [SKAGs](/single-keyword-ad-groups-skags/).
 
-## Fazit
+## Grenzen der KI
 
-Die Erstellung einer Google Ads-Kampagne muss nicht kompliziert oder zeitaufwendig sein. Mit der Hilfe von ChatGPT-4 kannst du in nur 10 Minuten eine komplette, gut durchdachte Kampagne erstellen. Also, worauf wartest du noch? Nutze die Macht der KI und steigere deinen Umsatz heute noch.
+- **Keine echten Daten.** Suchvolumen, Klickpreise und Wettbewerb kennt ChatGPT nur aus allgemeinem Wissen.
+- **Keine Kontrolle über das Konto.** Einstellungen, Gebote und Auswertung passieren in Google Ads.
+- **Werberichtlinien.** Bestimmte Aussagen sind in Anzeigen nicht erlaubt oder rechtlich heikel, etwa Superlative ohne Beleg oder Heilversprechen.
+- **Google hat eigene KI.** Google Ads schlägt selbst Anzeigentexte und Keywords vor. Ein Vergleich lohnt sich.
 
----
+## Was ich davon halte
 
-Ich hoffe, dieser Blogbeitrag hat dir einen wertvollen Einblick in die Möglichkeiten von ChatGPT-4 im Bereich Google Ads gegeben. Wenn du mehr erfahren möchtest, schau dir das [YouTube-Video von Andreas Sobing](https://www.youtube.com/watch?v=fiHElgGH3dM) an. Es bietet eine detaillierte Anleitung und zeigt, wie ChatGPT-4 in Aktion aussieht.
+ChatGPT ist für Google Ads ein guter Assistent bei Texten und Ideen. Fünfzehn gute Anzeigentitel zu schreiben, ist mühsam, und hier spart die KI echte Zeit. Bei allem, was Zahlen betrifft, würde ich mich nicht auf sie verlassen.
 
-## Aktualisierung Oktober 2026
+Die Versprechung „Kampagne in zehn Minuten“ halte ich für irreführend. Eine Kampagne steht in zehn Minuten, eine gute Kampagne entsteht in den Wochen danach: durch Suchbegriffberichte, ausschließende Keywords und neue Anzeigenvarianten. Einen Einstieg in die Grundlagen gibt der Artikel [Einführung in die Suchmaschinenwerbung](/einfuehrung-in-die-suchmaschinenwerbung-google-ads/).
 
-OpenAI hat GPT-4 am 30. April 2025 aus ChatGPT entfernt und durch GPT-4o ersetzt ([TechCrunch](https://techcrunch.com/2025/04/11/openai-is-winding-down-its-gpt-4-ai-model-in-chatgpt)). Seit dem 13. Februar 2026 ist auch GPT-4o nicht mehr in ChatGPT verfügbar ([OpenAI](https://openai.com/index/retiring-gpt-4o-and-older-models)). Das beschriebene Vorgehen mit Keyword-Themen, Anzeigentexten und Kostenschätzung hängt nicht an einem bestimmten Modell.
+Weitere Artikel findest du im Handbuch-Kapitel [KI im Marketing](/thema/ki/).
+
+*Quellen: Google Ads-Hilfe, [Responsive Suchanzeigen](https://support.google.com/google-ads/answer/7684791); Google, [AI Max for Search campaigns](https://blog.google/products/ads-commerce/google-ai-max-for-search-campaigns/), 2025.*
