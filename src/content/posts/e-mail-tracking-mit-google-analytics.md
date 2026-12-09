@@ -1,56 +1,92 @@
 ---
-title: "E-Mail Tracking mit Google Analytics"
+title: "E-Mail-Tracking mit Google Analytics 4: Newsletter richtig auswerten"
+seoTitle: "E-Mail-Tracking mit Google Analytics 4: So geht's"
 slug: "e-mail-tracking-mit-google-analytics"
 date: 2022-11-14T22:16:41
-updated: 2026-11-18T12:00:00
-description: "E-Mail Tracking mit Google Analytics. Neben den bereits vorgestellten Kennzahlen will man auch gerne weiterführende Analysen erhalten."
+updated: 2026-12-09T17:30:00
+description: "So wertest du Newsletter in Google Analytics 4 aus: UTM-Parameter für E-Mail-Links, die Channelgruppe E-Mail, Schlüsselereignisse, die passenden Berichte und die Grenzen durch Einwilligung, Apple Mail und uneinheitliche Benennung."
 image: "/wp-content/uploads/2022/11/train-track-g303cfd892_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg06.met.vgwort.de/na/9d31b417514e4253a46242f8556f2a8f"
+tags:
+  - "E-Mail-Marketing"
+  - "Google Analytics"
+  - "Tracking"
 wpId: 4099
 ---
 
-E-Mail Tracking mit Google Analytics: Neben den bereits vorgestellten Kennzahlen will man auch gerne weiterführende Analysen erhalten. Dies gilt speziell für den Zeitpunkt nach der Mailzustellung und die Reaktion bezogen auf diese. Dies könnte das Verhalten auf der Webseite in Bezug auf Produktkäufe oder die Anmeldung für einen Service. Diese Informationen erhält man mit einem Web Analytics Tool wie Google Analytics.
-
-Dafür werden Kampagnenparameter an die URLs im Mailing angehängt. Und zusätzlich erhältst du Informationen von welcher Kampagne die Nutzer gekommen sind und wie effektiv und wirtschaftlich diese war. Und du kannst diese URL Parameter nicht nur für deine Mailings nutzen sondern auch für alle anderen Formate mit einem Link wie ein externes Werbemittel z.B. bei Facebook.
+Dein E-Mail-Tool zeigt dir Zustellungen, Öffnungen und Klicks. Was danach auf deiner Website passiert, sieht es meist nicht: Hat der Leser gekauft, sich angemeldet, eine Anfrage geschickt? Diese Lücke schließt ein Analysetool wie Google Analytics 4. Dieser Artikel zeigt, wie du Newsletter-Klicks sauber in GA4 bringst, welche Berichte dir weiterhelfen und wo die Grenzen liegen.
 
 <div class="video" data-provider="youtube" data-id="zfCu8UDClDI"></div>
 
-Bei einigen E-Mail Tools kannst du direkt die vorgegebenen Parameter in Felder dafür hinterlegen und es werden automatisch den URLs die Parameter angehängt. Ansonsten kannst du diese URLs aber auch selber erzeugen. Voraussetzung für die URL Parameter ist natürlich das Vorhandensein eines Google Analytics Konto für deine Webseite.
+Das Video stammt aus der Zeit von Universal Analytics. Die UTM-Parameter funktionieren unverändert, die Auswertung läuft heute in Google Analytics 4. Universal Analytics hat am 1. Juli 2023 die Datenverarbeitung eingestellt.
 
-Hier einmal auch eine Anleitung und Erklärung von Google für die Tracking Parameter: <https://support.google.com/analytics/answer/10917952?hl=de>
+## So funktioniert es
 
-Deinen URLs können bis zu fünf Parameter hinzugefügt werden:
+![Ablauf des E-Mail-Trackings mit Google Analytics 4: 1 Link mit UTM-Parametern für Quelle, Medium und Kampagne, 2 GA4 ordnet die Sitzung mit dem Medium email der Channelgruppe E-Mail zu, 3 Kauf oder Anmeldung als Schlüsselereignis, 4 Bericht mit Sitzungen, Schlüsselereignissen und Umsatz je Kampagne. Grenzen: Einwilligung im Cookie-Banner, keine Öffnungen in GA4, uneinheitliche Schreibweise.](/wp-content/uploads/2026/12/e-mail-tracking-ga4-ablauf.jpg)
 
-- utm\_source: die Quelle, also wer den Besucher schickt, z. B. newsletter
-- utm\_medium: das Werbe- oder Marketingmedium, z. B. email
-- utm\_campaign: beispielsweise der Kampagnenname, Slogan oder Gutscheincode für ein Produkt
-- utm\_term: die Keywords für die bezahlte Suche. Bei der manuellen Tag-Kennzeichnung bezahlter Keyword-Kampagnen solltest du "utm\_term" verwenden, um das Keyword festzulegen.
-- utm\_content: Abgrenzung ähnlicher Inhalte oder Links in derselben Anzeige. Wenn z. B. eine E-Mail zwei "Call-to-Action"-Links enthält, kannst du "utm\_content" verwenden und unterschiedliche Werte für die beiden Links festlegen, um so festzustellen, welche Version effektiv war.
+Der Kern sind die **UTM-Parameter**: kleine Zusätze an jedem Link im Newsletter. Klickt ein Leser, liest GA4 die Parameter aus und weiß, woher der Besuch kommt.
 
-Jeder Parameter muss mit einem von dir zugewiesenen Wert gepaart werden. Alle Parameter/Wert-Paare enthalten dann eindeutige Kampagneninformationen.
+| Parameter | Bedeutung | Beispiel |
+| --- | --- | --- |
+| `utm_source` | Wer schickt den Besucher? | newsletter |
+| `utm_medium` | Über welchen Kanal? | email |
+| `utm_campaign` | Welche Kampagne? | 2026-12_weihnachten |
+| `utm_content` | Welcher Link in der Mail? | button-oben |
 
-### Für die Kampagne Sale 2022 kannst du zum Beispiel die folgenden Parameter/Wert-Paare verwenden:
+Ein vollständiger Link sieht dann so aus:
 
-- utm\_source = newsletter, um Zugriffe zu kennzeichnen, die aus dem Newsletter stammen
-- utm\_medium = email, damit Google Analytics die Zugriffe dem Kanal E-Mail zuordnet
-- utm\_campaign = 2022-11\_sale, um die Kampagne insgesamt zu kennzeichnen
-- utm\_content = bild-header, um die einzelnen Elemente in der Mail zu kennzeichnen.
+`https://www.example.com/angebot/?utm_source=newsletter&utm_medium=email&utm_campaign=2026-12_weihnachten&utm_content=button-oben`
 
-Die benutzerdefinierte Kampagnen-URL würde dann wie folgt aussehen:
+Die meisten E-Mail-Tools hängen die Parameter automatisch an, wenn du sie in den Kampagneneinstellungen hinterlegst. Wie du für dein ganzes Team eine einheitliche Benennung festlegst, steht im Artikel zu [UTM-Parametern](/utm-parameter-kampagnen-tracking/).
 
-`https://www.example.com/?utm_source=newsletter&utm_medium=email&utm_campaign=2022-11_sale&utm_content=bild-header`
+## Damit GA4 die Mails als E-Mail erkennt
 
-Bei den URL Parametern müssen immer utm\_source, utm\_medium und utm\_campaign enthalten sein. utm\_term und utm\_content sind optional. utm\_ ist einfach das erforderliche Präfix für diese Parameter. Ich arbeite bei allen Parametern mit utm\_content um eine bessere Unterscheidung der einzelnen Mailinhalte zu erhalten. Viele E-Mail Tools haben aber auch eine sogenannte Heatmap für die Klicks auf die einzelnen Mailelemente. Schreib am besten die Beschreibungen für die utm Parameter immer klein. So entstehen keine Verwechselung bei unterschiedlichen Kampagnen. Eine Vorlage für eine einheitliche Benennung im ganzen Team findest du im Artikel zu [UTM-Parametern](/utm-parameter-kampagnen-tracking/).
+GA4 sortiert Besuche automatisch in Kanäle, die sogenannte Standard-Channelgruppe. In den Kanal **E-Mail** kommt ein Besuch laut Google nur, wenn Quelle oder Medium genau „email“, „e-mail“, „e_mail“ oder „e mail“ lautet.
 
-Solltest du die URL Parameter für das Tracking am Anfang selber erstelle müssen oder es gerne erst einmal ausprobieren, dann kannst du das Google Tool zur Erstellung nutzen: <https://ga-dev-tools.web.app/ga4/campaign-url-builder/>
+Daraus folgt eine einfache Regel: Setze `utm_medium=email`, immer klein geschrieben. Wer stattdessen „Newsletter“ oder „mailing“ als Medium nutzt, findet seine Klicks in GA4 unter „Unassigned“ oder einem anderen Kanal wieder und vergleicht später Äpfel mit Birnen.
 
-Diese Tracking Parameter sind für die Klicks also die Aktionen der Empfänger. Aber wie bereits gesehen ist die Klickrate speziell in den Newsletter Kampagnen sehr gering. Hier gibt es dann die Möglichkeit auch die Öffnungen zu tracken. Hierfür kann man das sogenannte Measurement Protocols von Universal Analytics nutzen. Es wird ein Pixel erstellt, der einen Google Analytics-Aufruf erzeugt. Dazu wird eine Zählpixel URL aus verschiedenen Parametern zusammengebaut. Diese wird dann als Bild-URL in ein E-Mail-Template eingebunden. Dadurch kannst du feststellen welche E-Mail Öffnungen auch ohne Klick mit einem Kauf des Empfängers zusammen hängen.
+## Ziele festlegen: Schlüsselereignisse
 
-Das Measurement Protocol ruft die eingebundene Bild-Datei auf den Google Analytics Servern auf. Google erhält mithilfe der URL-Parameter Informationen darüber, in welches Profil welche Daten getrackt werden sollen. Dabei werden keine persönlich identifizierbaren Daten übertragen.
+Ein Klick allein sagt wenig. Interessant ist, was danach passiert. In GA4 markierst du dafür wichtige Aktionen als **Schlüsselereignis**, früher Conversion genannt. Typische Beispiele:
 
-Email Tracking: Measurement Protocol: <https://developers.google.com/analytics/devguides/collection/protocol/v1/email?hl=de>
+- Kauf im Shop (in GA4 das Ereignis „purchase“)
+- Anmeldung zu einem Webinar oder einer Demo
+- Absenden eines Kontaktformulars
+- Download eines Leitfadens
 
-## Aktualisierung Oktober 2026
+Shops, die GA4 mit E-Commerce-Daten eingerichtet haben, sehen zusätzlich den Umsatz je Kampagne.
 
-Universal Analytics hat am 1. Juli 2023 die Datenverarbeitung für Standard-Properties eingestellt, seit Juli 2024 ist auch der Zugriff abgeschaltet. Das beschriebene Measurement Protocol von Universal Analytics und der verlinkte Leitfaden zum Öffnungs-Tracking sind deshalb nicht mehr nutzbar. Nachfolger ist Google Analytics 4. [Quelle: Google](https://support.google.com/analytics/answer/11583528)
+## Die passenden Berichte
+
+Drei Auswertungen reichen für den Anfang:
+
+1. **Traffic-Akquisition:** Unter Berichte, Akquisition findest du den Kanal E-Mail im Vergleich mit Suche, Social Media und Direktzugriffen.
+2. **Kampagnen vergleichen:** Wähle als Dimension die Sitzungskampagne, um einzelne Newsletter nebeneinander zu sehen: Sitzungen, Schlüsselereignisse und Umsatz.
+3. **Links in einer Mail vergleichen:** Über `utm_content` als zusätzliche Dimension siehst du, ob der Button oben oder der Textlink unten mehr bringt.
+
+Für Fragen, die über die Standardberichte hinausgehen, eignen sich die explorativen Datenanalysen in GA4, etwa ein Trichter vom Newsletter-Klick bis zum Kauf.
+
+## Die Grenzen
+
+- **Einwilligung.** Wer im Cookie-Banner ablehnt, erscheint in GA4 gar nicht oder nur als modellierter Wert. Die Zahlen in GA4 sind deshalb fast immer niedriger als die Klicks im E-Mail-Tool. Wichtig ist der Vergleich zwischen Kampagnen, nicht die absolute Zahl.
+- **Öffnungen.** GA4 misst nur Besuche auf der Website, keine Öffnungen. Die kommen aus dem E-Mail-Tool und sind seit dem Datenschutz von Apple Mail stark überhöht. Warum, erklärt der Artikel [CTR vs. CTOR](/ctr-vs-cto-im-e-mail-marketing/). Das frühere Öffnungs-Tracking über Universal Analytics gibt es nicht mehr.
+- **Apple-Schutz bei Links.** Seit iOS 17 entfernt Apple in Mail, Nachrichten und im privaten Surfen bestimmte Klick-Kennungen aus Links, etwa die von Google- und Facebook-Werbung. Standard-UTM-Parameter sind laut Analysen von Fachleuten nicht betroffen.
+- **Zuordnung.** GA4 verteilt den Wert eines Kaufs je nach Einstellung auf mehrere Kontaktpunkte. Ein Newsletter, der einen Kauf angestoßen hat, der Tage später über die Google-Suche abgeschlossen wird, bekommt dann nur einen Teil des Werts. Mehr dazu im Artikel zur [Attribution](/attribution-so-kannst-du-den-erfolg-deiner-marketing-kampagnen-messen/).
+
+## Typische Fehler
+
+- **Uneinheitliche Schreibweise.** „Email“, „email“ und „E-Mail“ werden in GA4 getrennt gezählt. Einmal festlegen, immer klein schreiben.
+- **Interne Links mit UTM-Parametern.** UTM-Parameter gehören nur an Links, die von außen auf die Website führen. Auf der eigenen Seite starten sie eine neue Zuordnung und verfälschen die Auswertung.
+- **Weiterleitungen ohne Parameter.** Manche Kurzlinks oder Weiterleitungen verlieren die Parameter unterwegs. Ein Testklick vor dem Versand zeigt, ob sie ankommen.
+- **Persönliche Daten im Link.** E-Mail-Adressen oder Namen gehören nicht in UTM-Parameter. Sie landen sonst in GA4, was Google untersagt und datenschutzrechtlich problematisch ist.
+
+## Was ich davon halte
+
+Die Verbindung von E-Mail-Tool und Analysetool ist für mich der wichtigste Schritt, um E-Mail-Marketing ernsthaft zu bewerten. Öffnungsraten sagen seit Apple Mail kaum noch etwas aus, Klickraten nur, dass jemand neugierig war. Erst in GA4 siehst du, ob ein Newsletter auch Anmeldungen, Anfragen oder Umsatz gebracht hat.
+
+Gleichzeitig würde ich die Zahlen in GA4 nicht für vollständig halten. Durch Einwilligung, Werbeblocker und Zuordnungsmodelle fehlt immer ein Teil. Für Entscheidungen reicht das trotzdem, wenn du konsequent gleich misst und Kampagnen miteinander vergleichst statt einzelne Zahlen zu bewerten. Der größte Hebel ist dabei unspektakulär: eine einheitliche Benennung, die das ganze Team einhält.
+
+Weitere Artikel findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
+
+*Quellen: [Google: Standard-Channelgruppen in GA4](https://support.google.com/analytics/answer/9756891?hl=de); [Google: Universal Analytics wurde durch GA4 ersetzt](https://support.google.com/analytics/answer/11583528); [Google: Kampagnen-URL-Builder](https://ga-dev-tools.web.app/ga4/campaign-url-builder/); Spam Resource, [Apple iOS 17 and LTP](https://www.spamresource.com/2023/10/apple-ios-17-and-ltp-how-does-it-affect.html), 2023.*
