@@ -1,82 +1,86 @@
 ---
-title: "Personal Branding Canvas: 9 Elemente für deine erfolgreiche Marke"
-seoTitle: "Personal Branding Canvas: 9 Elemente für deine Marke"
+title: "Personal Branding Canvas: Deine persönliche Marke auf einer Seite"
+seoTitle: "Personal Branding Canvas: 9 Felder mit Beispiel"
 slug: "personal-branding-canvas-9-elemente-fuer-deine-erfolgreiche-marke"
 date: 2023-03-28T11:28:46
-updated: 2023-11-03T09:40:08
-description: "Das Personal Branding Canvas ist ein Werkzeug, das dir hilft, deine persönliche Marke zu entwickeln und zu stärken."
+updated: 2026-12-10T10:00:00
+description: "Wie du mit einem Personal Branding Canvas deine persönliche Marke auf einer Seite planst: die neun Felder mit Leitfragen, ein ausgefülltes Beispiel, die Reihenfolge beim Ausfüllen und typische Fehler."
 image: "/wp-content/uploads/2023/03/crowd-g24277c645_6401.jpg"
 category: "marke"
 vgwort: "https://vg06.met.vgwort.de/na/37e4b02508c941d28b026d826e1348e2"
+tags:
+  - "Personal Branding"
+  - "Canvas"
+  - "Positionierung"
 wpId: 4353
 ---
 
-Das Personal Branding Canvas ist ein Werkzeug, das dir hilft, deine persönliche Marke zu entwickeln und zu stärken. Es ist ein visuelles Modell, das alle wichtigen Elemente deiner Marke auf einer Seite zusammenfasst. Das Personal Branding Canvas kann dir helfen, dich von anderen abzuheben und deine Karriere voranzutreiben.
-
-## Wer hat es erfunden?
-
-Das Personal Branding Canvas wurde von [Jürgen Salenbacher](https://www.jsalenbacher.com/), einem Experten für Personal Branding und Karriereentwicklung, erfunden. Es ist ein visuelles Modell, das die verschiedenen Elemente deiner Marke auf einer Seite zusammenfasst.
-
-## Video zu Personal Branding Canvas
+Ein Personal Branding Canvas ist eine Vorlage, mit der du deine persönliche Marke auf einer Seite planst. Die Idee stammt aus dem Business Model Canvas von Alexander Osterwalder, der 2010 im Buch „Business Model Generation“ ein ganzes Geschäftsmodell auf ein Blatt mit neun Feldern brachte. Für Personen gibt es inzwischen mehrere Varianten, etwa von der PR-Beraterin Kerstin Hoffmann oder vom Magazin OMR. Sie unterscheiden sich in den Feldern, folgen aber demselben Gedanken: erst klären, wer du bist und für wen, dann entscheiden, was und wo du kommunizierst.
 
 <div class="video" data-provider="youtube" data-id="DUMyFrjVN9A"></div>
 
-## Wozu brauche ich das Personal Branding Canvas?
+## Die neun Felder
 
-Das Personal Branding Canvas hilft dir, deine persönliche Marke zu entwickeln und zu stärken. Es gibt dir eine klare Vorstellung davon, wer du bist, was du kannst und was du willst. Es hilft dir auch, deine Ziele zu definieren und deine Botschaft klar zu kommunizieren.
+![Personal Branding Canvas mit neun Feldern in drei Gruppen: Wer du bist (Mission, Werte, Persönlichkeit), wofür du stehst (Kompetenz, Zielgruppe, Positionierung) und wie du sichtbar wirst (Botschaft, Kanäle, gewünschtes Bild).](/wp-content/uploads/2026/12/personal-branding-canvas-felder.jpg)
 
-## 
+Die Vorlage in diesem Artikel ordnet neun Felder in drei Gruppen.
 
-## Was sind die 9 Elemente?
+**Wer du bist**
 
-Das Personal Branding Canvas besteht aus neun Elementen, die auf einer Seite zusammengefasst sind.
+- **Mission:** Was willst du mit deiner Arbeit erreichen? Ein Satz, der auch in fünf Jahren noch stimmt.
+- **Werte:** Was ist dir wichtig, woran hältst du dich auch, wenn es unbequem ist? Drei Begriffe reichen.
+- **Persönlichkeit:** Wie wirkst du auf andere, wie sprichst du? Frag Kollegen, nicht nur dich selbst.
 
-- **Mission**: Was ist deine Mission? Was willst du in der Welt erreichen?
-- **Werte**: Was sind deine Werte? Was ist dir wichtig?
-- **Zielgruppe**: Wer ist deine Zielgruppe? Wen möchtest du erreichen?
-- **Positionierung**: Wie willst du dich positionieren? Wodurch unterscheidest du dich von anderen?
-- **Kompetenz**: Was sind deine Fähigkeiten und Stärken? Was kannst du besonders gut?
-- **Persönlichkeit**: Wer bist du als Person? Was sind deine Persönlichkeitsmerkmale?
-- **Image**: Wie willst du wahrgenommen werden? Was ist dein Image?
-- **Botschaft**: Was möchtest du vermitteln? Wie lautet deine Botschaft?
-- **Kanäle**: Über welche Kanäle möchtest du deine Botschaft verbreiten?
+**Wofür du stehst**
 
-<figure><img src="/wp-content/uploads/2023/03/Personal-Branding-Canvas-von-Ibrahim-Evsan-1024x7731-1.png" alt="Personal Branding Canvas" loading="lazy"><figcaption>Personal Branding Canvas: Powered by Ibrahim Evsan PDF Download</figcaption></figure>
+- **Kompetenz:** Was kannst du besonders gut, und womit kannst du es belegen?
+- **Zielgruppe:** Für wen willst du sichtbar sein? Arbeitgeber, Kunden, eine Fachgemeinschaft?
+- **Positionierung:** Wofür sollen diese Menschen an dich denken? Die Schnittmenge aus Kompetenz und dem, was die Zielgruppe braucht.
 
-## Wie kann ich das Personal Branding Canvas verwenden?
+**Wie du sichtbar wirst**
 
-Du kannst das Personal Branding Canvas verwenden, um deine persönliche Marke zu entwickeln und zu stärken. Hier sind die Schritte, denen du folgen kannst:
+- **Botschaft:** Welche zwei oder drei Themen besetzt du immer wieder?
+- **Kanäle:** Wo erreichst du deine Zielgruppe? LinkedIn, Vorträge, ein Blog, Fachartikel, Veranstaltungen.
+- **Gewünschtes Bild:** Was sollen Menschen über dich sagen, wenn du nicht im Raum bist?
 
-1. Schritt: Analysiere dich selbst. Denke darüber nach, wer du bist, was du kannst und was du willst.
-2. Schritt: Definiere deine Mission, deine Werte und deine Zielgruppe.
-3. Schritt: Überlege, wie du dich positionieren möchtest und was deine Kompetenzen sind.
-4. Schritt: Definiere deine Persönlichkeit, dein Image und deine Botschaft.
-5. Schritt: Überlege, über welche Kanäle du deine Botschaft verbreiten möchtest.
-6. Schritt: Fasse alle Elemente auf einer Seite zusammen und visualisiere sie.
+## Ein Beispiel
 
-## 
+Eine Controllerin in einem Mittelständler will sich als Ansprechpartnerin für Finanzthemen in Familienunternehmen positionieren:
 
-## Was ist beim Personal Branding Canvas zu beachten?
+| Feld | Inhalt |
+| --- | --- |
+| Mission | Familienunternehmen helfen, Zahlen als Werkzeug für Entscheidungen zu nutzen |
+| Werte | Klarheit, Verlässlichkeit, Pragmatismus |
+| Persönlichkeit | ruhig, strukturiert, mit trockenem Humor |
+| Kompetenz | zwölf Jahre Controlling, Einführung von zwei Planungssystemen |
+| Zielgruppe | Geschäftsführungen von Familienunternehmen mit 50 bis 500 Beschäftigten |
+| Positionierung | „Controlling, das Geschäftsführer wirklich lesen“ |
+| Botschaft | einfache Berichte, Liquidität, Planung ohne Excel-Chaos |
+| Kanäle | LinkedIn, Vorträge bei IHK und Verbänden |
+| Gewünschtes Bild | „Die macht Zahlen verständlich“ |
 
-Beim Personal Branding Canvas gibt es einige wichtige Dinge zu beachten. Hier ein paar Tipps:
+Man sieht: Die Felder rechts folgen aus denen links. Die Kanäle ergeben sich aus der Zielgruppe, die Botschaft aus der Positionierung.
 
-1. Sei ehrlich zu dir selbst. Analysiere dich selbst und definiere deine Marke auf Basis dessen, wer du wirklich bist.
-2. Überlege dir genau, wer deine Zielgruppe ist und was sie von dir erwartet. Versuche, ihre Bedürfnisse und Wünsche zu verstehen und passe deine Botschaften entsprechend an.
-3. Positioniere dich klar und unverwechselbar. Überlege, was dich von anderen unterscheidet und wie du dich am besten positionieren kannst.
-4. Definiere deine Kompetenzen und Fähigkeiten. Überlege, was du besonders gut kannst und wo deine Stärken liegen.
-5. Sei konsequent in deiner Kommunikation. Stelle sicher, dass deine Botschaft und dein Erscheinungsbild konsistent sind und zu deiner Marke passen.
-6. Nutze die richtigen Kanäle. Überlege dir, welche Kanäle am besten zu deiner Zielgruppe und deiner Botschaft passen und nutze sie gezielt.
+## In welcher Reihenfolge du vorgehst
 
-## 
+1. **Mit Kompetenz und Zielgruppe beginnen.** Das sind die Felder, die sich am leichtesten belegen lassen.
+2. **Die Positionierung als Satz formulieren.** Wenn du ihn nicht in einem Satz sagen kannst, ist er noch zu breit.
+3. **Mission und Werte prüfen.** Passen sie zur Positionierung?
+4. **Botschaft und Kanäle zuletzt.** Erst wenn klar ist, wofür du stehst, lohnt sich die Frage nach LinkedIn oder Podcast.
+5. **Mit anderen testen.** Zeig das Canvas zwei, drei Menschen, die dich gut kennen, und frag, ob sie dich darin wiedererkennen.
 
-## Erfolgsbeispiele
+## Typische Fehler
 
-Es gibt viele erfolgreiche Beispiele von Menschen, die das Personal Branding Canvas genutzt haben, um ihre persönliche Marke zu entwickeln und zu stärken. Hier sind einige Beispiele:
+- **Zu viele Themen.** Wer über alles schreibt, bleibt für nichts im Gedächtnis.
+- **Kanäle vor Inhalten.** Ein Profil auf jeder Plattform ersetzt keine Positionierung.
+- **Wunschbild statt Wirklichkeit.** Eine persönliche Marke, die nicht zu deinem Verhalten passt, fällt schnell auf.
 
-**Richard Branson**, Gründer der Virgin Group. Seine Marke basiert auf seinem Image als abenteuerlustiger, risikobereiter Unternehmer mit der Mission, die Welt zu verändern.
+## Was ich davon halte
 
-**Oprah Winfrey**, Talkmasterin und Medienmogul. Ihre Marke basiert auf ihrem Image als inspirierende Persönlichkeit mit der Mission, anderen zu helfen und sie zu motivieren.
+Das Canvas ist ein gutes Werkzeug, weil es auf eine Seite zwingt. Viele Menschen, die an ihrer persönlichen Marke arbeiten, starten mit Posts und Profilbild und merken erst später, dass ihnen eine klare Positionierung fehlt. Das Canvas dreht die Reihenfolge um.
 
-**Elon Musk**, Gründer von Tesla und SpaceX. Seine Marke basiert auf seinem Image als innovativer, visionärer Unternehmer mit der Mission, die Welt zu verändern und die Menschheit in den Weltraum zu bringen.
+Kritisch sehe ich, dass Personal Branding oft wie ein Marketingprojekt behandelt wird. Die stärkste persönliche Marke entsteht durch gute Arbeit, über die andere sprechen. Das Canvas hilft dabei, diese Arbeit sichtbar zu machen. Es ersetzt sie nicht. Wie du die Marke danach aufbaust, beschreibt der Artikel [Personal Branding aufbauen](/personal-branding-aufbauen/).
 
-Lerne außerdem warum das [zielgerichtete Marketing so wichtig ist](/die-macht-der-zielgerichteten-markenbildung-warum-sie-so-wichtig-ist/).
+Weitere Artikel findest du im Handbuch-Kapitel [Marke](/thema/marke/).
+
+*Quellen: Alexander Osterwalder und Yves Pigneur, Business Model Generation, 2010; OMR, [Personal Branding Canvas](https://omr.com/de/reviews/contenthub/personal-branding-canvas); Kerstin Hoffmann, [Personal Branding Canvas](https://www.kerstin-hoffmann.de/?p=62684).*

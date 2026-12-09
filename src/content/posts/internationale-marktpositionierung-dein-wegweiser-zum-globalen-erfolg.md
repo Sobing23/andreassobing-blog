@@ -1,90 +1,66 @@
 ---
-title: "Internationale Marktpositionierung: Dein Wegweiser zum globalen Erfolg"
-seoTitle: "Internationale Marktpositionierung: Ein Wegweiser"
+title: "Internationale Positionierung: global einheitlich oder lokal angepasst?"
+seoTitle: "Internationale Positionierung: global oder lokal?"
 slug: "internationale-marktpositionierung-dein-wegweiser-zum-globalen-erfolg"
 date: 2024-01-31T16:55:57
-description: "Internationale Marktpositionierung bezieht sich auf die strategische Platzierung Deiner Marke auf dem globalen Markt."
+updated: 2026-12-10T10:00:00
+description: "Wie Marken sich international positionieren: Standardisierung oder Anpassung nach Levitt, der Mittelweg der Glokalisierung, was sich angleichen lässt und was nicht, Beispiele, ein Vorgehen in fünf Schritten und ein bekannter Mythos über Markennamen."
 image: "/wp-content/uploads/2024/01/motivation-6096896_6401.jpg"
 category: "marke"
 vgwort: "https://vg01.met.vgwort.de/na/f63873a9e7364363a40affd84ceb4e7b"
+tags:
+  - "Internationales Marketing"
+  - "Positionierung"
+  - "Markenführung"
 wpId: 6101
 ---
 
-Internationale Marktpositionierung bezieht sich auf die strategische Platzierung Deiner Marke auf dem globalen Markt. Es geht darum, ein einzigartiges und ansprechendes Markenimage zu schaffen, das in verschiedenen Ländern und Kulturen resoniert.
+Wer seine Marke in mehreren Ländern anbietet, steht vor einer Grundsatzfrage: Soll sie überall gleich auftreten, oder soll sie sich an jedes Land anpassen? Die Antwort bestimmt Produkt, Preis, Kommunikation und Organisation. Und sie ist selten ein klares Entweder-oder.
 
-### Bedeutung der internationalen Marktpositionierung
+## Standardisierung oder Anpassung
 
-- **Globale Markenbekanntheit**: Erhöhe die Sichtbarkeit und Anerkennung Deiner Marke auf internationaler Ebene.
-- **Differenzierung von Wettbewerbern**: Unterscheide Dich von anderen globalen Marken durch ein einzigartiges Markenversprechen.
-- **Anpassung an lokale Märkte**: Berücksichtige lokale Besonderheiten, um in verschiedenen Regionen erfolgreich zu sein.
+Theodore Levitt, Professor an der Harvard Business School, löste 1983 mit dem Aufsatz „The Globalization of Markets“ eine lange Debatte aus. Seine These: Technik und Medien gleichen die Wünsche der Menschen weltweit an. Unternehmen sollten deshalb einheitliche Produkte zu niedrigen Kosten anbieten, statt jedes Land einzeln zu bedienen.
 
-## Schritte zur internationalen Marktpositionierung
+Die Gegenseite argumentiert, dass Sprache, Kultur, Recht, Kaufkraft und Gewohnheiten zu verschieden sind. Wer sich nicht anpasst, verliert gegen lokale Anbieter, die ihre Kunden besser kennen.
 
-### Marktanalyse
+![Standardisierung und Anpassung im Vergleich: Globale Standardisierung bringt niedrigere Kosten, ein einheitliches Bild und schnellere Einführung, riskiert aber, lokale Bedürfnisse zu verfehlen. Lokale Anpassung bringt bessere Passung und Nähe zu Kunden, kostet aber mehr und verwässert die Marke.](/wp-content/uploads/2026/12/international-standardisierung-anpassung.jpg)
 
-Führe eine gründliche Analyse der globalen Märkte durch. Verstehe die lokalen Bedürfnisse, Präferenzen und Wettbewerbslandschaften.
+In der Praxis haben sich die meisten Unternehmen für einen Mittelweg entschieden. Er heißt oft Glokalisierung: global denken, lokal handeln. Der Kern der Marke bleibt überall gleich, die Umsetzung passt sich an.
 
-### Festlegung der Positionierungsstrategie
+## Was gleich bleiben sollte und was sich anpassen darf
 
-Entwickle eine klare Positionierungsstrategie, die Deine Kernbotschaften und Markenwerte widerspiegelt. Berücksichtige dabei sowohl globale Konsistenz als auch lokale Relevanz.
+| meist global einheitlich | oft lokal angepasst |
+| --- | --- |
+| Markenkern und Werte | Sprache und Tonfall |
+| Name, Logo, Farben | Bildwelt und Menschen in der Werbung |
+| Qualitätsversprechen | Sortiment und Rezepturen |
+| Grundpositionierung | Preis und Packungsgrößen |
+| | Kanäle und Medien |
 
-### Anpassung an lokale Gegebenheiten
+Ein bekanntes Beispiel ist McDonald's. Die Marke, das Logo und das Versprechen von schnellem, verlässlichem Essen sind weltweit gleich. Die Speisekarte unterscheidet sich aber: In Indien, wo viele Menschen kein Rindfleisch essen, gibt es etwa den vegetarischen McAloo Tikki mit Kartoffelpatty.
 
-Passe Deine Markenbotschaften und -strategien an lokale Gegebenheiten an. Dies kann die Anpassung von Werbematerialien, Produktangeboten oder Kommunikationsstrategien umfassen.
+## In fünf Schritten zur internationalen Positionierung
 
-### Konsistente Markenkommunikation
+1. **Den Markenkern festlegen.** Was soll in jedem Land gleich sein? Ohne diese Klärung wird jede Anpassung zur Verhandlungssache. Hilfreich ist ein Modell wie das [Markensteuerrad](/das-erweiterte-markensteuerrad-von-esch/).
+2. **Die Märkte verstehen.** Welche Bedürfnisse, Wettbewerber, Preise und Regeln gibt es? Hinweise zur Einteilung gibt der Artikel über [internationale Marktsegmentierung](/internationale-marktsegmentierung-im-marketing/).
+3. **Die Position im Wettbewerb je Land prüfen.** Eine Marke, die zu Hause Marktführer ist, kann im Ausland ein unbekannter Neuling sein. Die Positionierung muss das berücksichtigen.
+4. **Entscheiden, was angepasst wird.** Für jedes Element des Marketing-Mix festlegen: global, regional oder lokal. Mehr dazu im Artikel über die [Anpassung von Produkten und Werbung](/anpassung-von-produkten-und-werbung-fuer-verschiedene-maerkte/).
+5. **Zuständigkeiten klären.** Wer entscheidet was? Zentrale und Ländergesellschaften brauchen klare Regeln, sonst entstehen viele kleine Marken unter einem Logo.
 
-Stelle sicher, dass Deine Markenkommunikation über alle internationalen Märkte hinweg konsistent ist. Dies schafft ein einheitliches Markenbild und stärkt das Vertrauen der Kunden.
+## Herkunft als Teil der Positionierung
 
-### Nutzung lokaler Einblicke
+Die Herkunft eines Produkts beeinflusst, wie Kunden es bewerten. In der Forschung heißt das Country-of-Origin-Effekt. „Made in Germany“ steht international für Technik und Verlässlichkeit, Italien für Design und Essen, die Schweiz für Präzision. Für deutsche Unternehmen kann die Herkunft ein Vorteil sein, wenn sie zur Kategorie passt. Bei Mode oder Lifestyle trägt sie weniger.
 
-Nutze lokale Einblicke und Expertise, um Deine Positionierungsstrategie zu verfeinern. Verstehe kulturelle Nuancen und passe Deine Botschaften entsprechend an.
+## Ein Mythos über Markennamen
 
-### Aufbau starker Partnerschaften
+In vielen Ratgebern steht, der Chevrolet Nova habe sich in Lateinamerika schlecht verkauft, weil „no va“ auf Spanisch „geht nicht“ heißt. Die Geschichte ist widerlegt: Das Auto verkaufte sich in Mexiko und Venezuela ordentlich, und Muttersprachler lesen „nova“ als ein Wort, das anders klingt als „no va“. Die Prüfung von Namen in anderen Sprachen ist trotzdem sinnvoll, aber die Gefahr liegt eher in Aussprache, Markenrechten und vorhandenen Bedeutungen.
 
-Arbeite mit lokalen Partnern zusammen, um Deine Marktpositionierung zu unterstützen. Dies kann Vertriebspartner, Marketingagenturen oder Influencer umfassen.
+## Was ich davon halte
 
-### Digitale Präsenz
+Levitts These war zu radikal, aber sie hatte einen wahren Kern. Viele Unternehmen passen zu viel an und verlieren dabei, wofür ihre Marke steht. Ich würde deshalb vom Kern her denken: so viel Einheitlichkeit wie möglich, so viel Anpassung wie nötig.
 
-Nutze digitale Kanäle, um Deine Marke global zu positionieren. Dies umfasst soziale Medien, Suchmaschinenmarketing und eine mehrsprachige Website.
+Für kleine und mittlere Unternehmen ist die Frage oft einfacher, als sie aussieht. Sie haben weder das Budget für eigene Kampagnen in jedem Land noch für weltweite Standardkampagnen. Meist reicht ein klarer Markenkern, gute Übersetzungen durch Muttersprachler und lokale Partner, die den Markt kennen.
 
-## Herausforderungen und Lösungen
+Weitere Artikel findest du im Handbuch-Kapitel [Marke](/thema/marke/).
 
-### Kulturelle Unterschiede
-
-Sei sensibel für kulturelle Unterschiede und passe Deine Markenbotschaften entsprechend an. Vermeide kulturelle Fehltritte, die Dein Markenimage schädigen könnten.
-
-### Wettbewerbsdruck
-
-Bleibe auf dem globalen Markt wettbewerbsfähig, indem Du Deine Alleinstellungsmerkmale hervorhebst und Deine Marke kontinuierlich weiterentwickelst.
-
-### Rechtliche und regulatorische Anforderungen
-
-Berücksichtige rechtliche und regulatorische Anforderungen in verschiedenen Ländern. Dies kann die Anpassung von Werbematerialien oder Produktverpackungen erfordern.
-
-## Beispiele für internationale Marktpositionierung im Marketing
-
-1. **Global agierendes Technologieunternehmen**: Ein Technologieunternehmen positioniert sich weltweit als führender Anbieter innovativer und hochwertiger Produkte. Während die Kernbotschaft der Innovation global konsistent bleibt, passt das Unternehmen seine Werbekampagnen an lokale Märkte an, indem es lokale Sprachen, kulturelle Referenzen und Verbraucherbedürfnisse berücksichtigt.
-2. **Internationale Modekette**: Eine Modekette positioniert sich als Anbieter trendiger und erschwinglicher Kleidung. In Europa konzentriert sie sich auf modisches Design, während sie in Asien die Vielfalt und Anpassungsfähigkeit ihrer Kollektionen hervorhebt, um den unterschiedlichen kulturellen Geschmäckern gerecht zu werden.
-3. **Multinationales Lebensmittel- und Getränkeunternehmen**: Dieses Unternehmen positioniert seine Marke global als Synonym für Qualität und Geschmack. Es passt jedoch seine Produktrezepturen an lokale Geschmacksvorlieben an und führt in verschiedenen Regionen spezielle Produktlinien ein, um lokale Verbraucher anzusprechen.
-4. **Internationale Hotelkette**: Eine Hotelkette positioniert sich weltweit als Anbieter von Luxuserlebnissen. Während das grundlegende Versprechen von Luxus und Komfort überall gleich ist, passt die Kette ihre Dienstleistungen und Einrichtungen an lokale Traditionen und Erwartungen an, wie z.B. lokale Küche im Restaurant oder regionale Wellness-Angebote.
-5. **Globaler Automobilhersteller**: Ein Automobilhersteller positioniert sich international als umweltfreundliche und innovative Marke. In Märkten mit strengen Umweltvorschriften betont das Unternehmen seine Elektrofahrzeuge, während es in anderen Regionen Hybridmodelle oder Fahrzeuge mit hoher Kraftstoffeffizienz hervorhebt.
-
-## Fazit
-
-Internationale Marktpositionierung ist ein entscheidender Schritt, um auf dem globalen Markt erfolgreich zu sein. Durch die Entwicklung einer klaren Positionierungsstrategie, die sowohl globale Konsistenz als auch lokale Relevanz berücksichtigt, kannst Du Deine Marke weltweit stärken und Deinen internationalen Erfolg sichern. Erfahre auch [10  Tipps für den besseren Umgang  mit Kundenbeschwerden](/10-tipps-zum-besseren-umgang-mit-kundenbeschwerden/).
-
-### Tabelle: Zusammenfassung des Artikels
-
-| Schritt | Beschreibung | Wichtigkeit |
-| --- | --- | --- |
-| Marktanalyse | Verständnis globaler und lokaler Märkte | Grundlage für Positionierung |
-| Positionierungsstrategie | Entwicklung einer klaren Markenstrategie | Globale Markenidentität |
-| Lokale Anpassung | Anpassung an lokale Gegebenheiten | Lokale Relevanz |
-| Konsistente Kommunikation | Einheitliche Markenbotschaften | Markenvertrauen |
-| Lokale Einblicke | Nutzung lokaler Expertise | Kulturelle Sensibilität |
-| Starke Partnerschaften | Zusammenarbeit mit lokalen Partnern | Unterstützung der Positionierung |
-| Digitale Präsenz | Nutzung digitaler Kanäle | Globale Reichweite |
-| Herausforderungen | Umgang mit kulturellen Unterschieden und Wettbewerb | Anpassungsfähigkeit und Wettbewerbsfähigkeit |
-
----
+*Quellen: Theodore Levitt, [The Globalization of Markets](https://hbr.org/1983/05/the-globalization-of-markets), Harvard Business Review, 1983; Snopes, [Did the Chevrolet Nova Fail to Sell in Spanish-Speaking Countries?](https://www.snopes.com/fact-check/chevrolet-nova-name-spanish/); McDonald's India, Speisekarte.*

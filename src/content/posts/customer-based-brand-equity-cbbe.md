@@ -1,82 +1,68 @@
 ---
-title: "Customer-Based Brand Equity (CBBE)"
+title: "Customer-Based Brand Equity: Die Markenpyramide von Keller erklärt"
+seoTitle: "CBBE-Modell: Die Markenpyramide von Keller erklärt"
 slug: "customer-based-brand-equity-cbbe"
 date: 2024-02-26T16:26:06
-updated: 2024-02-26T16:30:30
-description: "Entdecke das Konzept des Customer-Based Brand Equity (CBBE) und warum es für den Aufbau einer starken Marke so entscheidend ist."
+updated: 2026-12-10T10:00:00
+description: "Das CBBE-Modell von Kevin Lane Keller erklärt: vier Stufen und sechs Bausteine der Markenpyramide von Salience bis Resonance, mit Leitfragen, einem Beispiel, Messideen und den Grenzen des Modells."
 image: "/wp-content/uploads/2024/02/target-group-3460039_6401.jpg"
 category: "marke"
 vgwort: "https://vg01.met.vgwort.de/na/d7b8399878994c65b6ec42172d05d89f"
+tags:
+  - "CBBE"
+  - "Markenwert"
+  - "Markenführung"
 wpId: 6180
 ---
 
-Marken sind Versprechen, Erlebnisse und Emotionen, die in den Köpfen der Kunden verankert sind. Heute tauchen wir ein in das Konzept des Customer-Based Brand Equity (CBBE) und entdecken, warum es für den Aufbau einer starken Marke so entscheidend ist.
+Customer-Based Brand Equity, kurz CBBE, beschreibt den Wert einer Marke aus Sicht der Kunden. Kevin Lane Keller, Marketingprofessor am Dartmouth College, hat das Konzept 1993 im Journal of Marketing vorgestellt. Seine Grundidee: Eine Marke ist so viel wert, wie sie verändert, wie Kunden auf ein Angebot reagieren. Wenn Menschen ein Produkt eher kaufen, mehr dafür zahlen oder es weiterempfehlen, weil sie die Marke kennen, hat die Marke einen positiven Wert.
 
-## Was ist Customer-Based Brand Equity?
+Bekannt geworden ist das Konzept vor allem durch Kellers Markenpyramide. Sie zeigt in vier Stufen, wie eine starke Marke aufgebaut wird.
 
-Stell dir vor, du hast zwei fast identische Produkte vor dir, aber du magst das eine mehr als das andere. Du fragst dich, warum? Die Antwort liegt im CBBE. CBBE misst den Wert einer Marke, basierend darauf, wie Kunden sie wahrnehmen und welche einzigartigen Gedanken, Gefühle und Erfahrungen sie damit verbinden.
+## Die Markenpyramide in vier Stufen
 
-## Warum ist CBBE wichtig?
+![Die Markenpyramide nach Keller mit vier Stufen und sechs Bausteinen: 1 Identität mit Salience (Wer bist du?), 2 Bedeutung mit Performance und Imagery (Was bist du?), 3 Reaktion mit Judgments und Feelings (Was halte ich von dir?), 4 Beziehung mit Resonance (Wie stehen wir zueinander?).](/wp-content/uploads/2026/12/cbbe-markenpyramide.jpg)
 
-Eine starke Marke baut eine emotionale Bindung zu ihren Kunden auf. Diese Verbindung kann zu einer stärkeren Kundenbindung, der Möglichkeit, höhere Preise zu verlangen, und zu einem Wettbewerbsvorteil führen. Kurz gesagt, CBBE ist nicht nur ein Modewort, sondern ein wesentlicher Bestandteil des Markenerfolgs.
+**1. Identität: Wer bist du?** Der Baustein heißt Salience, also Präsenz. Kennen Kunden die Marke, und fällt sie ihnen in den richtigen Situationen ein? Es geht nicht nur um Bekanntheit, sondern darum, bei welchen Anlässen die Marke in den Sinn kommt.
 
-## Wie kann man CBBE aufbauen?
+**2. Bedeutung: Was bist du?** Zwei Bausteine. Performance beschreibt die sachliche Leistung: Qualität, Zuverlässigkeit, Service, Preis. Imagery beschreibt die Vorstellungen rund um die Marke: Welche Menschen nutzen sie, in welchen Situationen, mit welcher Persönlichkeit und Geschichte?
 
-### 1. Markenbekanntheit schaffen
+**3. Reaktion: Was halte ich von dir?** Zwei Bausteine. Judgments sind Urteile: Halte ich die Marke für gut, glaubwürdig, überlegen? Feelings sind Gefühle: Macht mich die Marke froh, sicher, stolz?
 
-Alles beginnt mit Bekanntheit. Kunden müssen deine Marke erkennen und sich an sie erinnern. Nutze kreative Kampagnen, um in den Köpfen deiner Zielgruppe präsent zu sein.
+**4. Beziehung: Wie stehen wir zueinander?** Der Baustein Resonance an der Spitze. Kaufen Kunden immer wieder, fühlen sie sich der Marke verbunden, gehören sie zu einer Gemeinschaft, engagieren sie sich aktiv, etwa durch Empfehlungen oder Beiträge?
 
-### 2. Markenimage pflegen
+Die Pyramide hat eine linke, eher rationale Seite mit Performance und Judgments und eine rechte, eher emotionale Seite mit Imagery und Feelings. Keller betont, dass starke Marken beide Seiten bedienen.
 
-Dein Markenimage ist das Bild, das Kunden von deiner Marke haben. Achte darauf, dass deine Kommunikation und dein Handeln konsistent sind, um ein positives Image aufzubauen.
+## Ein Beispiel
 
-### 3. Markentreue fördern
+Ein kleiner Hersteller von Outdoor-Rucksäcken prüft seine Marke mit der Pyramide:
 
-Kunden, die deiner Marke treu sind, sind Gold wert. Überrasche sie mit außergewöhnlichem Service, Qualität und Wertschätzung, um eine langfristige Beziehung aufzubauen.
+| Stufe | Ist-Zustand | Maßnahme |
+| --- | --- | --- |
+| Salience | in Fachforen bekannt, im Sportgeschäft kaum | Präsenz im Fachhandel, Testberichte |
+| Performance | sehr robust, gute Reparaturquote | Reparaturservice sichtbar machen |
+| Imagery | unklar, Bilder austauschbar | eigene Bildsprache mit echten Touren |
+| Judgments | gute Bewertungen | Bewertungen auf Produktseiten zeigen |
+| Feelings | wenig Emotion | Geschichten von Kunden und Touren |
+| Resonance | wenige Wiederkäufer | Community-Touren, Reparatur statt Neukauf |
 
-### 4. Markenassoziationen stärken
+Die Pyramide zeigt, dass die Leistung stimmt, die Marke aber auf der emotionalen Seite und bei der Präsenz Lücken hat.
 
-Was kommt Kunden in den Sinn, wenn sie deine Marke sehen oder hören? Starke, positive Assoziationen zu schaffen ist der Schlüssel zur Stärkung deiner CBBE.
-Fallstudien und Beispiele
+## Wie du CBBE messen kannst
 
-- **Apple**: Apple ist ein Meister des CBBE mit einer loyalen Kundengemeinschaft und Produkten, die als Statussymbole angesehen werden.
-- **Nike**: Nike schafft es, durch inspirierende Botschaften und Identifikation mit sportlichen Erfolgen starke emotionale Bindungen zu seinen Kunden aufzubauen.
+- **Salience:** gestützte und ungestützte Bekanntheit, Suchanfragen nach dem Markennamen
+- **Performance und Judgments:** Bewertungen, Zufriedenheit, Reklamationen
+- **Imagery und Feelings:** offene Fragen nach Assoziationen und Gefühlen in Interviews oder Umfragen
+- **Resonance:** Wiederkaufrate, Weiterempfehlungsbereitschaft, Aktivität in der Community
 
-## Herausforderungen bei der Entwicklung von CBBE
+Wie das mit dem finanziellen Markenwert zusammenhängt, erklärt der Artikel über den [Markenwert](/der-markenwert-ein-leitfaden-zur-steigerung-und-messung/).
 
-1. Konsistenz: Die größte Herausforderung besteht darin, über alle Kanäle und Kontaktpunkte hinweg konsistent zu sein.
-2. Veränderung der Kundenbedürfnisse: Die Kundenbedürfnisse ändern sich ständig. Marken müssen flexibel bleiben und sich anpassen, um relevant zu bleiben.
+## Was ich davon halte
 
-Beim Thema Customer-Based Brand Equity (CBBE) gibt es bewährte Rahmenwerke und Modelle, die zur Messung und zum Verständnis von CBBE verwendet werden. Ein solches Modell ist das CBBE-Modell nach Kevin Lane Keller, das in vier Hauptstufen unterteilt ist:
+Die Pyramide ist eines der wenigen Markenmodelle, das eine Reihenfolge vorgibt, und das macht sie nützlich. Viele Marken investieren in Gefühle und Community, bevor die Grundlagen stimmen. Wer noch nicht bekannt ist oder dessen Produkt nicht überzeugt, baut keine Resonanz auf.
 
-1. **Markenbekanntheit**
-2. **Markenimage**
-3. **Markenreaktion**
-4. **Markenbeziehung**
+Ich würde die Reihenfolge aber nicht zu streng sehen. Kunden durchlaufen die Stufen nicht wie eine Treppe. Manche entwickeln über einen guten Freund sofort Vertrauen, bevor sie die Leistung kennen. Und Forschung aus dem Umfeld von Byron Sharp zeigt, dass viele Käufer ihren Marken weit weniger verbunden sind, als die Spitze der Pyramide nahelegt. Für die Analyse der eigenen Marke halte ich das Modell trotzdem für eines der besten.
 
-Jede dieser Stufen baut auf der vorherigen auf und trägt dazu bei, den Gesamtwert der Marke aus der Perspektive des Kunden zu steigern.
+Weitere Artikel findest du im Handbuch-Kapitel [Marke](/thema/marke/).
 
-## Zusätzliche Beispiele für CBBE
-
-- **Starbucks**: Ein Schlüsselfaktor für Starbucks' Erfolg ist der Aufbau von CBBE durch ein unverwechselbares Kundenerlebnis. Starbucks schafft es, dass Kunden mehr für einen Kaffee bezahlen, indem es eine einzigartige Atmosphäre und ein Gemeinschaftsgefühl bietet, das über das Produkt hinausgeht.
-- **Tesla**: Tesla hat ein starkes CBBE durch Innovation, die Persönlichkeit seines CEOs Elon Musk und sein Engagement für Nachhaltigkeit aufgebaut. Die Marke wird mit der Zukunft der Mobilität und Technologie assoziiert, was ihr eine treue Anhängerschaft beschert.
-
-## Weitere nützliche Informationen
-
-- **Messung von CBBE**: Zur Messung von CBBE können Unternehmen Marktforschungsmethoden wie Umfragen, Fokusgruppen und soziale Medienanalysen nutzen, um Einblicke in die Wahrnehmung und Einstellung der Kunden gegenüber der Marke zu gewinnen. Schlüsselindikatoren sind Markenbekanntheit, wahrgenommene Qualität, Markenassoziationen, Markenloyalität und andere Kundenpräferenzen.
-- **Die Rolle von Social Media**: In der heutigen digitalen Welt spielen Social Media eine entscheidende Rolle beim Aufbau von CBBE. Sie bieten Marken die Möglichkeit, direkt mit Kunden zu interagieren, ihre Geschichten zu erzählen und eine Community um ihre Marke herum aufzubauen. Ein effektiver Einsatz von Social Media kann die Markenbekanntheit und das Markenimage erheblich verbessern.
-- **Wettbewerbsvorteil durch CBBE**: Ein starkes CBBE schafft einen nachhaltigen Wettbewerbsvorteil, da es schwieriger für Konkurrenten ist, die einzigartige Beziehung und die tiefen Markenassoziationen nachzuahmen, die eine Marke mit ihrem Kundenstamm aufgebaut hat.
-
-Ein umfassendes Verständnis von CBBE ermöglicht es Marken, strategische Entscheidungen zu treffen, die nicht nur kurzfristige Verkaufszahlen steigern, sondern langfristig Wert und Loyalität aufbauen. Indem sie kontinuierlich in ihr CBBE investieren, können Unternehmen eine starke Marke aufbauen, die widerstandsfähig gegen Marktschwankungen ist und eine tiefe Verbindung mit ihren Kunden pflegt.
-
-## Zusammenfassung
-
-| Schlüsselaspekt | Beschreibung |
-| --- | --- |
-| CBBE Definition | Der Wert einer Marke, basierend auf der Kundenwahrnehmung. |
-| Wichtigkeit von CBBE | Führt zu höherer Kundenloyalität, ermöglicht höhere Preise und schafft einen Wettbewerbsvorteil. |
-| Aufbau von CBBE | Umfasst Markenbekanntheit, Markenimage, Markentreue und Markenassoziationen. |
-| Beispiele | Apple und Nike sind führende Beispiele für starkes CBBE. |
-| Herausforderungen | Konsistenz und Anpassung an wandelnde Kundenbedürfnisse sind entscheidend. |
-
-Durch den Aufbau eines starken Customer-Based Brand Equity schaffst du nicht nur eine Marke, die Kunden erkennen und schätzen, sondern eine, die sie lieben und unterstützen. Es geht darum, über das Produkt hinauszuwachsen und eine Marke zu schaffen, die für etwas steht. Ein starkes CBBE ist dein Ticket zu einer unvergesslichen Marke, die in den Herzen und Köpfen deiner Kunden lebt.
+*Quellen: Kevin Lane Keller, Conceptualizing, Measuring, and Managing Customer-Based Brand Equity, Journal of Marketing, 1993; Kevin Lane Keller, Building Customer-Based Brand Equity: A Blueprint for Creating Strong Brands, Marketing Science Institute, 2001; Byron Sharp, How Brands Grow, 2010.*

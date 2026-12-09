@@ -1,89 +1,73 @@
 ---
-title: "Die Markenidentität nach Meffert und Burmann"
+title: "Identitätsbasierte Markenführung nach Meffert und Burmann"
+seoTitle: "Markenidentität nach Meffert und Burmann erklärt"
 slug: "die-markenidentitaet-nach-meffert-und-burmann"
 date: 2024-02-29T16:59:24
-updated: 2024-10-22T12:03:14
-description: "Wie kann man seiner Marke ein menschliches Gesicht geben? Die Antwort ist das Konzept menschlichen Markenidentität nach Meffert und Burmann"
+updated: 2026-12-10T10:00:00
+description: "Der Ansatz der identitätsbasierten Markenführung von Heribert Meffert und Christoph Burmann: Markenidentität und Markenimage, die sechs Komponenten der Identität von Herkunft bis Persönlichkeit, ein Beispiel und was das für Mitarbeiter und Kommunikation bedeutet."
 image: "/wp-content/uploads/2024/02/psychology-2706902_6401.jpg"
 category: "marke"
 vgwort: "https://vg01.met.vgwort.de/na/15551b5d205342e6a2d698f4d810d995"
+tags:
+  - "Markenidentität"
+  - "Markenführung"
+  - "Markenimage"
 wpId: 6196
 ---
 
-Doch wie kann man seiner Marke ein menschliches Gesicht geben? Die Antwort könnte im Konzept der menschlichen Markenidentität nach Meffert und Burmann liegen. Dieser Ansatz hilft Dir, Deine Marke so zu gestalten, dass sie für Deine Kunden lebendig wird.
-
-## Was ist die menschliche Markenidentität?
-
-Die Human Brand Identity nach Meffert und Burmann ist ein Ansatz, der darauf abzielt, Marken menschliche Züge und Eigenschaften zuzuschreiben. Es geht darum, der Marke eine Persönlichkeit, Werte und Emotionen zu verleihen, die die Zielgruppe anspricht und mit der sie sich identifizieren kann. Eine starke menschliche Markenidentität schafft Vertrauen und fördert die Kundenbindung.
-
-## Video zu Markenidentität nach Meffert und Burmann
+Die identitätsbasierte Markenführung ist der in Deutschland bekannteste Ansatz, um Marken zu steuern. Heribert Meffert und Christoph Burmann haben ihn 1996 vorgestellt, Burmann hat ihn an der Universität Bremen über viele Jahre weiterentwickelt. Die Kernidee: Eine Marke wird von zwei Seiten bestimmt. Von innen durch das, was das Unternehmen ist und sein will, die Markenidentität. Und von außen durch das, was Kunden und Öffentlichkeit über die Marke denken, das Markenimage.
 
 <div class="video" data-provider="youtube" data-id="gz_Jgtjpym4"></div>
 
-## Die wichtigsten Komponenten der menschlichen Markenidentität
+## Identität und Image
 
-**Markenpersönlichkeit**: Dies bezieht sich auf die menschlichen Eigenschaften, die einer Marke zugeschrieben werden. Ist die Marke eher jung und verspielt oder seriös und vertrauenswürdig?
+**Markenidentität** ist das Selbstbild der Marke aus Sicht der Menschen im Unternehmen. Sie lässt sich steuern, weil das Unternehmen selbst entscheidet, wofür es steht und was es leistet.
 
-**Markenwerte**: Welche Grundüberzeugungen und Prinzipien leiten Deine Marke? Diese Werte sollten mit denen Deiner Zielgruppe übereinstimmen.
+**Markenimage** ist das Fremdbild in den Köpfen der Zielgruppen. Es lässt sich nicht direkt steuern, sondern entsteht aus allen Erfahrungen, die Menschen mit der Marke machen: Produkt, Werbung, Service, Gespräche mit Mitarbeitern, Berichte anderer.
 
-**Markenemotionalität**: Emotionen spielen eine entscheidende Rolle beim Aufbau von Markenbeziehungen. Wie fühlen sich Deine Kunden bei der Interaktion mit Deiner Marke?
+Die beiden Seiten sind über die Berührungspunkte mit der Marke verbunden. Das Unternehmen gibt dort ein Versprechen ab und muss es einlösen. Das Image wirkt zurück: Was Kunden erleben und sagen, verändert mit der Zeit auch das Selbstbild. Eine starke Marke entsteht, wenn Identität und Image zusammenpassen.
 
-**Markenbeziehungen**: Ähnlich wie zwischenmenschliche Beziehungen entstehen auch Beziehungen zwischen Kunden und Marken. Pflege diese Beziehungen durch Interaktion und Engagement.
+## Die sechs Komponenten der Markenidentität
 
-## Menschliche Markenidentität anwenden
+![Die sechs Komponenten der Markenidentität nach Burmann: Markenherkunft (Woher kommen wir?), Kompetenzen (Was können wir?), Markenvision (Wohin wollen wir?), Markenleistungen (Was bieten wir an?), Markenwerte (Woran glauben wir?) und Markenpersönlichkeit (Wie kommunizieren wir?).](/wp-content/uploads/2026/12/markenidentitaet-burmann.jpg)
 
-**Kommunikation**: Deine Markenkommunikation sollte die Persönlichkeit und die Werte Deiner Marke widerspiegeln. Sei konsistent in Botschaft und Ton.
+**Markenherkunft: Woher kommen wir?** Geschichte, Region, Gründer, Branche. Die Herkunft ist das Fundament, weil sie nicht beliebig ist.
 
-**Kundenerlebnis**: Jeder Kontakt mit Deiner Marke sollte eine Gelegenheit sein, die menschliche Markenidentität zu stärken. Von der Verpackung bis zum Kundenservice, stelle sicher, dass die Erfahrung mit Deiner Markenidentität übereinstimmt.
+**Kompetenzen: Was können wir?** Die Fähigkeiten der Organisation, die das Versprechen tragen. Burmann spricht von organisationalen Fähigkeiten. Sie entscheiden, ob ein Nutzen glaubwürdig ist und gegen Wettbewerber verteidigt werden kann.
 
-**Storytelling**: Nutze Geschichten, um die menschlichen Aspekte Deiner Marke hervorzuheben. Gute Geschichten bleiben im Gedächtnis und fördern die emotionale Bindung.
+**Markenvision: Wohin wollen wir?** Ein langfristiges Ziel, das die Richtung vorgibt, meist für die nächsten fünf bis zehn Jahre.
 
-<figure><img src="/wp-content/uploads/2024/02/Burmann-Gabler-Identitaet1.png" alt="Modell nach Meffert und Burmann: Markenidentität und Markenimage verbunden über Brand Touch Points" loading="lazy"><figcaption>Screenshot: c-hochzwei.com</figcaption></figure>
+**Markenleistungen: Was bieten wir an?** Die Kernleistungen, also Produkte und Services, in denen sich der Nutzen für Kunden direkt zeigt.
 
-## SEO-Strategien für eine menschliche Markenidentität
+**Markenwerte: Woran glauben wir?** Die Überzeugungen, nach denen die Marke handelt. Sie sind vor allem dann sichtbar, wenn sie etwas kosten.
 
-**Inhalte**: Erstelle Inhalte, die nicht nur für Suchmaschinen optimiert sind, sondern Deiner Zielgruppe einen echten Mehrwert bieten. Nutze Geschichten, um Deine Markenpersönlichkeit und -werte zu vermitteln.
+**Markenpersönlichkeit: Wie kommunizieren wir?** Die menschlichen Eigenschaften, mit denen die Marke auftritt, und ihr Stil in Sprache und Gestaltung.
 
-**Schlüsselwörter**: Wähle Schlüsselwörter, die nicht nur relevant sind, sondern auch die Sprache Deiner Zielgruppe sprechen. Verwende natürliche und emotionale Begriffe, die zu Deiner Markenpersönlichkeit passen.
+## Ein Beispiel
 
-### Weitere Beispiele
+Ein Bremer Hersteller von Fahrradtaschen:
 
-- **Patagonia**:
-  - **Markenpersönlichkeit**: Umweltbewusst und abenteuerlich.
-  - **Markenwerte**: Nachhaltigkeit und Verantwortung gegenüber der Erde.
-  - **Markenemotionalität**: Das Gefühl, Teil einer größeren Bewegung zu sein, die sich positiv auf die Welt auswirkt.
-  - **Markenbeziehungen**: Aufbau einer Gemeinschaft von Gleichgesinnten, die sich für den Umweltschutz einsetzen.
-- **IKEA**:
-  - **Markenpersönlichkeit**: Freundlich, hilfsbereit und praktisch.
-  - **Markenwerte**: Einfachheit, Design und Wert.
-  - **Markenemotionalität**: Das Gefühl von Zufriedenheit und Stolz, Möbel selbst zusammenzubauen.
-  - **Markenbeziehungen**: Schafft eine enge Verbindung durch die gemeinsame Erfahrung des Heimwerker-Projekts.
-
-### Zusätzliche nützliche Informationen
-
-- **Marken-Audits**: Um die menschliche Markenidentität effektiv zu gestalten und zu pflegen, können regelmäßige Marken-Audits durchgeführt werden. Dabei wird untersucht, wie die Marke intern und extern wahrgenommen wird, und es werden Anpassungen vorgenommen, um sicherzustellen, dass die Marke ihre Zielgruppe effektiv anspricht.
-- **Kunden-Personas**: Die Entwicklung detaillierter Kunden-Personas kann helfen, die Zielgruppe besser zu verstehen und die Markenbotschaften so zu gestalten, dass sie resonieren. Dies umfasst demografische Daten, Verhaltensweisen, Bedürfnisse und Präferenzen.
-- **Emotionale Bindung messen**: Obwohl qualitative, kann die emotionale Bindung zwischen Marke und Konsument durch Umfragen, Fokusgruppen und Social-Media-Analyse gemessen werden. Fragen nach Markenassoziationen, Loyalität und Weiterempfehlungsbereitschaft geben Aufschluss über die Stärke der emotionalen Bindung.
-
-### Praktische Umsetzung
-
-- **Storytelling**: Nutze Storytelling, um die Markenpersönlichkeit und -werte zum Leben zu erwecken. Erzähle Geschichten, die echte Menschen und Situationen einbeziehen, um die emotionale Verbindung zu stärken.
-- **Inhaltsmarketing**: Entwickle Inhalte, die nicht nur informativ, sondern auch inspirierend sind und die Markenwerte widerspiegeln. Dies kann Blogbeiträge, Videos, Podcasts und Social-Media-Inhalte umfassen.
-- **Community Building**: Engagiere Dich aktiv in der Schaffung und Pflege einer Marken-Community, indem Du Plattformen für den Austausch und die Interaktion mit und zwischen den Kunden bereitstellst.
-
-## Tabelle: Zusammenfassung des Artikels
-
-| Komponente | Beschreibung |
+| Komponente | Inhalt |
 | --- | --- |
-| Markenpersönlichkeit | Charakterzüge, die Deiner Marke zugeschrieben werden. |
-| Markenwerte | Überzeugungen und Prinzipien, die Deine Marke leiten. |
-| Markenemotionalität | Emotionen, die durch Deine Marke hervorgerufen werden. |
-| Markenbeziehungen | Die Entwicklung von Beziehungen zwischen Kunden und Marke. |
-| Anwendung | Wie die menschliche Markenidentität in Kommunikation, Kundenerfahrung und Storytelling angewendet wird. |
-| SEO-Strategien | Optimierung von Inhalten und Keywords, um die menschliche Markenidentität zu unterstützen. |
+| Herkunft | gegründet von zwei Fahrradkurieren, Werkstatt in Bremen |
+| Kompetenzen | Nähen von schwerem, wasserdichtem Material, schnelle Reparatur |
+| Vision | die Tasche, die man einmal kauft und ein Leben lang fährt |
+| Leistungen | Packtaschen, Rucksäcke, Reparaturservice |
+| Werte | Langlebigkeit, Ehrlichkeit, Pragmatismus |
+| Persönlichkeit | direkt, robust, ein bisschen rau |
 
-## Fazit
+Das Image wird stark, wenn Kunden genau das erleben: Die Tasche hält, die Reparatur ist schnell, die Kommunikation ist so direkt wie die Gründer.
 
-Die menschliche Markenidentität nach Meffert/Burmann bietet einen tiefgehenden Einblick, wie Du Deine Marke in den Augen Deiner Kunden zum Leben erwecken kannst. Durch die Betonung von Persönlichkeit, Werten, Emotionalität und Beziehungen kann Deine Marke eine tiefere Verbindung und Loyalität aufbauen. Nutze diesen Ansatz, um Deiner Marke eine unverwechselbare und ansprechende Identität zu verleihen, die in der heutigen überfüllten Marktlandschaft hervorsticht.
+## Was der Ansatz für die Praxis bedeutet
 
-Weitere Infos findest du bei [c-hoch-zwei auf deren Seite](https://c-hochzwei.com/2021/01/02/markenidentitaetsmodelle-eine-uebersicht/). Lerne übrigens auch das [Aaker Modell](/aakers-5-dimensionen-modell/) kennen.
+Der wichtigste Gedanke steckt in der Innenseite. Eine Marke kann nur halten, was die Menschen im Unternehmen leben. Deshalb gehört nach Burmann die interne Markenführung dazu: Mitarbeiter müssen die Identität kennen, verstehen und im Alltag umsetzen. Die beste Kampagne verliert, wenn der Kundenservice das Gegenteil erzählt. Wie sich das auf die Personalgewinnung überträgt, beschreibt der Artikel zum [Employer Branding](/employer-branding-wie-du-dein-unternehmen-als-attraktiven-arbeitgeber-positionierst/).
+
+## Was ich davon halte
+
+Mir gefällt an diesem Ansatz, dass er die Marke nicht als Werbeidee versteht, sondern als Ergebnis dessen, was ein Unternehmen ist und tut. Die Komponenten Herkunft und Kompetenzen holen die Markenarbeit auf den Boden: Ein Versprechen ohne Fähigkeiten dahinter ist Dekoration.
+
+Für kleine Unternehmen ist das Modell etwas umfangreich. Ich würde mit den Feldern Kompetenzen, Leistungen und Werte anfangen und Vision und Persönlichkeit danach ergänzen. Wer eine kompaktere Variante sucht, findet sie im [Markensteuerrad nach Esch](/das-erweiterte-markensteuerrad-von-esch/), das ähnliche Fragen auf einer Seite stellt.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Marke](/thema/marke/).
+
+*Quellen: Christoph Burmann und Sabrina Maloney, [Horizontale und vertikale Markenführung](https://www.uni-bremen.de/fileadmin/user_upload/fachbereiche/fb7/lim/LiM-AP-09_horizontale_vertikale_Markenfuehrung.pdf), LiM-Arbeitspapier 9, Universität Bremen, 2004; Christoph Burmann, Tilo Halaszovich, Michael Schade, Rico Piehler, Identitätsbasierte Markenführung, Springer Gabler.*
