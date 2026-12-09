@@ -1,61 +1,59 @@
 ---
-title: "Das RACE-Modell im Marketing"
+title: "Das RACE-Modell: Reach, Act, Convert, Engage mit Kennzahlen und Beispiel"
+seoTitle: "RACE-Modell: Reach, Act, Convert, Engage mit Beispiel"
 slug: "das-race-modell-im-marketing"
 date: 2023-11-01T16:22:53
-description: "Suchst du nach einem strukturierten Ansatz für die digitale Marketingstrategie? Dann könnte das RACE-Modell genau das Richtige für Dich sein."
+updated: 2026-12-10T09:00:00
+description: "Das RACE-Modell von Dave Chaffey erklärt: Plan, Reach, Act, Convert und Engage mit Zielen, Maßnahmen und Kennzahlen je Phase, ein Beispiel für einen Online-Shop und wie RACE mit SOSTAC und dem Funnel zusammenhängt."
 image: "/wp-content/uploads/2023/11/race-track-flag-2035566_640.jpg"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/443430d3dce745ebbc8956e9a72942d3"
+tags:
+  - "RACE-Modell"
+  - "Digitales Marketing"
+  - "Marketingplan"
 wpId: 5720
 ---
 
-Bist Du auf der Suche nach einem strukturierten Ansatz für Deine digitale Marketingstrategie? Dann könnte das RACE-Modell genau das Richtige für Dich sein. In diesem Artikel erfährst Du alles, was Du über das Modell wissen musst.
+Das RACE-Modell ist ein Rahmen, um digitales Marketing entlang der Kundenbeziehung zu planen und zu messen. Dave Chaffey hat es 2010 für die Plattform Smart Insights entwickelt. Die vier Buchstaben stehen für Reach, Act, Convert und Engage. Davor steht eine Planungsphase, weshalb Smart Insights heute oft von RACE mit Plan spricht.
 
-## Einführung
+## Die Phasen im Überblick
 
-In der schnelllebigen Welt des digitalen Marketings kann es manchmal schwierig sein, den Überblick zu behalten. Hier kommt das RACE-Modell ins Spiel, das Dir einen klaren und strukturierten Fahrplan an die Hand gibt.
+![Das RACE-Modell mit Planungsphase: Plan (Strategie, Ziele, Budget), Reach (Aufmerksamkeit und Besucher), Act (Interaktion und Leads), Convert (Kauf) und Engage (Wiederkauf und Empfehlung), jeweils mit typischen Kennzahlen.](/wp-content/uploads/2026/12/race-modell-phasen.jpg)
 
-## Definition und Ursprung
+**Plan.** Bevor es um Maßnahmen geht, legst du Strategie, Ziele, Budget und Zuständigkeiten fest. Dafür eignet sich das [SOSTAC-Modell](/das-sostac-modell-dein-leitfaden-fuer-effektives-marketing/), das ebenfalls von Smart Insights empfohlen wird.
 
-Das RACE-Modell steht für
+**Reach.** Menschen auf dich aufmerksam machen und auf deine Website, deinen Shop oder deine Kanäle bringen. Typische Maßnahmen sind Suchmaschinenoptimierung, Anzeigen, Social Media und Kooperationen. Kennzahlen: Besucher, Reichweite, Anteil neuer Besucher, Kosten pro Besuch.
 
-1. Reach (Reichweite)
-2. Act (Handeln)
-3. Convert (Umwandeln)
-4. Engage (binden)
+**Act.** Act steht für Interact. Besucher sollen einen ersten Schritt machen: einen Artikel lesen, ein Produkt ansehen, sich für den Newsletter anmelden, ein Angebot anfragen. Kennzahlen: Absprungrate, Seiten pro Besuch, Anmeldungen, Leads.
 
-Es wurde von [Dr. Dave Chaffey](https://www.davechaffey.com/) entwickelt und bietet einen Rahmen für die Planung und Messung digitaler Marketingaktivitäten.
+**Convert.** Aus Interessenten werden Kunden, online oder offline. Kennzahlen: Conversion Rate, Umsatz, durchschnittlicher Warenkorb, Kosten pro Kunde.
 
-## Beispiele und Anwendung
+**Engage.** Kunden binden, damit sie wieder kaufen und dich weiterempfehlen. Maßnahmen sind E-Mail-Marketing, Service, Kundenkonto, Treueprogramme und Community. Kennzahlen: Wiederkaufrate, [Customer Lifetime Value](/customer-lifetime-value-der-wert-deiner-kunden/), Bewertungen, Empfehlungen.
 
-- Reach (Reichweite): Hier geht es darum, potenzielle Kunden zu erreichen und auf das Unternehmen aufmerksam zu machen. Zum Beispiel durch Suchmaschinenoptimierung oder Social Media Marketing.
-- Act (Handeln): In dieser Phase soll der potenzielle Kunde eine Handlung ausführen, zum Beispiel einen Blogbeitrag lesen oder sich für einen Newsletter anmelden.
-- Convert (Konvertieren): Jetzt wird es ernst. Der Interessent soll zum Kunden werden, indem er z.B. ein Produkt kauft.
-- Engage (binden): Nach dem Kauf ist vor dem Kauf. In dieser Phase geht es darum, den Kunden langfristig an das Unternehmen zu binden, z.B. durch regelmäßige E-Mails oder Treueprogramme.
+## Ein Beispiel
 
-## Worauf ist zu achten?
+Ein kleiner Online-Shop für Tee will im nächsten Jahr wachsen. Nach RACE könnte der Plan so aussehen:
 
-Das Wichtigste am RACE-Modell ist, dass alle vier Phasen miteinander verknüpft sind. Es nützt nichts, eine große Reichweite zu haben, wenn die Kunden nicht konvertieren. Genauso wichtig ist es, den Kunden nach dem Kauf nicht zu vergessen, sondern ihn weiter zu binden.
+| Phase | Ziel | Maßnahme | Kennzahl |
+| --- | --- | --- | --- |
+| Reach | mehr qualifizierte Besucher | Ratgeber zu Teesorten für Suchmaschinen, Kooperation mit Food-Blogs | Besucher aus der Suche |
+| Act | Besucher binden, bevor sie gehen | Teetest mit Empfehlung, Newsletter mit Probierangebot | Anmeldungen pro 100 Besucher |
+| Convert | mehr Erstkäufe | Probierset, klare Versandkosten, Bewertungen auf der Produktseite | Conversion Rate |
+| Engage | Wiederkauf | Erinnerung nach vier Wochen, Abo mit Rabatt, Rezepte im Newsletter | Anteil Wiederkäufer nach 90 Tagen |
 
-## Statistischer Auszug
+Der Nutzen zeigt sich, wenn man die Zahlen nebeneinanderlegt. Wenn der Shop viele Besucher hat, aber kaum Anmeldungen, liegt das Problem in der Phase Act, und mehr Anzeigen würden wenig helfen.
 
-Laut einer Studie des "Digital Marketing Institute" setzen 78% der Unternehmen das RACE-Modell in ihrer Strategie ein und berichten von einer Steigerung der Konversionsrate um durchschnittlich 35%. (Quelle: Digital Marketing Institute, 2022)
+## RACE, Funnel und Customer Journey
 
-## Zitat
+RACE ähnelt dem klassischen Marketing-Funnel und dem [AIDA-Modell](/die-aida-formel-dein-schluessel-zum-erfolgreichen-marketing/). Der wichtigste Unterschied ist die Phase Engage: Der Funnel endet mit dem Kauf, RACE führt darüber hinaus zur Bindung. Damit passt RACE besser zu Geschäftsmodellen, die von Wiederkäufen leben. Wie die einzelnen Berührungspunkte aus Sicht der Kunden aussehen, beschreibt der Artikel über die [Customer Journey](/die-customer-journey/).
 
-"Das RACE-Modell gibt Marketern einen klaren Fahrplan in der oft chaotischen Welt des digitalen Marketings.". Dr. Dave Chaffey
+## Was ich davon halte
 
-### Tabelle: Die vier Phasen des RACE-Modells
+RACE ist nützlich, weil es die Arbeit im digitalen Marketing in vier Fragen ordnet, die jeder versteht, und jeder Phase eigene Kennzahlen gibt. So wird schnell sichtbar, wo es hakt. Vor allem für kleinere Teams finde ich das hilfreicher als detaillierte Funnel-Modelle mit acht oder zehn Stufen.
 
-| Phase | Beschreibung |
-| --- | --- |
-| Reach | Potenzielle Kunden erreichen und aufmerksam machen. |
-| Act | Den potenziellen Kunden zur Aktion bewegen. |
-| Convert | Den potenziellen Kunden zu einem echten Kunden machen. |
-| Engage | Den Kunden langfristig an das Unternehmen binden. |
+Man sollte das Modell aber nicht als Abfolge missverstehen, die jeder Kunde durchläuft. Viele kaufen beim ersten Besuch, andere lesen monatelang mit. Und die Grenzen zwischen den Phasen sind unscharf: Ein Newsletter dient der Phase Act und der Phase Engage zugleich. Ich würde RACE als Raster für Planung und Auswertung verwenden, nicht als Beschreibung der Wirklichkeit.
 
-## Schlussfolgerung
+Weitere Artikel findest du im Handbuch-Kapitel [Marketing-Grundlagen](/thema/grundlagen/).
 
-Das RACE-Modell bietet einen klaren und strukturierten Ansatz für digitales Marketing. Es hilft Dir, den Überblick zu behalten und sicherzustellen, dass alle Deine Aktivitäten aufeinander abgestimmt sind. Wenn Du dieses Modell in Deine Strategie integrierst, bist Du auf dem besten Weg zum Erfolg im digitalen Marketing.
-
-Sieh dir ebenfalls das [SOSTAC-Modell](/das-sostac-modell-dein-leitfaden-fuer-effektives-marketing/) an, da sich beide perfekt ergänzen.
+*Quellen: Dave Chaffey, [RACE marketing model](https://www.davechaffey.com/?p=543); Smart Insights, [Introducing the RACE Planning Framework](https://www.smartinsights.com/digital-marketing-strategy/race-a-practical-framework-to-improve-your-digital-marketing/).*

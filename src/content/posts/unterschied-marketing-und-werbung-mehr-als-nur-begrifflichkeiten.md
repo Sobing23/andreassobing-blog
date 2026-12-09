@@ -1,60 +1,66 @@
 ---
-title: "Unterschied Marketing und Werbung: Mehr als nur Begrifflichkeiten"
-seoTitle: "Marketing und Werbung: Der Unterschied erklärt"
+title: "Unterschied zwischen Marketing und Werbung einfach erklärt"
+seoTitle: "Marketing und Werbung: Der Unterschied einfach erklärt"
 slug: "unterschied-marketing-und-werbung-mehr-als-nur-begrifflichkeiten"
 date: 2023-09-29T10:00:56
-description: "Jeden Tag begegnest du unzähligen Werbeanzeigen. \"Werbung\" und \"Marketing\" werden oft synonym verwendet, Unterschied Marketing und Werbung"
+updated: 2026-12-10T09:00:00
+description: "Marketing und Werbung werden oft gleichgesetzt. Hier erfährst du, worin der Unterschied liegt, wie Werbung in den Marketing-Mix passt, wie sich PR und Vertrieb abgrenzen und warum mehr Werbung oft das falsche Mittel ist."
 image: "/wp-content/uploads/2023/09/social-media-5187243_6401.png"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/dfa834a0692c479e8d31a0de0d3dac6e"
+tags:
+  - "Marketing"
+  - "Werbung"
+  - "Marketing-Grundlagen"
 wpId: 5491
 ---
 
-Jeden Tag begegnest du unzähligen Werbeanzeigen. Aber steckt wirklich nur Werbung dahinter? Oder ist sie Teil eines größeren Ganzen, das sich Marketing nennt? Die Begriffe "Werbung" und "Marketing" werden oft synonym verwendet, Unterschied Marketing und Werbung
+Marketing und Werbung werden im Alltag oft gleichgesetzt. Dabei ist Werbung nur ein Teil des Marketings, und nicht einmal der wichtigste. Kurz gesagt: Marketing entscheidet, was ein Unternehmen wem zu welchem Preis auf welchem Weg anbietet. Werbung sorgt dafür, dass die richtigen Menschen davon erfahren.
 
-## Einführung
+## Werbung als Teil des Marketing-Mix
 
-Stell dir Marketing als einen großen, üppigen Baum vor. Die Werbung? Das sind die bunten Blätter, die sofort ins Auge fallen. Sie sind ein Teil des Ganzen, aber nicht alles.
+![Werbung im Marketing-Mix: Marketing umfasst Produkt, Preis, Vertrieb und Kommunikation. Kommunikation umfasst Werbung, Verkaufsförderung, PR und persönlichen Verkauf. Werbung ist damit ein Teil eines Teils.](/wp-content/uploads/2026/12/marketing-werbung-ebenen.jpg)
 
-## Definition Unterschied Marketing und Werbung
+Der [Marketing-Mix](/die-4ps-des-marketings-ein-umfassender-leitfaden-fuer-einsteiger/) besteht aus vier Bereichen: Produkt, Preis, Vertrieb und Kommunikation. Werbung gehört zur Kommunikation, neben Verkaufsförderung, Öffentlichkeitsarbeit und persönlichem Verkauf. Sie ist also ein Teil eines Teils.
 
-- **Marketing** ist ein ganzheitlicher Prozess, der darauf abzielt, Produkte oder Dienstleistungen vom Hersteller zum Verbraucher zu bringen. Es umfasst die Marktforschung, die Produktentwicklung, die Preisgestaltung, den Vertrieb und natürlich die Werbung.
-- **Werbung**: Die Kunst, Aufmerksamkeit auf etwas zu lenken, oft mit kreativen Mitteln. Sie ist die Vermittlung von Informationen, meist in Form von gezielten Botschaften, die den Kunden zum Kauf anregen sollen.
+Daraus folgt, dass Marketing viele Entscheidungen trifft, die mit Werbung nichts zu tun haben: welche Zielgruppe ein Unternehmen bedient, welche Produkte es entwickelt, wie es seine Preise setzt, ob es über Händler oder direkt verkauft. Diese Entscheidungen stehen vor der Werbung. Sie bestimmen, was die Werbung überhaupt erzählen kann.
 
-## Herkunft
+## Die Unterschiede im Überblick
 
-Der Begriff "Marketing" stammt aus dem Englischen und bedeutet "auf den Markt bringen". Bereits im antiken Rom gab es Formen des Marketings, als Händler ihre Waren auf dem Forum anboten. "Werbung" kommt von dem Wort "advert", was aufmerksam machen bedeutet.
-
-## Anwendung und Beispiele
-
-1. **Marketing**: Ein Schuhhersteller führt eine Marktforschung durch, entwickelt auf dieser Grundlage ein neues Schuhdesign, legt den Preis fest, wählt die Vertriebskanäle aus und startet dann eine Werbekampagne.
-2. **Werbung**: Ein Getränkehersteller schaltet einen Fernsehspot, um sein neues Erfrischungsgetränk zu bewerben.
-3. **Marketing**: Apple erkannte, dass die Kunden ein einfacheres Mobiltelefon wollten und entwickelte das iPhone.
-4. **Werbung**: Coca-Cola schaltet einen Weihnachtsspot mit dem berühmten Weihnachtsmann und den Polarbären.
-
-## Was ist zu beachten?
-
-- Bei der Umsetzung von Marketingstrategien ist es wichtig, alle Elemente des [Marketing-Mix](/die-4ps-des-marketings-ein-umfassender-leitfaden-fuer-einsteiger/) (Produkt, Preis, Ort, Promotion) zu berücksichtigen.
-- Werbung sollte immer zielgruppengerecht und authentisch sein.
-
-### **Tabelle: Unterschied Marketing und Werbung**
-
-| **Aspekt** | **Marketing** | **Werbung** |
+| | Marketing | Werbung |
 | --- | --- | --- |
-| Ziel | Ganzheitlicher Ansatz, Produkt oder Dienstleistung zum Kunden bringen | Aufmerksamkeit erregen, Interesse wecken |
-| Mittel | Marktforschung, Produktentwicklung, Preisgestaltung, etc. | Anzeigen, TV-Spots, Radiojingles, Plakate |
-| Zeithorizont | Langfristig | Oft kurzfristige Kampagnen |
+| Umfang | Markt verstehen, Angebot gestalten, Preis, Vertrieb, Kommunikation | bezahlte Botschaften in Medien |
+| Frage | Was bieten wir wem an und warum? | Wie erfahren die richtigen Leute davon? |
+| Zeithorizont | langfristig, über Jahre | oft Kampagnen über Wochen oder Monate |
+| Zuständig | Geschäftsführung, Marketing, Produkt, Vertrieb | Marketing oder Kommunikation, oft mit Agentur |
+| Messung | Marktanteil, Kundenwert, Umsatz, Marke | Reichweite, Erinnerung, Klicks, Verkäufe pro Kampagne |
 
-### **Statistikauszug**
+## Abgrenzung zu PR und Vertrieb
 
-Laut einer Studie von Nielsen (2019) können gezielte Werbemaßnahmen, die auf solidem Marketing-Research basieren, die Verkaufszahlen um bis zu 23% steigern.
+**Werbung** ist bezahlt. Das Unternehmen kauft Platz in Medien: eine Anzeige, einen TV-Spot, ein Plakat, eine Suchanzeige. Es bestimmt den Inhalt selbst.
 
-### **Zitat**
+**PR** oder Öffentlichkeitsarbeit ist nicht direkt bezahlt. Das Unternehmen versucht, dass Medien, Fachleute oder die Öffentlichkeit über es berichten. Es kann den Inhalt nicht kontrollieren, dafür ist die Wirkung oft glaubwürdiger.
 
-> *„Gutes Marketing macht das Unternehmen klug aussehen. Großartiges Marketing macht den Kunden klug aussehen.“*, [Kotler, Philip](https://de.wikipedia.org/wiki/Philip_Kotler) (einer der führenden Marketing-Experten)
+**Vertrieb** ist der Verkauf selbst: Angebote, Gespräche, Verhandlungen, Abschlüsse. Im B2B-Geschäft hat er oft mehr Gewicht als Werbung.
 
-*„Der beste Marketing-Trick ist, keine Tricks zu haben. Echtes Marketing ist kein Trick. Es ist ein Handwerk.“*, Bernbach, Bill (Gründer von Doyle Dane Bernbach, eine der weltweit bekanntesten Werbeagenturen)
+Dazu kommen Kanäle, bei denen die Grenzen verschwimmen. Ein Newsletter ist Kommunikation, aber keine gekaufte Werbung. Ein Blogartikel, der über die Suche gefunden wird, ist Content Marketing. Ein bezahlter Post einer Influencerin ist Werbung, auch wenn er nicht so aussieht, und muss deshalb gekennzeichnet werden.
 
-## Fazit Unterschied Marketing und Werbung
+## Ein Beispiel
 
-Marketing und Werbung sind zwei Seiten einer Medaille. Während das Marketing den gesamten Prozess von der Produktidee bis zum Verkauf abdeckt, konzentriert sich die Werbung auf die Erzeugung von Aufmerksamkeit. Beides ist für den Erfolg eines Unternehmens unerlässlich.
+Ein Fahrradhändler merkt, dass sein Umsatz sinkt.
+
+**Nur mit Werbung gedacht:** Er schaltet mehr Anzeigen in der Lokalzeitung und auf Social Media.
+
+**Mit Marketing gedacht:** Er schaut zuerst, wer kauft und wer nicht mehr kommt. Er stellt fest, dass Familien zu Online-Händlern abwandern, Pendler mit E-Bikes aber Service in der Nähe suchen. Er erweitert die Werkstatt, bietet ein Wartungsabo für E-Bikes an, verlängert die Öffnungszeiten am Morgen und kooperiert mit zwei Arbeitgebern für Dienstradleasing. Erst dann wirbt er, und zwar gezielt bei Pendlern.
+
+Die Anzeigen im zweiten Fall wirken besser, weil das Angebot dahinter besser zur Zielgruppe passt.
+
+## Was ich davon halte
+
+Die Verwechslung von Marketing und Werbung hat Folgen. Wenn Umsätze sinken, ist die erste Reaktion oft mehr Werbung. Manchmal stimmt das. Oft liegt das Problem aber woanders: im Preis, im Produkt, im Vertriebsweg oder darin, dass die Zielgruppe sich verändert hat. Dann verbrennt zusätzliche Werbung Geld.
+
+Ich würde deshalb jede Werbefrage mit einer Marketingfrage beginnen: Wissen wir, wer kaufen soll und warum? Erst wenn die Antwort klar ist, lohnt es sich, über Anzeigen, Kanäle und Botschaften zu sprechen. Wie du Werbung danach gezielt planst, beschreibt der Artikel über [Ad Awareness](/durch-ad-awareness-die-aufmerksamkeit-deiner-zielgruppe-gewinnen/). Und warum Werbung trotzdem enorme Wirkung haben kann, zeigen die [17 ikonischen Werbekampagnen](/die-macht-der-werbung-17-ikonische-kampagnen-die-die-welt-veraendert-haben/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Marketing-Grundlagen](/thema/grundlagen/).
+
+*Quellen: Philip Kotler, Kevin Lane Keller und Marc Opresnik, Marketing-Management, Pearson; American Marketing Association, [Definitions of Marketing](https://www.ama.org/the-definition-of-marketing-what-is-marketing/).*
