@@ -9,6 +9,7 @@ image: "/wp-content/uploads/2022/09/business-g05608e95b_6401.jpg"
 category: "marke"
 vgwort: "https://vg09.met.vgwort.de/na/f3c2cdaf8f254b708e0bfdbdb69230dc"
 tags:
+  - "Unternehmensstrategie"
   - "Markenbildung"
   - "Branding"
   - "Markenführung"

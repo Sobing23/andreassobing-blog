@@ -1,57 +1,70 @@
 ---
-title: "Wann ist die beste Versandzeit für deine Newsletter?"
+title: "Die beste Versandzeit für Newsletter: Warum es sie nicht gibt und wie du deine findest"
+seoTitle: "Beste Versandzeit für Newsletter: So findest du deine"
 slug: "wann-ist-die-beste-versandzeit-fuer-deine-newsletter"
 date: 2022-10-25T16:20:45
-updated: 2022-10-25T16:31:38
-description: "Seit dem ich mit dem E-Mail Marketing angefangen habe, hat sich dauerhaft der Mythos der optimalen Versandzeit gehalten."
+updated: 2026-12-10T12:00:00
+description: "Gibt es die beste Versandzeit für Newsletter? Warum Studien sich widersprechen, welche Faktoren zählen, wie du die Versandzeit mit A/B-Tests selbst ermittelst, was automatische Versandzeit-Optimierung bringt und warum Öffnungsraten seit 2021 dafür kaum noch taugen."
 image: "/wp-content/uploads/2022/10/DER1.png"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/76372d9d50d34b4fbc1ee98dc2f38698"
+tags:
+  - "E-Mail-Marketing"
+  - "Versandzeit"
+  - "A/B-Test"
 wpId: 4042
 ---
 
-Seit dem ich mit dem E-Mail Marketing angefangen habe, hat sich dauerhaft der Mythos der optimalen Versandzeit gehalten. Dies bedeutet dass untersucht wurde wann E-Mails gut performen und diese Ergebnisse geteilt wurden. Dann haben alle nur noch zu diesen Versandzeiten versendet und das Gegenteil ist eingetreten. Die Performance der Mails nahm ab und die Empfänger waren genervt da ein großer Teil ihrer E-Mails unmittelbar hintereinander im Posteingang auftauchten.
-
-Ein kurzes Beispiel aus meiner Praxis. Wir haben immer den Newsletter am Sonntag um 5 Uhr im A/B Test und die Gewinnerversion um 9 Uhr versendet. Dann haben wir ebenfalls am Mittwoch um 5 Uhr die A/B Version für die Nichtöffner des Sonntagsmailings gesendet. Und die Gewinnerversion am gleichen Wochentag um 9 Uhr.
-
-Ich kann schon einmal im Vorfeld verraten: Den optimalen Versandzeitpunkte für das E-Mail Marketing gibt es nicht. Denn dieser hängt von einer Vielzahl unterschiedlicher Faktoren ab. Allerdings ist eine gute Versandzeit entscheidend für die Performance des Newsletters. In den ersten zwei Stunden nach dem Versand erfolgen die meisten Interaktionen.
+Kaum eine Frage im E-Mail-Marketing wird so oft gestellt wie die nach dem besten Versandzeitpunkt. Und kaum eine hat so viele widersprüchliche Antworten. Mal gewinnt der Dienstagvormittag, mal der Donnerstagnachmittag, mal der Sonntagabend. Die ehrliche Antwort: Die eine beste Versandzeit gibt es nicht. Es gibt nur die beste Zeit für deine Empfänger, und die findest du nur durch eigene Tests.
 
 <div class="video" data-provider="youtube" data-id="Dp2gaqzPdsQ"></div>
 
-Denn es treffen weitere  Mails danach ein und schieben deine Mail im Posteingang nach unten. Und bei einem vollen Postfach fangen wir an zu priorisieren und machen es abhängig von der Position aber auch dem Absender oder dem Betreff. Und eine schnelle Reaktion ist vor allem wichtig bei bald stattfindenden Events oder zeitlich begrenzten Angeboten.
+## Warum Studien sich widersprechen
 
-Es gilt also darum den für dich und dein Unternehmen bzw. Produkt richtigen Versandzeitpunkt zu finden. Daher ist die Frage nach deiner Zielgruppe, die du erreichen möchtest, an erster Stelle.
+Fast jeder große Anbieter von Versandsoftware veröffentlicht regelmäßig eine Auswertung über alle Kunden. Die Ergebnisse unterscheiden sich, weil die Kunden unterschiedlich sind: ein Anbieter mit vielen Onlineshops, einer mit vielen B2B-Firmen, einer mit Vereinen. Außerdem gilt: Wenn alle der gleichen Studie folgen, landen alle Mails gleichzeitig im Postfach. Der vermeintlich beste Zeitpunkt wird dann zum vollsten.
 
-## Welche Unterscheidungsmerkmale gibt es für die Versandzeit?
+## Was die richtige Zeit beeinflusst
 
-Am einfachsten kannst du erst einmal unterscheiden, ob es sich um B2B (Geschäftskunden) oder B2C Kunden handelt. Die geschäftlichen Kunden erreichst du meist am besten während deren Arbeitszeiten während du den Endkunden am  besten abends oder an Wochenenden erreichst. Aber auch hier teste gerne mal antizyklische Zeiträume. Eine Menge deiner Endkunden lesen auch im Büro ihre Mails oder wenn diese gerade unterwegs sind. Mit dem passenden Inhalt für deine Zielgruppe und natürlich einer guten Betreffzeile wird dein Newsletter auch noch innerhalb von 12 Stunden rege gelesen.
+![Fünf Faktoren für die Versandzeit: Zielgruppe (B2B oder B2C, Berufstätige, Schichtarbeit), Inhalt (Angebot, Information, Erinnerung), Gerät und Situation (Handy unterwegs oder Rechner im Büro), Konkurrenz im Postfach und Ziel der Mail (Öffnen, Klicken, Kaufen).](/wp-content/uploads/2026/12/versandzeit-faktoren.jpg)
 
-Wenn du Kunden im B2C Bereich hast weißt du vielleicht auch ob diese berufstätig sind. Danach ist es wichtig zu wissen wann die Zielgruppe online besonders aktiv ist. Aufgrund der Daten weißt du vielleicht auch das Alter und wo deine Kunden leben. Bei einem hohen Kundenanteil in anderen Ländern müsstest du dir dort auch einmal die Zeitzonen angucken. Und als letztes solltest du die bisherigen Mailings untersuchen.
+- **Zielgruppe.** Geschäftskunden lesen meist während der Arbeitszeit. Privatkunden oft morgens, abends oder am Wochenende. Schichtarbeiter, Eltern kleiner Kinder oder Studierende haben eigene Rhythmen.
+- **Inhalt.** Ein Angebot, das am Wochenende gilt, braucht einen anderen Zeitpunkt als ein Fachnewsletter, der in Ruhe gelesen werden soll.
+- **Gerät und Situation.** Wer unterwegs auf dem Handy liest, überfliegt eher. Gekauft wird oft später am Rechner.
+- **Konkurrenz im Postfach.** Je mehr Mails gleichzeitig eintreffen, desto weiter rutscht deine nach unten.
+- **Ziel der Mail.** Für einen Kauf zählt, wann Menschen Zeit zum Kaufen haben, nicht nur, wann sie Mails lesen.
 
-Zu welchen Zeiten wurden diese versendet und wie waren die Ergebnisse? Zusätzlich kannst du einmal die Newsletter der Mitbewerber abonnieren. Dies solltest du generell machen und am besten nicht mit deiner Firmenadresse. Wir haben früher eine große Anzahl an Mitbewerbern aus den Mailisten wieder heraus gefiltert. Anhand aller Erkenntnisse kannst du jetzt Thesen für den Versandtag und die Versanduhrzeit formulieren.
+## Wie du deine Versandzeit findest
 
-Frage dich auch welche weiteren Daten dir für ein besseres Bild deiner Zielgruppe vorliegen und welche du vielleicht zukünftig erheben kannst. Auf jeden Fall solltest du verschiedene Zeiten und Tage testen im A/B Testverfahren. Für die ersten A/B Test würde ich am gleichen Tag mit einer Zeitabweichung von 30-60 Minuten testen.
+1. **Eigene Daten ansehen.** Wann kommen die meisten Klicks und Käufe aus bisherigen Newslettern? Wann ist der Traffic auf deiner Website am höchsten?
+2. **Eine Hypothese aufstellen.** Etwa: „Unsere Kunden kaufen abends, also verschicken wir um 18 Uhr statt um 10 Uhr.“
+3. **Testen.** Den Verteiler zufällig in zwei Gruppen teilen, gleiche Mail, unterschiedliche Uhrzeit. Ein Test reicht nicht, wiederhole ihn über mehrere Wochen.
+4. **Am richtigen Erfolg messen.** Klicks und Käufe, nicht Öffnungen (siehe unten).
+5. **Nach Segmenten unterscheiden.** Wenn Geschäfts- und Privatkunden im selben Verteiler sind, kann jede Gruppe ihre eigene Zeit bekommen.
 
-## Wie lauten die Empfehlungen?
+Wie A/B-Tests im Detail funktionieren, steht im Artikel über [A/B-Tests im E-Mail-Marketing](/a-b-test-im-e-mail-marketing/).
 
-Wenn wir uns einmal ganz allgemein die Empfehlungen aus Studien zum optimalen Versandzeitpunkt für unterschiedliche Zielgruppen bekommen wir folgendes Ergebnis. Für den B2B Bereich sind die besten Zeiten Dienstag und Donnerstag von 8  bis 11 Uhr sowie Dienstag von 14 bis 17 Uhr. Für die B2C Kunden ist die optimale Versandzeit von Montag bis Donnerstag von 19 bis 22 Uhr.
+## Ein Beispiel aus der Praxis
 
-Bei den B2C Kunden sind das in der Regel auch die Uhrzeiten an denen der Webseiten Traffic ansteigt. Meist ist aber bei beiden Zielgruppen der Montag nicht wirklich geeignet, da sich viele Mails vom Wochenende angestaut haben. Das Gleiche gilt für den Freitagabend, da man sich hier schon in das Wochenende verabschiedet hat oder generell viele freitags kürzer arbeiten.
+Aus meiner Praxis: Am Sonntag um 5 Uhr ging ein A/B-Test an einen Teil des Verteilers, die Gewinnerversion folgte um 9 Uhr an alle anderen. Am Mittwoch bekamen die Nichtöffner des Sonntags-Mailings dieselbe Logik, Test um 5 Uhr und Gewinnerversion um 9 Uhr. Ich habe mit dieser frühen Zustellung gute Erfahrungen gemacht, weil die Mail beim ersten Blick ins Postfach oben stand. Andere Versender gehen bewusst später raus, damit die Mail nicht beim morgendlichen Aufräumen gelöscht wird. Beides kann richtig sein, je nach Zielgruppe.
 
-Kommen wir jetzt zu der antizyklischen Versendung. Melde dich bei möglichst vielen Mitbewerbern mit einem Extra Postfach für denen Newsletter an. Analysiere dann mehrere Wochen wie deren Versandzeiten sind. Du wirst dort relativ schnell ein Muster bezüglich der Versandzeiten feststellen.
+## Antizyklisch versenden
 
-Jetzt versendest du einmal zu komplett anderen Tagen und Zeiten. Denn der antizyklische Effekt kann dir auch einen Vorteil verschaffen was die Wahrnehmung durch weniger eingehende Mails bei den Empfängern angeht. Im B2C Bereich könntest dann auch einmal direkt zu Zeiten der möglichen Mittagspausen sein. Im B2B Bereich
+Eine weitere Möglichkeit: Melde dich mit einer eigenen Adresse bei den Newslettern deiner Wettbewerber an und beobachte einige Wochen, wann sie versenden. Dann teste bewusst einen anderen Tag oder eine andere Uhrzeit. Weniger Konkurrenz im Postfach kann mehr Aufmerksamkeit bringen.
 
-Bei den Newsletterversendungen morgens gibt es natürlich auch verschiedene Ansichten. Ich habe gute Erfahrungen mit einer sehr frühen Zustellung zwischen 5 Uhr und 9 Uhr gemacht. Andere versenden lieber etwas später um nicht direkt morgens beim Durchgehen der Mails gelöscht zu werden.
+## Automatische Versandzeit-Optimierung
 
-Aber auch hier lautet die Devise Testen, testen, testen. Mailingwork erreichte bei der Auswertungen aller Newsletter die besten Reaktionen mittwochs und donnerstags um 11 Uhr. Den absoluten Spitzenwert im Bereich E-Commerce erzielte der Newsletter am Sonntag um 10 Uhr.
+Viele Versandtools bieten inzwischen eine Funktion, die für jeden Empfänger den Zeitpunkt wählt, zu dem er in der Vergangenheit am ehesten reagiert hat. Das kann helfen, besonders bei großen Verteilern. Zwei Einschränkungen: Neue Abonnenten haben noch keine Daten, und viele dieser Funktionen stützen sich auf Öffnungen.
 
-Zusätzlich Auswirkungen auf die Öffnungs- und Klickraten könnte auch das Wetter haben. Hier schlägt der Regen die Sonnen was Öffnungen angeht, was aber auch nicht weiter verwunderlich ist. Und dann gibt es da ja noch die Feiertage und Ferienzeiten, welche in allen Bundesländern ja unterschiedlich sind.
+## Warum Öffnungen kaum noch taugen
 
-Neben dem Testen unterschiedlicher Versandzeiten kannst du auch noch weitere Entscheidungshilfen verwenden. Sieh dir die Analysedaten deiner Webseite an. Wann hast du eine hohe Anzahl an Besuchern und wie sieht deine Conversion Rate an bestimmten Tagen aus. Eine weitere wichtige Frage ist, welches Gerät deine Empfänger nutzen.
+Seit September 2021 lädt Apple Mail mit der Funktion Mail Privacy Protection die Zählpixel vieler Mails automatisch vorab. Dadurch werden Öffnungen zu Zeitpunkten gezählt, zu denen niemand gelesen hat, oft kurz nach dem Versand. Für Tests der Versandzeit ist das besonders tückisch, weil genau der Zeitpunkt der Öffnung verfälscht wird. Miss deshalb Klicks und Käufe. Mehr dazu im Artikel über [CTR und CTOR](/ctr-vs-cto-im-e-mail-marketing/).
 
-Auf dem Handy lesen viele ihre Mails unterwegs. Dementsprechend haben sie nicht wirklich viel Zeit. Daher dient dieser Kanal meistens für die Informationsbeschaffung aber der wirkliche Kaufabschluss wird meist auf dem PC getätigt. Hier hat der Kunde mehr Zeit und einen größeren Bildschirm.
+## Was ich davon halte
 
-Besonderheiten bei E-Mail Tools sind die verschiedenen Einstellungen zu Versandzeiten, beispielsweise für unterschiedliche Zeitzonen. Eine weitere Funktionalität könnte die Wunschzeit sein, also einen vergebene Zeit auch vom Empfänger zu welcher Zeit der Newsletter versendet wird. Und dann gibt es auch noch etwas wie Sending Time Optimization. Hierbei wird automatisch ermittelt wann der beste Versandzeitpunkt für den jeweiligen Empfänger ist.
+Die Suche nach der perfekten Uhrzeit wird überschätzt. Ein relevanter Inhalt zur zweitbesten Zeit schlägt einen mittelmäßigen zur besten. Wer viel Energie in die Versandzeit steckt, sollte erst prüfen, ob Inhalt, Betreff und Segmentierung stimmen.
 
-Weißt du übrigens welches das richtige [Bild/Text Verhältnis](/was-ist-das-richtige-bild-text-verhaeltnis-in-e-mails/) für die Zustellbarkeit deiner Newsletter ist?
+Trotzdem lohnt sich ein ordentlicher Test, weil er wenig kostet: einmal einrichten, ein paar Wochen laufen lassen, dann eine Entscheidung treffen. Ich würde die Versandzeit danach nicht ständig ändern, sondern einmal im Jahr überprüfen, ob sich das Verhalten der Empfänger verschoben hat.
+
+Weitere Artikel findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
+
+*Quellen: Validity, [Case closed: The mystery of declining email open rates](https://www.validity.com/blog/case-closed-the-mystery-of-declining-email-open-rates/); Apple, Mail Privacy Protection, eingeführt mit iOS 15, 2021.*

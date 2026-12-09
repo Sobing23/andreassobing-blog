@@ -1,44 +1,65 @@
 ---
-title: "Die Entstehung der E-Mail"
+title: "Die Geschichte der E-Mail: Von 1965 bis zum ersten Newsletter"
+seoTitle: "Geschichte der E-Mail: Von 1965 bis heute"
 slug: "die-entstehung-der-e-mail-und-dem-e-mail-marketing"
 date: 2022-09-01T11:45:18
-updated: 2022-09-01T13:16:24
-description: "In diesem Beitrag geht es um die Entstehung der E-Mail sowie dem E-Mail Marketing. Aber wie kannst du die Reichweite für dich nutzen?"
+updated: 2026-12-10T12:00:00
+description: "Die Geschichte der E-Mail und des E-Mail-Marketings: das MAIL-Programm am MIT 1965, Ray Tomlinson und das @-Zeichen 1971, die erste Werbe-Mail von Gary Thuerk 1978, die erste E-Mail in Deutschland 1984, Hotmail, Spam-Gesetze und was das für heute bedeutet."
 image: "/wp-content/uploads/2022/09/Erste-Mail1.png"
 category: "email-marketing"
 vgwort: "https://vg09.met.vgwort.de/na/5a402dcd91fa4e07a82d9c445ae68c72"
 tags:
   - "E-Mail Marketing Guide"
   - "E-Mail-Marketing"
+  - "E-Mail"
+  - "Geschichte"
 wpId: 3712
 ---
 
-In diesem Beitrag geht es um die Entstehung der E-Mail sowie dem E-Mail Marketing. Handelt es sich bei der E-Mail um ein Relikt aus der Steinzeit oder kann man auch heutzutage noch erfolgreich mit dem Mail Marketing sein?
-
-Die E-Mail kannst Du als eine Art elektronische Post sehen. Diese kann einerseits die Verwaltung von Nachrichten und Übertragungen über ein Netzwerk sein. Aber auch eine auf dem elektronischen Weg übertragenen Nachricht selber ist eine Mail.
+Die E-Mail ist älter als das World Wide Web, älter als der PC und fast so alt wie die ersten vernetzten Computer. Ihre Geschichte erklärt auch, warum sie bis heute funktioniert: Sie gehört keinem Unternehmen, sondern beruht auf offenen Standards, die jeder nutzen kann. Und schon früh zeigte sich, dass mit diesem Medium auch geworben werden würde.
 
 <div class="video" data-provider="youtube" data-id="yLB6nl7WVAE"></div>
 
-Dank E-Mails kannst du neben Textnachrichten auch digitale Dokumente  (z.B. Grafiken) als Anhänge versenden. Sie ist ein asynchrones Kommunikationsmedium. Die Nachricht wird vom Sender versendet unabhängig davon, ob der Empfänger sie sofort entgegennehmen kann oder nicht.
+## Die wichtigsten Stationen
 
-### Die Entstehung der E-Mail 1965
+![Zeitleiste der E-Mail: 1965 MAIL-Programm am MIT, 1971 Ray Tomlinson sendet die erste E-Mail zwischen zwei Computern mit @-Zeichen, 1978 erste Werbe-Mail von Gary Thuerk, 1984 erste E-Mail in Deutschland an die Universität Karlsruhe, 1996 Hotmail als frühes Webmail, 2003 CAN-SPAM in den USA.](/wp-content/uploads/2026/12/geschichte-e-mail-zeitleiste.jpg)
 
-1965 wurde das vermutlich erste E-Mail-System „Mailbox“ am Institut für Technologie in Massachusetts in den USA verwendet. Die Kollegen am Institut waren in der Lage, sich gegenseitig Nachrichten auf ihren Computern zu hinterlassen, die beim nächsten Login wieder angezeigt wurden.
+**1965: Nachrichten auf einem Großrechner.** Am Massachusetts Institute of Technology konnten Nutzer des Großrechners CTSS mit dem Programm MAIL einander Nachrichten hinterlassen. Sie lagen aber auf demselben Rechner, ein Netz gab es noch nicht.
 
-Als Erfinder der E-Mail gilt der im Bundesstaat New York geborene Informatiker Ray Tomlinson. Er versandte 1971 die erste E-Mail an seine Mitarbeiter. Dabei entstand die erste E-Mail-Adresse der Welt
+**1971: Die erste E-Mail zwischen zwei Computern.** Der Informatiker Ray Tomlinson arbeitete bei der Firma BBN am ARPANET, dem Vorläufer des Internets. Er schickte eine Nachricht von einem Rechner zum anderen, die direkt nebeneinander standen. Um Nutzer und Rechner zu trennen, wählte er das @-Zeichen. Was in der ersten Nachricht stand, wusste er später selbst nicht mehr, nach eigener Aussage etwas wie „QWERTYUIOP“.
 
-### Welches war die erste Marketing Mail?
+**1978: Die erste Werbe-Mail.** Gary Thuerk, Marketingmanager beim Computerhersteller Digital Equipment Corporation, lud im Mai 1978 rund 400 Nutzer des ARPANET zur Vorstellung neuer Rechner ein. Die Mail brachte nach seinen Angaben Verkäufe, aber auch heftige Beschwerden. Er gilt deshalb als Vater des Spams.
 
-Sieben Jahre nach der Erfindung der E-Mail verschickte **Gary Thuerk**, der im Marketing für die Digital Equipment Corporation arbeitete, die **allererste Marketing-E-Mail an etwa 400 Empfänger**. Obwohl es sich damals lediglich um eine ganz einfache Textnachricht handelte, generierte die E-Mail damals schon einen Umsatz von **13 Millionen Dollar** und ließ Unternehmen weltweit aufhorchen. Beim Versand kam es aber sozusagen zu Zustellbarkeits-Problemen: Ein Pufferüberlauf führte dazu, dass der Newsletter nur 320 Empfänger erreichte.
+**1984: Die erste E-Mail in Deutschland.** Am 3. August 1984 empfingen Professor Werner Zorn und sein Mitarbeiter Michael Rotert an der Universität Karlsruhe eine Mail von Laura Breeden aus den USA. Sie hieß die Karlsruher im CSNET willkommen, einem Vorläufer des heutigen Internets, an das die Universität gerade angeschlossen worden war.
 
-Die erste Mail in Deutschland wurde am 3. August 1984 um 10:14 Uhr versendet. Eine Besonderheit waren noch die E-Mail Adressen. Michael Rotert von der Uni Karlsruhe empfing unter rotert@germany eine Mail von Laura Breeden („breeden@csnet-sh.arpa“) aus Cambridge, die einen Tag zuvor abgeschickt worden war.
+![Auszug aus der ersten E-Mail in Deutschland](/wp-content/uploads/2022/09/Erste-Mail-Deutschland1.png)
 
-<figure><img src="/wp-content/uploads/2022/09/Erste-Mail-Deutschland1.png" alt="Erste E-Mail in Deutschland" loading="lazy"><figcaption>Auszug aus der ersten E-Mail in Deutschland</figcaption></figure>
+**1996: E-Mail für alle.** Mit dem Web kamen kostenlose Postfächer im Browser. Hotmail startete 1996, in Deutschland folgten Anbieter wie GMX und Web.de. Damit hatte plötzlich jeder eine Adresse, und für Unternehmen entstand ein neuer Kanal.
 
-In den 90er Jahren wurde das Internet für die breite Masse zugänglich und der erste Webmail-Anbieter ging 1996 online. Ab sofort konnte sich jeder mit einem Internet-Zugang eine eigene E-Mail-Adresse anlegen. Schon damals hatten sich zum Jahresende um die 1 Millionen Nutzer registriert.
+**Ab 2003: Regeln gegen Spam.** Mit der Masse kam die Werbeflut. In den USA wurde 2003 der CAN-SPAM Act beschlossen, der Anfang 2004 in Kraft trat, in der EU regelte die Datenschutzrichtlinie für elektronische Kommunikation von 2002 die Einwilligung. In Deutschland verlangt das Gesetz gegen den unlauteren Wettbewerb für Werbe-Mails grundsätzlich eine vorherige Einwilligung.
 
-Als weitere Artikel zum Thema E-Mail Marketing empfehle ich dir:
+## Vom ersten Spam zum E-Mail-Marketing
 
-[5 Fehler die man bei der E-Mail Zustellung vermeiden sollte](/zustellbarkeit-deiner-mails-verbessern/)
+Die Werbe-Mail von Thuerk zeigt schon die beiden Seiten des Mediums. Sie war günstig, erreichte viele Menschen auf einmal und brachte Umsatz. Aber sie war ungefragt, und die Empfänger ärgerten sich. Gutes E-Mail-Marketing ist bis heute der Versuch, die erste Seite zu behalten und die zweite zu vermeiden: Mails an Menschen, die sie haben wollen, mit Inhalten, die zu ihrer Anmeldung passen.
 
-[Geburtagskampagnen für dein E-Mail Marketing](/geburtstagskampagnen-fuer-dein-e-mail-marketing/)
+Die Postfachanbieter haben die Regeln in den letzten Jahren deutlich verschärft. Was das heute bedeutet, steht im Artikel [Warum Newsletter im Spam landen](/kein-spam-fuer-deine-mails/).
+
+## Warum die E-Mail nicht verschwindet
+
+Seit Jahren wird der E-Mail das Ende vorhergesagt, erst durch soziale Netzwerke, dann durch Messenger. Sie ist trotzdem geblieben. Drei Gründe:
+
+- **Sie gehört niemandem.** Jeder kann eine Adresse anlegen und jedem schreiben, unabhängig von einer Plattform.
+- **Sie ist die Identität im Netz.** Fast jedes Konto, jeder Kauf und jede Anmeldung läuft über eine E-Mail-Adresse.
+- **Der Verteiler gehört dem Absender.** Anders als Follower auf einer Plattform kann ein Algorithmus ihn nicht einfach wegnehmen.
+
+Mehr dazu im Artikel [Wieso die E-Mail nicht tot ist](/wieso-die-e-mail-nicht-tot-ist/).
+
+## Was ich davon halte
+
+Mich fasziniert an der Geschichte der E-Mail, wie wenig sich am Grundprinzip geändert hat. Adresse, @, Domain, eine Nachricht mit Betreff: Das hätte Ray Tomlinson 1971 wiedererkannt. Diese Stabilität ist ein Grund, warum sich Investitionen in einen eigenen Verteiler über viele Jahre auszahlen.
+
+Die Geschichte erinnert aber auch daran, dass der Kanal schnell kaputtgeht, wenn Absender ihn missbrauchen. Jede Verschärfung durch Gesetze und Postfachanbieter war eine Antwort auf Spam. Wer heute Newsletter verschickt, profitiert davon, sich an die Regeln zu halten, auch wenn sie manchmal lästig sind.
+
+Weitere Artikel findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
+
+*Quellen: Tom Van Vleck, [The History of Electronic Mail](https://www.multicians.org/thvv/mail-history.html); KIT-Fakultät für Informatik, [Willkommen im CSNET](https://www.informatik.kit.edu/english/7089_7098.php); Federal Trade Commission, [CAN-SPAM Act: A Compliance Guide for Business](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business).*

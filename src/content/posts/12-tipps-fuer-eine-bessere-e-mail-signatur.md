@@ -1,121 +1,83 @@
 ---
-title: "12 Tipps für eine bessere E-Mail Signatur"
+title: "E-Mail-Signatur: Pflichtangaben, Aufbau und 10 Tipps für mehr Wirkung"
+seoTitle: "E-Mail-Signatur: Pflichtangaben, Aufbau und Tipps"
 slug: "12-tipps-fuer-eine-bessere-e-mail-signatur"
 date: 2023-12-15T12:16:13
-updated: 2026-10-10T12:00:00
-description: "Die E-Mail Signatur ist mehr als ein einfacher Gruß. Richtig eingesetzt, kann sie nämlich zu einem effektiven Marketing-Tool werden."
+updated: 2026-12-10T12:00:00
+description: "Wie eine gute geschäftliche E-Mail-Signatur aussieht: Pflichtangaben für GmbH und eingetragene Kaufleute, ein klarer Aufbau, zehn Tipps von Banner bis Barrierefreiheit, ein Beispiel und die häufigsten Fehler."
 image: "/wp-content/uploads/2023/12/man-5710164_6401.jpg"
 category: "email-marketing"
 vgwort: "https://vg01.met.vgwort.de/na/666874196cfe45968211ff03a8123277"
+tags:
+  - "E-Mail-Signatur"
+  - "E-Mail-Marketing"
+  - "Pflichtangaben"
 wpId: 5925
 ---
 
-Die Signatur am Ende deiner E-Mails ist mehr als ein einfacher Gruß. Richtig eingesetzt, kann sie nämlich zu einem effektiven Marketing-Tool werden, um deine Kampagnen zu unterstützen.
+Die Signatur steht unter jeder geschäftlichen Mail, die ein Unternehmen verschickt. Bei zehn Mitarbeitenden mit je 30 Mails am Tag sind das 300 Kontakte täglich, ohne dass jemand dafür bezahlt. Eine gute Signatur erfüllt die rechtlichen Pflichten, macht Kontakt leicht und kann auf ein aktuelles Thema hinweisen. Eine schlechte ist ein Block aus Bildern, Logos und Rechtstext, den niemand liest.
 
-In diesem Artikel zeige ich dir,
+## Pflichtangaben in Deutschland
 
-- warum E-Mail-Signaturen Marketing-Potenzial bieten
-- welche Inhalte du promoten kannst
-- sowie 12 konkrete Ideen für eine optimierte Signatur
+Geschäftliche E-Mails gelten rechtlich als Geschäftsbriefe. Deshalb müssen bestimmte Angaben enthalten sein, je nach Rechtsform. Das ist keine Rechtsberatung, die genauen Pflichten solltest du für dein Unternehmen prüfen.
 
-## Warum bieten E-Mail-Signaturen Marketing-Chancen?
+| Rechtsform | Pflichtangaben laut Gesetz |
+| --- | --- |
+| eingetragene Kaufleute (e. K.) | Firma, Zusatz „e. K.“, Sitz, Registergericht, Handelsregisternummer (§ 37a HGB) |
+| GmbH | Firma mit Rechtsform, Sitz, Registergericht, Handelsregisternummer, alle Geschäftsführer mit Vor- und Nachnamen, ggf. Vorsitzender des Aufsichtsrats (§ 35a GmbHG) |
+| AG | ähnlich wie GmbH, dazu alle Vorstandsmitglieder und der Vorsitzende des Aufsichtsrats (§ 80 AktG) |
 
-Die Signatur in deinen E-Mails fügt deiner Kommunikation quasi automatisch Werbe-Inhalte hinzu. Jeder Empfänger sieht beim Öffnen deiner Nachricht auch Links und Informationen, die du prominent platzierst.
+Für Freiberufler und Kleingewerbetreibende ohne Handelsregistereintrag gibt es keine vergleichbare Liste. Name, Anschrift und Kontaktdaten gehören trotzdem dazu.
 
-Im Gegensatz zu offensichtlichen Werbe-E-Mails wird deine Signatur aber nicht als störend empfunden. Sie wird als fester Bestandteil deiner E-Mail wahrgenommen. Nutze dieses Potenzial, um auf [Landingpages](/landing-page-aufbau-beispiele-checkliste/), Blog-Artikel oder Kampagnen aufmerksam zu machen.
+## Ein klarer Aufbau
 
-## Was kannst du in deiner Signatur bewerben?
+![Aufbau einer E-Mail-Signatur in vier Blöcken: 1 Gruß und Name mit Funktion, 2 Kontakt mit Telefon, Website und Adresse, 3 optionaler Hinweis auf ein aktuelles Angebot, 4 Pflichtangaben in kleiner Schrift.](/wp-content/uploads/2026/12/e-mail-signatur-aufbau.jpg)
 
-Grundsätzlich eignen sich alle Inhalte, die dein Unternehmen bereitstellt. Konkret kommen etwa in Frage:
+1. **Gruß und Name** mit Funktion
+2. **Kontakt:** Telefon, Website, bei Bedarf Anschrift
+3. **Ein Hinweis**, optional: Veranstaltung, neuer Artikel, Stellenangebot
+4. **Pflichtangaben** in kleiner Schrift
 
-- Deine Website bzw. Homepage
-- Dein Firmenblog mit neuen Artikeln
-- Social Media Profile deines Unternehmens
-- Anstehende Veranstaltungen wie Messen oder Konferenzen
-- Aktuelle Werbeangebote oder Promotion-Aktionen
-- Fallstudien und Erfolgsgeschichten von Kunden
-- Marktreports und spannende Studienergebnisse
-- Produkte, Services oder Content-Angebote
-- Stellenausschreibungen
+## Zehn Tipps
 
-## 12 Ideen für eine optimierte E-Mail-Signatur
+1. **Kurz halten.** Vier bis sieben Zeilen plus Pflichtangaben reichen. Alles darüber wird übersprungen.
+2. **Text statt Bild.** Signaturen, die nur aus einem Bild bestehen, werden in vielen Programmen nicht angezeigt, sind für Screenreader nicht lesbar und landen eher im Spam.
+3. **Telefonnummer als Text.** Auf dem Handy kann man sie dann direkt antippen.
+4. **Ein einziger Hinweis.** Ein Banner oder eine Zeile für ein aktuelles Thema, nicht fünf gleichzeitig.
+5. **Hinweise regelmäßig wechseln.** Ein Messebanner, das drei Monate nach der Messe noch dasteht, wirkt nachlässig.
+6. **Links messen.** Mit [UTM-Parametern](/utm-parameter-kampagnen-tracking/) siehst du, wie viele Besuche über Signaturen kommen.
+7. **Social-Media-Links nur, wenn gepflegt.** Ein Link auf ein Profil, das seit Jahren ruht, schadet mehr als er nützt. Twitter heißt inzwischen X, alte Symbole sollten ersetzt werden.
+8. **Einheitlich für alle.** Eine zentrale Vorlage verhindert, dass jede Abteilung eigene Farben, Schriften und Zitate verwendet.
+9. **Kurze Variante für Antworten.** In einem langen Mailverlauf reicht in Antworten Name und Telefonnummer.
+10. **Keine Zitate und Sprüche.** Was persönlich gemeint ist, wirkt in Geschäftsmails schnell unpassend.
 
-Hier noch 12 Anregungen, welche Informationen genau sich für deine Signatur eignen:
+## Ein Beispiel
 
-1. ### Homepage deines Unternehmens
+> Viele Grüße<br>
+> Julia Brandt<br>
+> Leitung Kundenservice
+>
+> Telefon 0421 123456 · beispiel-firma.de
+>
+> Neu: Unser Ratgeber zur Wartung von Wärmepumpen ›
+>
+> Beispiel Firma GmbH · Musterstraße 1 · 28195 Bremen<br>
+> Amtsgericht Bremen HRB 00000 · Geschäftsführer: Max Muster
 
-Verlinke direkt auf deine Homepage. Gestalte diese wie eine Landingpage und hebe konkrete Handlungsaufforderungen hervor.
+Name, Kontakt, ein Hinweis, die Pflichtangaben. Mehr braucht es nicht.
 
-2. ### Social Media Profile
+## Häufige Fehler
 
-Verweise auf deine Social Media Kanäle oder die deines Unternehmens via Link oder Logo.
+- **Fehlende Pflichtangaben.** Wer sie vergisst, riskiert ein Zwangsgeld durch das Registergericht und kann abgemahnt werden.
+- **Riesige Logos und Banner.** Sie verdrängen auf dem Handy den eigentlichen Text.
+- **Lange Rechtshinweise.** Seitenlange Vertraulichkeitshinweise unter jeder Mail haben in der Regel keine rechtliche Wirkung und machen die Signatur unlesbar.
 
-3. ### Unternehmensblog
+## Was ich davon halte
 
-Bewirb aktuelle Blogartikel, um Leser direkt aus der E-Mail auf deinen Blog zu leiten.
+Die Signatur ist eine der günstigsten Werbeflächen, die ein Unternehmen hat, und trotzdem wird sie selten gepflegt. Ich würde sie wie eine kleine Anzeige behandeln: ein Verantwortlicher, eine zentrale Vorlage, ein Hinweis, der regelmäßig wechselt.
 
-4. ### Buchveröffentlichungen
+Gleichzeitig würde ich mit der Werbung sparsam sein. Wer bei jeder Antwort einen bunten Banner mitschickt, nervt die Menschen, mit denen er täglich arbeitet. Ein dezenter Hinweis in einer Zeile wirkt oft besser als ein großes Bild. Wie man Mails insgesamt gestaltet, beschreibt der Artikel zum [Aufbau des Newsletters](/wie-sieht-der-aufbau-des-newsletter-aus/).
 
-Hat dein Unternehmen ein Buch veröffentlicht? Bewirb dieses mit einem Link in der Signatur.
+Weitere Artikel findest du im Handbuch-Kapitel [E-Mail-Marketing](/thema/e-mail-marketing/).
 
-5. ### Veranstaltungen & Events
-
-Mache auf anstehende Messen, Konferenzen oder andere Events aufmerksam.
-
-6. ### Aktuelle Werbeangebote
-
-Hebe besonders erfolgreiche Angebote wie Ebooks oder Webinare hervor.
-
-7. ### Branchen-Studien
-
-Berichte über eigene Studienergebnisse und generiere so mehr Traffic.
-
-8. ### Case Studies & Kundenmeinungen
-
-Nenne Erfolgsgeschichten von Kunden, um deine Expertise zu belegen.
-
-9. ### Kostenlose Tools
-
-Biete dein Unternehmen etwa einen ROI-Rechner oder Themen-Generator an? Bewirb diese kostenfreien Tools.
-
-10. ### Produktdemonstration
-
-Bewirb eine Demoversion oder ein kostenfreies Beratungsgespräch in deiner Signatur.
-
-11. ### Presseartikel & Auszeichnungen
-
-Berichte über Awards oder Presseartikel, die dein Unternehmen erhalten hat.
-
-12. ### Imagefilme & Videos
-
-Mache per Link oder Vorschaubild auf informative Produktvideos aufmerksam.
-
-### Fazit
-
-Deine E-Mail-Signatur ist mehr als ein netter Gruß. Nutze sie als cleveres Marketing-Instrument, um unterschiedlichste Inhalte zu bewerben und mehr Traffic zu generieren.
-
-Mit den 12 vorgestellten Ideen kannst du deine Signatur optimieren und so deine Kampagnen gezielt unterstützen.
-
-## Zusammenfassung
-
-| Nr. | Inhalt | Beispiel |
-| --- | --- | --- |
-| 1 | Homepage | Verlinkung zur Unternehmenswebsite mit Call-to-Action |
-| 2 | Social Media | Verlinkung zu Facebook/Twitter/Instagram des Unternehmens |
-| 3 | Blog | Verlinkung zu relevantem Blogartikel |
-| 4 | Buch | Verlinkung zu Buchveröffentlichung des Unternehmens |
-| 5 | Veranstaltungen | Hinweis auf Messe oder Event mit Standnummer |
-| 6 | Angebote | Verlinkung zu kostenlosem Ebook o.ä. |
-| 7 | Studien | Verlinkung zu eigener Branchenstudie |
-| 8 | Case Studies | Referenzkunde mit Erfolgszahlen |
-| 9 | Tools | Verlinkung zu kostenlosem ROI-Rechner o.ä. |
-| 10 | Demos | Verlinkung zur Software-Demoversion |
-| 11 | Presse | Hinweis auf Awards oder Presseartikel |
-| 12 | Videos | Verlinkung zum Imagefilm o.ä. |
-
- 
-Finde auch heraus wie du [optimal Bilder in deinen E-Mails](/was-ist-das-richtige-bild-text-verhaeltnis-in-e-mails/) nutzen kannst. Viele interessante Artikel findest du auch bei [Hubspot](https://blog.hubspot.com/topic-learning-path/email-marketing).
-
-## Aktualisierung Oktober 2026
-
-Twitter heißt seit Juli 2023 X, das Vogel-Logo wurde durch ein X ersetzt. Wenn du in deiner Signatur auf dein Profil verlinkst, verwende den aktuellen Namen und das aktuelle Logo. [Quelle: CNBC](https://www.cnbc.com/2023/07/24/elon-musk-rebrands-twitter-to-x-replaces-iconic-bird-logo.html)
+*Quellen: [§ 37a HGB](https://www.gesetze-im-internet.de/hgb/__37a.html); [§ 35a GmbHG](https://www.gesetze-im-internet.de/gmbhg/__35a.html); [§ 80 AktG](https://www.gesetze-im-internet.de/aktg/__80.html).*
