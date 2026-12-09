@@ -1216,6 +1216,18 @@
   "buchstabe": "C"
  },
  {
+  "begriff": "Confirmshaming",
+  "definition": "Ein Dark Pattern, bei dem die Absage so formuliert ist, dass sie sich schlecht anfühlt, etwa „Nein danke, ich zahle lieber mehr“. Der Nutzer soll sich schämen, ein Angebot abzulehnen.",
+  "artikel": [
+   {
+    "slug": "dark-patterns",
+    "titel": "Dark Patterns: Wie Websites manipulieren und was erlaubt ist"
+   }
+  ],
+  "anker": "confirmshaming",
+  "buchstabe": "C"
+ },
+ {
   "begriff": "Connected Strategic Stack",
   "definition": "Ein Rahmenwerk zur Optimierung der strategischen Planung und Umsetzung in Organisationen. Es zeigt, wie OKRs mit anderen Teilen des strategischen Implementierungsstapels verbunden sind. Ziel ist, typische Lücken und Inkonsistenzen in diesem Stapel zu schließen.",
   "artikel": [
@@ -1417,6 +1429,18 @@
    }
   ],
   "anker": "country-of-origin-effekt",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Coupon",
+  "definition": "Ein Gutschein, der dem Kunden ein Produkt kostenlos oder mit Rabatt verspricht. Als erstes Unternehmen mit Coupons gilt Coca-Cola, das 1887 Zettel für ein Gratis-Glas verteilte. Ökonomisch wirken Coupons als Werkzeug der Preisdifferenzierung.",
+  "artikel": [
+   {
+    "slug": "wer-hat-den-coupon-erfunden",
+    "titel": "Wer hat den Coupon erfunden? Von Coca-Cola 1887 bis zum Streit um Honey"
+   }
+  ],
+  "anker": "coupon",
   "buchstabe": "C"
  },
  {
@@ -1629,6 +1653,18 @@
    }
   ],
   "anker": "daily-standup",
+  "buchstabe": "D"
+ },
+ {
+  "begriff": "Dark Patterns",
+  "definition": "Gestaltungen von Websites und Apps, die Nutzer täuschen, unter Druck setzen oder eine Wahl absichtlich erschweren, damit sie Entscheidungen gegen ihre eigenen Interessen treffen. Beispiele sind falsche Countdowns, vorausgewählte Extras und Kündigungsfallen. Der Begriff stammt von Harry Brignull (2010).",
+  "artikel": [
+   {
+    "slug": "dark-patterns",
+    "titel": "Dark Patterns: Wie Websites manipulieren und was erlaubt ist"
+   }
+  ],
+  "anker": "dark-patterns",
   "buchstabe": "D"
  },
  {
@@ -5433,6 +5469,18 @@
    }
   ],
   "anker": "rice-scoring",
+  "buchstabe": "R"
+ },
+ {
+  "begriff": "Roach Motel (Kündigungsfalle)",
+  "definition": "Ein Dark Pattern, bei dem der Einstieg leicht und der Ausstieg schwer ist, etwa ein Abo, das sich mit einem Klick abschließen, aber nur über viele Seiten kündigen lässt. Der Name stammt von einer Kakerlakenfalle.",
+  "artikel": [
+   {
+    "slug": "dark-patterns",
+    "titel": "Dark Patterns: Wie Websites manipulieren und was erlaubt ist"
+   }
+  ],
+  "anker": "roach-motel",
   "buchstabe": "R"
  },
  {
