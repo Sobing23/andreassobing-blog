@@ -1,67 +1,69 @@
 ---
-title: "OKRs und CFRs: Eine Synergie für den Unternehmenserfolg"
+title: "OKRs und CFRs: Ziele mit Gesprächen, Feedback und Anerkennung verbinden"
+seoTitle: "OKRs und CFRs: Gespräche, Feedback, Anerkennung"
 slug: "okrs-und-cfrs-eine-synergie-fuer-den-unternehmenserfolg"
 date: 2023-11-24T15:51:47
-updated: 2023-11-24T16:12:32
-description: "In der Welt des modernen Managements sind OKRs und CFRs (Conversations, Feedback, Recognition) zwei Schlüsselkonzepte."
+updated: 2026-12-10T11:00:00
+description: "Was CFRs sind und warum John Doerr sie neben OKRs stellt: Conversations, Feedback und Recognition erklärt, ein Rhythmus für Check-ins, Leitfragen für das Gespräch, ein Beispiel und warum CFRs das jährliche Mitarbeitergespräch nicht einfach ersetzen."
 image: "/wp-content/uploads/2023/11/labyrinth-2037286_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/97d7764dd12340bc9ff7a03e267afe17"
+tags:
+  - "OKR"
+  - "CFR"
+  - "Feedback"
 wpId: 5815
 ---
 
-In der Welt des modernen Managements sind OKRs (Objectives and Key Results) und CFRs (Conversations, Feedback, Recognition) zwei Schlüsselkonzepte. Sie bieten eine umfassende Strategie für das Setzen von Zielen und das Engagement der Mitarbeiter.
+CFRs stehen für Conversations, Feedback und Recognition, also Gespräche, Feedback und Anerkennung. John Doerr hat den Begriff 2018 in seinem Buch „Measure What Matters“ bekannt gemacht. Er beschreibt CFRs als das Gegenstück zu OKRs: OKRs legen fest, was erreicht werden soll. CFRs sorgen dafür, dass Menschen dabei unterstützt werden, es zu erreichen.
 
-## Was sind OKRs?
+Hinter dem Begriff steht eine Kritik am klassischen Jahresgespräch. Ein Termin pro Jahr ist zu selten, um Ziele nachzusteuern, Probleme früh zu erkennen oder gute Arbeit zu würdigen. Doerr schlägt stattdessen kurze, regelmäßige Gespräche vor, die an den OKRs ansetzen.
 
-[OKRs](/okr-im-change-management/) sind ein zielorientiertes System, das von großen Unternehmen wie Google und LinkedIn verwendet wird. Sie bestehen aus Zielen (Objectives) und Schlüsselergebnissen (Key Results), die dabei helfen, ehrgeizige und messbare Ziele für Organisationen zu setzen.
+## Die drei Bausteine
 
-## Was sind CFRs?
+![CFRs nach John Doerr: Conversations (regelmäßige Gespräche zwischen Führungskraft und Mitarbeitenden über Ziele, Fortschritt und Hindernisse), Feedback (in beide Richtungen, zeitnah und konkret) und Recognition (Anerkennung für Beiträge, auch unter Kollegen).](/wp-content/uploads/2026/12/okr-cfr-bausteine.jpg)
 
-CFRs stehen für Dialog, Feedback und Anerkennung. Dieses System fördert kontinuierliche Verbesserungen, sammelt Feedback und erkennt herausragende Leistungen an.
+**Conversations: Gespräche.** Regelmäßige Einzelgespräche zwischen Führungskraft und Mitarbeitenden. Es geht nicht um Kontrolle, sondern um Fragen: Wo stehst du bei deinen Key Results? Was hält dich auf? Was brauchst du?
 
-## Der Unterschied zwischen OKRs und CFRs
+**Feedback.** Rückmeldungen in beide Richtungen: von der Führungskraft und an die Führungskraft, zeitnah und konkret. Feedback ist am wirksamsten kurz nach dem Anlass, nicht Monate später im Jahresgespräch.
 
-Während sich OKRs auf die strategische Ausrichtung und Leistungsmessung konzentrieren, stehen bei CFRs Kommunikation, Feedback und Anerkennung im Vordergrund. OKRs werden auf Organisations- und Teamebene eingesetzt, während CFRs in regelmäßigen Interaktionen zwischen Managern und Mitarbeitern eingesetzt werden.
+**Recognition: Anerkennung.** Beiträge sichtbar machen und würdigen, auch unter Kollegen. Doerr betont, dass Anerkennung nicht nur für erreichte Ziele gelten sollte, sondern auch für Einsatz, Lernen und Zusammenarbeit.
 
-## Warum OKRs und CFRs kombiniert werden sollten
+## Wie OKRs und CFRs zusammenspielen
 
-Die Kombination von OKRs und CFRs schafft eine starke Synergie. OKRs definieren und messen Ziele, während CFRs eine nuancierte Verfolgung und Leistungsbewertung durch Gespräche, Feedback und Anerkennung ermöglichen.
-Vorteile der Kombination von OKRs und CFRs
-
-- Verbesserte Ausrichtung der Organisation
-- Fokus auf kritische Prioritäten
-- Positive Unternehmenskultur
-- Stärkere Bindung zwischen Führungskräften und Mitarbeitern
-- Erhöhte Produktivität
-- Profitablere Geschäftsergebnisse
-- Verbesserte Führungsqualitäten
-
-## Kombination von OKRs und CFRs
-
-Die Kombination von OKRs und CFRs beinhaltet die Einbettung von Gesprächen, Feedback und Anerkennung in den OKR-Zyklus. Dazu gehören regelmäßige Einzelgespräche, Feedbackrunden und die Anerkennung von Erfolgen.
-
-### Bewährte Praktiken für die Verknüpfung von OKRs und CFRs
-
-- Regelmäßige Besprechungen planen
-- Prioritäten und Erwartungen klar kommunizieren
-- Aktives Zuhören fördern
-- Gemeinsame Agenda erstellen
-- Zeitnahes und spezifisches Feedback geben
-- Anerkennung unter Kollegen fördern
-- Erfolge öffentlich dokumentieren
-- Anerkennung mit Unternehmenszielen verknüpfen
-
-## Schlussfolgerung
-
-OKRs und CFRs bieten eine leistungsstarke Kombination für Unternehmen, die ihre Ziele effektiv verfolgen und gleichzeitig eine positive Arbeitskultur fördern wollen. Durch den Einsatz beider Systeme können Organisationen ihre Produktivität und Geschäftsergebnisse verbessern und gleichzeitig starke Beziehungen im gesamten Unternehmen aufbauen.
-
-## Tabelle: Zusammenfassung des Artikels
-
-| Konzept | Beschreibung | Nutzen |
+| | OKRs | CFRs |
 | --- | --- | --- |
-| OKRs | Zielsetzungssystem | Strategische Ausrichtung, messbare Ziele |
-| CFRs | Gespräche, Feedback, Anerkennung | Mitarbeiterengagement, kontinuierliche Verbesserung |
-| Kombination | OKRs und CFRs zusammenführen | Synergieeffekte, verbesserte Unternehmenskultur |
+| Frage | Was wollen wir erreichen? | Wie kommen wir gut dorthin? |
+| Ebene | Teams und Unternehmen | Menschen und Beziehungen |
+| Rhythmus | Quartal | wöchentlich bis monatlich |
+| Ergebnis | messbare Fortschritte | Klarheit, Lernen, Motivation |
 
-Weitere Informationen zu CFRs und OKRs findest du bei [Quantive](https://quantive.com/resources/articles/okrs-and-cfrs)
+Ohne CFRs werden OKRs leicht zur Zahlenkontrolle. Ohne OKRs bleiben Gespräche oft unverbindlich, weil der gemeinsame Bezugspunkt fehlt.
+
+## Ein Rhythmus, der funktioniert
+
+- **Wöchentlich, 10 bis 15 Minuten:** Check-in im Team zum Stand der Key Results, Hindernisse benennen.
+- **Alle zwei bis vier Wochen, 30 Minuten:** Einzelgespräch zwischen Führungskraft und Mitarbeitenden mit Feedback in beide Richtungen.
+- **Zum Quartalsende:** Rückschau auf die OKRs, Anerkennung für Beiträge, Lernen für das nächste Quartal.
+
+## Leitfragen für das Einzelgespräch
+
+1. Woran arbeitest du gerade, und wie hängt das mit unseren OKRs zusammen?
+2. Was läuft gut, worauf bist du stolz?
+3. Wo hängst du fest, und was kann ich tun?
+4. Was sollte ich als Führungskraft anders machen?
+5. Was willst du in den nächsten Wochen lernen?
+
+## Ein Beispiel
+
+Ein Vertriebsteam hat das Key Result, die Abschlussquote von 18 auf 25 Prozent zu steigern. Nach vier Wochen steht es bei 19 Prozent. Im Check-in stellt sich heraus, dass viele Angebote an fehlenden Referenzen scheitern. Im Einzelgespräch bittet eine Vertriebsmitarbeiterin um Unterstützung beim Sammeln von Kundenstimmen. Die Führungskraft organisiert das mit dem Marketing. Im Teammeeting wird ein Kollege erwähnt, der die ersten drei Referenzen geliefert hat. Gespräch, Feedback und Anerkennung haben das Key Result vorangebracht, nicht die Zahl allein.
+
+## Was ich davon halte
+
+CFRs sind der Teil der OKR-Methode, der am häufigsten fehlt. Viele Unternehmen führen OKRs ein, kaufen Software, füllen Felder aus und wundern sich, dass sich wenig ändert. Der Unterschied entsteht in den Gesprächen.
+
+Kritisch sehe ich, dass der Begriff CFR so klingt, als sei das etwas Neues. Gute Führungskräfte haben schon immer regelmäßig gesprochen, Rückmeldung gegeben und Leistung anerkannt. Das Verdienst von Doerr ist, es mit den Zielen zu verbinden und einen festen Rhythmus vorzuschlagen. Wie sich das auf die Leistungsbeurteilung auswirkt, beschreibt der Artikel über [OKRs und Leistungsbeurteilung](/okrs-und-leistungsbeurteilung/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [OKR](/thema/okr/).
+
+*Quellen: John Doerr, Measure What Matters, Portfolio, 2018.*

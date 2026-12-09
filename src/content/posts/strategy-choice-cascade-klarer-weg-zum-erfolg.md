@@ -1,185 +1,68 @@
 ---
-title: "Strategy Choice Cascade: Klarer Weg zum Erfolg"
+title: "Strategy Choice Cascade: Strategie in fünf Entscheidungen nach Lafley und Martin"
+seoTitle: "Strategy Choice Cascade: Strategie in fünf Fragen"
 slug: "strategy-choice-cascade-klarer-weg-zum-erfolg"
 date: 2025-06-25T16:28:16
-description: "Entdecke das Strategy Choice Cascade-Modell. Lerne, wie du mit klaren Entscheidungen deine Unternehmensstrategie schärfst."
+updated: 2026-12-10T11:00:00
+description: "Die Strategy Choice Cascade aus „Playing to Win“ von A. G. Lafley und Roger Martin erklärt: fünf zusammenhängende Entscheidungen von der Winning Aspiration bis zu den Management Systems, das Olay-Beispiel von Procter & Gamble, ein Beispiel für ein kleines Unternehmen und die Verbindung zu OKRs."
 image: "/wp-content/uploads/2025/06/men-4365289_6401.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/fb0df94cc057438b802ac6b27696c102"
+tags:
+  - "Strategie"
+  - "Strategy Choice Cascade"
+  - "Playing to Win"
 wpId: 6767
 ---
 
-Entdecke das Strategy Choice Cascade-Modell von Lafley & Martin. Lerne, wie du mit fünf klaren Entscheidungen deine Unternehmensstrategie schärfst und Wettbewerbsvorteile sicherst.
+Die Strategy Choice Cascade ist ein Modell, das Strategie als Abfolge von fünf zusammenhängenden Entscheidungen versteht. Entwickelt haben es A. G. Lafley, langjähriger Chef von Procter & Gamble, und Roger Martin, früher Dekan der Rotman School of Management in Toronto. Sie haben es 2013 im Buch „Playing to Win: How Strategy Really Works“ beschrieben. Bei P&G wurde mit diesem Ansatz über Jahre Strategie gemacht.
 
-## Einleitung Strategy Choice Cascade-Modell
+Die Grundidee: Strategie ist kein Plan und keine Liste von Initiativen, sondern eine Reihe von Entscheidungen, die zusammen festlegen, wo ein Unternehmen antritt und wie es dort gewinnen will.
 
-Die **Strategy Choice Cascade** ist ein vielfach erprobtes Framework, das dir hilft, strategische Entscheidungen strukturiert zu treffen. Anders als klassische Planungsprozesse zwingt dich das Modell, fünf aufeinander­aufbauende Fragen zu beantworten, in einfacher Sprache, aber mit großer Wirkung. In den nächsten Absätzen erfährst du, warum die Cascade entstanden ist, wie du sie anwendest und welche Fallstricke du vermeiden solltest.
+## Die fünf Entscheidungen
 
-## Was ist die Strategy Choice Cascade?
+![Die Strategy Choice Cascade mit fünf Entscheidungen: Winning Aspiration (Was heißt für uns gewinnen?), Where to Play (Wo treten wir an?), How to Win (Wie gewinnen wir dort?), Capabilities (Was müssen wir dafür können?) und Management Systems (Welche Systeme stützen das?).](/wp-content/uploads/2026/12/strategy-choice-cascade.jpg)
 
-Die Strategy Choice Cascade (SCC) wurde 2013 von [**A. G. Lafley**](https://de.wikipedia.org/wiki/Alan_G._Lafley) (langjähriger CEO von Procter & Gamble) und **Roger L. Martin** (ehemaliger Dekan der Rotman School of Management) vorgestellt. Ihr Ziel: Strategie so herunterbrechen, dass Teams sie umsetzen können, statt endlose Folien zu basteln.
+**1. Winning Aspiration: Was heißt für uns gewinnen?** Der Zweck und der Anspruch des Unternehmens. Wichtig ist das Wort gewinnen: Es geht nicht darum, mitzuspielen, sondern in den gewählten Feldern besser zu sein als andere.
 
-**Die fünf Kernfragen lauten:**
+**2. Where to Play: Wo treten wir an?** Welche Kunden, welche Regionen, welche Produkte, welche Kanäle, welche Stufen der Wertschöpfung? Genauso wichtig ist die Entscheidung, wo man nicht antritt.
 
-1. **Winning Aspiration (Gewinn­anspruch)**
-2. **Where to Play (Spiel­feld)**
-3. **How to Win (Spiel­zug)**
-4. **Core Capabilities (Schlüssel­fähigkeiten)**
-5. **Management Systems (Steuerung)**
+**3. How to Win: Wie gewinnen wir dort?** Der Wettbewerbsvorteil im gewählten Feld. Lafley und Martin unterscheiden im Kern zwei Wege, die an [Porters Wettbewerbsstrategien](/porters-wettbewerbsstrategien/) erinnern: niedrigere Kosten oder Differenzierung.
 
-Jede Antwort baut auf der vorigen auf, wie eine Kaskade.
+**4. Capabilities: Was müssen wir dafür können?** Die Fähigkeiten und Tätigkeiten, die das How to Win möglich machen, und wie sie sich gegenseitig verstärken.
 
-## 1. Winning Aspiration: Warum existierst du?
+**5. Management Systems: Welche Systeme stützen das?** Strukturen, Kennzahlen, Abläufe und Anreize, mit denen die Fähigkeiten aufgebaut und gehalten werden.
 
-### Definition
+## Kaskade heißt: Die Entscheidungen hängen zusammen
 
-Die Winning Aspiration beschreibt, in einem Satz, welchen Wert du für Kunden stiften und wie du den Wettbewerb schlagen willst.
+Die Entscheidungen bauen von oben nach unten aufeinander auf, beeinflussen sich aber auch von unten nach oben. Wer im Feld „Where to Play“ eine Zielgruppe wählt, für die ihm die Fähigkeiten fehlen, muss entweder die Fähigkeiten aufbauen oder das Feld ändern. Martin empfiehlt deshalb, zwischen den Ebenen hin und her zu gehen, bis alles zusammenpasst.
 
-### Merkmale einer starken Aspiration
+## Das Olay-Beispiel
 
-- Klar (keine Buzzwords)
-- Kundenzentriert (Mehrwert sichtbar)
-- Messbar (z. B. „Nr. 1 im Segment XY bis 2027“)
+Im Buch beschreiben Lafley und Martin die Neuausrichtung der Hautpflegemarke Olay. Die Marke galt als altmodisch, ihre Käuferinnen als älter. P&G entschied sich für ein neues Spielfeld: Frauen, die einer beginnenden Hautalterung vorbeugen wollen, erreicht über Drogerien und Supermärkte, aber mit einem Produkt und Preis, die näher an Kosmetik aus dem Kaufhaus lagen. Gewinnen sollte Olay über bessere Wirkung zu einem Preis deutlich unter den Luxusmarken. Dafür brauchte es Forschung, Markenarbeit und eine enge Zusammenarbeit mit dem Handel.
 
-### Beispiel
+## Ein Beispiel für ein kleines Unternehmen
 
-„Wir wollen die bevorzugte Marke für nachhaltige Sportkleidung von Millennials in Europa werden.“
+Eine Physiotherapiepraxis in einer mittelgroßen Stadt:
 
-## 2. Where to Play: Wo willst du antreten?
-
-### Wichtige Dimensionen
-
-- **Geografie** (DACH, EU, global)
-- **Kundensegmente** (B2B/B2C, Altersgruppen)
-- **Distribution** (Online, Retail, Marktplätze)
-- **Produkt-/Dienstleistungsbereich**
-
-### 3 typische Fehler
-
-1. Markt zu breit definieren.
-2. Nur dem Wettbewerb folgen.
-3. Keine Priorität setzen.
-
-**Tipp:** Fokussiere dich auf Märkte, in denen du relativ schnell Skalen- oder Lern­effekte erzielen kannst.
-
-## 3. How to Win: Wie schlägst du deine Konkurrenz?
-
-Hier beschreibst du dein Differenzierungs­versprechen. Laut Lafley & Martin gibt es zwei Kernpfade:
-
-- **Kostenführerschaft**
-- **Differenzierung** (Leistung, Marke, Service)
-
-**Mini-Checkliste für dein How to Win**
-
-- Kundennutzen klar benannt
-- Vorteil schwer imitierbar
-- Wirtschaftlich tragfähig
-
-## 4. Core Capabilities: Welche Stärken brauchst du?
-
-Core Capabilities sind die Fähigkeiten, die dein How to Win ermöglichen. Sie müssen selten, wertvoll und nicht kopierbar sein.
-
-**Typische Beispiele:**
-
-- Datengestützte Preis­optimierung
-- Vertriebs­partnerschaften mit Exklusiv­rechten
-- Patentgeschütztes Herstellungs­verfahren
-
-## 5. Management Systems: Wie sicherst du die Umsetzung?
-
-Ohne Prozesse, KPIs und Kultur bleibt jede Strategie ein Wunschzettel. Management Systems umfassen:
-
-1. **Strukturen**: Rollen, Teams, Governance
-2. **Kennzahlen**: [OKR](/was-sind-okrs/), [Balanced Scorecard](/balanced-scorecard-einfach-erklaert/)
-3. **Feedback-Loops**: Retros, Sprint-Reviews
-4. **Anreiz­systeme**: Boni, Lernbudgets
-
-## Warum ist die Cascade so mächtig?
-
-| Vorteil | Wirkung im Alltag |
+| Entscheidung | Inhalt |
 | --- | --- |
-| Einfache Struktur | Jeder im Team versteht die Logik sofort |
-| Fünf Entscheidungen | Keine Strategie-„Monsterpläne“ mehr |
-| Logische Abhängigkeit | Fehlende Klarheit fällt instant auf |
-| Umsetzungs-Fokus | Management Systems sind Teil des Frameworks |
+| Winning Aspiration | erste Adresse für Sportler in der Region, die schnell und sicher zurück in ihren Sport wollen |
+| Where to Play | Vereinssportler und ambitionierte Freizeitsportler, Selbstzahler und Privatversicherte, kein Fokus auf Hausbesuche |
+| How to Win | sportspezifische Reha mit Trainingsfläche und Rückkehrtests, Termine innerhalb von drei Tagen |
+| Capabilities | Therapeuten mit Sportzusatzausbildung, Kooperationen mit Vereinen und Orthopäden, eigene Trainingsfläche |
+| Management Systems | Terminplanung mit festen Kontingenten, Auswertung der Rückkehrzeiten, Weiterbildungsbudget |
 
-## Schritt-für-Schritt-Leitfaden
+## Verbindung zu OKRs
 
-1. **Workshop ansetzen** (max. 1 Tag, 6 bis 8 Personen).
-2. **Winning Aspiration formulieren**: 30 Min. Diskussion, dann Abstimmung.
-3. **Where-to-Play-Optionen** via Post-its clustern, Top-3 auswählen.
-4. **How to Win** für jede Option skizzieren, Realitäts-Check mit Zahlen.
-5. **Core Capabilities** als Lücke oder Stärke markieren.
-6. **Management Systems** definieren, Owner benennen.
-7. **Test-&-Learn-Plan** entwickeln, z. B. Pilotmarkt in Q2.
+Die Strategy Choice Cascade beantwortet, was ein Unternehmen will und warum. OKRs beantworten, was es im nächsten Quartal tun muss, um voranzukommen. Die Kaskade liefert die Richtung, die OKRs übersetzen sie in messbare Schritte. Wie beides zusammenhängt, beschreibt der Artikel [OKRs: Strategie zum Leben erwecken](/okrs-strategie-zum-leben-erwecken/).
 
-## Praxisbeispiel: SaaS-Start-up „FlowFin“
+## Was ich davon halte
 
-| Frage | Antwort FlowFin |
-| --- | --- |
-| Winning Aspiration | „KMU die simpelste Buchhaltungs-App Europas bieten“ |
-| Where to Play | DACH-Region, Betriebe < 50 MA, Online-Self-Service |
-| How to Win | UX-First-Design + 24h-Support = höchster Net Promoter Score |
-| Core Capabilities | In-house-UX-Team, KI-gestützte Fehlersuche |
-| Management Systems | Weekly OKR-Review, CSAT-Dashboard, Equity-Bonus |
+Die Strategy Choice Cascade ist für mich eines der klarsten Strategiemodelle, weil sie Strategie als Entscheidung versteht und nicht als Dokument. Die Frage „Wo treten wir nicht an?“ ist in vielen Unternehmen unbequem und genau deshalb wertvoll.
 
-**Ergebnis:** Innerhalb eines Jahres stieg der Monats-ARR um 60 %.
+Die Schwäche liegt in der Anwendung. Das Modell sagt, welche Fragen zu beantworten sind, aber nicht, wie man gute Antworten findet. Ohne ehrliche Analyse von Kunden, Wettbewerb und eigenen Stärken bleibt die Kaskade ein schön ausgefülltes Formular. Ich würde sie mit einer [Wettbewerbsanalyse](/wettbewerbsanalyse-strategien-methoden-und-beispiele/) und Gesprächen mit Kunden verbinden.
 
-## Typische Stolperfallen
+Weitere Artikel findest du im Handbuch-Kapitel [OKR](/thema/okr/).
 
-- **Aspiration zu niedrig** → Team nicht inspiriert.
-- **Where to Play unklar** → Ressourcen verzetteln sich.
-- **How to Win austauschbar** → Wettbewerb kopiert dich schnell.
-- **Capabilities überschätzt** → Technik liefert nicht, Zeitplan kippt.
-- **Management Systems fehlen** → gute Ideen sterben in Meetings.
-
-## Verknüpfung mit anderen Frameworks
-
-| Cascade-Frage | Passendes Tool |
-| --- | --- |
-| Winning Aspiration | Golden Circle (Why?) |
-| Where to Play | Marktsegmentierung, Blue Ocean |
-| How to Win | Porter’s Generic Strategies |
-| Core Capabilities | VRIO-Analyse |
-| Management Systems | OKR, Balanced Scorecard |
-
-So erhältst du ein modulares System, das vom „Why“ bis zu KPIs alles abdeckt.
-
-## Forschung & Kritik
-
-*Martin & Lafley (2013)* argumentieren, dass Unternehmen meist bei *Where to Play* und *How to Win* versagen. Kritiker bemängeln jedoch:
-
-- Zu hoher Fokus auf lineare Logik; Disruption sei oft nicht planbar.
-- Gefahr der Über-Simplifizierung komplexer Märkte.
-
-Doch Interviews mit P&G-Managern zeigen, dass gerade die Simplizität schnelles Alignment erzeugt.
-
-## Umsetzungstipps für Studierende
-
-- Nutze die Cascade, um Case-Studies zu knacken.
-- Verwandle Gruppenarbeiten in Mini-Workshops.
-- Verweise auf Lafley & Martin, um Prüfer:innen theoretisch abzuholen.
-
-## Kurze Formel zur Bewertung des Cascade-Fits
-
-![Formel: Fit Score als gewichtete Summe von fünf Antworten, Score über 35 bedeutet hohe Kohärenz](/wp-content/uploads/2025/06/Unbenannt.jpg)
-
-## Zusammenfassungstabelle Strategy Choice Cascade-Modell
-
-| Frage | Kurzcheck | Gefahr bei Unklarheit |
-| --- | --- | --- |
-| Winning Aspiration | Inspiriert & messbar? | Fehlender Purpose |
-| Where to Play | Klarer Markt & Segment? | Ressourcen verschwendet |
-| How to Win | Einzigartiger Vorteil? | Kopierbar, Preiskampf |
-| Core Capabilities | Selten & skalierbar? | Umsetzungslücke |
-| Management Systems | KPIs & Verantwortliche? | Strategie bleibt Theorie |
-
-## Fazit
-
-Die **Strategy Choice Cascade** ist dein roter Faden von Vision bis Umsetzung. Wenn du jede der fünf Fragen prägnant beantwortest, entsteht eine klare Strategie, die alle verstehen und leben können. Halte deine Antworten aktuell, prüfe sie halbjährlich und du wirst sehen, wie die Cascade dich systematisch zum Erfolg führt. **Strategy Choice Cascade**.
-
-## Quellenangaben
-
-- Lafley, A. G. & Martin, R. L. (2013): *Playing to Win, How Strategy Really Works*.
-- Harvard Business Review (2017): „The 5 Questions Every Company Should Ask“.
-- P&G Annual Report 2024: CEO-Letter zu Strategy Choice Cascade.
+*Quellen: A. G. Lafley und Roger L. Martin, Playing to Win: How Strategy Really Works, Harvard Business Review Press, 2013.*

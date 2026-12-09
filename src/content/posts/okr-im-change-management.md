@@ -1,91 +1,72 @@
 ---
-title: "OKR im Change Management: Veränderungen mit klaren Zielen steuern"
-seoTitle: "OKR im Change Management: Phasen, Schritte und Beispiele"
+title: "OKR im Change Management: Veränderungen mit messbaren Zielen steuern"
+seoTitle: "OKR im Change Management: Wandel messbar steuern"
 slug: "okr-im-change-management"
 date: 2023-11-24T15:33:16
-updated: 2026-10-20T12:00:00
-description: "OKR im Change Management: wie Objectives and Key Results Veränderungen in jeder Phase unterstützen, mit sechs Schritten, Beispiel-OKRs und Tipps zur Software."
+updated: 2026-12-10T11:00:00
+description: "Wie OKRs ein Veränderungsprojekt unterstützen: welche Rolle sie in den Phasen nach Lewin und Kotter spielen, wie Key Results für Verhalten statt Meilensteine aussehen, ein Beispiel für eine Software-Einführung und wo OKRs im Wandel an Grenzen stoßen."
 image: "/wp-content/uploads/2023/11/change-948008_6402.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/2e5bfa79e06b4130bb6e8f02abad0360"
+tags:
+  - "OKR"
+  - "Change Management"
+  - "Veränderung"
 wpId: 5812
 ---
 
-In der heutigen schnelllebigen Geschäftswelt sind Veränderungen unvermeidlich. Ein wirksames Change Management ist deshalb entscheidend für den Erfolg eines Unternehmens. Doch wie stellst Du sicher, dass Veränderungen tatsächlich gelingen? Hier kommen OKRs (Objectives and Key Results) ins Spiel. Sie geben Veränderungsvorhaben klare Ziele und machen den Fortschritt messbar.
+Veränderungsprojekte scheitern selten an der Idee, sondern an der Umsetzung: Die Richtung ist unklar, der Fortschritt unsichtbar, und nach ein paar Monaten kehrt der Alltag zurück. OKRs können hier helfen, weil sie zwei Dinge verbinden, die im Wandel fehlen: ein klares Ziel und einen messbaren Weg dorthin. Sie ersetzen aber kein Change Management, sie ergänzen es.
 
-## Was ist Change Management?
+## OKRs in den Phasen des Wandels
 
-[Change Management](/die-change-formel-ein-kompass-fuer-veraenderungen/) ist der Prozess der Planung, Anpassung und Umsetzung strategischer Veränderungen in einer Organisation. Es umfasst die Ausrichtung von Prozessen, Systemen, Kultur und Strategie auf einen gewünschten Zielzustand. Change Management findet sowohl auf organisatorischer als auch auf individueller Ebene statt. Es reicht von kleinen, schrittweisen Anpassungen bis zu umfassenden Transformationen.
+Die meisten Modelle für Veränderung teilen den Prozess in drei Phasen. Kurt Lewin nannte sie Auftauen, Verändern und Einfrieren. Das [Drei-Phasen-Modell](/lewins-3-stufen-modell/) ist bis heute die Grundlage vieler Ansätze, etwa des [8-Stufen-Modells von Kotter](/kotters-8-stufen-modell/).
 
-## Arten von Wandel
+![OKRs in den drei Phasen des Wandels: In der Vorbereitung beschreibt das Objective das Ziel der Veränderung und macht die Dringlichkeit klar. In der Umsetzung zeigen Key Results, ob sich Verhalten und Ergebnisse tatsächlich ändern. In der Verankerung werden die neuen Werte zu laufenden Kennzahlen.](/wp-content/uploads/2026/12/okr-change-phasen.jpg)
 
-1. Entwicklungswandel: Kontinuierliche Verbesserung bestehender Prozesse und Strukturen.
-2. Übergangswandel (Transitional Change): Vorübergehende Veränderungen, meist im Zusammenhang mit einem bestimmten Projekt oder einer Strategie.
-3. Transformativer Wandel (Transformational Change): Tiefgreifende Veränderungen, die die gesamte Organisation betreffen.
+**Vorbereitung.** Das Objective beschreibt, warum es die Veränderung braucht und wie es danach aussehen soll. Ein gutes Objective macht die Dringlichkeit verständlich, die Kotter als ersten Schritt nennt.
 
-## Die drei Phasen des Change Managements
+**Umsetzung.** Die Key Results zeigen, ob die Veränderung wirkt. Hier liegt der größte Nutzen: Statt Meilensteine abzuhaken („Schulung durchgeführt“), messen sie, ob sich Verhalten und Ergebnisse ändern („80 Prozent der Angebote werden im neuen System erstellt“). Kurzfristige Erfolge, die Kotter für die Motivation empfiehlt, werden in den Check-ins sichtbar.
 
-1. Vorbereitung: Die Grundlagen für die Veränderung schaffen.
-2. Umsetzung: Den Plan in die Tat umsetzen.
-3. Nachhaltigkeit: Die Veränderungen dauerhaft in der Unternehmenskultur verankern.
+**Verankerung.** Wenn die Veränderung erreicht ist, wird aus dem Key Result eine laufende Kennzahl, die weiter beobachtet wird. Neue OKRs gehen dann an das nächste Thema.
 
-## Was sind OKRs?
+## Key Results für Verhalten statt Meilensteine
 
-[OKRs](/was-sind-okrs/) sind ein Rahmenwerk, um ehrgeizige, zeitlich begrenzte und messbare Ziele auf allen Ebenen einer Organisation festzulegen. Sie bestehen aus zwei Komponenten:
+Der häufigste Fehler im Wandel ist, Projektschritte als Key Results zu nehmen. Sie sagen nur, dass etwas getan wurde, nicht, dass es wirkt.
 
-- Objectives (Ziele): Die qualitative Beschreibung dessen, was erreicht werden soll.
-- Key Results (Schlüsselergebnisse): Die quantitative Messung des Fortschritts auf dem Weg dorthin.
+| Meilenstein | Key Result |
+| --- | --- |
+| CRM eingeführt | 90 % der Kundenkontakte werden im CRM erfasst |
+| Schulung für alle durchgeführt | 75 % der Mitarbeitenden nutzen die neue Funktion wöchentlich |
+| Neue Meetingregeln verkündet | Durchschnittliche Meetingdauer sinkt von 60 auf 40 Minuten |
+| Feedbackkultur gestartet | Anteil der Teams mit monatlichem Feedbackgespräch steigt von 20 auf 70 % |
 
-## Warum OKRs und Change Management zusammengehören
+Meilensteine gehören in den Projektplan. Key Results zeigen, ob der Plan etwas bewirkt.
 
-OKRs ergänzen jede Phase des Change Managements. Sie setzen klare Ziele und fördern die Beteiligung der Stakeholder.
+## Ein Beispiel
 
-### Vorbereitungsphase
+Ein Handelsunternehmen mit 120 Beschäftigten führt ein neues Warenwirtschaftssystem ein.
 
-In der Vorbereitung helfen OKRs, klare Ziele zu definieren und Engagement für die Veränderung zu schaffen. Wer weiß, wohin die Reise geht und woran Erfolg gemessen wird, lässt sich leichter für den Wandel gewinnen. So gewinnst Du die Unterstützung der Stakeholder für die anstehenden Veränderungen.
+**Objective:** Alle Filialen arbeiten selbstverständlich mit dem neuen System und sparen Zeit bei Bestellungen.
 
-### Umsetzungsphase
+**Key Results für das erste Quartal nach dem Start:**
+1. 95 % der Bestellungen laufen über das neue System statt per Mail oder Telefon.
+2. Die Zeit für eine Wochenbestellung sinkt von 90 auf 45 Minuten pro Filiale.
+3. Die Zahl der Rückfragen beim Support sinkt von 60 auf 20 pro Woche.
 
-In der Umsetzung brechen OKRs die Ziele in konkrete, messbare Ergebnisse herunter. Das erleichtert die Nachverfolgung des Fortschritts. Probleme werden früh sichtbar und lassen sich proaktiv lösen.
+In den wöchentlichen Check-ins sieht das Projektteam früh, welche Filialen zurückfallen, und kann dort gezielt helfen.
 
-### Nachhaltigkeitsphase
+## Wo OKRs an Grenzen stoßen
 
-In der Nachhaltigkeitsphase sorgen OKRs dafür, dass Veränderungen langfristig Bestand haben. Sie fördern kontinuierliche Verbesserung und stärken das Commitment der Beteiligten.
+- **Widerstand lässt sich nicht wegmessen.** Wenn Menschen Angst um ihren Arbeitsplatz haben, helfen keine Key Results, sondern Gespräche, Beteiligung und ehrliche Antworten.
+- **Kulturwandel braucht Zeit.** Ein Quartal ist für tiefe Veränderungen kurz. Hier helfen OKRs, Zwischenschritte zu messen, nicht den ganzen Wandel.
+- **Zu viele Veränderungen gleichzeitig.** OKRs zeigen gnadenlos, wenn ein Team mit fünf Veränderungsprojekten überlastet ist. Das ist nützlich, löst aber das Problem nicht.
 
-## OKRs und die sechs Schritte des Change Managements
+## Was ich davon halte
 
-Innerhalb der drei Phasen lässt sich ein Veränderungsvorhaben in sechs Schritte gliedern. In jedem Schritt spielen OKRs eine Rolle:
+OKRs passen gut zum Change Management, weil sie die Frage stellen, die in vielen Projekten fehlt: Woran merken wir, dass die Veränderung wirklich angekommen ist? Viele Projekte enden mit dem Go-live, obwohl die eigentliche Arbeit danach erst beginnt.
 
-1. Veränderungsbedarf erkennen
-2. Einen umfassenden Plan mit handlungsorientierten Zielen erstellen
-3. Stakeholder einbeziehen
-4. Den Change-Management-Plan umsetzen
-5. Feedback einholen und iterieren
-6. Die Veränderung in der Unternehmenskultur verankern
+Ich würde die Key Results konsequent auf Verhalten und Wirkung ausrichten und das Gespräch mit den Betroffenen nicht durch Zahlen ersetzen. Wer Veränderung nur über Dashboards steuert, merkt Widerstand erst, wenn er in den Zahlen auftaucht. Grundlagen dazu findest du im Artikel [Mit Change Management Veränderungen steuern](/mit-change-management-steuerst-du-erfolgreich-veraenderungen/).
 
-## Beispiele für Change-Management-OKRs
+Weitere Artikel findest du im Handbuch-Kapitel [OKR](/thema/okr/).
 
-- Neue Technologie einführen: Ziel ist die Einführung einer neuen strategischen Plattform. Messbare Schlüsselergebnisse sind zum Beispiel eine hohe Schulungsbeteiligung und eine hohe Nutzerakzeptanz.
-- Innovation vorantreiben: Ziel ist, Innovation in den Mittelpunkt der Organisation zu stellen. Ein messbares Ergebnis ist eine höhere Zahl an Produkteinführungen aus internen Innovationsprozessen.
-- Nachhaltigkeit fördern: Ziel ist, nachhaltige Verhaltensweisen der Mitarbeitenden zu fördern und den ökologischen Fußabdruck zu verringern. Ein Schlüsselergebnis ist zum Beispiel ein höherer Anteil an Mitarbeitenden, die nachhaltig zur Arbeit pendeln.
-
-## Die Rolle von OKR-Software
-
-OKR-Software verbindet das Change Management mit OKRs im Tagesgeschäft. Sie dient als zentrale Plattform, um OKRs zu setzen, zu verfolgen und zu verwalten. Alle Beteiligten sehen jederzeit den aktuellen Stand. Das fördert eine wirksame Kommunikation im gesamten Unternehmen.
-
-## Zusammenfassung
-
-| Aspekt | Beschreibung | Beitrag der OKRs |
-| --- | --- | --- |
-| Change Management | Planung und Durchführung von Veränderungen | Klare Ausrichtung auf einen Zielzustand |
-| Vorbereitung | Grundlage für den Wandel schaffen | Klare Ziele setzen, Engagement fördern |
-| Umsetzung | Plan in die Tat umsetzen | Fortschritte verfolgen, Probleme proaktiv lösen |
-| Nachhaltigkeit | Veränderungen in der Kultur verankern | Langfristige Beständigkeit sichern |
-| Beispiele | Konkrete Anwendungsfälle | Neue Technologien, Innovation, Nachhaltigkeit |
-| OKR-Software | Zentrale Plattform | Setzen, Verfolgen und Kommunizieren von OKRs |
-
-## Fazit
-
-OKRs sind ein wirksames Instrument im Change Management. Sie geben Veränderungen eine Struktur, machen sie messbar und helfen, sie nachhaltig in der Unternehmenskultur zu verankern. Durch die klare Definition von Zielen und messbaren Ergebnissen können Unternehmen Veränderungen gezielter steuern und Transformationen erfolgreich umsetzen.
-
-Weitere Informationen zum Thema Change Management und OKR findest Du auf der [Seite von Quantive](https://quantive.com/resources/articles/okr-change-management). Lerne auf meinem Blog auch das Thema [Kanban](/kanban-optimiert-deinen-arbeitsfluss/) kennen.
+*Quellen: John P. Kotter, Leading Change, Harvard Business School Press, 1996; Kurt Lewin, Frontiers in Group Dynamics, Human Relations, 1947; John Doerr, Measure What Matters, 2018.*
