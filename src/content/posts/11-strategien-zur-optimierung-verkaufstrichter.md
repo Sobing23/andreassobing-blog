@@ -1,64 +1,74 @@
 ---
-title: "11 Strategien zur Optimierung für den E-Commerce Verkaufstrichter"
-seoTitle: "Verkaufstrichter optimieren: 11 Strategien für E-Commerce"
+title: "11 Strategien für den Verkaufstrichter im E-Commerce"
+seoTitle: "11 Strategien für den E-Commerce-Verkaufstrichter"
 slug: "11-strategien-zur-optimierung-verkaufstrichter"
 date: 2023-07-19T17:23:51
-updated: 2026-12-04T10:00:00
-description: "Der Verkaufstrichter besteht aus einer oberen, mittleren und unteren Ebene, die je nach Verkaufsmodell des Einzelhändlers variieren können."
+updated: 2026-12-10T19:00:00
+description: "Der Verkaufstrichter im Onlinehandel mit vier Stufen von Aufmerksamkeit bis Wiederkauf und elf Strategien für jede Stufe: Anzeigen und Inhalte, Social Proof, E-Mail-Strecken, Versand, Erinnerungsmails, Empfehlungen und mehr. Mit einem Rechenbeispiel, wo sich Optimierung am meisten lohnt."
 image: "/wp-content/uploads/2023/07/glass-271151_6402.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/5907beeea744435e9baa85484ac2f025"
+tags:
+  - "Funnel"
+  - "E-Commerce"
+  - "Conversion Rate"
 wpId: 4999
 ---
 
-Der [Artikel](https://www.drip.com/blog/e-commerce-sales-funnel) beginnt mit einer Einführung in das Konzept des E-Commerce-Verkaufsfunnels, das die Reise potenzieller Kunden vom Besucher zum Käufer beschreibt. Der Verkaufstrichter besteht in der Regel aus einer oberen, einer mittleren und einer unteren Ebene, die je nach Verkaufsmodell des Einzelhändlers variieren können.
+Ein Verkaufstrichter beschreibt den Weg vom ersten Kontakt bis zum Kauf und darüber hinaus. Auf jeder Stufe gehen Interessenten verloren. Wer weiß, wo die meisten aussteigen, weiß, wo sich Arbeit am meisten lohnt. Die Software-Firma Drip hat dafür elf Strategien für Onlineshops zusammengestellt. Hier sind sie, geordnet nach vier Stufen und ergänzt.
 
-Die erste Phase, die Awareness-Phase, ist der erste Kontaktpunkt mit Ihren potenziellen Kunden. In dieser Phase sind sich die Kunden ihres Problems und Ihrer Marke bewusst, sei es durch soziale Medien, eine Empfehlung, eine Google-Suche oder einfach durch Zufall. Ihr Ziel in dieser Phase ist es, so viele Besucher wie möglich zu gewinnen. Aber nicht jeder Besucher ist geeignet, Sie brauchen Besucher, die sich für Ihre Produkte interessieren, damit Sie sie leichter auf die nächste Stufe bringen können. Daher müssen Sie gezielt Besucher auf Ihre E-Commerce-Website lenken.
+## Vier Stufen
 
-Der Artikel schlägt zwei effektive Methoden vor, um mehr zielgerichtete Besucher auf Ihren Online-Shop zu lenken: bezahlte und organische Methoden. Zu den bezahlten Methoden gehören Facebook-Anzeigen, die aufgrund ihrer Vielfalt und der großen Nutzerbasis von Facebook eine hervorragende Plattform zur Steigerung der Markenbekanntheit darstellen. Sie können Facebook-Anzeigen nutzen, um Ihre Markenbotschaft schnell zu verbreiten und zielgerichtete Besucher auf Ihre E-Commerce-Website zu lenken. In diesem Artikel werden einige Best-Practice-Beispiele für Top-of-Funnel-Facebook-Anzeigen vorgestellt, darunter die Wiederverwendung Ihres Wertversprechens, das Anzeigen von Produktkategorien, das Bewerben von Angeboten und das Bewerben von Inhalten.
+![Der E-Commerce-Verkaufstrichter mit vier Stufen: Aufmerksamkeit, Überlegung, Kauf und Wiederkauf, jeweils mit den wichtigsten Strategien.](/wp-content/uploads/2026/12/verkaufstrichter-11-strategien.jpg)
 
-Die organischen Methoden zur Steigerung des Traffics werden in diesem Abschnitt des Artikels nicht ausführlich behandelt, sind aber ein wichtiger Aspekt der Verkaufsstrategie eines jeden E-Commerce-Unternehmens.
+### Aufmerksamkeit
 
-In den folgenden Abschnitten des Artikels werden die anderen Stufen des E-Commerce-Verkaufskanals und die Strategien zur Optimierung jeder Stufe behandelt. Diese Abschnitte wurden in diesem ersten Teil der Zusammenfassung noch nicht behandelt.
+**1. Bezahlte Anzeigen gezielt einsetzen.** Anzeigen in Suchmaschinen und sozialen Netzwerken bringen schnell Besucher. Entscheidend ist, dass sie zu den richtigen Menschen und auf passende Seiten führen.
 
-Bis jetzt haben wir uns mit der Einführung in den E-Commerce-Verkaufsfunnel und der ersten Stufe, der Bewusstseinsbildung, beschäftigt. Im nächsten Teil der Zusammenfassung werden wir auf die weiteren Stufen des Funnels und die entsprechenden Optimierungsstrategien eingehen.
+**2. Inhalte, die gefunden werden.** Ratgeber, Vergleiche und Videos bringen Besucher über Suchmaschinen, ohne dass jeder Klick bezahlt werden muss. Das dauert länger, wirkt aber dauerhaft.
 
-Die nächste Phase des Demand-Gen-Funnels ist die "Consideration"-Phase. In dieser Phase haben die potenziellen Kunden bereits ein Bewusstsein für deine Marke entwickelt und sind nun daran interessiert, mehr darüber zu erfahren. Dein Ziel ist es nun, sie im Trichter weiter nach unten zu bewegen und sie dazu zu bringen, die nächste Handlung auszuführen, wie z.B. ein Produkt in den Warenkorb zu legen oder eine Wunschliste zu erstellen.
+**3. Zusammenarbeit mit Creatorn und Partnern.** Empfehlungen von Menschen, denen die Zielgruppe folgt, erreichen Kunden, die Anzeigen ignorieren.
 
-In dieser Phase solltest du alle Zweifel deiner Besucher ausräumen und es ihnen so einfach wie möglich machen. Beginne subtil mit E-Mail-Marketing für deine Inhalte und Produkte zu werben und überzeuge die Besucher deiner Website mit überzeugenden Texten.
+### Überlegung
 
-Eine sehr effektive Methode, um die Besucher deiner Website zu überzeugen, ist der Einsatz von Social Proof. Social Proof bezieht sich auf unsere Annahme, dass die Gedanken und Handlungen anderer Menschen das richtige Verhalten in einer bestimmten Situation darstellen. Social Proof kann in jeder Phase des E-Commerce-Verkaufstrichters eingesetzt werden und ist ein besonders gutes Werkzeug, um die Besucher deiner Website von der Qualität und Glaubwürdigkeit deines Online-Shops zu überzeugen.
+**4. Social Proof zeigen.** Bewertungen, Kundenfotos und Erfahrungsberichte auf Produktseiten nehmen Zweifel. Mehr dazu im Artikel über [Social Proof](/social-proof-der-unsichtbare-einfluss-auf-deine-kundenentscheidungen/).
 
-Es gibt viele verschiedene Möglichkeiten, Social Proof auf einer Website einzusetzen. Eine der gängigsten Methoden ist die Verwendung von Kundenbewertungen. Du kannst Testimonials deiner Kunden auf den Produktseiten und auf deiner Homepage anzeigen, so wie es Tuft & Needle macht. Testimonials auf deiner Homepage können Besucher schnell beeindrucken und leichter konvertieren.
+**5. Besucher in die E-Mail-Liste holen.** Ein Grund zur Anmeldung, etwa ein Ratgeber oder ein Vorteil beim ersten Kauf, macht aus anonymen Besuchern Kontakte. Wie das funktioniert, steht im Artikel über [Leads durch die Newsletter-Anmeldung](/leads-durch-die-newsletter-anmeldung-generieren/).
 
-Eine weitere Möglichkeit, Social Proof auf deiner Website zu nutzen, ist die Verwendung von nutzergenerierten Inhalten. Du kannst regelmäßig Bilder, Videos und Social Media Updates deiner Kunden auf deiner Website kuratieren. Auf diese Weise kannst du deine Produkte in Aktion zeigen und Social Proof für sie schaffen.
+**6. Eine Begrüßungsstrecke.** Mehrere E-Mails nach der Anmeldung stellen Marke und Produkte vor und beantworten typische Fragen.
 
-Social Proof ist aber nicht auf deine Website beschränkt. Du kannst es auch in deinem E-Mail-Marketing und in deinen bezahlten Anzeigen verwenden. E-Mails sollten der wichtigste Kanal sein, um deine Interessenten in der Phase der Kaufentscheidung zu binden. Die Kombination von Social Proof und E-Mail-Marketing ist die perfekte Kombination, um Nutzer zur nächsten Aktion zu bewegen.
+### Kauf
 
-Wenn du Anzeigen in irgendeiner Phase deines Conversion-Funnels schaltest, ist Social Proof immer eine starke Ergänzung zu deinem Anzeigentext. Du kannst Social Proof in deine Retargeting-Kampagnen oder Social Ads einbauen, um die Nutzer in der Consideration-Phase anzusprechen.
+**7. Versandkosten und Hürden senken.** Zusätzliche Kosten sind laut dem Baymard Institute der häufigste Grund für Kaufabbrüche. Kostenloser Versand ab einem Mindestbestellwert senkt die Hürde und kann den Warenkorb erhöhen.
 
-Zusammenfassend lässt sich sagen, dass Social Proof in jeder Phase des E-Commerce-Verkaufstrichters eine wichtige Rolle spielt. Es hilft, die Glaubwürdigkeit deines Online-Shops zu erhöhen und die Besucher deiner Website zu überzeugen, den nächsten Schritt zu machen und ein Produkt zu kaufen oder sich für einen Newsletter anzumelden.
+**8. Einen einfachen Checkout.** Bestellen ohne Kundenkonto, wenige Felder, bekannte Zahlungsarten.
 
-Im nächsten Abschnitt werden wir die letzte Phase des [Demand-Gen](/die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing/)-Funnels betrachten: die "Conversion"-Phase. Bleib dran.
+**9. Erinnerungen bei abgebrochenen Käufen.** Eine E-Mail an Kunden, die etwas in den Warenkorb gelegt haben, holt einen Teil zurück. Auch Merkzettel sind ein Zeichen von Kaufabsicht. Dafür braucht es eine Einwilligung in E-Mail-Werbung. Das ist keine Rechtsberatung.
 
-Die Reise durch den [Demand-Gen](/die-evolution-der-demand-generation-der-neue-weg-im-b2b-marketing/)-Trichter geht weiter und wir sind nun an einem entscheidenden Punkt angelangt: der Kasse. Hier entscheidet sich, ob deine Besucher zu treuen Kunden werden oder ob du sie für immer verlierst. Eine gut gestaltete Checkout-Seite mit vielfältigen Zahlungsmöglichkeiten und überzeugenden Call-to-Actions ist für E-Commerce-Shops unerlässlich. Aber es gibt noch mehr zu tun, um die Besucher in dieser Phase zu beeinflussen.
+### Wiederkauf
 
-Ein wirksames Mittel, um Besucher zum Kauf zu bewegen, ist der kostenlose Versand. ASOS zum Beispiel nutzt den kostenlosen Versand, um Besucher dazu zu bringen, ihre Bestellung abzuschließen und mehr auszugeben. Eine noch bessere Strategie ist die Kombination von Onsite-Nachrichten mit Produktempfehlungen.
+**10. Empfehlungsprogramme.** Kunden, die einen Freund werben, bekommen einen Vorteil, der Freund ebenfalls. Ideen dazu im Artikel über [Empfehlungsprogramme](/die-besten-ideen-fuer-empfehlungsprogramme/).
 
-Eine weitere Möglichkeit, Besucher zum Kaufabschluss zu bewegen, ist das Angebot von Gratisartikeln beim Checkout. Ähnlich wie beim kostenlosen Versand können Gratisproben oder Upgrades den durchschnittlichen Bestellwert und den Umsatz erhöhen. Estée Lauder bietet seinen Kundinnen und Kunden beispielsweise verschiedene Deluxe-Proben zur Auswahl an. Neben dem Anreiz, den Kauf abzuschließen, fragen sie auch, ob man eine weitere Probe haben möchte, wenn man 8 Dollar mehr ausgibt. Sie nutzen die Gratisproben als Upselling-Tool und das ist genial.
+**11. Bestandskunden gezielt ansprechen.** Nachkaufmails, wenn ein Produkt typischerweise aufgebraucht ist, Hinweise auf passende Ergänzungen, kleine Aufmerksamkeiten zum Jahrestag der ersten Bestellung.
 
-Ein weiterer wichtiger Aspekt ist das Versenden von verhaltensbasierten E-Mails. Du hast eine Menge wertvoller Informationen über deine Abonnenten. Jede Seite, die sie auf deiner Website besuchen, jeder Link, den sie in deinen E-Mails anklicken und jedes Produkt, das sie in ihren Warenkorb legen, hinterlässt Spuren. Mit diesen Informationen kannst du das Einkaufserlebnis deiner Besucher personalisieren und höhere Konversionsraten erzielen. Du kannst sehr zielgerichtete E-Mail-Kampagnen erstellen, die auf dem Verhalten deiner Besucher basieren und ihnen helfen, den letzten Schritt zu tun.
+## Wo sich Optimierung lohnt
 
-Ein gängiges Beispiel für verhaltensbasierte E-Mails sind E-Mails zu abgebrochenen Einkaufswagen. Einige Besucher werden immer wieder abgelenkt und verlassen deinen Online-Shop, ohne einen Kauf getätigt zu haben. Das kostet dich eine Menge potenziellen Umsatz, es sei denn, du unternimmst etwas dagegen. Hier ist ein Beispiel für eine E-Mail von FanChest über einen verlassenen Warenkorb: Wenn du etwas in deinem Warenkorb liegen lässt, bekommst du mehrere E-Mails von FanChest. Zuerst erinnern sie dich an die Artikel in deinem Warenkorb, dann bieten sie dir einen Rabatt von 10 % an und schließlich schicken sie dir eine letzte E-Mail mit einem Rabatt von 15 % auf die Artikel in deinem Warenkorb.
+Ein fiktiver Shop hat im Monat 20.000 Besucher. 8 Prozent legen etwas in den Warenkorb, davon kaufen 30 Prozent. Das sind 480 Bestellungen.
 
-Eine eher selten genutzte Art von verhaltensbasierten E-Mails sind Erinnerungs-E-Mails für Wunschlisten. Das Hinzufügen von Produkten zu einer Wunschliste deutet auf eine Kaufabsicht hin, die nicht ignoriert werden sollte. Ermutige die Besucher, deine Wunschlistenfunktion zu nutzen und erinnere sie mit automatisierten verhaltensbasierten E-Mails an diese Artikel. Richte ein Lead-Scoring-System ein und sende deinen Abonnenten sehr gezielte Wunschlisten-E-Mails, wenn sie eine Kategorieseite innerhalb eines Monats fünfmal besucht haben. Kombiniere dies mit der Angst, etwas zu verpassen, um bessere Ergebnisse zu erzielen.
+| Verbesserung | neue Bestellungen |
+| --- | --- |
+| 10 % mehr Besucher | 528 |
+| Warenkorbquote von 8 auf 9 % | 540 |
+| Kaufquote im Warenkorb von 30 auf 35 % | 560 |
 
-Die letzte Stufe des Trichters ist die Kundenbindung. Herzlichen Glückwunsch, du hast es geschafft, deine Interessenten bis zum Ende des Trichters zu führen. Jetzt beginnt der Spaß: Bringe sie dazu, wiederzukommen und erneut zu kaufen. Wiederkehrende Kunden sind die wichtigsten Umsatzbringer. Sie kennen dich bereits, haben weniger Bedenken und brauchen keinen teuren Erstkontakt.
+Kleine Verbesserungen auf einer späten Stufe bringen oft mehr als zusätzliche Besucher, und sie kosten kein Werbebudget. Deshalb lohnt es sich, den Trichter von unten nach oben zu prüfen.
 
-Hier einige Strategien zur Kundenbindung:
+## Was ich davon halte
 
-1. Kundenbindung durch Kundenempfehlungsprogramme: Empfehlungsprogramme sind eine gute Möglichkeit, Kunden zu binden und gleichzeitig neue Kunden zu gewinnen. Ein gutes Beispiel ist das Empfehlungsprogramm von Away. Du bietest deinen Kunden einen Anreiz, indem du ihnen einen Gutschein für jeden Freund schenkst, der seine erste Bestellung über deinen Empfehlungslink tätigt. Der Freund erhält ebenfalls einen Gutschein, so dass es für beide Seiten einen Anreiz gibt. Sie bieten vier Optionen für die Weiterempfehlung an: E-Mail, Facebook Messenger, Twitter oder Link-Sharing. Sie ermutigen dich sogar, deinem Freund innerhalb von drei Tagen eine Nachfass-E-Mail zu schicken, um sicherzustellen, dass deine E-Mail nicht unbemerkt bleibt.
-2. Kundenbindung durch E-Mail-Marketing: E-Mail-Marketing ist ein perfektes Instrument zur Kundenbindung. Mit E-Mail-Kampagnen, die auf bestehende Kunden abzielen, kannst du ihnen zeigen, wie sehr du sie schätzt, und sie gleichzeitig mit einem sanften Anstoß an dich binden. Ein gutes Beispiel ist Allbirds. Sie feiern Meilensteine und geben Einblicke in ihr Unternehmen, um ihre Kunden zu binden. Sie gehen sogar über ein einfaches Dankeschön hinaus, indem sie die Anzahl der Kunden, die Allbirds erreicht hat, als starken sozialen Beweis anführen.
-3. Kundenbindung durch Geburtstagsnachrichten: Sammeln Sie die Geburtstagsdaten Ihrer Kunden und feiern Sie sie mit einer persönlichen Nachricht und einem wertvollen Geschenk. Saucey zum Beispiel macht das sehr gut. Sie zielen darauf ab, an deinem besonderen Tag eine emotionale Bindung zu dir aufzubauen, indem sie dir einen Rabatt anbieten. Der Rabatt wird direkt deinem Konto gutgeschrieben, so dass du nur noch in den E-Commerce-Shop gehen und eine Bestellung aufgeben musst. Sie gewinnen dein Herz an deinem Geburtstag und hoffen, dass du ein treuer Kunde wirst.
+Der Trichter ist ein einfaches, aber nützliches Bild, weil er zeigt, wo Kunden verloren gehen. Ich würde nicht alle elf Strategien gleichzeitig angehen, sondern die Stufe mit dem größten Verlust suchen und dort anfangen.
 
-Zusammenfassend lässt sich sagen, dass, unabhängig davon, was du verkaufst, deine potenziellen Kunden diese vier Phasen des Kaufprozesses durchlaufen werden. Einige werden die Stufen schnell durchlaufen, während andere Monate oder länger brauchen, um überzeugt zu werden. Der Schlüssel liegt darin, zu wissen, wie deine potenziellen Kunden deinen E-Commerce-Verkaufstrichter durchlaufen, und diese Informationen zu nutzen, um jede Stufe für höhere Konversionen zu optimieren. Ich hoffe, du wendest einige dieser Strategien heute an und wirst bald eine Steigerung deiner E-Commerce-Konversionen sehen.
+Wichtig finde ich die vierte Stufe. Viele Shops geben ihr Budget für neue Besucher aus und vergessen Kunden, die schon gekauft haben. Das Bild eines Kreislaufs beschreibt der Artikel über das [Flywheel](/das-flywheel-bringt-schwung-in-dein-marketing/), die Phasen aus Kundensicht der Artikel über die [Customer Journey](/die-customer-journey/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Growth Marketing](/thema/growth/).
+
+*Quellen: Drip, [E-Commerce Sales Funnel](https://www.drip.com/blog/e-commerce-sales-funnel); Baymard Institute, [Cart Abandonment Rate Statistics](https://baymard.com/lists/cart-abandonment-rate).*
