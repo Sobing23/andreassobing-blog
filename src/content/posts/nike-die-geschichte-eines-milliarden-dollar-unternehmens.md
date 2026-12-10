@@ -1,31 +1,58 @@
 ---
-title: "Nike: Die Geschichte eines Milliarden-Dollar-Unternehmens"
+title: "Die Geschichte von Nike: Vom Kofferraum zur Weltmarke"
+seoTitle: "Die Geschichte von Nike: Von Blue Ribbon zur Weltmarke"
 slug: "nike-die-geschichte-eines-milliarden-dollar-unternehmens"
 date: 2023-07-10T12:21:33
-updated: 2023-07-10T15:27:30
-description: "Heute möchte ich die inspirierende Geschichte von Nike erzählen, einer Marke, die wir alle kennen und lieben."
+updated: 2026-12-10T16:00:00
+description: "Die Geschichte von Nike von der Gründung als Blue Ribbon Sports 1964 über das Waffelsohlen-Experiment, den Swoosh für 35 Dollar und Air Jordan bis zu „Just Do It“. Mit den wichtigsten Daten, fünf Lehren für Marketing und Gründung und einem kritischen Blick."
 image: "/wp-content/uploads/2023/07/kicks-2213619_6401.jpg"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/40c046c7222f463eb8b2f71276aef63b"
+tags:
+  - "Nike"
+  - "Gründung"
+  - "Markengeschichte"
 wpId: 4903
 ---
 
-Heute möchte ich die inspirierende Geschichte von Nike erzählen, einer Marke, die wir alle kennen und lieben. Nike ist mehr als nur ein Sportartikelhersteller, es ist ein Symbol für Ausdauer, Innovation und den amerikanischen Traum.
+Nike ist heute einer der größten Sportartikelhersteller der Welt und eine der bekanntesten Marken überhaupt. Angefangen hat alles mit einem Läufer, seinem Trainer und Schuhen, die aus dem Kofferraum eines Autos verkauft wurden. Die Geschichte zeigt, wie aus einem Handelsgeschäft eine Marke wurde und welche Entscheidungen dafür den Ausschlag gaben.
 
-Alles begann mit einem Mann namens [Phil Knight](https://de.wikipedia.org/wiki/Philip_Knight), einem ehemaligen Mittelstreckenläufer aus Oregon. Knight hatte eine Vision: Er wollte qualitativ hochwertige Laufschuhe für Athleten wie ihn herstellen. Zusammen mit seinem ehemaligen Trainer Bill Bowerman gründete er eine Firma, die zunächst Laufschuhe aus Japan importierte und verkaufte. Die Anfänge waren bescheiden, Knight verkaufte die Schuhe bei Leichtathletikveranstaltungen aus dem Kofferraum seines Autos.
+## Die wichtigsten Stationen
 
-Doch Knight und Bowerman gaben sich nicht damit zufrieden, nur Importeure zu sein. Sie wollten ihre eigenen Schuhe entwerfen und herstellen. Damit begann die eigentliche Geschichte von Nike. Ein entscheidender Moment war die Erfindung der Waffelsohle durch Bowerman. Diese innovative Sohle bot den Läufern mehr Halt und war leichter als die herkömmlichen Sohlen. Dieses Design brachte Nike auf die Landkarte und leitete den Aufstieg des Unternehmens zu einer Weltmarke ein.
+![Zeitleiste von Nike: 1964 Gründung von Blue Ribbon Sports durch Phil Knight und Bill Bowerman, 1971 Swoosh und Markenname Nike, 1974 Waffelsohle, 1980 Börsengang, 1984 Vertrag mit Michael Jordan, 1988 Kampagne Just Do It.](/wp-content/uploads/2026/12/nike-zeitleiste.jpg)
 
-Nike zeichnete sich schon immer durch innovative Designs und kühne Marketingstrategien aus. Wer könnte den berühmten Slogan "Just Do It" vergessen? Dieser einfache, aber kraftvolle Slogan spiegelt die Einstellung und den Geist von Nike perfekt wider und wurde zu einem der bekanntesten Slogans der Welt.
+**1964: Blue Ribbon Sports.** Phil Knight, Mittelstreckenläufer an der University of Oregon, und sein Trainer Bill Bowerman gründen eine Firma, die Laufschuhe der japanischen Marke Onitsuka Tiger in den USA vertreibt. Knight verkauft die ersten Paare bei Laufwettkämpfen aus seinem Auto heraus. Die Idee dazu hatte er in einer Seminararbeit an der Stanford Business School entwickelt: Japanische Schuhe könnten deutschen Marken auf dem US-Markt Konkurrenz machen.
 
-Ein weiterer wichtiger Aspekt in der Geschichte von Nike ist die Bedeutung von Endorsements. Nike war eines der ersten Unternehmen, das die Macht der Verbindung zwischen Sportlern und Marken erkannte. Die Partnerschaft mit der Basketball-Legende Michael Jordan und die Einführung der Air Jordan-Linie waren ein großer Erfolg. Sie veränderten die Sport- und Schuhindustrie für immer und machten Nike zu einem household name.
+**1971: Nike und der Swoosh.** Als die Beziehung zu Onitsuka zerbricht, entwickelt die Firma eigene Schuhe. Der Name stammt von der griechischen Siegesgöttin Nike. Das Logo entwirft die Grafikdesign-Studentin Carolyn Davidson für 35 Dollar. Später erhielt sie zusätzlich Aktien des Unternehmens.
 
-Heute ist Nike ein milliardenschweres Unternehmen und eine der bekanntesten Marken der Welt. Doch trotz des enormen Erfolgs hat das Unternehmen nie seine Wurzeln vergessen. Die Vision von Phil Knight und Bill Bowerman lebt in jedem Produkt weiter, das Nike herstellt. Ihr Ziel ist es nach wie vor, Sportlerinnen und Sportler auf der ganzen Welt mit den besten Produkten auszustatten, damit sie ihre Leistungen verbessern und ihre Ziele erreichen können.
+**1974: Die Waffelsohle.** Bowerman experimentiert mit dem Waffeleisen seiner Frau, um eine leichte Sohle mit gutem Halt zu entwickeln. Der daraus entstandene Waffle Trainer wird ein Verkaufserfolg.
 
-Nike ist mehr als nur eine Marke oder ein Unternehmen, es ist ein Symbol für Ausdauer, Innovation und den unerschütterlichen Glauben an eine Vision. Es ist der Beweis dafür, dass mit Leidenschaft, Hingabe und dem festen Glauben an das Mögliche wirklich Außergewöhnliches erreicht werden kann.
+**1980: Börsengang.** Nike geht an die Börse und hat damit das Kapital für weiteres Wachstum.
 
-Die Geschichte von Nike ist eine Inspiration für uns alle, ob wir nun Sportler, Unternehmer oder einfach nur Menschen sind, die versuchen, unsere Träume zu verwirklichen. Sie erinnert uns daran, dass der Weg zum Erfolg nicht immer einfach ist, dass es Höhen und Tiefen gibt, aber dass Beharrlichkeit und der Glaube an die eigene Vision uns durch die schwierigsten Zeiten führen können.
+**1984: Michael Jordan.** Nike schließt einen Vertrag mit dem jungen Basketballspieler Michael Jordan und bringt 1985 den Air Jordan auf den Markt. Daraus entsteht eine eigene Marke, die bis heute zu den erfolgreichsten im Konzern gehört.
 
-Was können wir also aus der Geschichte von Nike lernen? Dass Großes möglich ist, wenn wir an uns und unsere Vision glauben. Dass Ausdauer und Hingabe uns durch die schwierigsten Zeiten führen können. Und dass wir, egal wie groß wir werden, nie vergessen sollten, wo wir herkommen und was uns motiviert hat.
+**1988: Just Do It.** Die Werbeagentur Wieden+Kennedy entwickelt den Slogan, der Nike endgültig von einer Sportmarke zu einer Lebensgefühlsmarke macht.
 
-Sieh dir auch meine Buchempfehlung [Shoe Dog](/shoe-dog-eine-geschichte-ueber-die-gruendung-von-nike/) an.
+## Fünf Lehren für Marketing und Gründung
+
+1. **Klein und nah am Kunden anfangen.** Knight verkaufte an Läufer, die er kannte, auf Wettkämpfen, die er selbst lief. Er wusste genau, was seine Kunden brauchten.
+2. **Produkt und Sport zusammen denken.** Bowerman war Trainer, kein Designer. Seine Schuhe entstanden aus den Bedürfnissen seiner Läufer.
+3. **Abhängigkeit vermeiden.** Die Krise mit Onitsuka zwang Nike zur eigenen Marke. Wer nur fremde Produkte verkauft, ist von deren Herstellern abhängig.
+4. **Menschen statt Produkte zeigen.** Nike bewarb lange weniger Schuhe als Sportler und ihre Geschichten. Mit Jordan wurde aus einem Sponsoring eine eigene Produktlinie.
+5. **Eine Haltung statt einer Eigenschaft.** „Just Do It“ sagt nichts über Dämpfung oder Gewicht. Es spricht ein Gefühl an, das weit über den Sport hinausgeht.
+
+Mehr über starke Kampagnen steht im Artikel über [17 ikonische Werbekampagnen](/die-macht-der-werbung-17-ikonische-kampagnen-die-die-welt-veraendert-haben/).
+
+## Schattenseiten
+
+Zur Geschichte gehört auch Kritik. In den 1990er Jahren geriet Nike wegen schlechter Arbeitsbedingungen in Zulieferfabriken in Asien in die Schlagzeilen und reagierte mit Verhaltenskodizes und Berichten zu seinen Lieferketten. Auch später gab es immer wieder Diskussionen über Löhne und Arbeitsbedingungen in der Produktion.
+
+## Was ich davon halte
+
+Die Geschichte von Nike wird gern als Erfolgsgeschichte einer großen Vision erzählt. Mich beeindruckt eher das Gegenteil: wie viel aus Notlagen und Zufällen entstand. Die eigene Marke kam, weil der Lieferant wegbrach. Die Waffelsohle kam aus der Küche. Der Swoosh kostete 35 Dollar.
+
+Für Gründer finde ich das ermutigender als jede Vision. Es zeigt, dass Nähe zu den Kunden und Mut in Krisen wichtiger sein können als ein perfekter Plan. Wer die Geschichte ausführlich lesen will, dem empfehle ich die Autobiografie von Phil Knight, die ich im Artikel über [Shoe Dog](/shoe-dog-eine-geschichte-ueber-die-gruendung-von-nike/) vorstelle.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Gründung und Startups](/thema/startups/).
+
+*Quellen: Phil Knight, Shoe Dog, Scribner, 2016; Wikipedia, [Nike, Inc.](https://en.wikipedia.org/wiki/Nike,_Inc.)*

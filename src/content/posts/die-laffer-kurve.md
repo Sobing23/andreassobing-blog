@@ -1,84 +1,58 @@
 ---
-title: "Die Laffer-Kurve"
+title: "Die Laffer-Kurve: Steuersatz und Steuereinnahmen einfach erklärt"
+seoTitle: "Laffer-Kurve: Steuersatz und Einnahmen einfach erklärt"
 slug: "die-laffer-kurve"
 date: 2024-09-02T12:08:13
-description: "Die Laffer-Kurve ist ein wichtiges wirtschaftliches Konzept und erklärt den Zusammenhang zwischen Steuersätzen und den Staatseinnahmen."
+updated: 2026-12-10T16:00:00
+description: "Die Laffer-Kurve erklärt: warum Steuereinnahmen bei 0 und 100 Prozent null sind, wo der Scheitelpunkt liegen könnte, Herkunft der Idee, was Studien zum einnahmenmaximierenden Steuersatz schätzen, Argumente beider Seiten und was das Prinzip für Preise im Marketing lehrt."
 image: "/wp-content/uploads/2024/09/LafferCurve.svg1_.png"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/eee8f46626404583b08473dbf3eba77b"
+tags:
+  - "Laffer-Kurve"
+  - "Steuern"
+  - "Volkswirtschaft"
 wpId: 6511
 ---
 
-Die Laffer-Kurve ist ein wichtiges wirtschaftliches Konzept, das sowohl in der Betriebswirtschaftslehre (BWL) als auch in der Volkswirtschaftslehre (VWL) eine zentrale Rolle spielt. Sie erklärt den Zusammenhang zwischen Steuersätzen und den Staatseinnahmen. Aber wie funktioniert die Laffer-Kurve genau, und was macht sie so relevant?
+Die Laffer-Kurve beschreibt den Zusammenhang zwischen dem Steuersatz und den Steuereinnahmen eines Staates. Ihre Grundidee ist schlicht: Bei einem Steuersatz von null nimmt der Staat nichts ein. Bei einem Steuersatz von hundert Prozent ebenfalls nichts, weil sich Arbeit oder Gewinn dann nicht mehr lohnen oder verschwiegen werden. Irgendwo dazwischen liegt ein Satz, bei dem die Einnahmen am höchsten sind. Wo genau dieser Punkt liegt, ist eine der umstrittensten Fragen der Wirtschaftspolitik.
 
-## Was ist die Laffer-Kurve?
+## Herkunft
 
-Die Laffer-Kurve zeigt den Zusammenhang zwischen dem Steuersatz und den Steuereinnahmen eines Staates. Sie wurde von dem amerikanischen Ökonomen Arthur Laffer entwickelt und basiert auf der Idee, dass es einen optimalen Steuersatz gibt, bei dem die Staatseinnahmen maximiert werden.
+Benannt ist die Kurve nach dem US-Ökonomen Arthur Laffer. Der Legende nach skizzierte er sie 1974 bei einem Abendessen in Washington auf einer Serviette, im Gespräch mit Mitarbeitern der Regierung Ford. Den Namen Laffer-Kurve prägte der Journalist Jude Wanniski, der die Geschichte 1978 aufschrieb. Laffer selbst hat betont, dass die Idee älter ist. Ähnliche Gedanken finden sich etwa beim arabischen Gelehrten Ibn Chaldun im 14. Jahrhundert und bei John Maynard Keynes.
 
-Die Grundidee ist einfach: Bei einem Steuersatz von 0 % nimmt der Staat keine Steuern ein, weil niemand etwas zahlen muss. Aber auch bei einem Steuersatz von 100 % nimmt der Staat keine Steuern ein, weil niemand arbeiten oder investieren würde, wenn der gesamte Verdienst an den Staat abgegeben werden müsste. Irgendwo dazwischen, bei einem moderaten Steuersatz, liegt der Punkt, an dem die Einnahmen für den Staat am höchsten sind.
+## Der Verlauf
 
-## Der Verlauf der Laffer-Kurve
+![Die Laffer-Kurve schematisch: Steuersatz auf der waagerechten Achse von 0 bis 100 Prozent, Steuereinnahmen auf der senkrechten Achse. Links vom Scheitelpunkt steigen die Einnahmen mit dem Satz, rechts davon sinken sie. Wo der Scheitelpunkt liegt, hängt von Steuerbasis und Verhalten ab und ist umstritten.](/wp-content/uploads/2026/12/laffer-kurve.jpg)
 
-Die Laffer-Kurve hat eine bogenförmige Struktur. Auf der linken Seite steigen die Staatseinnahmen mit zunehmendem Steuersatz an. Ab einem bestimmten Punkt, dem Höhepunkt der Kurve, beginnen die Staatseinnahmen jedoch zu sinken, wenn der Steuersatz weiter erhöht wird. Dies liegt daran, dass hohe Steuersätze Menschen und Unternehmen dazu anregen könnten, weniger zu arbeiten, weniger zu investieren oder Steuern zu hinterziehen.
+- **Links vom Scheitelpunkt:** Ein höherer Steuersatz bringt mehr Einnahmen, auch wenn Menschen etwas weniger arbeiten oder investieren.
+- **Am Scheitelpunkt:** Die Einnahmen sind am höchsten.
+- **Rechts vom Scheitelpunkt:** Ein höherer Steuersatz bringt weniger Einnahmen, weil die Ausweichreaktionen stärker sind als der Effekt des höheren Satzes. Hier würde eine Steuersenkung die Einnahmen erhöhen.
 
-**Hier ist eine einfache grafische Darstellung**
+Ausweichreaktionen sind dabei nicht nur weniger Arbeit, sondern auch Steuergestaltung, Verlagerung ins Ausland oder Schwarzarbeit.
 
-![Skizze der Laffer-Kurve: Staatseinnahmen steigen und fallen mit zunehmendem Steuersatz](/wp-content/uploads/2024/09/laffer.png)
+## Was Studien schätzen
 
-Die linke Seite der Kurve zeigt, dass bei niedrigen Steuersätzen eine Erhöhung der Steuersätze zu mehr Einnahmen führt. Die rechte Seite der Kurve zeigt jedoch, dass ab einem gewissen Punkt höhere Steuersätze die Wirtschaftstätigkeit hemmen und die Staatseinnahmen sinken.
+Der Verlauf der Kurve lässt sich nicht direkt beobachten, sondern nur schätzen. Die Ergebnisse hängen stark davon ab, welche Steuern betrachtet werden und wie stark Menschen reagieren. Für den Spitzensteuersatz auf hohe Einkommen in den USA reichen die Schätzungen in der Fachliteratur von rund 40 bis über 70 Prozent. Die viel zitierte Studie von Peter Diamond und Emmanuel Saez aus dem Jahr 2011 kam unter bestimmten Annahmen auf 73 Prozent, bezogen auf alle Steuern zusammen und eine breite Bemessungsgrundlage. Neuere Arbeiten, die Ausweichreaktionen und Steuern der Bundesstaaten stärker einbeziehen, kommen zu deutlich niedrigeren Werten.
 
-## Einfache Erklärung mit einem Beispiel
+## Die Argumente beider Seiten
 
-Stell dir vor, du besitzt einen kleinen Stand, an dem du Limonade verkaufst. Wenn der Staat 0 % Steuern auf deine Einnahmen erhebt, behältst du alles, was du verdienst. Jetzt erhöht der Staat den Steuersatz auf 10 %. Du wirst diese Steuern zwar zahlen, aber sie sind noch moderat genug, sodass du immer noch profitabel bist und gerne weiter Limonade verkaufst. Deine Steuern fließen an den Staat, und er nimmt mehr ein.
+**Befürworter von Steuersenkungen** argumentieren, dass hohe Steuersätze Arbeit, Investitionen und Unternehmertum bremsen und Steuersenkungen über mehr Wachstum einen Teil ihrer Kosten wieder einspielen. Sie verweisen etwa auf die Steuerreformen in den USA in den 1980er Jahren, nach denen die Wirtschaft kräftig wuchs.
 
-Was passiert aber, wenn der Staat den Steuersatz auf 90 % erhöht? Du müsstest fast deinen gesamten Verdienst abgeben, was dich entmutigen würde, weiter Limonade zu verkaufen. Vielleicht verkaufst du weniger oder gar nicht mehr, weil es sich einfach nicht mehr lohnt. In diesem Fall würde der Staat weniger Steuern einnehmen, obwohl der Steuersatz viel höher ist. Genau das zeigt die Laffer-Kurve.
+**Kritiker** halten dagegen, dass die meisten Industriestaaten links vom Scheitelpunkt liegen und Steuersenkungen deshalb in aller Regel zu Einnahmeausfällen führen. Sie verweisen etwa auf den US-Bundesstaat Kansas, der 2012 die Einkommensteuer stark senkte, danach mit erheblichen Haushaltslücken kämpfte und die Senkungen 2017 zum großen Teil zurücknahm.
 
-## Die Formel der Laffer-Kurve
+Unstrittig ist unter Ökonomen vor allem der Grundgedanke: Steuersätze verändern Verhalten, und ab einem gewissen Punkt kosten höhere Sätze mehr, als sie bringen. Umstritten ist, wo dieser Punkt in einem konkreten Land für eine konkrete Steuer liegt.
 
-Obwohl die Laffer-Kurve häufig grafisch dargestellt wird, kann das Konzept auch mathematisch ausgedrückt werden. Die grundlegende Idee der Laffer-Kurve basiert auf einer Beziehung zwischen den Staatseinnahmen (T), dem Steuersatz (t) und dem zu versteuernden Einkommen (E). Die Steuereinnahmen können wie folgt beschrieben werden:
+## Was Marketing daraus lernen kann
 
-T=t×E(t)
+Ein ähnliches Prinzip kennt jeder, der Preise setzt: Bei einem Preis von null ist der Umsatz null, bei einem sehr hohen Preis kauft niemand mehr. Dazwischen liegt ein Preis mit dem höchsten Umsatz oder Gewinn. Wie stark Kunden auf Preisänderungen reagieren, beschreibt die [Preiselastizität](/preiselastizitaet-der-nachfrage-ein-muss-fuer-jedes-marketing/). Auch hier gilt: Ob eine Preissenkung den Umsatz steigert, hängt davon ab, wo man auf der Kurve steht.
 
-- **T** steht für die Staatseinnahmen.
-- **t** ist der Steuersatz.
-- **E(t)** ist das Einkommen, das von dem Steuersatz **t** abhängt.
+## Was ich davon halte
 
-Das Einkommen **E(t)** nimmt tendenziell ab, wenn der Steuersatz **t** zu hoch ist, weil Menschen weniger arbeiten oder investieren.
+Die Laffer-Kurve ist als Denkmodell nützlich, weil sie daran erinnert, dass Menschen auf Anreize reagieren. Die politische Debatte macht daraus oft mehr, als das Modell hergibt: Die Kurve sagt nicht, wo ein Land steht, und schon gar nicht, ob eine bestimmte Steuersenkung sich selbst finanziert. Das ist eine empirische Frage, die für jede Steuer und jedes Land einzeln beantwortet werden muss.
 
-## Praktische Bedeutung der Laffer-Kurve
+Wer mit dem Argument der Laffer-Kurve konfrontiert wird, sollte deshalb nach den Zahlen fragen: Welche Steuer, welche Schätzung, welche Annahmen? Das gilt für beide Seiten der Debatte.
 
-Die Laffer-Kurve hat in der wirtschaftspolitischen Diskussion eine zentrale Bedeutung, besonders in der Debatte über Steuersenkungen. Politiker und Ökonomen, die Steuersenkungen befürworten, argumentieren häufig, dass ein zu hoher Steuersatz die Wirtschaftstätigkeit bremst und die Staatseinnahmen verringert. Durch Senkung der Steuersätze hoffen sie, den Anreiz für Arbeit und Investitionen zu erhöhen und so letztlich mehr Steuereinnahmen zu generieren.
+Weitere Artikel findest du im Handbuch-Kapitel [Wirtschaftliche Grundlagen](/thema/wirtschaft/).
 
-### Beispiel: Die Steuerreform der USA (1980er Jahre)
-
-Ein klassisches Beispiel für den praktischen Einsatz der Laffer-Kurve ist die Steuerpolitik in den USA in den 1980er Jahren. Die Regierung unter Präsident Ronald Reagan senkte die Einkommens- und Unternehmenssteuersätze mit dem Argument, dass niedrigere Steuersätze die Wirtschaft ankurbeln und so letztlich höhere Steuereinnahmen generieren würden. Diese Politik basierte stark auf den Ideen der Laffer-Kurve.
-
-## Kritik an der Laffer-Kurve
-
-Obwohl die Laffer-Kurve ein nützliches Konzept ist, gibt es auch Kritikpunkte. Einer der größten Kritikpunkte ist, dass es in der Praxis schwierig ist, den genauen Punkt zu bestimmen, an dem der Steuersatz die maximalen Einnahmen generiert. Dies hängt von vielen Faktoren ab, wie der wirtschaftlichen Situation, der Kultur eines Landes und dem Verhalten der Steuerzahler.
-
-Zudem wird oft kritisiert, dass die Laffer-Kurve nicht für alle Steuerarten gleichermaßen gilt. Während sie bei Einkommenssteuern und Unternehmenssteuern sinnvoll sein kann, ist ihre Anwendung auf Konsumsteuern oder Kapitalertragssteuern nicht immer eindeutig.
-
-## Anwendung der Laffer-Kurve in der Wirtschaftspolitik
-
-Für Studierende der BWL und VWL ist es wichtig, die Laffer-Kurve nicht nur theoretisch, sondern auch in realen Szenarien zu verstehen. In der Wirtschaftspolitik wird die Laffer-Kurve oft herangezogen, um Entscheidungen über Steuererhöhungen oder -senkungen zu rechtfertigen.
-
-### Beispiel: Steuersenkungen in Deutschland
-
-In Deutschland wird immer wieder über Steuersenkungen diskutiert, um die Wirtschaft anzukurbeln. Nach den Ideen der Laffer-Kurve könnte eine Senkung der Einkommensteuer oder der Unternehmenssteuer die Investitionstätigkeit der Unternehmen und die Arbeitsmotivation der Arbeitnehmer steigern. Dies könnte dazu führen, dass die gesamtwirtschaftliche Aktivität zunimmt und dadurch die Steuereinnahmen trotz niedrigerer Steuersätze steigen.
-
-## Laffer-Kurve und die heutige Wirtschaft
-
-In der heutigen Wirtschaft wird die Laffer-Kurve weiterhin von Politikern und Ökonomen verwendet, um Steuerreformen zu planen und die Auswirkungen von Steuersätzen auf die Wirtschaft zu analysieren. Sie ist jedoch nur ein Werkzeug unter vielen und sollte nicht isoliert betrachtet werden.
-
-Ein moderates Steuersystem, das weder extrem niedrige noch extrem hohe Steuersätze aufweist, scheint der beste Weg zu sein, um sowohl wirtschaftliches Wachstum als auch stabile Staatseinnahmen zu fördern. Die genaue Position auf der Laffer-Kurve zu finden, ist jedoch eine Herausforderung, die von Land zu Land unterschiedlich sein kann.
-
-## Fazit: Die Laffer-Kurve als nützliches Konzept
-
-Die Laffer-Kurve ist ein einfaches, aber mächtiges Konzept, das zeigt, dass es bei der Steuerpolitik einen optimalen Punkt gibt, an dem der Staat die meisten Einnahmen erzielt. Zu niedrige Steuersätze führen zu geringeren Staatseinnahmen, aber auch zu hohe Steuersätze können die Einnahmen verringern, weil sie die wirtschaftliche Aktivität hemmen.
-
-Für Studierende der BWL und VWL ist es wichtig, dieses Konzept zu verstehen, da es häufig in politischen und wirtschaftlichen Diskussionen über Steuerpolitik verwendet wird. Die Laffer-Kurve ist ein nützliches Werkzeug, um die Auswirkungen von Steuersätzen auf die Wirtschaft zu analysieren, aber sie sollte immer im Kontext anderer wirtschaftlicher Faktoren betrachtet werden.
-
-Zusammengefasst zeigt die Laffer-Kurve, dass Steuerpolitik nicht einfach ist, der richtige Steuersatz hängt von vielen Faktoren ab. Aber mit einem grundlegenden Verständnis dieses Modells kannst du die wirtschaftlichen Auswirkungen von Steuern besser nachvollziehen und möglicherweise sogar bei der Lösung realer wirtschaftlicher Probleme mithelfen.
-
-Bei [Wikipedia](https://de.wikipedia.org/wiki/Laffer-Kurve) findest du noch weitere infos zu dem Thema. Sieh dir auch diesen Beitrag von mir an: [Die besten Ideen für Empfehlungsprogramme](/die-besten-ideen-fuer-empfehlungsprogramme/)
+*Quellen: Peter Diamond und Emmanuel Saez, The Case for a Progressive Tax, Journal of Economic Perspectives, 2011; Tax Foundation, [The Laffer Curve and the Revenue-Maximizing Tax Rate](https://taxfoundation.org/blog/laffer-curve-revenue-maximizing-tax-rate/), 2026; Wikipedia, [Laffer curve](https://en.wikipedia.org/wiki/Laffer_curve).*

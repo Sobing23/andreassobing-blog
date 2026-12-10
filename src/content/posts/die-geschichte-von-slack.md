@@ -1,43 +1,53 @@
 ---
-title: "Die Geschichte von Slack: Ein Blick zurück"
+title: "Die Geschichte von Slack: Vom gescheiterten Spiel zum Milliardenverkauf"
+seoTitle: "Geschichte von Slack: Vom Spiel zur Milliardenübernahme"
 slug: "die-geschichte-von-slack"
 date: 2023-09-13T17:25:45
-updated: 2023-09-14T10:23:42
-description: "Komm mit auf eine Reise in die Vergangenheit und erkunde die Geschichte von Slack, einem der bekanntesten Kommunikationstools unserer Zeit."
+updated: 2026-12-10T16:00:00
+description: "Wie Slack aus einem gescheiterten Onlinespiel entstand: Stewart Butterfield, Tiny Speck und Glitch, der Start 2014, das schnelle Wachstum, der Börsengang 2019 und die Übernahme durch Salesforce. Mit Lehren zu Pivots, Produktwachstum und dem Wettbewerb mit Microsoft Teams."
 image: "/wp-content/uploads/2023/09/logo-2563719_6401.jpg"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/6a3420b6da3b40ab852c189e8ef5b721"
+tags:
+  - "Slack"
+  - "Gründung"
+  - "Pivot"
 wpId: 5360
 ---
 
-Heute nehmen wir dich mit auf eine Reise in die Vergangenheit und erkunden die Geschichte von Slack, einem der bekanntesten Kommunikationstools unserer Zeit. Lass uns gemeinsam herausfinden, wie Slack entstanden ist und wie es sich zu dem mächtigen Tool entwickelt hat, das wir heute kennen.
+Slack ist eines der bekanntesten Beispiele für einen erfolgreichen Pivot, also eine radikale Kursänderung eines Startups. Das Werkzeug für die Zusammenarbeit im Team entstand nicht als Produkt, sondern als Nebenprodukt: Ein Team, das an einem Onlinespiel arbeitete, baute sich ein Chatwerkzeug für die eigene Kommunikation. Das Spiel scheiterte, das Werkzeug wurde ein Milliardengeschäft.
 
-## Vom Spiel zum Kommunikationstool
+## Die wichtigsten Stationen
 
-Stell dir vor, du arbeitest an einem Online-Spiel und plötzlich wird dir klar, dass das Spiel vielleicht doch nicht das nächste große Ding wird. Was würdest du tun? Für Stewart Butterfield, Mitbegründer von Slack, war die Antwort klar: Er nutzte die Technologie hinter dem Spiel, um ein völlig neues Produkt zu entwickeln, Slack.
+![Zeitleiste von Slack: 2009 Gründung von Tiny Speck, 2011 Start des Onlinespiels Glitch, 2012 Einstellung von Glitch und Neuausrichtung auf das interne Chatwerkzeug, Anfang 2014 offizieller Start von Slack, 2019 Börsengang, 2021 Übernahme durch Salesforce für rund 27,7 Milliarden US-Dollar.](/wp-content/uploads/2026/12/slack-zeitleiste.jpg)
 
-## Die Anfänge von Slack
+**Der Gründer.** Stewart Butterfield hatte schon einmal erlebt, wie aus einem Spiel etwas anderes wird. Anfang der 2000er Jahre arbeitete er mit seiner damaligen Frau Caterina Fake an einem Onlinespiel namens Game Neverending. Daraus entstand die Fotoplattform Flickr, die 2005 an Yahoo verkauft wurde.
 
-Slack begann als internes Kommunikationstool für ein Spiele-Startup namens Tiny Speck. Das Team suchte nach einer besseren Möglichkeit, miteinander zu kommunizieren, und entwickelte schließlich das, was wir heute als Slack kennen. Es war nicht geplant, damit an die Öffentlichkeit zu gehen, aber das Potenzial war offensichtlich.
+**Tiny Speck und Glitch.** Butterfield gründete danach das Unternehmen Tiny Speck, das das Onlinespiel Glitch entwickelte. Es startete 2011, fand aber nicht genug Spieler und wurde 2012 eingestellt.
 
-## Der rasante Aufstieg
+**Das Nebenprodukt.** Für die Arbeit an Glitch hatte das Team ein internes Chatwerkzeug gebaut, mit Kanälen, Suche und Verbindungen zu anderen Diensten. Butterfield erkannte, dass genau das für viele Teams interessant sein könnte. Der Name Slack wird oft als Abkürzung für „Searchable Log of All Conversation and Knowledge“ erklärt.
 
-Nach dem offiziellen Start im Jahr 2013 wuchs Slack rasant. Unternehmen auf der ganzen Welt begannen, es zu nutzen, um ihre Kommunikation zu verbessern und ihre Produktivität zu steigern. Es wurde schnell zu einem unverzichtbaren Werkzeug für viele Teams.
+**Start und Wachstum.** Nach einer Vorschauphase startete Slack Anfang 2014 offiziell. Das Werkzeug verbreitete sich vor allem über Empfehlungen: Teams probierten es kostenlos aus, und wenn es gefiel, zahlte das Unternehmen.
 
-## Warum Slack so populär wurde
+**Börse und Übernahme.** Im Juni 2019 ging Slack an die Börse, ungewöhnlich als Direktplatzierung ohne neue Aktien. Im Dezember 2020 kündigte Salesforce an, Slack für rund 27,7 Milliarden US-Dollar zu kaufen. Die Übernahme wurde im Juli 2021 abgeschlossen.
 
-Einer der Hauptgründe für den Erfolg von Slack ist seine Einfachheit. Es ist intuitiv und leicht zu bedienen, was es für Teams jeder Größe attraktiv macht. Hinzu kommt die Möglichkeit, es mit anderen Tools zu integrieren, was die Arbeit noch effizienter macht.
+## Was Slack anders machte
 
-## Herausforderungen auf dem Weg
+- **Probleme aus eigener Erfahrung.** Das Team kannte das Problem, weil es selbst darunter litt: zu viele E-Mails, verstreute Informationen.
+- **Produktgetriebenes Wachstum.** Statt Vertrieb an Geschäftsführungen gewann Slack einzelne Teams, die das Werkzeug ins Unternehmen trugen. Mehr dazu im Artikel über das [Product-led Growth Flywheel](/product-led-growth-flywheel-mehr-wachstum/).
+- **Persönlichkeit.** Freundliche Texte, Emojis, kleine Überraschungen in der Oberfläche. Ein Werkzeug für die Arbeit, das sich nicht nach Arbeit anfühlte.
+- **Offen für andere Dienste.** Viele Verbindungen zu anderen Werkzeugen machten Slack zum Mittelpunkt des Arbeitstags.
 
-Wie bei jedem erfolgreichen Unternehmen gab es auch bei Slack Herausforderungen. Es gab Konkurrenz durch andere Kommunikationstools und die Notwendigkeit, ständig neue Funktionen hinzuzufügen, um relevant zu bleiben. Aber Slack hat diese Herausforderungen gemeistert und ist weiterhin führend in seinem Bereich.
+## Der Wettbewerb mit Microsoft
 
-## Ein Blick in die Zukunft
+2016 schaltete Slack eine ganzseitige Anzeige in der New York Times, in der es Microsoft öffentlich zum Start von Teams „begrüßte“. Microsoft bündelte Teams mit Office 365 und überholte Slack bei der Zahl der Nutzer deutlich. Slack reichte 2020 bei der EU-Kommission eine Beschwerde wegen der Bündelung ein. Der Wettbewerb gilt als ein Grund, warum Slack sich unter das Dach von Salesforce begab.
 
-Slack hat sich von einem kleinen internen Tool zu einem globalen Phänomen entwickelt. Es wird spannend sein zu sehen, wie es sich in den nächsten Jahren entwickeln wird. Eines ist sicher: Slack hat die Art und Weise, wie wir kommunizieren, für immer verändert.
+## Was ich davon halte
 
-## Fazit
+Die Geschichte von Slack zeigt, dass Scheitern und Erfolg manchmal nah beieinander liegen. Butterfield hat zweimal ein Spiel gebaut, und beide Male wurde etwas ganz anderes daraus. Der Mut, ein Projekt zu beenden, in das man Jahre gesteckt hat, ist selten und wertvoll.
 
-Die Geschichte von Slack ist sehr inspirierend. Sie zeigt, dass mit einer guten Idee, harter Arbeit und einem engagierten Team alles möglich ist. Wenn du also das nächste Mal vor einer Herausforderung stehst, denke an Slack und lass dich inspirieren.
+Gleichzeitig zeigt der Wettbewerb mit Microsoft die Grenzen eines guten Produkts. Gegen ein Angebot, das bei vielen Unternehmen ohnehin im Paket enthalten ist, hilft auch die beste Nutzererfahrung nur begrenzt. Wie man aus einem gescheiterten Ansatz lernt, beschreibt der Artikel über die Prinzipien des [Lean Startup](/lean-startup-die-wichtigsten-prinzipien-aus-dem-buch-von-eric-ries/).
 
-Inspiriert wurde ich durch den [Artikel vom Nira Blog](https://nira.com/slack-history/). Kennst du bereits die [Eat-the-Frog Methode](/befreie-deinen-tag-mit-der-eat-the-frog-technik/) und wie diese dir bei deinen täglichen Aufgaben hilft?
+Weitere Artikel findest du im Handbuch-Kapitel [Gründung und Startups](/thema/startups/).
+
+*Quellen: Wikipedia, [Slack Technologies](https://en.wikipedia.org/wiki/Slack_Technologies).*

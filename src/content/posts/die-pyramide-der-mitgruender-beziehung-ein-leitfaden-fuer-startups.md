@@ -1,51 +1,64 @@
 ---
-title: "Die Pyramide der Mitgründer Beziehung: Ein Leitfaden für Startups"
-seoTitle: "Pyramide der Mitgründer-Beziehung: Leitfaden für Startups"
+title: "Die Pyramide der Mitgründer-Beziehung: Werte, Regeln und Warnzeichen"
+seoTitle: "Mitgründer-Beziehung: Werte, Regeln, Warnzeichen"
 slug: "die-pyramide-der-mitgruender-beziehung-ein-leitfaden-fuer-startups"
 date: 2023-10-16T15:51:29
-description: "Wenn du ein Unternehmen gründest oder gründen willst, weißt du sicherlich, wie wichtig die Beziehung zu deinem Mitgründer ist."
+updated: 2026-12-10T16:00:00
+description: "Die Pyramide der Mitgründer-Beziehung nach dem Wagniskapitalgeber NFX: drei Werte, fünf Arbeitsprinzipien und fünf Fehlermuster, dazu eine Checkliste für die Gründungsvereinbarung und Fragen, die ihr vor der Gründung klären solltet."
 image: "/wp-content/uploads/2023/10/jimmy-157594_6401.png"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/a48a63802dfe48af87bed9f3792527f5"
+tags:
+  - "Gründung"
+  - "Mitgründer"
+  - "Startups"
 wpId: 5649
 ---
 
-Wenn du darüber nachdenkst, ein Unternehmen zu gründen, oder dich bereits in der Anfangsphase eines Startups befindest, weißt du, wie wichtig die Beziehung zu deinem Mitgründer ist. Aber wie pflegst und festigst du diese Beziehung im Laufe der Zeit? Lass uns gemeinsam in die Tiefe gehen und herausfinden, wie du eine erfolgreiche Mitgründer-Beziehung aufbauen und pflegen kannst.
+Ein Startup scheitert selten an einer einzigen schlechten Entscheidung, oft aber an einem Streit zwischen den Gründern. Wie man einen Mitgründer findet, ist gut beschrieben. Wie man die Beziehung danach gesund hält, deutlich seltener. Der US-Wagniskapitalgeber NFX hat dafür ein einfaches Modell veröffentlicht: eine Pyramide aus drei Werten, fünf Arbeitsprinzipien und fünf Fehlermustern, die er aus der Arbeit mit vielen Gründerteams ableitet.
 
-## Die Grundlagen einer erfolgreichen Mitgründer-Beziehung
+## Die Pyramide
 
-Es wurde viel darüber geschrieben, wie man den richtigen Mitgründer findet. Aber was passiert nach der Auswahl? Aus meiner Erfahrung und Beobachtung ergibt sich eine dreiteilige "Pyramide" des Mitgründer-Erfolgs:
+![Die Pyramide der Mitgründer-Beziehung nach NFX: oben drei Werte (transparente und häufige Kommunikation, klare Verantwortlichkeiten, gemeinsame Vision), in der Mitte fünf Arbeitsprinzipien (einander sichtbar machen, Praktiken für Mitarbeitende auch untereinander nutzen, kleine Steine statt Felsbrocken, widersprechen und trotzdem mitziehen, einander unterstützen), unten fünf Fehlermuster (Macht und Ego, fehlende Ausrichtung, schlechte Kommunikation, Kompetenzlücke, Einsatzlücke).](/wp-content/uploads/2026/12/mitgruender-pyramide.jpg)
 
-- Werte: Drei Kernprinzipien für den Aufbau gesunder Beziehungen.
-- Operative Prinzipien: Fünf Prinzipien, um die Werte regelmäßig zu stärken.
-- Fehlermuster: Fünf Muster, die häufig ein Scheitern des Unternehmens signalisieren.
+## Drei Werte
 
-## 3 wesentliche Werte in Co-Founder-Beziehungen
+1. **Transparente und häufige Kommunikation.** Gerade wenn es hektisch wird, reden Gründer oft weniger miteinander. Feste Termine verhindern das.
+2. **Klare Verantwortlichkeiten.** Wer entscheidet was? Überschneidungen kosten Zeit und erzeugen Reibung.
+3. **Gemeinsame Vision.** Was wollt ihr erreichen, wie groß soll das Unternehmen werden, was bedeutet es für euer Leben?
 
-1. Transparente Kommunikation + Hohe Frequenz: Die Kommunikation ist oft das erste Opfer, wenn ein Startup Fahrt aufnimmt. Es ist wichtig, sich regelmäßig Zeit zu nehmen, um auf hoher Ebene über das Unternehmen und die Beziehung zu sprechen.
-2. Klare Verantwortlichkeiten: Es ist wichtig, klare Zuständigkeiten zu haben, damit man sich nicht ständig in die Quere kommt und wertvolle Zeit verliert.
-3. Abstimmung der Vision: Klärt frühzeitig die Vision, die Mission und den persönlichen Zweck der Unternehmensgründung.
+## Fünf Arbeitsprinzipien
 
-[![Pyramide des Co-Founder-Erfolgs mit Werten, Operating Principles und Failure Modes](/wp-content/uploads/2023/10/Final-OG-V2-scaled1.webp)](https://www.nfx.com/post/the-pyramid-of-cofounder-success)
+1. **Einander sichtbar machen.** Erfolge des anderen nach außen anerkennen, unabhängig davon, wer CEO ist.
+2. **Gute Praktiken auch untereinander nutzen.** Einzelgespräche und Rückmeldungen, wie ihr sie für Mitarbeitende einführt.
+3. **Kleine Steine statt Felsbrocken.** Kritik früh und in kleinen Portionen ansprechen, bevor sie sich zu einem großen Konflikt aufstaut.
+4. **Widersprechen und trotzdem mitziehen.** Meinungsverschiedenheiten offen austragen, danach geschlossen auftreten.
+5. **Einander unterstützen.** Ein Startup greift in jeden Bereich des Lebens ein. Dazu gehört, auf den anderen zu achten.
 
-## 5 Handlungsprinzipien zur Stärkung deiner Werte
+## Fünf Fehlermuster
 
-1. Stelle deine Mitgründer heraus: Anerkennung unabhängig von Rang oder Einfluss.
-2. Beste Praktiken nicht ignorieren: Regelmäßige 1:1-Gespräche und Leistungsbeurteilungen sind nicht nur für Mitarbeiterinnen und Mitarbeiter wichtig.
-3. Lege Steine statt Felsbrocken auf den Schreibtisch: Feedback sollte offen und häufig gegeben werden.
-4. Nicht einer Meinung sein, sondern sich engagieren: Es ist wichtig, Meinungsverschiedenheiten zu klären, aber auch geschlossen aufzutreten.
-5. Unterstützung anbieten: Ein Unternehmen zu gründen wird jeden Aspekt deines Lebens beeinflussen.
+1. **Macht und Ego.** Wenn es darum geht, wer recht hat oder mehr gilt.
+2. **Fehlende Ausrichtung.** Unterschiedliche Vorstellungen von Zielen und Tempo.
+3. **Schlechte Kommunikation.** Dinge werden nicht mehr angesprochen.
+4. **Kompetenzlücke.** Ein Gründer wächst nicht mit den Aufgaben mit.
+5. **Einsatzlücke.** Einer arbeitet deutlich mehr als der andere, oder einer ist innerlich schon gegangen.
 
-## 5 Fehler
+## Was ihr vor der Gründung klären solltet
 
-1. Macht und Ego: Das Streben nach Macht und der Aufbau des Egos sind sofort fatal.
-2. Mangelnde Orientierung: Abstimmung ist nur mit transparenter Kommunikation möglich.
-3. Schlechte Kommunikation: Das Gegenteil von transparenter und häufiger Kommunikation.
-4. Kompetenzlücke: Das Unternehmen bezahlt dich und deine Mitgründer effektiv mit Eigenkapital für eure einzigartigen Kompetenzen.
-5. Engagement Lücke: Es ist schwierig, das Engagement einer Person zu messen, bevor man mit ihr zusammenarbeitet.
+- Wie werden Anteile verteilt, und gibt es eine Regelung, nach der sie über einige Jahre erworben werden?
+- Was passiert, wenn einer aussteigt?
+- Wer entscheidet bei Uneinigkeit?
+- Wie viel Zeit bringt jeder ein, und ab wann gibt es ein Gehalt?
+- Was sind für jeden persönliche Grenzen, etwa bei Familie, Risiko und Ortswechsel?
 
-## Abschließende Gedanken
+Vieles davon gehört in einen Gesellschaftervertrag. Das ist keine Rechtsberatung, für die Vereinbarung lohnt sich eine Beratung durch einen Anwalt oder eine Anwältin.
 
-Die Auswahl eines Mitgründers ist erst der Anfang. Eure Beziehung ist der Kern des Unternehmens. Eine gesunde Mitgründer-Beziehung schafft eine starke Kultur, in der die Wahrheit frei fließt, die Menschen sich sicher fühlen, Konflikte produktiv gelöst werden und jeder am Erfolg des anderen interessiert ist.
+## Was ich davon halte
 
-Sieh dir auch meinen Artikel zur [Buyers Journey](/die-customer-journey/) an. Dies könnte der  Schlüssel für deinen Marketingerfolg sein.
+Das Modell ist einfach, und genau deshalb nützlich. Viele Gründerteams sprechen über Produkt, Markt und Finanzierung, aber nie über ihre Zusammenarbeit, bis es kracht. Die Pyramide gibt einen Anlass, das regelmäßig zu tun, etwa einmal im Quartal mit der Frage: Wo stehen wir bei den drei Werten?
+
+Die beiden letzten Fehlermuster halte ich für die gefährlichsten, weil sie schleichend kommen und schwer anzusprechen sind. Eine Regelung, die von Anfang an klar sagt, was bei unterschiedlichem Einsatz oder einem Ausstieg passiert, nimmt viel Druck aus solchen Gesprächen. Was Gründer bei Teams grundsätzlich beachten sollten, beschreibt der Artikel über [Lean Startup](/lean-startup-die-wichtigsten-prinzipien-aus-dem-buch-von-eric-ries/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Gründung und Startups](/thema/startups/).
+
+*Quellen: NFX, [The Pyramid of Cofounder Success](https://www.nfx.com/post/the-pyramid-of-cofounder-success).*

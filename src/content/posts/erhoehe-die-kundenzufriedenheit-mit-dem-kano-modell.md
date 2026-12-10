@@ -1,106 +1,78 @@
 ---
-title: "Erhöhe die Kundenzufriedenheit mit dem Kano-Modell"
+title: "Das Kano-Modell: Basis-, Leistungs- und Begeisterungsmerkmale mit Beispiel"
+seoTitle: "Kano-Modell: Kundenzufriedenheit einfach erklärt"
 slug: "erhoehe-die-kundenzufriedenheit-mit-dem-kano-modell"
 date: 2019-07-24T23:56:24
-updated: 2023-03-28T11:30:10
-description: "Mit dem Kano-Modell hast du ein weiteres Tool um neue Erkenntnisse in dem Bereich zu gewinnen."
+updated: 2026-12-10T16:00:00
+description: "Das Kano-Modell von Noriaki Kano erklärt: Basis-, Leistungs- und Begeisterungsmerkmale, dazu gleichgültige und Rückweisungsmerkmale, die Kano-Befragung mit Fragenpaar und Auswertungstabelle, ein Beispiel für einen Onlineshop und warum Begeisterung mit der Zeit zur Pflicht wird."
 image: "/wp-content/uploads/2026/11/titel/erhoehe-die-kundenzufriedenheit-mit-dem-kano-modell.jpg"
 category: "marketing"
 vgwort: "https://vg06.met.vgwort.de/na/48e2c3bee37b45f281ac16f7a8b38fd4"
+tags:
+  - "Kano-Modell"
+  - "Kundenzufriedenheit"
+  - "Produktentwicklung"
 wpId: 2218
 ---
 
-[![Illustration: Finger wählt neutralen Smiley auf einer Bewertungsskala, daneben Kaffeetasse](/wp-content/uploads/2019/07/feedback-3240007_1280.jpg)](/wp-content/uploads/2019/07/feedback-3240007_1280.jpg)
-
-Immer mehr Unternehmen fragen heute die Zufriedenheit an den unterschiedlichsten Stellen ab. Ob im Bumarkt hinter der Kasse, bei der Bahnfahrt per QR Code am Vordersitz oder per Mail nach dem Kauf im Online-Shop wird ein Feedback des Kunden eingeholt. Mit dem Kano-Modell hast du ein weiteres Tool um neue Erkenntnisse in dem Bereich zu gewinnen.
-
-## Was ist das Kano-Modell?
-
-Mit dem [Kano-Modell](https://de.wikipedia.org/wiki/Kano-Modell) ermittelt man systematisch die Kundenzufriedenheit für ein Projekt, einen Service oder ein Produkt. Es stellt hierbei das Erreichen bestimmter Eigenschaften und die erwartete Zufriedenheit von Kunden gegenüber. Der Namensgeber Noriaki Kano, Professor der Tokyo University of Science, erkannte 1978, dass Kundenanforderungen fünf verschiedene Merkmale besitzen können, die unterschiedliche Auswirkungen auf die Zufriedenheit des Kunden haben. Das nach ihm benannte Kano-Modell erlaubt es, die Wünsche (Erwartungen) von Kunden zu erfassen und bei der Produktentwicklung zu berücksichtigen.
-
-## Fragen für das Kano-Modell
-
-- Welche Merkmale, Eigenschaften oder Funktionen zeichnen diese aus?
-- Welche dieser Merkmale machen die Leistung im Vergleich zum Wettbewerb besonders oder einzigartig?
-- Auf welche Merkmale legen die Kunden und einzelne Zielgruppen und Kundensegmente besonderen Wert?
-- Welche Merkmale vergleichen die Kunden bei der Kaufentscheidung mit denen der Konkurrenzangebote?
-- Welche Merkmale sind für die Kunden selbstverständlich?
+Das Kano-Modell zeigt, dass nicht jede Eigenschaft eines Produkts die Zufriedenheit gleich beeinflusst. Manche Dinge erwarten Kunden einfach, ihr Fehlen ärgert, ihr Vorhandensein begeistert niemanden. Andere sorgen für Begeisterung, obwohl niemand nach ihnen gefragt hat. Der japanische Qualitätsforscher Noriaki Kano hat das Modell 1984 mit Kollegen veröffentlicht. Es hilft zu entscheiden, worin man investiert.
 
 <div class="video" data-provider="youtube" data-id="1ifXT-pM6EQ"></div>
 
-## Welche Merkmale besitzt das Kano-Modell?
+## Die Merkmale
 
-**Basis-Merkmale**, die so grundlegend und selbstverständlich sind, dass sie den Kunden erst bei Nichterfüllung bewusst werden (implizite Erwartungen). Werden die Grundforderungen nicht erfüllt, entsteht Unzufriedenheit; werden sie erfüllt, entsteht aber keine Zufriedenheit. Die Nutzensteigerung im Vergleich zur Differenzierung gegenüber Wettbewerbern ist sehr gering.
+![Das Kano-Modell mit drei Hauptmerkmalen: Basismerkmale (werden erwartet, Fehlen erzeugt Unzufriedenheit, Vorhandensein keine Begeisterung), Leistungsmerkmale (je mehr, desto zufriedener) und Begeisterungsmerkmale (werden nicht erwartet, Vorhandensein begeistert, Fehlen stört nicht). Mit der Zeit werden Begeisterungsmerkmale zu Leistungs- und Basismerkmalen.](/wp-content/uploads/2026/12/kano-merkmale.jpg)
 
-**Leistungs-Merkmale** sind dem Kunden bewusst, sie beseitigen Unzufriedenheit oder schaffen Zufriedenheit abhängig vom Ausmaß der Erfüllung.
+**Basismerkmale.** Werden selbstverständlich erwartet. Fehlen sie, sind Kunden sehr unzufrieden. Sind sie da, merkt es niemand. Beispiel: Ein Hotelzimmer ist sauber.
 
-**Begeisterungs-Merkmale** sind dagegen Nutzen stiftende Merkmale, mit denen der Kunde nicht unbedingt rechnet. Sie zeichnen das Produkt gegenüber der Konkurrenz aus und rufen Begeisterung hervor. Eine kleine Leistungssteigerung kann zu einem überproportionalen Nutzen führen. Die Differenzierungen gegenüber der Konkurrenz können gering sein, der Nutzen aber enorm.
+**Leistungsmerkmale.** Je besser, desto zufriedener. Kunden fragen ausdrücklich danach und vergleichen. Beispiel: Lieferzeit, Akkulaufzeit, Preis.
 
-**Unerhebliche Merkmale** sind sowohl bei Vorhandensein wie auch bei Fehlen ohne Belang für den Kunden. Sie können daher keine Zufriedenheit stiften, führen aber auch zu keiner Unzufriedenheit.
+**Begeisterungsmerkmale.** Werden nicht erwartet. Fehlen sie, stört das niemanden. Sind sie da, begeistern sie. Beispiel: eine handgeschriebene Karte im Paket.
 
-**Rückweisungs-Merkmale**: Führen bei Vorhandensein zu Unzufriedenheit, bei Fehlen jedoch nicht zu Zufriedenheit.
+Dazu kommen zwei weitere Kategorien:
 
-Differenziert zu sehen ist der Umstand, dass die Beurteilung von Produkteigenschaften stets mit dem Produktpreis in Verbindung steht. Es ist daher empfehlenswert, auch den Vorbehaltspreis für einzelne Produkteigenschaften empirisch zu erheben.
+- **Gleichgültige Merkmale:** Ob vorhanden oder nicht, sie sind den Kunden egal.
+- **Rückweisungsmerkmale:** Ihr Vorhandensein stört, etwa aufdringliche Werbung in einer App.
 
-Über die Zeit gesehen verändern sich die Eigenschaften, da ein **Gewöhnungseffekt** entsteht. Ein Begeisterungs-Merkmal kann zu einem Leistungs- und später zu einem Basis-Merkmal werden.
+## Begeisterung nutzt sich ab
 
-<figure><img src="/wp-content/uploads/2019/07/Kano_Modell_allgemein.png" alt="Kano-Modell" loading="lazy"><figcaption>Von Original uploader was Trappatoni at de.wikipedia, Neugezeichnetes Diagramm, selbst erstellt, CC BY-SA 3.0, Quelle: https://de.wikipedia.org/w/index.php?curid=3539699</figcaption></figure>
+Merkmale wandern mit der Zeit. Was heute begeistert, wird morgen erwartet. Kostenloser Versand war im Onlinehandel einmal etwas Besonderes, heute ist er bei vielen Händlern ein Leistungs- oder sogar Basismerkmal. Wer begeistern will, muss deshalb regelmäßig Neues finden.
 
-## Wie werden Ergebniss im Kano-Modell erhoben?
+## Die Kano-Befragung
 
-Beim Kano-Modell ist es sinnvoll, standardisierte Fragen zu nutzen. Deshalb bietet es sich an, Daten via Fragebogen zu erheben. Optionen sind der klassische Fragebogeninterviews oder das Durchführen einer Online-Umfrage. Prof. Kano hat hierzu eine bipolare Befragung entwickelt. Die Befragten antworten in Bezug auf die zu messende Produkteigenschaft zweimal:
+Kano hat dafür eine eigene Befragung entwickelt. Zu jedem Merkmal werden zwei Fragen gestellt:
 
-- Funktional (positiv formuliert)
-  Was würden Sie sagen, wenn das Produkt über…verfügte?
-  Was würden Sie sagen, wenn es mehr…gäbe?
-- Dysfunktional (negativ formuliert)
-  Was würden Sie sagen, wenn das Produkt NICHT über…verfügte?
-  Was würden Sie sagen, wenn es weniger…gäbe?**Und es gibt folgende Antwortmöglichkeiten sowohl positiv als auch negativ**
-- Das würde mich sehr freuen
-- Da setze ich voraus
-- Das ist mir egal
-- Das nehme ich gerade noch hin
-- Das würde mich sehr stören
+- **funktional:** „Wie fänden Sie es, wenn das Produkt dieses Merkmal hätte?“
+- **dysfunktional:** „Wie fänden Sie es, wenn das Produkt dieses Merkmal nicht hätte?“
 
-## Wie wird das Kano-Modell ausgewertet?
+Antwortmöglichkeiten jeweils: Das würde mich sehr freuen, das setze ich voraus, das ist mir egal, das nehme ich hin, das würde mich sehr stören.
 
-Aus der Kombination der Antworten auf die funktionale und dysfunktionale Frage ist die Typisierung ableitbar
-
-|  |  |  |  |
+| funktional ↓ / dysfunktional → | würde mich stören | nehme ich hin oder egal | würde mich freuen |
 | --- | --- | --- | --- |
-| Funktional: |  | Dysfunktional: | Merkmal |
-| Das setze ich voraus | + | Das würde mich sehr stören | Basis-Merkmal |
-| Das würde mich sehr freuen | + | Das würde mich sehr stören | Leistungs-Merkmal |
-| Das würde mich sehr freuen | + | Das ist mir egal | Begeisterungs-Merkmal |
-| Das ist mir egal | + | Das ist mir egal | Unerhebliches Merkmal |
-| Das würde mich sehr stören | + | Das setze ich voraus | Rückweisungs-Merkmal |
+| würde mich freuen | Leistung | Begeisterung | fragwürdig |
+| setze ich voraus, egal, nehme ich hin | Basis | gleichgültig | Rückweisung |
+| würde mich stören | fragwürdig | Rückweisung | Rückweisung |
 
-Unlogische Antworten bleiben bei der Auswertung unberücksichtigt.
-
-Hilfreich ist auf jeden Fall auch die Erhebung relevanter demographischer Merkmale, um in der Auswertung Zusammenhänge ([Korrelation](https://de.wikipedia.org/wiki/Korrelation "Korrelation")) zwischen einer Merkmals-Typisierung und demographischen Merkmalen ermitteln zu können.
+Die Tabelle ist vereinfacht. Ausgewertet wird, welche Kategorie bei den meisten Befragten herauskommt.
 
 <div class="video" data-provider="youtube" data-id="_cvjgOFmEnA"></div>
 
-## Erkenntnisse durch das Kano-Modell
+## Ein Beispiel: Onlineshop für Kaffee
 
-- Einzelne Produktmerkmale sind für die Kundenzufriedenheit unterschiedlich wichtig.
-- Leistungsmerkmale und Begeisterungsmerkmale sorgen auch für Folgeaufträge, Empfehlungen, positive Bewertungen, einer sinkenden Zahl von Stornierungen, einer höheren Zahlungsmoral etc.
-- Investitionen in unerhebliche Merkmale sollten Unternehmen vermeiden, denn sie haben keinen Einfluss auf die Kundenzufriedenheit und helfen auch nicht bei der Produktdifferenzierung.
-- Rückweisungsmerkmale sollten unbedingt vermieden werden. Oft führen sie nicht nur zur Ablehnung durch einzelne Kunden, ebenfalls leidet das Image eines Produkts und eines Herstellers.
+| Merkmal | Kategorie | Folgerung |
+| --- | --- | --- |
+| sichere Zahlung | Basis | muss da sein, keine Werbung damit |
+| Lieferung in zwei Tagen | Leistung | messen, verbessern, im Vergleich zeigen |
+| Röstdatum auf der Packung | Leistung | sichtbar kommunizieren |
+| Probierpäckchen einer neuen Sorte | Begeisterung | gezielt einsetzen, nicht ankündigen |
+| Pop-up mit Rabatt bei jedem Besuch | Rückweisung | abschaffen |
 
-Die wichtigste Aussage des Kano-Modells ist, dass ein Produkt nicht alle denkbaren Funktionen haben muss, sondern nur diejenigen, die zur Kundenzufriedenheit beitragen. Kundenbefragungen sind deshalb für die Arbeit mit dem Kano-Modell die wichtigste Datenquelle.
+## Was ich davon halte
 
-## Vorteile des Kano-Modell
+Das Kano-Modell gehört zu meinen liebsten Werkzeugen, weil es eine häufige Fehlannahme korrigiert: dass jede Verbesserung die Zufriedenheit erhöht. Investitionen in Basismerkmale, die schon erfüllt sind, bringen nichts. Investitionen in Leistungsmerkmale bringen kontinuierlich etwas. Begeisterung entsteht oft aus Kleinigkeiten.
 
-- Kundenanforderungen und deren Einfluss auf die Kundenzufriedenheit werden besser verstanden.
-- Die Einteilung nach dem Kano-Modell hilft bei einer Produktentwicklung die richtigen Prioritäten zu setzen.
-- Die Produktdefinition kann besser an die Produktstrategie ausgerichtet werden: Z.B. benötigt ein Pionierprodukt im Gegensatz zu Nachahmerprodukten klare Begeisterungsmerkmale.
-- Das Ergebnis kann einen Anhaltspunkt für eine weitere Segmentierung der ausgewählten Kundengruppe liefern.
+Die Kano-Befragung selbst ist aufwendig und für Laien manchmal verwirrend. Für kleine Unternehmen reicht oft ein vereinfachter Weg: Merkmale im Team einordnen und in Gesprächen mit Kunden prüfen, was erwartet und was überraschend ist. Wie man Zufriedenheit misst, zeigt der Artikel über die [Customer Journey](/die-customer-journey/).
 
-### Auf die Ohren
+Weitere Artikel findest du im Handbuch-Kapitel [Kunden und CRM](/thema/kunden/).
 
-Und noch einmal Infos in Podcast Form. Marktanalyse klingt nicht direkt spannend. Trotzdem ist es extrem wichtig, dass du dir über die Schwachstellen deines Produktes im Klaren bist. Denn diese führen zu Kaufbarrieren und hindern Kunden daran, dein Produkt wirklich zu kaufen. Wenn du erst mal die Bedürfnisse deiner Kunden kennst, kannst du dein Produkt optimieren und damit so richtig erfolgreich werden. Lerne in diesem Podcast außerdem das KANO-Modell kennen und erfahre, warum elektrische Fensterheber im Auto einmal ein Begeisterungs-Merkmal waren und heute nur noch zu Basis-Merkmalen zählen.
-
-[Eingebetteter Inhalt: [Link](//html5-player.libsyn.com/embed/episode/id/9684209/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/)]
-
-Grafik: CC0 Creative Commons pixabay mohamed\_hassan
+*Quellen: Noriaki Kano, Nobuhiku Seraku, Fumio Takahashi und Shinichi Tsuji, Attractive Quality and Must-Be Quality, Journal of the Japanese Society for Quality Control, 1984; Wikipedia, [Kano-Modell](https://de.wikipedia.org/wiki/Kano-Modell).*
