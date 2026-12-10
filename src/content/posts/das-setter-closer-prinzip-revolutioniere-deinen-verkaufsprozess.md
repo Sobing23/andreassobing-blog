@@ -1,82 +1,75 @@
 ---
-title: "Das Setter-Closer-Prinzip: Revolutioniere Deinen Verkaufsprozess"
-seoTitle: "Setter-Closer-Prinzip: Den Verkaufsprozess aufteilen"
+title: "Das Setter-Closer-Prinzip: Vertrieb in zwei Gesprächen"
+seoTitle: "Setter-Closer-Prinzip: Vertrieb in zwei Gesprächen"
 slug: "das-setter-closer-prinzip-revolutioniere-deinen-verkaufsprozess"
 date: 2023-12-22T16:27:26
-updated: 2024-05-13T09:24:49
-description: "Hier kommt das Setter-Closer-Prinzip ins Spiel, die darauf abzielt, den Verkaufsprozess zu optimieren und die Erfolgsquote zu erhöhen."
+updated: 2026-12-10T21:00:00
+description: "Wie das Setter-Closer-Prinzip funktioniert: ein Erstgespräch zur Qualifizierung, ein zweites Gespräch für den Abschluss. Mit Qualifizierungsfragen, dem Vergleich zur Rollenteilung in Vertriebsteams, Kennzahlen, Kritik an Druckverkauf und den rechtlichen Grenzen bei Anrufen und Coaching-Verträgen."
 image: "/wp-content/uploads/2023/12/secretary-6613923_6402.png"
 category: "psychologie"
 vgwort: "https://vg01.met.vgwort.de/na/eec8742c35284538ac671172a8c90c39"
+tags:
+  - "Vertrieb"
+  - "Setter Closer"
+  - "Sales"
 wpId: 5958
 ---
 
-Im Vertrieb ist Effizienz der Schlüssel zum Erfolg. Hier kommt das Setter-Closer-Prinzip ins Spiel, eine innovative Vertriebsstrategie, die darauf abzielt, den Verkaufsprozess zu optimieren und die Erfolgsquote zu erhöhen. In diesem Artikel erfährst du, wie du das Setter-Closer-Prinzip anwenden kannst, um effizienter zu verkaufen.
-
-## Was ist das Setter-Closer-Prinzip?
-
-Das Setter-Closer-Prinzip unterteilt den Verkaufsprozess in zwei Phasen: den Setter Call und den Closer Call. Der Setter Call dient der Qualifizierung potenzieller Kunden, während der Closer Call darauf abzielt, das Angebot zu präsentieren und den Verkauf abzuschließen. Diese Strategie ermöglicht es, Zeit und Ressourcen effektiver zu nutzen, indem man sich auf die vielversprechendsten Leads konzentriert.
-
-## Video zum Setter-Closer-Prinzip
+Beim Setter-Closer-Prinzip wird der Verkauf auf zwei Gespräche und zwei Personen verteilt. Der Setter führt ein kurzes Erstgespräch und prüft, ob ein Interessent überhaupt passt. Der Closer führt mit den passenden Interessenten das ausführliche Verkaufsgespräch. So verbringen erfahrene Verkäufer ihre Zeit nur mit Menschen, die ernsthaft infrage kommen.
 
 <div class="video" data-provider="youtube" data-id="kA_Ob8RvMNQ"></div>
 
-## Tipp 1: Der Setter-Call
+## Der Ablauf
 
-Beim Setter-Call geht es darum, den potenziellen Kunden zu qualifizieren. Folgende Fragen solltest Du klären
+![Der Ablauf beim Setter-Closer-Prinzip: Eine Anfrage kommt herein, der Setter qualifiziert im Erstgespräch nach Bedarf, Motivation, Zeit und Budget, passende Interessenten bekommen einen Termin beim Closer, der das Angebot vorstellt, Einwände klärt und abschließt. Unpassende Interessenten bekommen eine ehrliche Absage oder ein anderes Angebot.](/wp-content/uploads/2026/12/setter-closer-ablauf.jpg)
 
-- Kann ich dem Kunden helfen? Verstehe die Bedürfnisse und Ziele des Kunden, um sicherzustellen, dass dein Angebot passt.
-- Ist der Kunde motiviert, sein Problem zu lösen? Ein motivierter Kunde ist eher bereit zu investieren.
-- Hat der Kunde genügend Zeit? Stelle sicher, dass der Kunde sich auf die Zusammenarbeit konzentrieren kann.
-- Kann der Kunde bezahlen? Prüfe die finanziellen Möglichkeiten des Kunden.
+### Das Setter-Gespräch
 
-## Tipp 2: Der Closer-Call
+Der Setter klärt in 10 bis 20 Minuten vier Fragen:
 
-Im Abschlussgespräch präsentierst du dein Angebot und versuchst, den Verkauf abzuschließen. Beachte dabei folgende Schritte
+- **Bedarf:** Hat der Interessent ein Problem, bei dem das Angebot wirklich hilft?
+- **Motivation:** Will er es jetzt lösen oder irgendwann?
+- **Zeit:** Hat er die Kapazität, das Angebot zu nutzen?
+- **Budget:** Passt die Investition zu seinen Möglichkeiten?
 
-- Stelle das Angebot vor und betone die Vorteile für den Kunden.
-- Löse Einwände und Bedenken des Kunden. Gehe auf seine speziellen Bedürfnisse ein.
-- Schließe den Verkauf ab. Gib dem Kunden eine klare Handlungsaufforderung und zeige die nächsten Schritte auf.
-- Vorteile des Setter-Closer-Prinzips
-- Zeitersparnis: Da man nur mit qualifizierten Kunden spricht, spart man wertvolle Zeit.
-- Höhere Erfolgsquote: Qualifizierte Kunden haben ein höheres Kaufpotenzial.
-- Stärkung der Kundenbeziehung: Du konzentrierst Dich auf die Kunden, die wirklich an Deinem Angebot interessiert sind.
+Passt alles, vereinbart er einen Termin mit dem Closer und übergibt seine Notizen. Passt es nicht, sagt er das offen.
 
-### Anwendungsgebiete des Setter-Closer-Prinzips
+### Das Closer-Gespräch
 
-Das Prinzip ist vielseitig einsetzbar, z.B. in der Immobilien-, Versicherungs-, Finanz-, Coaching- und Beratungsbranche. Es hilft, die Zielgruppe effektiv zu segmentieren und die Verkaufsbemühungen zu fokussieren.
+Der Closer kennt die Antworten aus dem Erstgespräch. Er vertieft den Bedarf, stellt das passende Angebot vor, klärt Einwände und vereinbart den nächsten Schritt. Wie man mit Einwänden umgeht, steht im Artikel über [Einwände im Vertrieb](/objections-meistern-im-sales/).
 
-## Tipp 3: Lerne, mit Einwänden umzugehen
+## Nicht neu, nur anders benannt
 
-- Einwände sind ein natürlicher Bestandteil des Verkaufsprozesses. Lerne, effektiv mit ihnen umzugehen:
-- Höre gut zu und verstehe die Bedenken des Kunden.
-- Stelle gezielte Fragen, um die wahren Gründe für die Einwände herauszufinden.
-- Biete Lösungen an, die auf die Bedürfnisse des Kunden zugeschnitten sind.
+Die Teilung kennt der B2B-Vertrieb seit Langem. Aaron Ross beschrieb 2011 in „Predictable Revenue“, wie Salesforce Rollen trennte: Mitarbeitende, die Interessenten finden und qualifizieren, und Account Executives, die verkaufen. Im deutschsprachigen Raum wurde der Begriff Setter-Closer vor allem durch Coaching- und Beratungsanbieter bekannt, die hochpreisige Programme per Telefon oder Videocall verkaufen.
 
-## Schlussfolgerung
+## Kennzahlen
 
-Das Setter-Closer-Prinzip ist eine leistungsstarke Strategie, um Deinen Verkaufsprozess zu optimieren. Indem Du Dich auf qualifizierte Leads konzentrierst und Einwände effektiv behandelst, kannst Du Deine Verkaufszahlen steigern und gleichzeitig Zeit und Ressourcen sparen.
-
-### Tabelle für eine schnelle Übersicht
-
-| Phase | Beschreibung |
+| Kennzahl | Frage |
 | --- | --- |
-| **Setter Call** | Qualifizierung des potenziellen Kunden. |
-| **Closer Call** | Präsentation des Angebots und Abschluss des Verkaufs. |
-| **Vorteile** | Zeitersparnis und höhere Erfolgsrate. |
-| **Anwendungsbereiche** | Vielseitig einsetzbar in verschiedenen Branchen. |
-| **Umgang mit Einwänden** | Effektive Strategien zum Lösen von Kundenbedenken. |
+| Quote erschienener Termine | Wie viele vereinbarte Gespräche finden statt? |
+| Qualifizierungsquote | Wie viele Erstgespräche führen zu einem Closer-Termin? |
+| Abschlussquote | Wie viele Closer-Gespräche enden mit Auftrag? |
+| Stornoquote | Wie viele Abschlüsse werden widerrufen oder nicht bezahlt? |
 
-### Zusammenfassung des Artikels "Das Setter-Closer-Prinzip: 3 Tipps um effizienter zu verkaufen"
+Die Stornoquote ist wichtig. Eine hohe Abschlussquote mit vielen Stornos zeigt, dass zu viel Druck gemacht wird.
 
-Der [Artikel von Markus Baulig auf der Webseite von Andreas Baulig](https://www.andreasbaulig.de/blog/das-setter-closer-prinzip-3-tipps-um-effizienter-zu-verkaufen) bietet eine detaillierte Erklärung des Setter-Closer-Prinzips, einer effektiven Vertriebsstrategie, die in zwei Phasen unterteilt ist: dem Setter Call und dem Closer Call. Dieses Prinzip zielt darauf ab, potenzielle Kunden zu qualifizieren und anschließend erfolgreich zu verkaufen.
+## Kritik
 
-#### Wichtige Punkte des Artikels:
+Das Prinzip selbst ist neutral. In der Praxis wird es aber oft mit aggressiven Methoden verbunden: künstliche Fristen, Druck im Gespräch, Ratenzahlungen für Angebote, die sich Interessenten eigentlich nicht leisten können. Das kann kurzfristig Umsatz bringen und langfristig Ruf und Empfehlungen kosten.
 
-1. **Setter Call**: In dieser Phase geht es darum, den potenziellen Kunden kennenzulernen und zu qualifizieren. Es wird überprüft, ob der Kunde Hilfe benötigt, motiviert ist, genug Zeit hat und finanziell in der Lage ist, das Angebot anzunehmen.
-2. **Closer Call**: Hier wird das Angebot präsentiert, und es geht darum, Bedenken und Einwände des Kunden zu lösen und den Verkauf abzuschließen.
-3. **Vorteile des Setter-Closer-Prinzips**: Dieses Prinzip spart Zeit und erhöht die Erfolgsrate beim Verkauf, da nur mit qualifizierten Kunden gesprochen wird. Es stärkt auch die Kundenbeziehung, indem es sicherstellt, dass man sich nur auf interessierte Kunden konzentriert.
-4. **Anwendungsbereiche**: Das Setter-Closer-Prinzip kann in verschiedenen Branchen wie Immobilien, Versicherungen, Finanzwesen, Coaching und Consulting angewendet werden.
-5. **Umgang mit Einwänden**: Der Artikel bietet auch Tipps, wie man mit Einwänden umgeht, darunter das aktive Zuhören, das Stellen der richtigen Fragen und das Anbieten von Lösungen.
+## Rechtliche Grenzen
 
-Sieh dir auch von mir das [6 Page Memo von Amazon](/das-6-page-memo-von-amazon/) an.
+- **Anrufe:** Werbeanrufe bei Verbrauchern brauchen eine vorherige ausdrückliche Einwilligung, die dokumentiert werden muss. Bei Unternehmen reicht unter Umständen eine mutmaßliche Einwilligung.
+- **Coaching und Online-Programme:** Der Bundesgerichtshof hat am 12. Juni 2025 entschieden, dass das Fernunterrichtsschutzgesetz auch für Online-Coaching gelten kann, auch wenn der Kunde Unternehmer ist. Fehlt dann die nötige Zulassung der Staatlichen Zentralstelle für Fernunterricht, ist der Vertrag nichtig.
+
+Das ist keine Rechtsberatung.
+
+## Was ich davon halte
+
+Die Trennung von Qualifizierung und Abschluss halte ich für sinnvoll, wenn viele Anfragen kommen und die Angebote erklärungsbedürftig sind. Sie spart Zeit und sorgt dafür, dass niemand ein langes Verkaufsgespräch führen muss, das von Anfang an keinen Sinn hatte.
+
+Entscheidend ist für mich, wie der Setter arbeitet. Wenn er ehrlich aussortiert, auch einmal abrät und nur passende Interessenten weitergibt, profitieren beide Seiten. Wenn er nur Termine produziert, entsteht ein Druckverkauf. Wie die Übergabe zwischen Marketing und Vertrieb insgesamt geplant wird, beschreibt der Artikel über [Vertriebsplanung](/effektive-vertriebsplanung-und-steuerung-im-marketing/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Psychologie im Marketing](/thema/psychologie/).
+
+*Quellen: Baulig Consulting, [Das Setter-Closer-Prinzip: 3 Tipps, um effizienter zu verkaufen](https://www.andreasbaulig.de/blog/das-setter-closer-prinzip-3-tipps-um-effizienter-zu-verkaufen); Aaron Ross und Marylou Tyler, Predictable Revenue, 2011; Haufe, [BGH-Urteil vom 12.06.2025, III ZR 109/24](https://www.haufe.de/id/entscheidung/bgh-urteil-vom-12062025-iii-zr-10924-HI16877868.html); Gesetz gegen den unlauteren Wettbewerb, [§ 7](https://www.gesetze-im-internet.de/uwg_2004/__7.html).*
