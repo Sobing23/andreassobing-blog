@@ -1,64 +1,72 @@
 ---
-title: "Competition Demystified: Ein Leitfaden, um den Wettbewerb zu verstehen"
-seoTitle: "Competition Demystified: Den Wettbewerb verstehen"
+title: "Competition Demystified: Warum Markteintrittsbarrieren über den Erfolg entscheiden"
+seoTitle: "Competition Demystified: Barrieren und Wettbewerb"
 slug: "competition-demystified-ein-leitfaden-um-den-wettbewerb-zu-verstehen"
 date: 2023-09-12T10:27:37
-description: "Aber wie gehst du mit dieser Konkurrenz um? Wie kannst du sie analysieren und verstehen? Competition Demystified gibt dir Antworten."
+updated: 2026-12-10T14:00:00
+description: "Die Kernideen aus „Competition Demystified“ von Bruce Greenwald und Judd Kahn: Markteintrittsbarrieren als einzig dauerhafter Vorteil, die drei echten Wettbewerbsvorteile, warum lokale Dominanz oft mehr bringt als globale Größe, ein Prüfschema in drei Schritten und Kritik."
 image: "/wp-content/uploads/2023/09/sailing-boat-1593613_6401.jpg"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/6d74866a157f4b2da7f99277bee38988"
+tags:
+  - "Wettbewerb"
+  - "Strategie"
+  - "Markteintrittsbarrieren"
 wpId: 5354
 ---
 
-Der Wettbewerb ist allgegenwärtig. Egal in welcher Branche du tätig bist, du wirst auf andere Unternehmen treffen, die ähnliche Produkte oder Dienstleistungen anbieten. Aber wie gehst du mit dieser Konkurrenz um? Wie kannst du sie analysieren und verstehen? "Competition Demystified" gibt dir Antworten.
+„Competition Demystified“ ist ein Strategiebuch von Bruce Greenwald, Professor an der Columbia Business School, und dem Wirtschaftsjournalisten Judd Kahn. Es erschien 2005 und vereinfacht die Wettbewerbsanalyse radikal. Statt fünf Kräften und vielen Strategietypen stellen die Autoren eine Frage in den Mittelpunkt: Gibt es in diesem Markt Barrieren, die neue Wettbewerber fernhalten? Wenn nein, verdient auf Dauer niemand überdurchschnittlich, und Strategie heißt vor allem effizient arbeiten. Wenn ja, kommt es darauf an, auf welcher Seite der Barriere man steht.
 
-## Was ist "Competition Demystified"?
+## Die Kernthese
 
-"Competition Demystified" ist ein Buch von [Bruce Greenwald](https://en.wikipedia.org/wiki/Bruce_Greenwald) und Judd Kahn. Es ist nicht einfach ein weiteres Buch über Wettbewerbsstrategie. Es vereinfacht die komplexe Welt des Wettbewerbs und bietet klare, umsetzbare Ratschläge für Unternehmen.
+Nach Greenwald und Kahn ist die wichtigste Unterscheidung die zwischen Märkten mit und ohne Markteintrittsbarrieren. Ohne Barrieren lockt jeder Gewinn neue Anbieter an, bis die Gewinne verschwunden sind. Viele Strategien scheitern, weil Unternehmen in solchen Märkten auf Wachstum setzen, statt auf Kosten und Abläufe.
 
-## Ursprung und Hintergrund
+## Die drei echten Wettbewerbsvorteile
 
-Greenwald und Kahn erkannten, dass viele traditionelle Konzepte der Wettbewerbsanalyse überwältigend und in der Praxis oft nicht anwendbar sind. Daher entwickelten sie einen neuen Ansatz, der sich auf die wirklich wichtigen Aspekte konzentriert und den Rest beiseite lässt.
+![Die drei echten Wettbewerbsvorteile nach Greenwald und Kahn: Kostenvorteile auf der Angebotsseite (Technik, Patente, Zugang zu Rohstoffen), gebundene Kunden auf der Nachfrageseite (Gewohnheit, Wechselkosten, Suchkosten) und Größenvorteile, die nur zusammen mit gebundenen Kunden dauerhaft wirken.](/wp-content/uploads/2026/12/competition-demystified-vorteile.jpg)
 
-## Die Kernprinzipien
+**1. Kostenvorteile auf der Angebotsseite.** Ein Unternehmen kann günstiger produzieren, weil es eine Technik, ein Patent oder einen Zugang zu Rohstoffen hat, den andere nicht haben. Solche Vorteile sind nach den Autoren selten von Dauer, weil Wettbewerber aufholen.
 
-"Competition Demystified" konzentriert sich auf die folgenden Punkte:
+**2. Gebundene Kunden auf der Nachfrageseite.** Kunden bleiben, weil ein Wechsel mühsam ist: aus Gewohnheit, wegen Wechselkosten, etwa bei Software, oder weil die Suche nach einem anderen Anbieter aufwendig ist, etwa bei Ärzten oder Steuerberatern.
 
-### 1. Wettbewerbsvorteile:
+**3. Größenvorteile.** Wer größer ist, kann feste Kosten auf mehr Kunden verteilen. Allein sind Größenvorteile aber angreifbar. Erst zusammen mit gebundenen Kunden werden sie zu einer starken Barriere: Ein Neuling findet dann nicht genug Kunden, um auf dieselben Stückkosten zu kommen.
 
-Nicht alle Konkurrenten sind gleich. Einige haben Vorteile, die es ihnen ermöglichen, bessere Leistungen zu erbringen. Dies können z.B. eine starke Marke, ein patentiertes Produkt oder exklusive Vertriebskanäle sein.
+Eine starke Marke allein zählt nach Greenwald und Kahn nicht als Wettbewerbsvorteil, solange sie nicht zu gebundenen Kunden führt. Viele bekannte Marken verdienen nicht mehr als ihre Wettbewerber.
 
-### 2. Markteintrittsbarrieren:
+## Lokale Dominanz
 
-Manche Märkte sind schwieriger zu erschließen als andere. Diese Barrieren können durch hohe Einstiegskosten, strenge Regulierungen oder bestehende starke Marken entstehen.
+Ein zweiter wichtiger Gedanke: Größenvorteile wirken am stärksten in begrenzten Märkten. Ein regionaler Lebensmittelgroßhändler mit dichtem Liefernetz kann günstiger liefern als ein bundesweiter Konkurrent mit wenigen Kunden in der Region. Deshalb raten die Autoren, eher in einer Region oder Nische zu dominieren, als überall ein bisschen präsent zu sein.
 
-### 3. Lokale vs. globale Märkte:
+## Ein Prüfschema in drei Schritten
 
-Nicht alle Märkte sind global. Manche Unternehmen konkurrieren nur lokal oder regional. Es ist wichtig, die geografische Reichweite des Wettbewerbs zu verstehen.
+1. **Branchenlandkarte zeichnen.** Welche Märkte bedienen wir, wer sind die Wettbewerber in jedem?
+2. **Barrieren prüfen.** Sind die Marktanteile über Jahre stabil? Verdienen die führenden Unternehmen dauerhaft mehr als andere? Wenn beides zutrifft, gibt es wahrscheinlich Barrieren.
+3. **Vorteile benennen.** Welcher der drei Vorteile liegt vor, und bei wem?
 
-## Wie wendest du Competition Demystified an?
+| Ergebnis | Strategie nach Greenwald und Kahn |
+| --- | --- |
+| keine Barrieren | Effizienz, Kosten, schlanke Abläufe, keine teuren Wachstumspläne |
+| ein dominantes Unternehmen | als Platzhirsch die Barriere verteidigen, als Herausforderer eher eine andere Nische suchen |
+| wenige starke Unternehmen | Verhalten der anderen einbeziehen, Preiskriege vermeiden, mit Spieltheorie denken |
 
-Jetzt, wo du die Grundlagen kennst, wie kannst du sie in deinem Unternehmen anwenden?
+Für den letzten Fall nutzen die Autoren Modelle aus der Spieltheorie wie das Gefangenendilemma: Wenn wenige Anbieter sich gegenseitig mit Preissenkungen unterbieten, verlieren alle. Mehr dazu im Artikel über [Preiskriege](/preiswettbewerb-und-preiskriege-wie-du-dich-davor-schuetzen-kannst/).
 
-**Analysiere deine Wettbewerbsvorteile:**
-Frage dich, was dich von deiner Konkurrenz unterscheidet. Hast du einen Vorteil, den du nutzen kannst?
+## Ein Beispiel
 
-**Identifiziere Markteintrittsbarrieren:**
-Wenn du überlegst, in einen neuen Markt einzutreten, untersuche, welche Barrieren es gibt. Sind sie überwindbar?
+Ein Anbieter von Software für Zahnarztpraxen prüft seinen Markt. Die Marktanteile sind seit Jahren stabil, ein Wechsel der Software ist für Praxen aufwendig, und die Entwicklungskosten verteilen sich auf viele Kunden. Gebundene Kunden und Größenvorteile kommen zusammen: eine starke Barriere. Für einen neuen Anbieter heißt das, nicht frontal anzugreifen, sondern eine Lücke zu suchen, etwa Praxisgründungen, die noch keine Software haben.
 
-**Verstehe deinen Markt:**
-Betrachte nicht nur den globalen Markt, sondern auch die lokalen Gegebenheiten. Wo sind deine Hauptkonkurrenten?
+## Kritik
 
-## Worauf solltest du achten?
+- **Vereinfachung.** Die Reduktion auf Barrieren lässt Innovation und Veränderung eher außen vor. Digitale Märkte haben Barrieren oft schneller verändert, als das Modell nahelegt.
+- **Rückblick.** Ob ein Vorteil dauerhaft ist, zeigt sich oft erst im Nachhinein.
+- **Wenig zu Marken und Kultur.** Fähigkeiten, die schwer nachzuahmen sind, behandelt der [Resource-Based View](/der-resource-based-view-rbv-im-marketing/) genauer.
 
-"Competition Demystified" ist ein mächtiges Werkzeug, aber wie jedes Werkzeug hat es auch seine Grenzen:
+## Was ich davon halte
 
-**Vermeide eine Überanalyse:**
-Obwohl es wichtig ist, die Konkurrenz zu verstehen, solltest du dich nicht in der Analyse verlieren. Handeln ist genauso wichtig.
+Mir gefällt an „Competition Demystified“ die Nüchternheit. Viele Strategien klingen gut, weil sie Wachstum versprechen, ignorieren aber, dass in ihrem Markt jeder Gewinn sofort Nachahmer anlockt. Die Frage nach den Barrieren holt die Diskussion auf den Boden.
 
-**Bleibe flexibel:**
-Der Markt und das Wettbewerbsumfeld können sich schnell ändern. Sei bereit, deine Strategien entsprechend anzupassen.
+Besonders nützlich finde ich den Gedanken der lokalen Dominanz für kleine und mittlere Unternehmen. Statt bundesweit mitzuspielen, kann es klüger sein, in einer Region oder einer Nische die Nummer eins zu werden. Zusammen mit den [Five Forces](/porters-five-forces/) ergibt das ein solides Bild des eigenen Marktes.
 
-**Fazit**: "Competition Demystified" bietet einen vereinfachten, aber dennoch tiefen Einblick in die Welt des Wettbewerbs. Wenn du dieses Wissen effektiv nutzt, kannst du bessere Geschäftsentscheidungen treffen und dich in einem wettbewerbsintensiven Umfeld durchsetzen.
+Weitere Artikel findest du im Handbuch-Kapitel [Strategie und Planung](/thema/strategie/).
 
-Sieh dir auch [Bill Aulets Perspektive](/bill-aulets-perspektive-wie-man-ein-erfolgreiches-startup-gruendet/) für spannende neue Eindrücke an.
+*Quellen: Bruce Greenwald und Judd Kahn, Competition Demystified: A Radically Simplified Approach to Business Strategy, Portfolio, 2005.*

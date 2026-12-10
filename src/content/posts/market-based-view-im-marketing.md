@@ -1,77 +1,75 @@
 ---
-title: "Market-Based-View im Marketing"
+title: "Market-Based View: Strategie vom Markt her denken"
+seoTitle: "Market-Based View: Strategie vom Markt aus erklärt"
 slug: "market-based-view-im-marketing"
 date: 2024-02-27T16:22:18
-description: "Market-Based-View ist ein strategischer Marketingansatz, der sich auf den Markt und externe Faktoren wie Kundenbedürfnisse konzentriert."
+updated: 2026-12-10T14:00:00
+description: "Der Market-Based View erklärt Erfolg aus der Branche und der Position im Markt: Herkunft aus der Industrieökonomik, das Structure-Conduct-Performance-Paradigma, Porters Five Forces und Wettbewerbsstrategien, ein Beispiel, der Unterschied zum Resource-Based View und die Kritik."
 image: "/wp-content/uploads/2024/02/eye-5248678_6401.jpg"
 category: "strategie"
 vgwort: "https://vg01.met.vgwort.de/na/00eea47a92e3472094cadb4accf3e239"
+tags:
+  - "Market-Based View"
+  - "Strategie"
+  - "Wettbewerb"
 wpId: 6184
 ---
 
-Market-Based-View ist ein strategischer Marketingansatz, der sich auf den Markt und externe Faktoren wie Kundenbedürfnisse, Wettbewerbskräfte und Branchentrends konzentriert. Ziel ist es, Marktchancen zu erkennen und zu nutzen, um Wettbewerbsvorteile zu erzielen.
+Warum verdienen manche Unternehmen dauerhaft mehr als andere? Der Market-Based View, kurz MBV, gibt darauf eine klare Antwort: Es liegt vor allem an der Branche, in der ein Unternehmen tätig ist, und an der Position, die es dort einnimmt. Wer in einem attraktiven Markt die richtige Stellung findet, ist erfolgreich. Strategie wird also von außen nach innen gedacht, vom Markt zum Unternehmen.
 
-## Warum ist MBV wichtig?
+## Herkunft: die Industrieökonomik
 
-- **Kundenverständnis**: MBV hilft dir, die Bedürfnisse und Wünsche deiner Kunden wirklich zu verstehen.
-- **Wettbewerbsanalyse**: Du lernst, die Landschaft zu analysieren und deine Position im Vergleich zu deinen Konkurrenten zu bestimmen.
-- **Anpassungsfähigkeit**: Es ermöglicht dir, schnell auf Marktveränderungen zu reagieren und proaktiv zu handeln.
+Der Ansatz stammt aus der Industrieökonomik. Ökonomen wie Edward Mason und Joe Bain entwickelten ab den 1930er bis 1950er Jahren das Structure-Conduct-Performance-Paradigma: Die Struktur einer Branche, etwa Zahl der Anbieter, Markteintrittsbarrieren und Produktunterschiede, bestimmt das Verhalten der Unternehmen und damit ihre Gewinne.
 
-## Die 5 Kräfte nach Porter
+Michael Porter von der Harvard Business School übertrug diesen Gedanken in die Unternehmensstrategie. 1979 veröffentlichte er im Harvard Business Review die [Five Forces](/porters-five-forces/), 1980 folgte das Buch „Competitive Strategy“ mit den [Wettbewerbsstrategien](/porters-wettbewerbsstrategien/). Beide gehören bis heute zu den bekanntesten Strategiemodellen.
 
-Ein zentrales Element des MBV ist das Modell der [fünf Wettbewerbskräfte von Michael Porter](/porters-five-forces/). Es hilft dir zu verstehen, wie die Wettbewerbskräfte deine Marktstrategie beeinflussen können.
+## Die Logik in zwei Schritten
 
-1. Wettbewerb in der Branche
-2. Bedrohung durch neue Anbieter
-3. Verhandlungsmacht der Lieferanten
-4. Verhandlungsmacht der Kunden
-5. Bedrohung durch Substitutionsprodukte
+![Der Market-Based View in zwei Schritten: Erst die Attraktivität der Branche analysieren mit den Five Forces (Rivalität, neue Anbieter, Ersatzprodukte, Macht der Kunden, Macht der Lieferanten). Dann eine Position wählen: Kostenführerschaft, Differenzierung oder Konzentration auf eine Nische.](/wp-content/uploads/2026/12/market-based-view-logik.jpg)
 
-## Anwendung des MBV im Marketing
+**1. Wie attraktiv ist die Branche?** Die Five Forces zeigen, wie stark der Druck auf die Gewinne ist: Rivalität unter den Wettbewerbern, Bedrohung durch neue Anbieter und Ersatzprodukte, Verhandlungsmacht von Kunden und Lieferanten. Je stärker die Kräfte, desto weniger bleibt übrig.
 
-1. Segmentierung: Teilt den Markt in klar definierte Segmente ein.
-2. Positionierung: Bestimme, wie du deine Marke in den Köpfen deiner Kunden positionieren willst.
-3. Differenzierung: Finde heraus, was dich einzigartig macht und wie du dich von der Konkurrenz abheben kannst.
+**2. Welche Position nehmen wir ein?** Porter unterscheidet drei grundlegende Strategien: Kostenführerschaft, Differenzierung und Konzentration auf eine Nische. Wer sich nicht entscheidet, landet nach Porter „zwischen den Stühlen“.
 
-### Beispiele aus der Praxis
+## Ein Beispiel
 
-Apple: Apple setzt MBV ein, indem es sich auf Benutzerfreundlichkeit und Design konzentriert, was die Marke von anderen unterscheidet.
-Zara: Zara reagiert schnell auf Modetrends und Kundenbedürfnisse, ein klassisches Beispiel für effektives MBV.
+Ein Betreiber von Fitnessstudios prüft, ob er in einer Großstadt ein weiteres Studio eröffnet.
 
-### Weitere Praxisbeispiele
-
-1. **Amazon**: Amazon nutzt MBV, indem es kontinuierlich Marktbedürfnisse analysiert und sein Angebot entsprechend anpasst. Das Unternehmen hat sich von einem Online-Buchhändler zu einem Allesverkäufer mit einem riesigen Ökosystem an Produkten und Dienstleistungen entwickelt. Die Fähigkeit, Kundendaten zu analysieren und darauf basierend schnell neue Services zu entwickeln (z.B. Amazon Prime), illustriert den MBV-Ansatz.
-2. **Netflix**: Ursprünglich ein DVD-Verleih per Post, hat Netflix den Übergang zum Streaming-Dienst vollzogen, indem es die Veränderungen in der Art und Weise, wie Menschen Inhalte konsumieren, vorhergesehen und genutzt hat. Netflix investiert auch erheblich in die Erstellung von Originalinhalten, basierend auf Datenanalysen darüber, was seine Zuschauer sehen möchten, ein klares Beispiel für datengesteuerte Marktstrategie.
-
-### Nützliche Informationen: Formeln und Berechnungen
-
-Im Kontext des MBV sind direkte Formeln oder Berechnungen weniger verbreitet als in finanzorientierten oder operationsbezogenen Bereichen des Managements. Der Schwerpunkt liegt eher auf qualitativen Analysen und der strategischen Interpretation von Marktdaten. Es gibt jedoch einige Konzepte und Werkzeuge, die quantitative Elemente enthalten:
-
-- **Marktanteilsanalyse**: Eine grundlegende Berechnung, die oft im Rahmen des MBV verwendet wird, ist die Bestimmung des Marktanteils. Der Marktanteil eines Unternehmens wird typischerweise als Prozentsatz des Gesamtumsatzes in einem Markt berechnet, den das Unternehmen im Verhältnis zum Gesamtmarktumsatz hält.
-
-![Formel: Marktanteil gleich Umsatz des Unternehmens geteilt durch Gesamtumsatz des Marktes mal 100](/wp-content/uploads/2024/02/Unbenannt-1.png)
-
-- **Branchenattraktivitätsanalyse**: Ein weiteres Werkzeug ist die Branchenattraktivitätsanalyse, die häufig in Verbindung mit Porters Fünf-Kräfte-Modell verwendet wird, um die Attraktivität und das Gewinnpotential einer Branche zu bewerten. Diese Analyse kann qualitative Bewertungen beinhalten, aber auch quantitative Maße wie Wachstumsraten, Profitmargen und Marktgröße.
-- **SWOT-Analyse**: Obwohl die [SWOT-Analyse](/swot-analyse-dein-werkzeug-zur-strategischen-unternehmensplanung/) (Strengths, Weaknesses, Opportunities, Threats) hauptsächlich qualitativ ist, kann sie durch quantitative Daten wie Marktforschungsergebnisse, finanzielle Kennzahlen und Wettbewerbsanalysen unterstützt werden.
-
-### Schlüsselstrategien im MBV
-
-- **Differenzierung**: Identifizierung einzigartiger Eigenschaften des Produkt- oder Dienstleistungsangebots, die es von der Konkurrenz abheben. Die Herausforderung besteht darin, diese Unterschiede quantitativ in Bezug auf ihren Wert für den Kunden zu messen.
-- **Kostenführerschaft**: Bestimmung des Preispunktes, der eine dominante Marktposition ermöglicht, ohne die Rentabilität zu beeinträchtigen. Dies kann durch die Analyse der Kostenstruktur und Effizienz im Vergleich zu Wettbewerbern geschehen.
-- **Marktsegmentierung**: Einsatz von Datenanalyse-Tools zur Identifizierung und Quantifizierung spezifischer Marktsegmente, die gezielt angesprochen werden können. Dies erfordert oft fortgeschrittene statistische Analysen, um Muster im Verbraucherverhalten zu erkennen.
-
-## Schlussfolgerung
-
-MBV ist nicht nur ein Konzept, es ist ein Wegweiser auf dem komplexen Markt von heute. Es leitet die Schritte von der Produktentwicklung bis zur Markteinführung und hilft, immer einen Schritt voraus zu sein.
-
-### Zusammenfassung des Artikels
-
-| Abschnitt | Inhalt |
+| Kraft | Einschätzung |
 | --- | --- |
-| Einleitung | Einführung in den Market-Based-View und seine Bedeutung im Marketing. |
-| Was ist MBV? | Definition und Erklärung des Market-Based-Views. |
-| Warum ist MBV wichtig? | Erläuterung der Bedeutung von Kundenverständnis, Wettbewerbsanalyse und Anpassungsfähigkeit. |
-| Die 5 Kräfte nach Porter | Beschreibung der fünf Wettbewerbskräfte nach Michael Porter. |
-| Anwendung im Marketing | Wie MBV für Segmentierung, Positionierung und Differenzierung genutzt wird. |
-| Praxisbeispiele | Beispiele von Apple und Zara, die MBV erfolgreich einsetzen. |
-| Fazit | Zusammenfassung der Wichtigkeit von MBV im heutigen Marketingumfeld. |
+| Rivalität | hoch, viele Ketten und Discounter |
+| neue Anbieter | mittel, Eröffnungen brauchen Kapital und Flächen |
+| Ersatzprodukte | hoch, Sport im Freien, Apps, Vereine |
+| Macht der Kunden | hoch, Wechsel ist leicht, Preise sind vergleichbar |
+| Macht der Lieferanten | mittel, Vermieter in guten Lagen |
+
+Die Branche ist wenig attraktiv für ein weiteres Standardstudio. Nach dem MBV braucht der Betreiber eine klare Position: entweder sehr günstig mit schlanken Abläufen oder ein spezialisiertes Angebot, etwa für Menschen über 60 mit Physiotherapie und Kursen.
+
+## MBV und Resource-Based View
+
+Als Gegenmodell entstand in den 1980er und 1990er Jahren der [Resource-Based View](/der-resource-based-view-rbv-im-marketing/). Er sucht die Ursache für Erfolg nicht im Markt, sondern in den eigenen Ressourcen und Fähigkeiten.
+
+| | Market-Based View | Resource-Based View |
+| --- | --- | --- |
+| Blick | von außen nach innen | von innen nach außen |
+| Frage | Welcher Markt, welche Position? | Was können wir, was andere nicht können? |
+| Quelle des Erfolgs | Branchenstruktur und Position | einzigartige Ressourcen und Fähigkeiten |
+| typische Werkzeuge | Five Forces, Wettbewerbsstrategien, Marktanalysen | VRIO, Kernkompetenzen, Wertkette |
+
+In der Praxis werden beide Sichten kombiniert. Die [SWOT-Analyse](/swot-analyse-dein-werkzeug-zur-strategischen-unternehmensplanung/) verbindet sie in einer Matrix: Chancen und Risiken aus dem Markt, Stärken und Schwächen aus dem Unternehmen.
+
+## Kritik
+
+- **Branche erklärt nur einen Teil.** Studien wie die von Richard Rumelt aus dem Jahr 1991 zeigen, dass sich Unternehmen innerhalb derselben Branche stark unterscheiden. Die Branche allein erklärt den Erfolg also nicht.
+- **Statischer Blick.** Die Five Forces beschreiben einen Zustand. Märkte, die sich schnell verändern, etwa durch Digitalisierung, lassen sich damit schwer fassen.
+- **Branchengrenzen verschwimmen.** Wer ist der Wettbewerber eines Taxiunternehmens: andere Taxis, Fahrdienste per App, Carsharing, der Nahverkehr?
+
+## Was ich davon halte
+
+Der Market-Based View ist für mich der natürliche Startpunkt jeder Strategiearbeit. Bevor man über eigene Stärken spricht, lohnt der nüchterne Blick, wie viel Geld in einem Markt überhaupt zu verdienen ist und wer es sich holt. Viele Gründungen scheitern nicht an schlechter Umsetzung, sondern daran, dass sie in einen Markt gehen, in dem niemand dauerhaft gut verdient.
+
+Allein würde ich den Ansatz aber nicht verwenden. Zwei Unternehmen in derselben Branche können völlig unterschiedlich erfolgreich sein. Der Grund liegt meist darin, was sie können und wie sie es nutzen. Deshalb gehören Markt und eigene Ressourcen zusammen auf den Tisch.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Strategie und Planung](/thema/strategie/).
+
+*Quellen: Michael E. Porter, How Competitive Forces Shape Strategy, Harvard Business Review, 1979; Michael E. Porter, Competitive Strategy, Free Press, 1980; Joe S. Bain, Barriers to New Competition, Harvard University Press, 1956.*

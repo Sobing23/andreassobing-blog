@@ -1,53 +1,74 @@
 ---
-title: "Der Resource-Based View (RBV) im Marketing"
+title: "Resource-Based View: Wettbewerbsvorteile aus eigenen Ressourcen"
+seoTitle: "Resource-Based View: Ressourcen als Wettbewerbsvorteil"
 slug: "der-resource-based-view-rbv-im-marketing"
 date: 2024-02-27T16:43:36
-description: "Der Resource-Based View bietet Dir einen Rahmen, um die einzigartigen Ressourcen und Fähigkeiten Deines Unternehmens zu identifizieren."
+updated: 2026-12-10T14:00:00
+description: "Der Resource-Based View erklärt Erfolg aus den Ressourcen und Fähigkeiten eines Unternehmens: Herkunft bei Penrose, Wernerfelt und Barney, das VRIO-Raster mit vier Fragen, Beispiele aus dem Marketing, ein ausgefülltes Raster und die Grenzen des Ansatzes."
 image: "/wp-content/uploads/2024/02/skin-3358873_6401.jpg"
 category: "strategie"
 vgwort: "https://vg01.met.vgwort.de/na/71d84db7dd9c45c5baaa02d1a6261875"
+tags:
+  - "Resource-Based View"
+  - "Strategie"
+  - "VRIO"
 wpId: 6188
 ---
 
-Der Resource-Based View bietet Dir einen Rahmen, um die einzigartigen Ressourcen und Fähigkeiten Deines Unternehmens zu identifizieren und zu nutzen, um einen nachhaltigen Wettbewerbsvorteil zu erzielen.
+Der Resource-Based View, kurz RBV, sucht die Ursache für dauerhaften Erfolg nicht im Markt, sondern im Unternehmen selbst. Seine Grundidee: Unternehmen unterscheiden sich in ihren Ressourcen und Fähigkeiten. Wer etwas besitzt oder kann, das wertvoll ist, selten und schwer nachzuahmen, kann daraus einen Vorteil gewinnen, der lange hält.
 
-## Grundlagen des RBV
+Damit ist der RBV das Gegenstück zum [Market-Based View](/market-based-view-im-marketing/), der Erfolg vor allem aus der Branche und der Position im Markt erklärt.
 
-Bevor wir in die konkreten Anwendungen im Marketing eintauchen, lass uns die Grundlagen klären. Die RBV basiert auf der Idee, dass Unternehmen als Bündel von Ressourcen betrachtet werden können. Diese Ressourcen können physisch (wie Maschinen und Gebäude), immateriell (wie Marken und Patente) oder organisatorisch (wie Prozesse und Unternehmenskultur) sein. Der Schlüssel zum Erfolg liegt darin, diese Ressourcen so zu kombinieren und einzusetzen, dass sie von Wettbewerbern nicht leicht imitiert werden können.
+## Herkunft
 
-## Anwendung des RBV im Marketing
+Die Ökonomin Edith Penrose beschrieb Unternehmen schon 1959 in „The Theory of the Growth of the Firm“ als Bündel von Ressourcen. Birger Wernerfelt prägte 1984 mit dem Aufsatz „A Resource-Based View of the Firm“ den Namen. Jay Barney formulierte 1991 die Bedingungen, unter denen Ressourcen einen dauerhaften Vorteil bringen, und entwickelte daraus später das VRIO-Raster.
 
-- Identifizierung einzigartiger Ressourcen: Beginne damit, die einzigartigen Ressourcen deines Unternehmens zu identifizieren. Dies können eine starke Marke, exklusive Patente oder eine außergewöhnliche Unternehmenskultur sein.
-- Markenstärke aufbauen: Deine Marke ist eine der wertvollsten immateriellen Ressourcen. Nutze RBV, um Strategien zu entwickeln, die Deine Markenstärke und -bekanntheit weiter ausbauen.
-- Marketingstrategien entwickeln: Basierend auf Deinen einzigartigen Ressourcen kannst Du gezielte Marketingstrategien entwickeln. Wenn Du beispielsweise über fortschrittliche Technologien verfügst, kannst Du diese nutzen, um innovative Werbekampagnen zu entwickeln, die Deine Konkurrenten nicht so leicht nachahmen können.
-- Stärke Deine Kundenbeziehungen: Nutze Deine organisatorischen Ressourcen, um starke Beziehungen zu Deinen Kunden aufzubauen und zu pflegen. Ein ausgezeichneter Kundenservice, der auf effizienten Prozessen und einer kundenorientierten Unternehmenskultur basiert, kann hier einen großen Unterschied machen.
+## Was als Ressource zählt
 
-## Suchmaschinenoptimierung (SEO) und RBV
+- **Materielle Ressourcen:** Standorte, Anlagen, Technik, Kapital
+- **Immaterielle Ressourcen:** Marke, Patente, Daten, Kundenbeziehungen, Ruf
+- **Fähigkeiten:** Wissen und Routinen der Menschen, etwa in Entwicklung, Vertrieb oder Service
 
-SEO ist ein entscheidender Aspekt des digitalen Marketings und RBV kann Dir helfen, Deine SEO-Strategie zu optimieren. Indem Du einzigartige Inhalte und technologische Ressourcen identifizierst und nutzt, kannst Du Dein Unternehmen in den Suchergebnissen hervorheben. Stelle sicher, dass Du Keywords effektiv einsetzt und Inhalte erstellst, die nicht nur für Suchmaschinen, sondern auch für Deine Zielgruppe wertvoll sind.
+Im Marketing sind besonders die immateriellen Ressourcen wichtig: eine starke Marke, ein loyaler Kundenstamm, ein Vertriebsnetz oder ein Verständnis der Kunden, das Wettbewerber nicht haben.
 
-## Beispiele für RBV im Marketing
+## Das VRIO-Raster
 
-1. **Apple's Designfähigkeiten**: Apple ist bekannt für sein herausragendes Produktdesign, das als wesentliche Ressource betrachtet werden kann. Diese Designfähigkeit ermöglicht es Apple, Produkte zu schaffen, die sich deutlich von denen der Konkurrenz unterscheiden und eine starke Markenloyalität aufbauen.
-2. **Amazon's Logistiksystem**: Amazons hochentwickeltes Logistik- und Distributionsnetzwerk ist eine Schlüsselressource, die dem Unternehmen ermöglicht, schnelle Lieferzeiten und eine effiziente Auftragsabwicklung zu bieten, ein klarer Wettbewerbsvorteil im E-Commerce.
-3. **Google's Suchalgorithmus**: Googles Fähigkeit, relevante Suchergebnisse durch seinen fortschrittlichen Algorithmus zu liefern, ist eine einzigartige Ressource, die das Rückgrat des Unternehmenserfolgs bildet.
+![Das VRIO-Raster nach Jay Barney mit vier Fragen: Value (Ist die Ressource wertvoll?), Rarity (Ist sie selten?), Imitability (Ist sie schwer nachzuahmen?), Organization (Ist das Unternehmen organisiert, sie zu nutzen?). Wer alle vier mit Ja beantwortet, hat einen dauerhaften Wettbewerbsvorteil.](/wp-content/uploads/2026/12/vrio-raster.jpg)
 
-### Weitere nützliche Infos
+Mit vier Fragen prüfst du, ob eine Ressource einen Vorteil bringt:
 
-- **VRIO-Framework**: Eine Methode zur Bewertung von Ressourcen im Kontext des RBV ist das VRIO-Framework. Es steht für Value (Wert), Rarity (Seltenheit), Imitability (Nicht-Imitierbarkeit) und Organization (Organisation). Dieses Framework hilft zu bestimmen, ob eine Ressource einen nachhaltigen Wettbewerbsvorteil bieten kann.
-- **Ressourcen-Audit**: Ein praktischer Schritt zur Anwendung des RBV im Marketing ist die Durchführung eines Ressourcen-Audits. Dabei werden alle Ressourcen des Unternehmens identifiziert und bewertet, um zu verstehen, welche davon tatsächlich einzigartig und wertvoll sind.
-- **Strategische Allianzen und Akquisitionen**: Unternehmen können den RBV auch nutzen, um strategische Entscheidungen über Allianzen oder Akquisitionen zu treffen. Wenn ein Unternehmen eine bestimmte Ressource nicht intern entwickeln kann, könnte es eine Partnerschaft mit oder den Kauf eines anderen Unternehmens erwägen, das über diese Ressource verfügt.
+1. **Value: Ist sie wertvoll?** Hilft sie, Chancen zu nutzen oder Risiken abzuwehren? Wenn nein, ist sie ein Nachteil.
+2. **Rarity: Ist sie selten?** Haben nur wenige Wettbewerber sie? Wenn nein, herrscht Gleichstand.
+3. **Imitability: Ist sie schwer nachzuahmen?** Kostet es Wettbewerber viel Zeit oder Geld, sie aufzubauen? Wenn nein, ist der Vorteil nur vorübergehend.
+4. **Organization: Sind wir organisiert, sie zu nutzen?** Passen Abläufe, Strukturen und Anreize? Wenn nein, bleibt der Vorteil ungenutzt.
 
-## Tabelle: Zusammenfassung des Artikels
+Schwer nachzuahmen sind Ressourcen oft dann, wenn sie über lange Zeit entstanden sind, wenn unklar ist, worauf der Erfolg genau beruht, oder wenn sie in Beziehungen und Kultur stecken.
 
-| Aspekt | Beschreibung |
-| --- | --- |
-| Grundlagen des RBV | Fokus auf einzigartige Ressourcen und Fähigkeiten zur Erzielung eines Wettbewerbsvorteils. |
-| Anwendung im Marketing | Identifikation einzigartiger Ressourcen, Aufbau von Markenstärke, Entwicklung spezifischer Marketingstrategien. |
-| SEO-Optimierung | Nutzung einzigartiger Inhalte und technologischer Ressourcen zur Verbesserung der Sichtbarkeit in Suchmaschinen. |
+## Ein ausgefülltes Beispiel
 
-## Fazit
+Eine regionale Kette von Fahrradläden prüft ihre Ressourcen:
 
-Die RBV bietet Dir als Marketingverantwortlichen einen leistungsfähigen Rahmen, um die einzigartigen Stärken Deines Unternehmens zu verstehen und strategisch einzusetzen. Durch die intelligente Nutzung Deiner Ressourcen kannst Du Dir nicht nur heute, sondern auch in Zukunft einen Wettbewerbsvorteil sichern. Denke daran, dass der wahre Wert dieser Ressourcen in ihrer Seltenheit, ihrem Wert, ihrer Nichtimitierbarkeit und ihrer Organisation liegt. Nutze diese Erkenntnisse, um Deine Marketingstrategie zu schärfen und Dein Unternehmen zum Erfolg zu führen.
+| Ressource | wertvoll | selten | schwer nachzuahmen | organisiert | Ergebnis |
+| --- | --- | --- | --- | --- | --- |
+| Lagen in Innenstädten | ja | ja | ja | ja | dauerhafter Vorteil |
+| eigene Werkstatt mit Termin am selben Tag | ja | ja | eher nein | ja | vorübergehender Vorteil |
+| Online-Shop | ja | nein | nein | ja | Gleichstand |
+| Kundendaten aus 20 Jahren | ja | ja | ja | nein | ungenutzter Vorteil |
 
-Auf der [Webseite von C-hochzwei](https://c-hochzwei.com/2021/01/02/markenidentitaetsmodelle-eine-uebersicht/) findest du weitere Infos. Lerne auch welche [Risiken und Herausforderungen das internationale Marketing](/risiken-und-herausforderungen-im-internationalen-marketing/) besitzt.
+Die letzte Zeile ist die interessanteste: Die Kundendaten wären ein echter Vorteil, werden aber nicht genutzt. Eine Kampagne mit Wartungserinnerungen und Angeboten für den nächsten Kauf würde diese Ressource aktivieren.
+
+## Grenzen
+
+- **Schwer messbar.** Was genau eine Fähigkeit ist und wie wertvoll sie ist, lässt sich oft erst im Rückblick sagen.
+- **Gefahr der Selbstbestätigung.** Unternehmen halten gern das für eine Stärke, worauf sie stolz sind, nicht das, was Kunden schätzen.
+- **Wandel.** Ressourcen, die heute ein Vorteil sind, können morgen eine Last sein, etwa ein großes Filialnetz in einem Markt, der ins Internet wandert. Daraus entstand die Idee der dynamischen Fähigkeiten von David Teece: die Fähigkeit, Ressourcen immer wieder neu zu kombinieren.
+
+## Was ich davon halte
+
+Für mich ist der RBV die wichtigere der beiden Sichten, gerade für kleine und mittlere Unternehmen. Sie können den Markt selten verändern, aber sie können bewusst entscheiden, worin sie besser werden wollen als andere. Das VRIO-Raster ist dafür ein einfaches und ehrliches Werkzeug, vor allem die Frage nach der Nachahmbarkeit.
+
+Am meisten bringt der Blick auf ungenutzte Ressourcen. Fast jedes Unternehmen hat etwas, das wertvoll und selten ist, aber im Alltag keine Rolle spielt: Daten, Beziehungen, Wissen einzelner Mitarbeiter. Wer das findet und organisiert, gewinnt oft mehr als mit einer neuen Kampagne. Wie Tätigkeiten zum Vorteil beitragen, zeigt die [Wertkette nach Porter](/porters-wertkette/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Strategie und Planung](/thema/strategie/).
+
+*Quellen: Edith Penrose, The Theory of the Growth of the Firm, 1959; Birger Wernerfelt, A Resource-Based View of the Firm, Strategic Management Journal, 1984; Jay Barney, Firm Resources and Sustained Competitive Advantage, Journal of Management, 1991; David J. Teece, Gary Pisano und Amy Shuen, Dynamic Capabilities and Strategic Management, Strategic Management Journal, 1997.*

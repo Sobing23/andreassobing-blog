@@ -1,56 +1,80 @@
 ---
-title: "Die geniale Methode des Business Model Canvas"
+title: "Business Model Canvas: Die neun Felder erklärt mit Beispiel"
+seoTitle: "Business Model Canvas: 9 Felder mit Beispiel erklärt"
 slug: "die-geniale-methode-des-business-model-canvas"
 date: 2023-03-14T11:55:08
-description: "Das Business Model Canvas ist ein Werkzeug zur Visualisierung deines Geschäftsmodells. Es unterteilt es in neun Schlüsselbereiche."
+updated: 2026-12-10T14:00:00
+description: "Das Business Model Canvas von Alexander Osterwalder erklärt: Herkunft, die neun Felder in der richtigen Reihenfolge, ein ausgefülltes Beispiel, wie du damit im Team arbeitest, Varianten wie Lean Canvas und Value Proposition Canvas und die Grenzen des Modells."
 image: "/wp-content/uploads/2023/03/creative-g3edec014d_6401.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/24b6cccf1d7445eba9283e1e5cfb608e"
+tags:
+  - "Business Model Canvas"
+  - "Geschäftsmodell"
+  - "Strategie"
 wpId: 4307
 ---
 
-Das Business Model Canvas ist ein Werkzeug zur Visualisierung und Analyse deines Geschäftsmodells. Es hilft dir dabei, dein Geschäftsmodell in neun Schlüsselbereiche zu unterteilen, damit du eine ganzheitliche Sicht auf dein Unternehmen erhältst.
+Das Business Model Canvas ist eine Vorlage, mit der man ein Geschäftsmodell auf einer Seite darstellt. Es besteht aus neun Feldern, die zusammen beantworten, für wen ein Unternehmen Wert schafft, wie es das tut und wie es damit Geld verdient. Entwickelt hat es der Schweizer Alexander Osterwalder auf Grundlage seiner Doktorarbeit an der Universität Lausanne von 2004. Bekannt wurde es durch das Buch „Business Model Generation“, das er 2010 mit seinem Doktorvater Yves Pigneur veröffentlichte, gemeinsam erarbeitet mit Hunderten Praktikern aus vielen Ländern.
 
-## Entstehung Business Model Canvas
+## Die neun Felder
 
-Das Business Model Canvas wurde von [Alexander Osterwalder](https://en.wikipedia.org/wiki/Alexander_Osterwalder) entwickelt und erstmals 2008 in seinem Buch "Business Model Generation" vorgestellt. Osterwalder ist ein Schweizer Unternehmer, Autor und Berater, der sich auf Geschäftsmodelle spezialisiert hat.
+![Das Business Model Canvas mit neun Feldern: rechts die Kundenseite mit Kundensegmenten, Kanälen, Kundenbeziehungen und Einnahmequellen, in der Mitte das Wertangebot, links die Unternehmensseite mit Schlüsselaktivitäten, Schlüsselressourcen, Schlüsselpartnern und Kostenstruktur.](/wp-content/uploads/2026/12/business-model-canvas-felder.jpg)
 
-## Anwendung der Methode
+Das Canvas hat eine rechte Seite für die Kunden und eine linke für das Unternehmen. In der Mitte steht das Wertangebot, das beide verbindet. Sinnvoll ist, rechts zu beginnen:
 
-Das Business Model Canvas besteht aus neun Schlüsselbereichen, die ein Unternehmen abdecken sollte, um erfolgreich zu sein. Diese Schlüsselbereiche sind:
+1. **Kundensegmente:** Für wen schaffen wir Wert? Welche Gruppen sind die wichtigsten?
+2. **Wertangebot:** Welches Problem lösen wir, welchen Nutzen bieten wir jedem Segment?
+3. **Kanäle:** Wie erreichen wir die Kunden, wie liefern wir?
+4. **Kundenbeziehungen:** Welche Art von Beziehung pflegen wir: persönlich, automatisiert, Gemeinschaft?
+5. **Einnahmequellen:** Wofür zahlen Kunden, wie und wie viel?
+6. **Schlüsselressourcen:** Was brauchen wir, um das Angebot zu liefern: Menschen, Technik, Marke, Kapital?
+7. **Schlüsselaktivitäten:** Was müssen wir besonders gut tun?
+8. **Schlüsselpartner:** Wer hilft uns dabei: Lieferanten, Kooperationen, Dienstleister?
+9. **Kostenstruktur:** Welche Kosten entstehen, welche sind die größten?
 
-1. Kundensegmente: Welche Kundengruppen möchtest du ansprechen?
-2. Wertangebote: Welche Produkte oder Dienstleistungen möchtest du anbieten?
-3. Kanäle: Über welche Kanäle möchtest du dein Angebot vermarkten?
-4. Kundenbeziehungen: Wie möchtest du mit deinen Kunden interagieren?
-5. Einnahmequellen: Wie möchtest du Geld verdienen?
-6. Schlüsselressourcen: Welche Ressourcen benötigst du, um dein Geschäft zu betreiben?
-7. Schlüsselaktivitäten: Welche Aktivitäten sind notwendig, um dein Geschäft zu betreiben?
-8. Schlüsselpartnerschaften: Mit welchen Unternehmen oder Organisationen möchtest du zusammenarbeiten?
-9. Kostenstruktur: Welche Kosten fallen für den Betrieb deines Geschäftsmodells an?
+## Ein Beispiel
 
-## Vorteile und Nachteile:
+Ein Lieferdienst für Gemüsekisten aus der Region:
 
-**Vorteile:**
+| Feld | Inhalt |
+| --- | --- |
+| Kundensegmente | Familien und Berufstätige in der Stadt, die regional und saisonal kochen wollen |
+| Wertangebot | frisches Gemüse von Höfen aus 50 km Umkreis, wöchentlich an die Haustür, mit Rezepten |
+| Kanäle | Website, App, Wochenmärkte als Einstieg |
+| Kundenbeziehungen | Abo, persönlicher Ansprechpartner, Hofbesuche |
+| Einnahmequellen | Abo pro Kiste, Zusatzprodukte wie Eier und Brot |
+| Schlüsselressourcen | Kühlfahrzeuge, Netzwerk an Höfen, Lieferlogistik |
+| Schlüsselaktivitäten | Einkauf, Packen, Liefern, Rezepte erstellen |
+| Schlüsselpartner | 25 Höfe, eine Bäckerei, ein Softwareanbieter für die Tourenplanung |
+| Kostenstruktur | Einkauf, Fahrer und Fahrzeuge, Verpackung, Marketing |
 
-- Die Methode ist einfach zu verstehen und anzuwenden.
-- Es bietet eine ganzheitliche Sicht auf das Geschäftsmodell und hilft dabei, die Auswirkungen von Änderungen in einem Bereich auf andere Bereiche zu verstehen.
-- Es ermöglicht eine schnelle und einfache Anpassung des Geschäftsmodells, wenn sich Marktbedingungen oder Kundenbedürfnisse ändern.
-- Es fördert die Zusammenarbeit im Team, da es eine gemeinsame Sprache und Sichtweise schafft.
+Wer das Canvas so ausfüllt, sieht schnell die kritischen Punkte: Wie hoch ist die Kündigungsrate im Abo? Lohnt sich die Lieferung bei weniger Kunden auf einer Tour?
 
-**Nachteile**:
+## So arbeitest du damit im Team
 
-- Das Business Model Canvas bietet möglicherweise nicht genügend Tiefe, um komplexe Geschäftsmodelle abzubilden.
-- Es erfordert eine gewisse Vorarbeit und ein Verständnis des Geschäftsmodells, um effektiv angewendet zu werden.
-- Die Methode kann schwer sein, um die richtige Balance zwischen den verschiedenen Schlüsselbereichen zu finden.
-- Schwierigkeiten können entstehen, die Kundenbedürfnisse und -erwartungen vollständig zu verstehen und zu berücksichtigen.
+- **Groß ausdrucken** oder digital auf einem Whiteboard anlegen, mit Haftnotizen statt fertigen Texten.
+- **Ein Canvas pro Variante.** Wer zwei Geschäftsmodelle vergleicht, füllt zwei Canvases aus.
+- **Annahmen markieren.** Was wissen wir, was vermuten wir nur? Die Vermutungen sind die Dinge, die als Erstes getestet werden sollten.
+- **Regelmäßig aktualisieren.** Das Canvas ist ein Arbeitsstand, kein fertiges Dokument.
 
-## Ähnliche Methoden Business Model Canvas
+## Varianten
 
-Es gibt auch andere Methoden zur Optimierung des Geschäftsmodells, die ähnlich funktionieren.
+- **Value Proposition Canvas:** vertieft die Felder Kundensegment und Wertangebot. Mehr dazu im Artikel über das [Value Proposition Canvas](/mit-dem-value-proposition-canvas-besser-kunden-gewinnen/).
+- **Lean Canvas:** von Ash Maurya für Startups angepasst, mit Feldern wie Problem, Lösung und Kennzahlen. Mehr im Artikel über das [Lean Canvas](/mit-lean-canvas-schnell-deine-geschaeftsideen-testen/).
 
-1. Lean Canvas: ähnlich wie das Business Model Canvas, aber speziell für Start-ups entwickelt.
-2. Value Proposition Canvas: konzentriert sich auf die Wertangebote und die Kundensegmente des Geschäftsmodells.
-3. Design Thinking: ein iterativer Prozess zur kreativen Problemlösung, der auch auf Geschäftsmodelle angewendet werden kann.
+## Grenzen
 
-Kennst du auch die Methode [Balanced Scorecard](/balanced-scorecard-einfach-erklaert/) und wie man diese anwendet?
+- **Kein Wettbewerb.** Das Canvas zeigt das eigene Modell, aber nicht, wie Wettbewerber es angreifen können.
+- **Keine Zahlen.** Ob ein Modell wirtschaftlich trägt, zeigt erst eine Rechnung.
+- **Kein Zeitverlauf.** Das Canvas ist eine Momentaufnahme.
+
+## Was ich davon halte
+
+Das Business Model Canvas ist eines der wenigen Managementwerkzeuge, das wirklich überall angekommen ist, und das zu Recht. Es zwingt dazu, ein Geschäft als Ganzes zu denken, und macht Gespräche im Team konkret. Besonders nützlich finde ich es, wenn Annahmen sichtbar markiert werden. Dann wird aus dem Ausfüllen ein Plan für Tests.
+
+Ich würde es aber nicht mit einer Strategie verwechseln. Es beschreibt, wie ein Geschäft funktioniert, nicht, warum es gegen andere gewinnt. Dafür braucht es einen Blick auf Markt und Wettbewerb, etwa mit den [Five Forces](/porters-five-forces/) oder der [Strategy Choice Cascade](/strategy-choice-cascade-klarer-weg-zum-erfolg/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Strategie und Planung](/thema/strategie/).
+
+*Quellen: Alexander Osterwalder und Yves Pigneur, Business Model Generation, Wiley, 2010; Alexander Osterwalder, The Business Model Ontology, Dissertation, Universität Lausanne, 2004; Strategyzer, [The Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas).*

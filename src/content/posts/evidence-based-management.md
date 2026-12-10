@@ -1,53 +1,78 @@
 ---
-title: "Fakten statt Bauchgefühl: Eine Einführung ins Evidence-Based Management"
+title: "Evidence-Based Management: Entscheidungen auf Fakten statt Bauchgefühl stützen"
 seoTitle: "Evidence-Based Management: Fakten statt Bauchgefühl"
 slug: "evidence-based-management"
 date: 2023-08-31T22:41:19
-updated: 2023-08-31T22:47:30
-description: "Ein Begriff, der in letzter Zeit immer öfter auftaucht, ist Evidence-Based Management (EBM). Aber was genau ist das?"
+updated: 2026-12-10T14:00:00
+description: "Was Evidence-Based Management ist: die vier Quellen von Evidenz nach dem Center for Evidence-Based Management, der Ablauf in sechs Schritten, ein Beispiel aus dem Marketing, der Unterschied zum gleichnamigen Ansatz von Scrum.org und die Grenzen."
 image: "/wp-content/uploads/2023/08/goal-3535310_6401.jpg"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/56471cd09ce341638f8642cca9513109"
+tags:
+  - "Evidence-Based Management"
+  - "Entscheidungen"
+  - "Management"
 wpId: 5281
 ---
 
-Ein Begriff, der in letzter Zeit immer öfter auftaucht, ist Evidence-Based Management (EBM). Aber was genau ist das? Und wie kann es dir helfen, bessere Entscheidungen für dein Unternehmen zu treffen?
+Evidence-Based Management, auf Deutsch evidenzbasiertes Management, bedeutet, Entscheidungen bewusst auf die besten verfügbaren Belege zu stützen, statt auf Gewohnheit, Bauchgefühl oder die Meinung der lautesten Person im Raum. Die Idee stammt aus der Medizin, wo evidenzbasierte Behandlung seit den 1990er Jahren Standard ist. Jeffrey Pfeffer und Robert Sutton von der Stanford University haben sie 2006 im Harvard Business Review und im Buch „Hard Facts, Dangerous Half-Truths and Total Nonsense“ auf das Management übertragen.
 
-## **Was ist Evidence-Based Management?**
+## Die vier Quellen von Evidenz
 
-Evidence-Based Management, oder auf Deutsch evidenzbasiertes Management, ist ein Ansatz zur Entscheidungsfindung, der darauf abzielt, Entscheidungen auf der Grundlage von bestmöglichen Daten und Beweisen zu treffen, anstatt sich auf Intuition, Tradition oder "so haben wir es schon immer gemacht" zu verlassen. Der Ansatz hat seine Wurzeln in der evidenzbasierten Medizin, einem Bereich, in dem Entscheidungen über die Behandlung von Patienten auf der Grundlage von soliden wissenschaftlichen Beweisen getroffen werden.
+![Die vier Quellen von Evidenz nach dem Center for Evidence-Based Management: wissenschaftliche Studien, Daten aus dem eigenen Unternehmen, Erfahrung von Fachleuten und Werte und Anliegen der Betroffenen. Eine gute Entscheidung bezieht alle vier ein und bewertet, wie verlässlich sie sind.](/wp-content/uploads/2026/12/ebm-vier-quellen.jpg)
 
-## **Wie funktioniert es?**
+Das Center for Evidence-Based Management, kurz CEBMa, ein gemeinnütziges Netzwerk aus Forschung und Praxis, unterscheidet vier Quellen:
 
-Im Kern geht es beim EBM darum, vier verschiedene Arten von Daten oder "Beweisen" zu nutzen, um Entscheidungen zu treffen:
+1. **Wissenschaftliche Studien.** Was sagt die Forschung zu der Frage? Etwa zur Wirkung von Boni, Homeoffice oder Rabatten.
+2. **Daten aus dem Unternehmen.** Zahlen, Auswertungen, Kundenfeedback, Ergebnisse früherer Tests.
+3. **Erfahrung von Fachleuten.** Das Wissen der Menschen, die das Thema aus der Praxis kennen.
+4. **Werte und Anliegen der Betroffenen.** Was ist Mitarbeitenden, Kunden oder anderen Beteiligten wichtig?
 
-1. **Wissenschaftliche Studien**: Dies sind Forschungen, die von Experten auf dem jeweiligen Gebiet durchgeführt wurden.
-2. **Interne Daten**: Das sind die Daten, die dein Unternehmen bereits gesammelt hat, wie zum Beispiel Verkaufszahlen, Mitarbeiterbefragungen oder Kundenfeedback.
-3. **Erfahrungen und Expertenmeinungen**: Das sind die Meinungen von Menschen, die über Fachwissen oder Erfahrungen auf einem bestimmten Gebiet verfügen.
-4. **Stakeholder-Feedback**: Das sind die Meinungen und das Feedback von Menschen, die ein Interesse an deinem Unternehmen haben, wie zum Beispiel Mitarbeiter, Kunden oder Aktionäre.
+Keine Quelle reicht allein. Wichtig ist, bei jeder Quelle zu fragen, wie verlässlich sie ist. Eine einzelne Fallgeschichte ist ein schwacher Beleg, eine Übersicht über viele Studien ein starker.
 
-Das Ziel ist, alle diese Daten zusammenzuführen und zu analysieren, um eine fundierte Entscheidung treffen zu können.
+## Der Ablauf in sechs Schritten
 
-## **Wie kannst du** **Evidence-Based Management** **anwenden?**
+Das CEBMa beschreibt den Prozess mit sechs Schritten, die im Englischen alle mit A beginnen:
 
-Die Anwendung von EBM erfordert eine methodische Herangehensweise. Hier sind einige Schritte, die dir helfen können, loszulegen:
+1. **Ask: fragen.** Das Problem als klare, beantwortbare Frage formulieren.
+2. **Acquire: beschaffen.** Belege aus den vier Quellen sammeln.
+3. **Appraise: bewerten.** Wie verlässlich und wie relevant sind die Belege?
+4. **Aggregate: zusammenführen.** Die Belege gewichten und verbinden.
+5. **Apply: anwenden.** Die Entscheidung treffen und umsetzen.
+6. **Assess: auswerten.** Prüfen, ob die Entscheidung gewirkt hat.
 
-1. **Frage stellen**: Definiere klar, welche Entscheidung du treffen musst oder welches Problem du lösen willst.
-2. **Daten sammeln**: Sammle alle relevanten Daten und Beweise, die dir helfen können, die Frage zu beantworten oder das Problem zu lösen.
-3. **Daten analysieren**: Analysiere die gesammelten Daten und Beweise, um Trends und Muster zu identifizieren.
-4. **Entscheidung treffen**: Triff eine Entscheidung auf der Grundlage deiner Analyse.
-5. **Überprüfen und anpassen**: Überprüfe regelmäßig, ob deine Entscheidung die gewünschten Ergebnisse bringt, und passe sie bei Bedarf an.
+## Ein Beispiel aus dem Marketing
 
-## **Was musst du beachten?**
+Die Geschäftsführung eines Onlineshops will das Werbebudget von Suchanzeigen zu Influencer-Kampagnen verschieben, weil „alle das jetzt machen“.
 
-Obwohl EBM ein leistungsstarkes Werkzeug zur Entscheidungsfindung sein kann, gibt es einige Dinge, die du im Auge behalten solltest:
+| Schritt | Umsetzung |
+| --- | --- |
+| Frage | Bringt Influencer-Marketing für unsere Zielgruppe mehr profitable Neukunden pro Euro als Suchanzeigen? |
+| Studien | Fachliteratur zur Wirkung von Influencer-Marketing in vergleichbaren Branchen |
+| eigene Daten | Kosten pro Neukunde und Wiederkaufrate nach Kanal aus den letzten zwei Jahren |
+| Fachleute | Erfahrungen der Agentur und von zwei befreundeten Shops |
+| Betroffene | Umfrage unter Kunden, wo sie sich vor dem Kauf informieren |
+| Entscheidung | Test mit 15 % des Budgets für drei Monate, mit klarer Messung |
+| Auswertung | Kosten pro Neukunde und Wiederkauf nach 90 Tagen vergleichen |
 
-1. **Qualität der Daten**: Nicht alle Daten sind gleichwertig. Es ist wichtig, die Qualität und Zuverlässigkeit der Daten zu überprüfen, die du zur Entscheidungsfindung verwendest.
-2. **Verfügbarkeit der Daten**: In einigen Fällen stehen möglicherweise nicht alle notwendigen Daten zur Verfügung. In diesem Fall musst du entscheiden, ob die vorhandenen Daten ausreichend sind, um eine Entscheidung zu treffen, oder ob zusätzliche Informationen benötigt werden.
-3. **Kosten und Zeit**: Das Sammeln und Analysieren von Daten kann Zeit und Ressourcen in Anspruch nehmen. Es ist wichtig, dies bei der Entscheidungsfindung zu berücksichtigen.
+Statt einer Grundsatzentscheidung entsteht ein Test, der echte Belege liefert.
 
-## **Fazit**
+## Nicht zu verwechseln: EBM von Scrum.org
 
-Evidence-Based Management kann ein nützliches Werkzeug sein, um bessere Entscheidungen für dein Unternehmen zu treffen. Es hilft dir, die besten verfügbaren Beweise zu nutzen, um Probleme zu lösen und Chancen zu nutzen. Wie bei jedem Werkzeug ist es jedoch wichtig, es richtig anzuwenden und seine Einschränkungen zu verstehen. Wenn du das tust, kannst du mit EBM bessere, fundiertere Entscheidungen treffen und dein Unternehmen zum Erfolg führen.
+Unter demselben Namen gibt es ein Rahmenwerk von Scrum.org für agile Teams. Es misst den Wert, den eine Organisation liefert, über vier Bereiche: aktueller Wert, ungenutzter Wert, Zeit bis zum Markt und Innovationsfähigkeit. Es teilt den Grundgedanken, ist aber ein eigenes Modell mit eigenen Kennzahlen.
 
-Lerne auch die [besten Tools zur Analyse deiner Konkurrenz](/wettbewerbsanalyse-strategien-methoden-und-beispiele/) kennen.
+## Grenzen
+
+- **Nicht für alles gibt es Belege.** Bei neuen Märkten oder Produkten fehlt oft jede Datenbasis. Dann helfen kleine Tests mehr als langes Suchen.
+- **Zeit.** Nicht jede Entscheidung rechtfertigt den vollen Prozess. Für kleine, umkehrbare Entscheidungen reicht ein kurzer Blick auf die Daten.
+- **Daten sind nicht neutral.** Was gemessen wird, bestimmt, was sichtbar ist. Auch Belege brauchen Interpretation.
+
+## Was ich davon halte
+
+Ich halte evidenzbasiertes Management für eine der wichtigsten Haltungen im Marketing, weil gerade dort Moden und Meinungen besonders viel Raum haben. „Das macht man heute so“ ist kein Argument. Die Frage „Woher wissen wir das?“ verbessert fast jede Besprechung.
+
+Gleichzeitig würde ich davor warnen, daraus ein Ritual zu machen, das jede Entscheidung verlangsamt. Der praktischste Teil ist oft der letzte Schritt: Entscheidungen so treffen, dass man hinterher prüfen kann, ob sie gewirkt haben. Wer das regelmäßig tut, baut über die Zeit eigene Evidenz auf. Wie man das mit kleinen Experimenten macht, zeigt der Artikel über den [Minimum Viable Test](/der-minimum-viable-test-mvt-im-marketing/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Strategie und Planung](/thema/strategie/).
+
+*Quellen: Jeffrey Pfeffer und Robert I. Sutton, Evidence-Based Management, Harvard Business Review, 2006; Eric Barends, Denise M. Rousseau und Rob B. Briner, Evidence-Based Management: The Basic Principles, CEBMa, 2014; Scrum.org, Evidence-Based Management Guide.*
