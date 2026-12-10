@@ -1,109 +1,68 @@
 ---
-title: "Die Parkinsonschen Gesetze: Warum Arbeit sich immer ausdehnt"
+title: "Die Parkinsonschen Gesetze: Arbeit, Bürokratie, Ausgaben und Nebensächlichkeiten"
+seoTitle: "Die Parkinsonschen Gesetze: Arbeit, Bürokratie, Ausgaben"
 slug: "die-parkinsonschen-gesetze-warum-arbeit-sich-immer-ausdehnt"
 date: 2025-03-19T13:24:56
-description: "Erfahre, was die Parkinsonschen Gesetze sind, warum sich Arbeit immer ausdehnt und wie du mit effizienten Strategien produktiver wirst"
+updated: 2026-12-10T22:00:00
+description: "Cyril Northcote Parkinsons Gesetze im Überblick: Arbeit dehnt sich aus, Bürokratie wächst, Ausgaben steigen mit den Einnahmen und Gremien diskutieren Nebensächlichkeiten am längsten. Mit Herkunft, Beispielen aus Unternehmen und Marketing, Gegenmitteln und warum es sich um Satire handelt."
 image: "/wp-content/uploads/2025/03/7810b2a8-fcec-4402-a637-290bae384e8c1.webp"
 category: "arbeitsweisen"
 vgwort: "https://vg06.met.vgwort.de/na/e8db2bb4e6bb40ba9268ea7c026104ec"
+tags:
+  - "Parkinsonsches Gesetz"
+  - "Organisation"
+  - "Produktivität"
 wpId: 6717
 ---
 
-Erfahre, was die Parkinsonschen Gesetze sind, warum sich Arbeit immer ausdehnt und wie du mit effizienten Strategien produktiver wirst.
+Cyril Northcote Parkinson war ein britischer Historiker, der lange an der Universität von Malaya in Singapur lehrte. Bekannt wurde er nicht durch seine Fachbücher, sondern durch einen satirischen Essay, der am 19. November 1955 in der Zeitschrift The Economist erschien. Daraus wurde 1957 das Buch „Parkinson's Law“. Seine Beobachtungen über Verwaltungen und Organisationen werden bis heute zitiert, weil sie unangenehm oft zutreffen.
 
-## **Was sind die Parkinsonschen Gesetze?**
+## Die Gesetze im Überblick
 
-Die Parkinsonschen Gesetze gehen auf den britischen Historiker und Soziologen Cyril Northcote Parkinson zurück. 1955 formulierte er das erste dieser Gesetze als eine Beobachtung über die Bürokratie:
+![Vier Parkinsonsche Gesetze: Arbeit dehnt sich aus, um die verfügbare Zeit zu füllen. Verwaltungen wachsen unabhängig von der Arbeitsmenge. Ausgaben steigen bis zur Höhe der Einnahmen. Gremien verbringen die meiste Zeit mit den unwichtigsten Fragen.](/wp-content/uploads/2026/12/parkinsonsche-gesetze.jpg)
 
-> **„Arbeit dehnt sich in genau dem Maß aus, wie Zeit für ihre Erledigung zur Verfügung steht.“**
+### 1. Arbeit dehnt sich aus
 
-Das bedeutet, dass Menschen eine Aufgabe oft nicht effizient erledigen, sondern genau so viel Zeit darauf verwenden, wie ihnen zur Verfügung steht, egal, ob die Aufgabe eigentlich schneller erledigt werden könnte.
+„Arbeit dehnt sich in genau dem Maß aus, wie Zeit für ihre Erledigung zur Verfügung steht.“ Parkinson illustrierte das mit einer älteren Dame, die einen ganzen Tag braucht, um eine Postkarte zu schreiben und abzuschicken, wofür ein beschäftigter Mensch drei Minuten bräuchte. Wie man das im Alltag nutzt, beschreibt der Artikel über das [Parkinsonsche Gesetz im Zeitmanagement](/zeitmanagement-101-das-parkinsonsche-gesetz-verstehen-und-nutzen/).
 
-Doch das ist nicht das einzige Parkinsonsche Gesetz. Im Laufe der Zeit wurden mehrere weitere Prinzipien entwickelt, die erklären, warum Bürokratien wachsen, Ressourcen ineffizient genutzt werden und warum manche Unternehmen trotz steigender Gewinne untergehen.
+### 2. Verwaltungen wachsen von selbst
 
-## **Die wichtigsten Parkinsonschen Gesetze**
+Im selben Essay erklärte Parkinson, warum Behörden wachsen, auch wenn die Arbeit nicht zunimmt. Zwei Gründe: Ein Beamter will Untergebene, keine Rivalen, und Beamte schaffen sich gegenseitig Arbeit. Als Beispiel nannte er die britische Admiralität, deren Verwaltung wuchs, während die Zahl der Schiffe und Seeleute sank.
 
-### **1. Das Gesetz der Arbeitsausdehnung**
+### 3. Das Gesetz der Trivialität
 
-**„Arbeit dehnt sich aus, um die zur Verfügung stehende Zeit auszufüllen.“**
+Im Buch von 1957 beschreibt Parkinson ein Gremium, das über ein Atomkraftwerk in wenigen Minuten entscheidet, über einen Fahrradschuppen aber lange diskutiert. Den Grund sah er darin, dass jeder bei einem Fahrradschuppen mitreden kann, beim Atomkraftwerk aber kaum jemand. Im Englischen heißt das Phänomen heute auch Bikeshedding.
 
-Beispiel:  
-Du hast eine Woche Zeit für eine Präsentation. Obwohl du sie in wenigen Stunden fertigstellen könntest, nutzt du die gesamte Woche und fügst unnötige Details hinzu.
+### 4. Ausgaben steigen mit den Einnahmen
 
-Lösung:
+In einem späteren Buch, „The Law and the Profits“ von 1960, formulierte Parkinson ein weiteres Gesetz: Ausgaben steigen, bis sie die Einnahmen erreichen. Das gilt für Staaten ebenso wie für Haushalte. Mit mehr Gehalt wächst oft der Lebensstandard, nicht das Ersparte.
 
-- Setze künstliche Deadlines
-- Arbeite mit der Pomodoro-Technik (25-Minuten-Intervalle)
-- Priorisiere nach dem Pareto-Prinzip (80/20-Regel)
+## Im Unternehmen und im Marketing
 
-### **2. Das Gesetz des Bürokratiewachstums**
+| Gesetz | Beispiel |
+| --- | --- |
+| Arbeit dehnt sich aus | Eine Präsentation mit einer Woche Zeit wird an fünf Tagen gebaut, obwohl ein Tag gereicht hätte |
+| Verwaltung wächst | Für jedes neue Projekt entstehen neue Abstimmungsrunden und Berichte |
+| Trivialität | Das Team diskutiert eine Stunde über die Farbe eines Buttons und zehn Minuten über das Jahresbudget |
+| Ausgaben steigen | Ein höheres Marketingbudget wird ausgegeben, ohne dass geprüft wird, ob es mehr bringt |
 
-**„Eine Bürokratie wächst unabhängig vom Arbeitsvolumen.“**
+## Gegenmittel
 
-Beispiel:  
-Eine Behörde stellt mehr Mitarbeiter ein, obwohl das Arbeitsvolumen gleich bleibt. Jeder delegiert Aufgaben weiter, wodurch der Verwaltungsaufwand steigt.
+- **Klare Fristen und Zeitfenster,** gegen die Ausdehnung der Arbeit.
+- **Regelmäßig prüfen, ob Rollen, Berichte und Termine noch gebraucht werden,** gegen das Wachstum der Verwaltung.
+- **Agenden nach Bedeutung ordnen und Zeiten festlegen,** gegen Trivialität. Wichtige Themen kommen zuerst.
+- **Budgets nach Zielen und Ergebnissen vergeben,** nicht nach dem Vorjahr, gegen steigende Ausgaben.
 
-Lösung:
+## Satire, kein Naturgesetz
 
-- Automatisierung von Prozessen statt Neueinstellungen
-- Flache Hierarchien fördern
-- Delegieren, aber mit Verantwortung, um Overhead zu vermeiden
+Parkinson schrieb mit Witz und Übertreibung. Seine Gesetze sind keine wissenschaftlich belegten Regeln, sondern scharfe Beobachtungen. Sie treffen nicht immer zu, aber oft genug, um sie im Hinterkopf zu behalten.
 
-### **3. Das Gesetz der Kostensteigerung**
+## Was ich davon halte
 
-**„Die Ausgaben steigen immer genau in dem Maß, wie Einkommen oder Budget wachsen.“**
+Die Gesetze von Parkinson gefallen mir, weil sie mit Humor auf Probleme zeigen, die in fast jeder Organisation vorkommen. Besonders das Gesetz der Trivialität begegnet einem ständig, in Meetings, in Freigaberunden und in Diskussionen über Kleinigkeiten.
 
-Beispiel:  
-Du bekommst eine Gehaltserhöhung und plötzlich steigen auch deine Ausgaben für Luxusgüter, größere Wohnungen oder teurere Abos.
+Ich würde sie als Prüffragen nutzen: Brauchen wir diese Zeit wirklich? Brauchen wir diese Stelle, diesen Bericht, dieses Meeting? Diskutieren wir gerade das Wichtige oder nur das Einfache? Wie man Verschwendung in Abläufen systematisch findet, beschreibt der Artikel über die [7 Muda](/die-7-muda-wie-du-verschwendung-im-marketing-vermeidest/).
 
-Lösung:
+Weitere Artikel findest du im Handbuch-Kapitel [Arbeitsweisen und Produktivität](/thema/produktivitaet/).
 
-- Setze dir klare finanzielle Ziele
-- Wende die 50/30/20-Regel an (50 Prozent für Fixkosten, 30 Prozent für Wünsche, 20 Prozent für Ersparnisse)
-- Hinterfrage regelmäßig deine Ausgaben
-
-### **4. Das Gesetz der Datenvermehrung**
-
-**„Die Menge der gespeicherten Informationen wächst unabhängig von ihrer Relevanz.“**
-
-Beispiel:  
-Unternehmen speichern Unmengen von Daten, ohne sie tatsächlich zu nutzen.
-
-Lösung:
-
-- Fokussiere dich auf qualitativ hochwertige Daten
-- Führe regelmäßige Datenbereinigungen durch
-- Nutze KI-gestützte Analysetools, um relevante Informationen schneller zu finden
-
-### **5. Das Gesetz der Trivialität („Bike-Shed-Effekt“)**
-
-**„Menschen verbringen überproportional viel Zeit mit unwichtigen Entscheidungen.“**
-
-Beispiel:  
-Ein Team diskutiert stundenlang über die Farbe des neuen Firmenlogos, statt sich um strategische Entscheidungen zu kümmern.
-
-Lösung:
-
-- Nutze die Eisenhower-Matrix, um Wichtiges von Unwichtigem zu trennen
-- Setze klare Entscheidungsfristen
-- Halte Meetings kurz und zielgerichtet
-
-## **Wie du die Parkinsonschen Gesetze für dich nutzen kannst**
-
-1. Künstliche Deadlines setzen: Kürzere Fristen erzwingen schnellere Entscheidungen
-2. Priorisieren statt Perfektionismus: Konzentriere dich auf die 20 Prozent der Aufgaben, die 80 Prozent des Ergebnisses bringen
-3. Automatisieren und Delegieren: Nutze Technologie, um repetitive Aufgaben zu reduzieren
-4. Finanzielle Disziplin wahren: Steigende Einnahmen sollten nicht automatisch zu höheren Ausgaben führen
-5. Fokus auf das Wesentliche: Frage dich bei jeder Aufgabe: Bringt sie echten Mehrwert?
-
-## **Fazit: Produktiver Arbeiten mit den Parkinsonschen Gesetzen**
-
-Die Parkinsonschen Gesetze erklären, warum Arbeit oft ineffizient ist und wie du dem entgegenwirken kannst.
-
-- Reduziere unnötige Bürokratie
-- Arbeite mit künstlichen Deadlines
-- Fokussiere dich auf das Wesentliche
-
-Produktivität beginnt mit der richtigen Denkweise, wende diese Prinzipien an und optimiere deinen Alltag.
-
-Sieh dir auch diesen Beitrag von mir an: [Kopf schlägt Kapital. Die ganz andere Art, ein Unternehmen zu gründen](/kopf-schlagt-kapital-die-ganz-andere-art-ein-unternehmen-zu-grunden/)
+*Quellen: C. Northcote Parkinson, Parkinson's Law, The Economist, 1955; Wikipedia, [C. Northcote Parkinson](https://en.wikipedia.org/wiki/C._Northcote_Parkinson); C. Northcote Parkinson, Parkinson's Law, or the Pursuit of Progress, 1957; C. Northcote Parkinson, The Law and the Profits, 1960.*

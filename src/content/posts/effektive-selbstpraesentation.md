@@ -1,54 +1,71 @@
 ---
-title: "Effektive Selbstpräsentation"
+title: "Selbstpräsentation: Sich in 60 Sekunden gut vorstellen"
+seoTitle: "Selbstpräsentation: Sich in 60 Sekunden vorstellen"
 slug: "effektive-selbstpraesentation"
 date: 2023-12-27T16:18:43
-updated: 2023-12-27T16:19:54
-description: "Ob in einem Online-Meeting oder am Konferenztisch, eine gute Selbstpräsentation kann Türen öffnen und den Grundstein legen."
+updated: 2026-12-10T22:00:00
+description: "Wie du dich im Meeting, beim Netzwerken oder im Vorstellungsgespräch kurz und klar vorstellst: der Aufbau Gegenwart, Vergangenheit, Zukunft, Varianten für verschiedene Anlässe, ein Beispiel, typische Fehler und wie du online und vor Publikum wirkst."
 image: "/wp-content/uploads/2023/12/introduction-3195427_640.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg01.met.vgwort.de/na/6c1711ac41b04116973ef87a2b088208"
+tags:
+  - "Selbstpräsentation"
+  - "Kommunikation"
+  - "Personal Branding"
 wpId: 5967
 ---
 
-Ob in einem Online-Meeting oder am Konferenztisch, eine gute Selbstpräsentation kann Türen öffnen und den Grundstein für erfolgreiche Beziehungen legen. In diesem Artikel erfährst du, wie du dich mit Hilfe des von Andrea Wojnicki in der Harvard Business Review vorgestellten Rahmens, Gegenwart, Vergangenheit und Zukunft, selbstbewusst und wirkungsvoll präsentieren kannst.
+„Stell dich doch kurz vor.“ Der Satz fällt in Meetings, auf Veranstaltungen und in Vorstellungsgesprächen, und viele Menschen geraten dabei ins Stocken. Sie wissen nicht, wo sie anfangen sollen, erzählen zu viel oder zu wenig. Ein einfacher Aufbau hilft: Gegenwart, Vergangenheit, Zukunft.
 
-## Die Herausforderung der Selbstpräsentation
+## Der Aufbau
 
-Viele Menschen empfinden Selbstpräsentation als stressig und herausfordernd. Es ist oft schwierig zu entscheiden, welche Informationen relevant sind und wie man sich am besten präsentiert. Der Schlüssel liegt darin, einen Rahmen zu haben, der es ermöglicht, sich klar und prägnant zu präsentieren.
+![Selbstpräsentation in drei Teilen: Gegenwart (was ich jetzt mache), Vergangenheit (was mich dahin gebracht hat) und Zukunft (woran ich arbeite und was ich suche), insgesamt etwa 60 Sekunden.](/wp-content/uploads/2026/12/selbstpraesentation-aufbau.jpg)
 
-## Der dreiteilige Rahmen für die Selbstpräsentation
+1. **Gegenwart:** Was machst du jetzt? Rolle, Aufgabe, Schwerpunkt. Das ist der Teil, der die anderen am meisten interessiert.
+2. **Vergangenheit:** Was hat dich dahin gebracht? Ein oder zwei Stationen oder Erfahrungen, die erklären, warum du gut bist in dem, was du tust.
+3. **Zukunft:** Woran arbeitest du, was suchst du, warum bist du hier? Das ist der Anknüpfungspunkt für das Gespräch.
 
-1. **Gegenwart**: Beginne damit, wer Du jetzt bist und was Du gerade machst. Dies könnte Deine derzeitige Position, Dein Unternehmen oder Dein Hauptinteresse sein.
-2. **Vergangenheit**: Erzähle kurz von Deiner Vergangenheit und wie sie Dich zu dem gemacht hat, was Du heute bist. Dies könnte Deine bisherige Berufserfahrung, Deine Ausbildung oder wichtige Meilensteine beinhalten.
-3. **Zukunft**: Beschreibe Deine Ziele oder das, worauf Du hinarbeitest. Dies zeigt Deine Ambitionen und gibt eine Vorstellung davon, wohin Du gehen möchtest.
+Die Reihenfolge ist wichtig. Wer mit der Ausbildung vor zwanzig Jahren beginnt, hat die Aufmerksamkeit verloren, bevor er beim Heute ankommt.
 
-## Anpassung an den Kontext
+## Ein Beispiel
 
-Dieser Rahmen kann je nach Kontext angepasst werden. Bei einem formellen Geschäftstreffen könntest Du mehr Gewicht auf Deine beruflichen Erfolge legen, während Du bei einem informellen Netzwerktreffen vielleicht mehr über Deine persönlichen Interessen sprichst.
+„Ich leite das Marketing eines mittelständischen Maschinenbauers und kümmere mich vor allem um Leadgenerierung im B2B. Davor war ich einige Jahre in einer Agentur und habe dort gelernt, Kampagnen schnell zu testen. Gerade bauen wir unser E-Mail-Marketing neu auf, deshalb interessiert mich besonders, wie andere das organisieren.“
 
-## Fokus auf andere
+Das sind drei Sätze, etwa 20 Sekunden. Für eine längere Vorstellung lässt sich jeder Teil ausbauen.
 
-Wenn Du diesen Rahmen nutzt, kannst Du Dich auf das konzentrieren, was die anderen denken, anstatt Dir Gedanken darüber zu machen, was Du über Dich selbst sagen solltest. Dies fördert die Aufmerksamkeit und das aktive Zuhören, was für den Aufbau von Beziehungen unerlässlich ist.
+## Je nach Anlass
 
-## Schlussfolgerung
+| Anlass | Schwerpunkt | Länge |
+| --- | --- | --- |
+| Vorstellungsrunde im Meeting | Rolle und Bezug zum Thema | 15 bis 30 Sekunden |
+| Netzwerken | Gegenwart und was du suchst | 30 bis 60 Sekunden |
+| Vorstellungsgespräch | Vergangenheit mit Bezug zur Stelle | 1 bis 2 Minuten |
+| Vortrag | warum du zu diesem Thema sprichst | 30 Sekunden |
 
-Eine effektive Selbstpräsentation ist ein wesentlicher Bestandteil professioneller Kommunikation. Mit dem vorgeschlagenen Rahmen kannst Du Dich in verschiedenen Kontexten selbstbewusst und effektiv präsentieren.
+## Typische Fehler
 
-### Wichtige Punkte des Artikels:
+- **Den Lebenslauf aufsagen.** Stationen ohne roten Faden langweilen.
+- **Nur Titel nennen.** „Senior Manager“ sagt wenig. Besser: was du tust und für wen.
+- **Zu bescheiden oder zu laut.** Erfolge konkret nennen, aber ohne Superlative.
+- **Kein Anknüpfungspunkt.** Wer nicht sagt, was er sucht, bekommt selten passende Antworten.
+- **Fachjargon.** Die Vorstellung sollte auch jemand verstehen, der nicht aus der Branche kommt.
 
-1. **Selbstvorstellung als Herausforderung**: Viele Menschen empfinden die Selbstvorstellung als stressig und herausfordernd.
-2. **Praktischer Rahmen zur Selbstvorstellung**: Der Artikel schlägt vor, sich in drei Teilen vorzustellen, Gegenwart, Vergangenheit und Zukunft.
-3. **Anpassung an den Kontext**: Dieser Rahmen kann individuell und je nach Situation angepasst werden.
-4. **Fokus auf andere**: Durch die Verwendung dieses Rahmens kann man sich besser auf die Vorstellungen anderer konzentrieren.
+## Online und vor Publikum
 
-### Tabelle für eine schnelle Übersicht
+- **Videocall:** Kamera auf Augenhöhe, ruhiger Hintergrund, kurz bleiben, weil Unterbrechungen schwerer sind.
+- **Bühne:** langsam sprechen, Pausen lassen, mit dem Satz beginnen, der zum Thema führt.
+- **Profil:** Die Infozeile in LinkedIn oder auf der eigenen Website folgt demselben Aufbau. Mehr dazu im Artikel über [Personal Branding](/personal-branding-aufbauen/).
 
-| Aspekt | Beschreibung |
-| --- | --- |
-| **Gegenwart** | Wer Du jetzt bist und was Du machst. |
-| **Vergangenheit** | Deine berufliche Vergangenheit und wichtige Meilensteine. |
-| **Zukunft** | Deine Ziele und Ambitionen. |
-| **Anpassung** | Individualisierung des Rahmens je nach Kontext. |
-| **Fokus auf andere** | Konzentration auf die Vorstellungen anderer. |
+## Üben
 
-Weitere Infos erhälst du auf der Seite von [Harvard Business Review](https://hbr.org/2022/08/a-simple-way-to-introduce-yourself?ab=HP-hero-for-you-text-2). Lerne auch die [Vorteile von OKR](/vorteile-von-okr/) kennen.
+Laut sprechen, nicht nur im Kopf. Einmal aufnehmen und anhören. Die Vorstellung in zwei Längen vorbereiten, kurz und ausführlich. Und nicht auswendig lernen, sondern die drei Teile merken. Dann klingt es natürlich.
+
+## Was ich davon halte
+
+Eine gute Selbstpräsentation ist für mich weniger Werbung in eigener Sache als eine Einladung zum Gespräch. Der wichtigste Teil ist deshalb der dritte: Was suchst du, worüber willst du reden? Daran knüpfen andere an.
+
+Ich würde die Vorstellung nach jedem Anlass kurz prüfen: Haben die Leute nachgefragt? Wenn ja, war sie gut. Wie sich Botschaften insgesamt klar formulieren lassen, beschreibt der Artikel über das [CLEAR-Modell](/klare-kommunikation-das-clear-coaching-modell/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Arbeitsweisen und Produktivität](/thema/produktivitaet/).
+
+*Quellen: Chip Heath und Dan Heath, Made to Stick, Random House, 2007; Dale Carnegie, Wie man Freunde gewinnt, Scherz.*
