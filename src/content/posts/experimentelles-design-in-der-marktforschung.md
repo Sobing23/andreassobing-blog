@@ -1,128 +1,76 @@
 ---
-title: "Experimentelles Design in der Marktforschung"
+title: "Experimentelles Design in der Marktforschung: Ursache und Wirkung prüfen"
+seoTitle: "Experimentelles Design in der Marktforschung erklärt"
 slug: "experimentelles-design-in-der-marktforschung"
 date: 2024-09-04T11:30:11
-description: "Es gibt viele Methoden, um zu verstehen, wie Konsumenten auf Produkte reagieren wie das experimentelle Design in der Marktforschung."
+updated: 2026-12-10T20:00:00
+description: "Wie Experimente in der Marktforschung Ursache und Wirkung zeigen: Variablen, Zufallszuteilung und Kontrollgruppe, Labor-, Feld- und Quasi-Experimente, typische Versuchspläne, A/B-Tests als Experiment im Alltag, sechs Schritte zur Durchführung und die häufigsten Fehler."
 image: "/wp-content/uploads/2024/09/thailand-7300384_6401.jpg"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/4e597fdfaff542d6ab24fc20eceb150f"
+tags:
+  - "Marktforschung"
+  - "Experiment"
+  - "A/B-Test"
 wpId: 6521
 ---
 
-In der Marktforschung gibt es viele Methoden, um zu verstehen, wie Konsumenten auf Produkte und Dienstleistungen reagieren. Eine dieser Methoden ist das experimentelle Design in der Marktforschung. Aber was genau ist experimentelles Design, wie wird es eingesetzt und warum ist es so wichtig?
+Umfragen zeigen, was Menschen sagen. Beobachtungen zeigen, was sie tun. Nur ein Experiment zeigt, warum sich etwas verändert: Eine Sache wird gezielt verändert, alles andere bleibt gleich, und dann wird gemessen, was passiert. Deshalb ist das Experiment die einzige Methode der Marktforschung, die Ursache und Wirkung belegen kann.
 
-## Was ist experimentelles Design?
+Die Grundlagen der Versuchsplanung legte der Statistiker Ronald Fisher 1935 in seinem Buch „The Design of Experiments“.
 
-Ein experimentelles Design in der Marktforschung bedeutet, dass Forscher gezielt Experimente durchführen, um Ursache-Wirkungs-Beziehungen zwischen verschiedenen Variablen zu untersuchen. Ziel ist es, herauszufinden, wie sich die Veränderung einer Variablen auf eine andere auswirkt. Diese Methode hilft vor allem, hypothetische Zusammenhänge zu testen und konkrete Antworten auf Fragen zu finden, die für Unternehmen wichtig sind.
+## Die Bausteine
 
-### Beispiel
+- **Unabhängige Variable:** das, was verändert wird, etwa Preis, Slogan oder Verpackung.
+- **Abhängige Variable:** das, was gemessen wird, etwa Käufe, Klicks oder Kaufbereitschaft.
+- **Kontrollgruppe:** eine Gruppe ohne Veränderung, als Vergleich.
+- **Zufällige Zuteilung:** Wer in welche Gruppe kommt, entscheidet der Zufall. Nur so lassen sich andere Unterschiede zwischen den Gruppen ausschließen.
+- **Störgrößen:** alles, was das Ergebnis außer der unabhängigen Variablen beeinflussen könnte, etwa Wetter, Wochentag oder Wettbewerb.
 
-Ein Unternehmen möchte wissen, ob ein neuer Werbeslogan die Kaufbereitschaft der Kunden erhöht. Mit einem experimentellen Design könnte man zwei Gruppen von Kunden betrachten, eine, die den neuen Slogan sieht, und eine, die den alten Slogan sieht. Anschließend wird verglichen, welche Gruppe mehr Produkte kauft.
+## Drei Arten von Experimenten
 
-## Grundlagen des experimentellen Designs
+![Drei Arten von Experimenten in der Marktforschung: Laborexperiment mit hoher Kontrolle und geringer Übertragbarkeit, Feldexperiment unter realen Bedingungen mit mehr Störgrößen und Quasi-Experiment ohne zufällige Zuteilung, etwa beim Vergleich zweier Regionen.](/wp-content/uploads/2026/12/experiment-drei-arten.jpg)
 
-Ein gutes experimentelles Design besteht aus drei grundlegenden Komponenten:
+| Art | Beispiel | Stärke | Schwäche |
+| --- | --- | --- | --- |
+| Laborexperiment | Testpersonen sehen verschiedene Regalanordnungen | hohe Kontrolle | künstliche Situation |
+| Feldexperiment | zwei Preise in zufällig ausgewählten Filialen | reale Bedingungen | mehr Störgrößen |
+| Quasi-Experiment | neue Werbung in Region A, alte in Region B | oft die einzige Möglichkeit | Gruppen können sich auch sonst unterscheiden |
 
-1. Die unabhängige Variable (Ursache): Dies ist die Variable, die verändert wird, um ihre Wirkung zu beobachten. Im obigen Beispiel wäre dies der Werbeslogan.
-2. Die abhängige Variable (Wirkung): Dies ist das Ergebnis oder die Veränderung, die du messen möchtest. Im Beispiel wäre das die Anzahl der gekauften Produkte.
-3. Kontrolle: Du musst sicherstellen, dass alle anderen Variablen konstant bleiben, um zu gewährleisten, dass die beobachteten Veränderungen tatsächlich durch die unabhängige Variable verursacht wurden.
+## Typische Versuchspläne
 
-### Beispiel:
+**Nur Nachher-Messung mit Kontrollgruppe.** Zwei zufällig gebildete Gruppen, eine sieht die neue Anzeige, eine die alte. Gemessen wird danach. Einfach und für die meisten Fragen ausreichend.
 
-Wenn der Einfluss der Farbe der Verpackung auf die Kaufentscheidung getestet werden soll, wäre die unabhängige Variable die Farbe der Verpackung und die abhängige Variable die Anzahl der Kunden, die das Produkt kaufen. Alles andere, wie der Preis oder die Verkaufsstelle, bleibt unverändert.
+**Vorher-Nachher-Messung mit Kontrollgruppe.** Beide Gruppen werden vorher und nachher gemessen. So sieht man auch, ob sich die Gruppen schon vorher unterschieden.
 
-## Arten des experimentellen Designs
+**Mehrere Faktoren.** Preis und Verpackung werden gleichzeitig in mehreren Kombinationen getestet. Das zeigt auch, ob sich die Faktoren gegenseitig beeinflussen, braucht aber mehr Teilnehmer.
 
-Es gibt verschiedene Arten von Versuchsplänen, die je nach Forschungssituation eingesetzt werden können.
+## Das Experiment im Alltag: der A/B-Test
 
-### 1. Laborexperimente
+Ein [A/B-Test](/a-b-test-im-e-mail-marketing/) ist ein Feldexperiment. Besucher oder Empfänger werden zufällig auf zwei Varianten verteilt, und gemessen wird, welche mehr Klicks oder Käufe bringt. Digitale Kanäle machen Experimente so einfach wie nie. Wie Unternehmen das zur Gewohnheit machen, beschreibt der Artikel über die [Kultur des Experimentierens](/die-kultur-des-experimentierens/).
 
-Diese Experimente werden in einer kontrollierten Umgebung durchgeführt, in der der Forscher alle Variablen genau kontrollieren kann. Dies erleichtert es, den Einfluss der unabhängigen Variablen zu isolieren.
+## In sechs Schritten
 
-**Beispiel**: Ein Unternehmen könnte in einem Labor testen, wie Kunden auf verschiedene Produktplatzierungen in einem Regal reagieren, indem es ihnen verschiedene Regalanordnungen zeigt und ihre Entscheidungen beobachtet.
+1. **Hypothese formulieren:** „Ein Preis von 19 statt 24 Euro erhöht die Zahl der Käufe um mindestens 15 Prozent.“
+2. **Variablen festlegen:** Was wird verändert, was wird gemessen?
+3. **Gruppen bilden:** zufällig, groß genug, mit Kontrollgruppe.
+4. **Störgrößen kontrollieren:** gleicher Zeitraum, gleiche Bedingungen.
+5. **Durchführen und messen:** vorher festlegen, wie lange der Test läuft.
+6. **Auswerten:** Ist der Unterschied größer als die zufällige Schwankung? Dafür braucht es die [Standardabweichung](/varianz-und-standardabweichung-warum-diese-statistischen-kennzahlen-wichtig-sind/) und einen statistischen Test.
 
-### 2. Feldexperimente
+## Häufige Fehler
 
-Hier finden die Experimente in einer realen Umgebung statt. Das bedeutet, dass die Versuchspersonen nicht wissen, dass sie Teil eines Experiments sind und ihr Verhalten daher natürlicher ist.
+- **Zu kleine Gruppen.** Kleine Unterschiede lassen sich nur mit vielen Teilnehmern erkennen.
+- **Zu früh abbrechen.** Wer täglich nachschaut und beim ersten guten Ergebnis aufhört, findet oft Zufallstreffer.
+- **Mehrere Dinge gleichzeitig ändern.** Dann weiß man nicht, was gewirkt hat.
+- **Neuheitseffekt.** Etwas Neues wirkt anfangs oft besser, nur weil es neu ist.
 
-**Beispiel**: Ein Supermarkt könnte zwei verschiedene Preismodelle in zwei seiner Filialen testen, um zu sehen, wie sich unterschiedliche Preisstrategien auf die Verkaufszahlen auswirken.
+## Was ich davon halte
 
-### 3. Quasi-Experimente
+Experimente sind für mich die ehrlichste Methode der Marktforschung, weil sie Meinungen durch Ergebnisse ersetzen. Gerade im Marketing gibt es viele Diskussionen, die sich mit einem einfachen Test beantworten ließen.
 
-Im Gegensatz zu echten Experimenten, bei denen die Teilnehmer zufällig zugeteilt werden, gibt es bei Quasi-Experimenten keine zufällige Zuteilung. Sie werden häufig eingesetzt, wenn eine zufällige Zuweisung nicht möglich ist.
+Ich würde mit kleinen, gut geplanten Tests beginnen, bei denen viel Verkehr vorhanden ist, etwa Betreffzeilen oder Landingpages. Wichtig ist, die Hypothese vorher aufzuschreiben. Sonst findet man im Nachhinein immer eine Erklärung.
 
-**Beispiel**: Ein Unternehmen, das in einer Region eine neue Werbestrategie einführt, kann diese mit einer anderen Region vergleichen, in der die Werbung nicht verändert wurde. Dies ist ein Quasi-Experiment, da die Regionen nicht zufällig ausgewählt wurden.
+Weitere Artikel findest du im Handbuch-Kapitel [Marktforschung](/thema/marktforschung/).
 
-## Warum ist experimentelles Design in der Marktforschung wichtig?
-
-Experimentelles Design ist in der Marktforschung besonders wertvoll, weil es klare und belastbare Ergebnisse liefert. Es ermöglicht Unternehmen, fundierte Entscheidungen zu treffen, die auf echten Daten und nicht nur auf Annahmen oder Beobachtungen beruhen.
-
-### Vorteile des experimentellen Designs
-
-- Kausalität: Man kann genau bestimmen, ob eine Veränderung einer Variablen einen bestimmten Effekt hat.
-- Kontrolle: Man kann andere Faktoren konstant halten und so sicherstellen, dass nur die unabhängige Variable die gemessenen Effekte beeinflusst.
-- Praktische Anwendung: Die Ergebnisse können direkt in die Praxis umgesetzt werden, z.B. in der Produktentwicklung oder im Marketing.
-
-### Nachteile:
-
-- Hoher Aufwand: Insbesondere Laborexperimente sind oft teuer und zeitaufwändig.
-- Eingeschränkte Übertragbarkeit: Ergebnisse aus Laborexperimenten sind nicht immer auf die reale Welt übertragbar.
-
-## Schritte zur Durchführung eines Experiments in der Marktforschung
-
-Damit ein Experiment erfolgreich ist, muss es gut geplant und durchgeführt werden. Hier finden Sie eine Schritt-für-Schritt-Anleitung zur Erstellung eines experimentellen Designs:
-
-1. Formulierung der Hypothese
-
-Zu Beginn wird eine Hypothese formuliert, die beschreibt, was untersucht werden soll. Diese Hypothese sollte eine klare Beziehung zwischen der unabhängigen und der abhängigen Variable aufzeigen.
-
-**Beispiel**: „Wenn der Preis eines Produktes gesenkt wird, steigt die Kaufbereitschaft der Kunden“.
-
-2. Bestimme die unabhängige und die abhängige Variable.
-
-Bestimme, welche Variable manipuliert werden soll (unabhängige Variable) und welche Variable gemessen werden soll (abhängige Variable).
-
-**Beispiel**
-
-Unabhängige Variable: Produktpreis
-Abhängige Variable: Anzahl der Verkäufe
-
-3 Auswahl der Teilnehmer
-
-Die Teilnehmer sollten repräsentativ für die Zielgruppe des Unternehmens sein. Wenn möglich, sollten die Teilnehmer zufällig ausgewählt werden, um Verzerrungen zu vermeiden.
-
-4. Durchführung des Experiments
-
-Je nach Art des gewählten Experiments (Labor, Feld oder Quasi-Feld) wird das Experiment unter kontrollierten Bedingungen durchgeführt.
-
-5. Analyse der Ergebnisse
-
-Nach Abschluss des Experiments werden die Daten analysiert. Dabei können statistische Tests verwendet werden, um zu prüfen, ob die Unterschiede zwischen den Gruppen signifikant sind.
-
-## Formeln für die Analyse
-
-Eine einfache Methode zur Analyse von Experimenten ist der Mittelwertvergleich. Wenn du zum Beispiel zwei Gruppen hast (eine, die den alten Preis sieht, und eine, die den neuen Preis sieht), kannst du den durchschnittlichen Verkauf für jede Gruppe berechnen und vergleichen.
-
-![Formel für den Mittelwert: Summe der Verkäufe geteilt durch Anzahl der Beobachtungen](/wp-content/uploads/2024/09/Unbenannt3.png)
-
-### Beispiel:
-
-Wenn die alte Preisgruppe im Durchschnitt 50 Produkte verkauft und die neue Preisgruppe 70 Produkte verkauft, kann man die Differenz berechnen, um zu sehen, wie stark der Preis die Verkaufszahlen beeinflusst hat.
-
-## Beispiele für experimentelle Designs in der Marktforschung
-
-### Beispiel 1: Produktverpackung
-
-Ein Unternehmen möchte testen, ob eine neue Produktverpackung das Kaufverhalten beeinflusst. Es führt ein Laborexperiment durch, bei dem eine Gruppe von Konsumenten die alte Verpackung sieht und eine andere Gruppe die neue. Die Forscher messen, welche Gruppe mehr Produkte kauft.
-
-### Beispiel 2: Werbekampagnen
-
-Ein Unternehmen schaltet in zwei verschiedenen Städten unterschiedliche Werbekampagnen. Stadt A bekommt eine emotionale Kampagne, Stadt B eine informative. Nach einem Monat werden die Verkaufszahlen in beiden Städten verglichen, um herauszufinden, welche Kampagne erfolgreicher war.
-
-## Fazit: Experimentelles Design als wertvolles Instrument der Marktforschung
-
-Experimentelles Design bietet Unternehmen die Möglichkeit, wissenschaftlich fundiert herauszufinden, welche Maßnahmen tatsächlich wirken. Gerade in der Marktforschung ist es ein wertvolles Werkzeug, um Wirkungszusammenhänge zu verstehen und fundierte Entscheidungen zu treffen. Für Studierende der Betriebs- und Volkswirtschaftslehre ist das Verständnis des experimentellen Designs besonders wichtig, da es eine der grundlegenden Analyse- und Entscheidungsmethoden in Marketing und Wirtschaft darstellt.
-
-Ob es um die Einführung eines neuen Produkts, die Anpassung von Werbestrategien oder die Preisgestaltung geht, ein gut durchgeführtes Experiment liefert klare und robuste Daten, die direkt in die Praxis umgesetzt werden können.
-
-Du möchtest deine Versandzeit optimieren? Schau dir diesen Beitrag von mir an: [Optimierung der Versandzeit: Eine Case Study](/e-mail-marketing-auf-dem-naechsten-level-wie-ich-den-selligent-e-mail-marketing-award-gewonnen-habe/)
+*Quellen: Ronald A. Fisher, The Design of Experiments, Oliver and Boyd, 1935; Donald T. Campbell und Julian C. Stanley, Experimental and Quasi-Experimental Designs for Research, 1963; Ron Kohavi, Diane Tang und Ya Xu, Trustworthy Online Controlled Experiments, Cambridge University Press, 2020.*

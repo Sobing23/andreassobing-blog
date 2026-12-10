@@ -1,73 +1,80 @@
 ---
-title: "Varianz und Standardabweichung: Warum diese statistischen Kennzahlen wichtig sind"
+title: "Varianz und Standardabweichung einfach erklärt, mit Beispiel aus dem Marketing"
 seoTitle: "Varianz und Standardabweichung einfach erklärt"
 slug: "varianz-und-standardabweichung-warum-diese-statistischen-kennzahlen-wichtig-sind"
 date: 2023-08-31T15:21:49
-updated: 2026-10-10T12:00:00
-description: "In diesem Artikel konzentrieren wir uns auf zwei wichtige statistische Kennzahlen: Varianz und Standardabweichung."
+updated: 2026-12-10T20:00:00
+description: "Varianz und Standardabweichung Schritt für Schritt: was Streuung bedeutet, die Formeln, ein Rechenbeispiel mit zwei Onlineshops, der Unterschied zwischen Stichprobe und Grundgesamtheit, wofür du die Kennzahlen im Marketing brauchst und wer die Begriffe geprägt hat."
 image: "/wp-content/uploads/2023/08/digital-marketing-1433427_6401.jpg"
 category: "marketing"
 vgwort: "https://vg09.met.vgwort.de/na/978d7e1d06754416bebc2277f95096a7"
+tags:
+  - "Statistik"
+  - "Standardabweichung"
+  - "Varianz"
 wpId: 5272
 ---
 
-Statistik ist nicht nur für Mathematiker interessant. Im Marketing kann sie dir helfen, deine Strategien zu optimieren und bessere Entscheidungen zu treffen. In diesem Artikel konzentrieren wir uns auf zwei wichtige statistische Kennzahlen: Varianz und Standardabweichung.
+Zwei Onlineshops verkaufen im Schnitt 100 Artikel am Tag. Beim einen schwanken die Verkäufe kaum, beim anderen geht es zwischen 50 und 150 hin und her. Der Durchschnitt ist gleich, das Geschäft ist es nicht. Varianz und Standardabweichung messen genau diesen Unterschied: wie stark Werte um ihren Durchschnitt streuen.
 
-## Was sind Varianz und Standardabweichung?
+## Die Begriffe
 
-Varianz und Standardabweichung sind Maße für die Streuung einer Datenreihe. Sie geben an, wie weit die Datenpunkte vom Durchschnitt entfernt sind.
+**Varianz:** der Durchschnitt der quadrierten Abweichungen vom Mittelwert. Durch das Quadrieren zählen große Abweichungen stärker, und positive und negative Abweichungen heben sich nicht auf.
 
-### Ursprung und Entwicklung
+**Standardabweichung:** die Wurzel aus der Varianz. Sie hat dieselbe Einheit wie die Daten, also Artikel, Euro oder Klicks, und ist deshalb leichter zu deuten.
 
-Die Konzepte der Varianz und der Standardabweichung wurden im 18. Jahrhundert von dem berühmten Mathematiker [Francis Galton](https://en.wikipedia.org/wiki/Francis_Galton) entwickelt.
+Den Begriff Standardabweichung prägte der Statistiker Karl Pearson 1893, den Begriff Varianz Ronald Fisher 1918.
 
-## Varianz im Marketing
+## Die Formeln
 
-### Bedeutung der Varianz
+Für eine Stichprobe mit n Werten:
 
-Die Varianz kann dir Aufschluss darüber geben, wie konsistent deine Marketingkampagnen sind.
+**Varianz s² = Summe aller (Wert − Mittelwert)² ÷ (n − 1)**
 
-#### Beispiel aus der Praxis
+**Standardabweichung s = Wurzel aus s²**
 
-Angenommen, du führst eine Facebook-Werbekampagne durch. Eine hohe Varianz in den Klickzahlen könnte darauf hindeuten, dass die Kampagne an manchen Tagen viel besser funktioniert als an anderen.
+Geteilt wird durch n − 1 statt n, wenn die Werte eine Stichprobe aus einer größeren Gesamtheit sind. Das gleicht aus, dass eine Stichprobe die Streuung sonst etwas unterschätzt. Liegen alle Werte vor, etwa alle Verkäufe eines Monats, kann man durch n teilen. Bei kleinen Datenmengen macht das einen spürbaren Unterschied, bei großen kaum.
 
-## Standardabweichung im Marketing
+## Ein Rechenbeispiel
 
-### Warum ist die Standardabweichung wichtig?
+![Zwei Onlineshops mit durchschnittlich 100 Verkäufen am Tag: Shop A schwankt zwischen 80 und 120 und hat eine Standardabweichung von rund 16, Shop B schwankt zwischen 50 und 150 und hat eine Standardabweichung von rund 45.](/wp-content/uploads/2026/12/standardabweichung-zwei-shops.jpg)
 
-Die Standardabweichung ist praktisch, weil sie in der gleichen Einheit wie der Durchschnitt gemessen wird.
+Verkäufe an fünf Tagen:
 
-#### Beispiel aus der Praxis
+| Tag | Shop A | Abweichung² | Shop B | Abweichung² |
+| --- | --- | --- | --- | --- |
+| 1 | 100 | 0 | 60 | 1.600 |
+| 2 | 120 | 400 | 140 | 1.600 |
+| 3 | 80 | 400 | 100 | 0 |
+| 4 | 110 | 100 | 150 | 2.500 |
+| 5 | 90 | 100 | 50 | 2.500 |
+| **Summe** | 500 | 1.000 | 500 | 8.200 |
 
-Wenn du die durchschnittlichen Verkaufszahlen deines Online-Shops kennst, kann die Standardabweichung dir zeigen, wie stark die Verkäufe von Tag zu Tag variieren.
+Beide Mittelwerte liegen bei 100.
 
-## Formeln und Berechnungen
+- **Shop A:** Varianz 1.000 ÷ 4 = 250, Standardabweichung rund 16
+- **Shop B:** Varianz 8.200 ÷ 4 = 2.050, Standardabweichung rund 45
 
-![Formeln für Varianz und Standardabweichung mit Rechenbeispiel aus täglichen Verkaufszahlen](/wp-content/uploads/2023/08/Unbenannt.png)
+Shop B ist fast dreimal so unberechenbar. Für Lager, Personal und Planung ist das ein großer Unterschied.
 
-## Fazit: Varianz und Standardabweichung als Werkzeuge im Marketing
+## Wofür du das im Marketing brauchst
 
-Varianz und Standardabweichung sind nicht nur theoretische Konzepte. Sie können dir wertvolle Einblicke in die Leistung deiner Marketingkampagnen geben. Durch das Verständnis dieser statistischen Kennzahlen kannst du deine Marketingstrategien effektiver gestalten.
+- **Planung:** Wer die Streuung kennt, plant Lager und Personal mit Puffer statt nur mit dem Durchschnitt.
+- **Auffälligkeiten erkennen:** Ein Tag, der mehr als zwei Standardabweichungen vom Mittelwert entfernt liegt, verdient einen genaueren Blick.
+- **Tests bewerten:** Ob der Unterschied in einem [A/B-Test](/a-b-test-im-e-mail-marketing/) echt oder Zufall ist, hängt von der Streuung ab. Bei starker Streuung braucht man mehr Daten.
+- **Kampagnen vergleichen:** Zwei Kampagnen mit gleichem Durchschnitt können sehr unterschiedlich zuverlässig sein.
+- **Umfragen auswerten:** Eine niedrige Standardabweichung bei einer Bewertungsfrage zeigt, dass sich die Befragten einig sind.
 
-Was wäre wenn du deine Leistungen um den Faktor 10 erhöhen könntest? Was würde dies für dein Unternehmen bedeuten? Lerne jetzt die [Macht der 10X Regel](/die-macht-der-10x-regel/) kennen.
+## Eine Faustregel
 
-## Ergänzung Oktober 2026
+Bei Daten, die ungefähr normalverteilt sind, liegen etwa 68 Prozent der Werte innerhalb einer Standardabweichung um den Mittelwert und etwa 95 Prozent innerhalb von zwei. Viele Marketingdaten sind allerdings nicht normalverteilt, etwa Umsätze pro Kunde, bei denen wenige Kunden sehr viel kaufen. Dann ist die Regel nur ein grober Anhaltspunkt.
 
-Eine Korrektur zur Herkunft: Den Begriff Standardabweichung prägte Karl Pearson 1893 ([MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Pearson/)). Den Begriff Varianz verwendete Ronald Fisher erstmals 1918 ([EPFL Graph Search](https://graphsearch.epfl.ch/en/concept/816492)).
+## Was ich davon halte
 
-So nutzt du die Kennzahlen im Marketing-Alltag:
+Ich würde zu jedem Durchschnitt die Standardabweichung mitschauen. Ein Durchschnitt allein verschweigt, wie zuverlässig er ist, und viele Fehlentscheidungen entstehen, weil Schwankungen für Trends gehalten werden.
 
-1. Sammle eine Datenreihe, etwa die täglichen Klicks einer Kampagne über vier Wochen.
-2. Berechne Mittelwert und Standardabweichung, in Excel zum Beispiel mit den Funktionen MITTELWERT und STABW.S.
-3. Setze die Standardabweichung ins Verhältnis zum Mittelwert. Dieser Variationskoeffizient zeigt dir, wie stark Werte schwanken, auch wenn du Kampagnen mit unterschiedlichem Volumen vergleichst.
-4. Lege Warnschwellen fest. Werte, die mehr als zwei Standardabweichungen vom Mittelwert entfernt liegen, sind ein Anlass, genauer hinzusehen.
+In Tabellenprogrammen geht das schnell: In Excel und Google Sheets berechnet STABW.S die Standardabweichung einer Stichprobe. Für größere Auswertungen gibt es Statistikprogramme wie [SPSS](/einfuehrung-in-datenanalysetools-dein-leitfaden-zu-spss/).
 
-Ein Beispiel: Zwei Newsletter-Varianten erzielen im Schnitt ähnlich viele Klicks. Die eine schwankt aber stark von Versand zu Versand, die andere kaum. Für eine verlässliche Planung ist die stabilere Variante oft die bessere Wahl.
+Weitere Artikel findest du im Handbuch-Kapitel [Marktforschung](/thema/marktforschung/).
 
-Typische Fehler:
-
-- Einen einzelnen Ausreißer für einen Trend halten.
-- Die Formeln für Stichprobe und Grundgesamtheit verwechseln. Für Kampagnendaten passt meist die Stichprobenformel.
-- Die Standardabweichung bei sehr schiefen Verteilungen wie Warenkorbwerten allein deuten, ohne auf den Median zu schauen.
-
-Mehr dazu im Artikel [Daten analysieren und interpretieren](/analyse-und-interpretation-von-daten/).
+*Quellen: MacTutor History of Mathematics, [Karl Pearson](https://mathshistory.st-andrews.ac.uk/Biographies/Pearson/); Ronald A. Fisher, The Correlation between Relatives on the Supposition of Mendelian Inheritance, 1918; Ludwig Fahrmeir u. a., Statistik: Der Weg zur Datenanalyse, Springer.*

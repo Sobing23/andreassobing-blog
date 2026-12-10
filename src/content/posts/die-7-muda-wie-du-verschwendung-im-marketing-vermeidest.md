@@ -1,46 +1,68 @@
 ---
-title: "Die 7 Muda: Wie Du Verschwendung im Marketing vermeidest"
+title: "Die 7 Muda: Verschwendung im Marketing erkennen"
+seoTitle: "Die 7 Muda: Verschwendung im Marketing erkennen"
 slug: "die-7-muda-wie-du-verschwendung-im-marketing-vermeidest"
 date: 2023-07-10T15:02:59
-updated: 2023-07-10T15:05:22
-description: "Es geht um die sogenannten 7 Muda, sieben Arten von Verschwendung, die wir alle in unseren Prozessen vermeiden sollten."
+updated: 2026-12-10T20:00:00
+description: "Die sieben Arten der Verschwendung aus dem Toyota-Produktionssystem nach Taiichi Ohno, übertragen auf Marketing: Transport, Bestände, Bewegung, Warten, Überproduktion, Überbearbeitung und Fehler. Mit Beispielen, Muda, Muri und Mura, der achten Verschwendung und wie du anfängst."
 image: "/wp-content/uploads/2023/07/stones-2040340_6401.jpg"
 category: "arbeitsweisen"
 vgwort: "https://vg05.met.vgwort.de/na/b77879d301214b3c97aa6d53ab439f8f"
+tags:
+  - "Lean"
+  - "Muda"
+  - "Prozesse"
 wpId: 4911
 ---
 
-Heute möchte ich mit euch über ein Konzept sprechen, das aus der Welt des Lean Manufacturing stammt, aber auch in unserem Marketingalltag unglaublich nützlich sein kann. Es geht um die sogenannten 7 Muda, sieben Arten von Verschwendung, die wir alle in unseren Prozessen vermeiden sollten.
+Muda ist japanisch und bedeutet Verschwendung. Gemeint ist jede Tätigkeit, die Zeit oder Geld kostet, aber für den Kunden keinen Wert schafft. Taiichi Ohno, der das Toyota-Produktionssystem maßgeblich entwickelt hat, beschrieb sieben Arten solcher Verschwendung. Sie stammen aus der Fabrik, lassen sich aber gut auf Büroarbeit und Marketing übertragen.
 
-## Was ist Muda?
+## Die sieben Arten
 
-Muda ist ein japanisches Wort und bedeutet so viel wie "unnötige Aktivität". Im Zusammenhang mit [Lean Manufacturing](https://www.ptc.com/de/blogs/iiot/lean-manufacturing-what-it-is-and-why-it-matters) bezieht es sich auf sieben spezifische Arten von Verschwendung, die mit dem Akronym **TIMWOOD** bezeichnet werden:
+Im Englischen hilft das Kürzel TIMWOOD beim Merken.
 
-1. T für Transport: Jeder unnötige Transport von Materialien, Produkten oder Informationen ist Verschwendung. Im Marketing könnte das zum Beispiel bedeuten, dass Informationen mehrmals hin- und hergeschickt werden, anstatt sie direkt an den richtigen Ort zu bringen.
-2. I für Inventar: Übermäßige Lagerhaltung kann in Form von zu vielen Produkten auf Lager auftreten, aber auch in Form von "Informationslagerung". Haben wir zu viele ungenutzte Daten auf unseren Servern?
-3. M für Bewegung: Unnötige Bewegung kann physisch sein, zum Beispiel wenn Mitarbeiter in einem Büro ständig aufstehen und herumlaufen müssen, um ihre Arbeit zu erledigen. Sie können aber auch digital sein, zum Beispiel wenn wir ständig zwischen verschiedenen Programmen und Plattformen wechseln müssen.
-4. W wie Waiting: Wartezeiten sind immer Verschwendung. Im Marketing kann das zum Beispiel die Zeit sein, die wir darauf warten, dass ein Kunde uns Feedback gibt oder dass eine Grafik fertiggestellt wird.
-5. O wie Overproduction: Überproduktion bedeutet, dass wir mehr produzieren, als wir eigentlich brauchen. Im Marketing könnte das bedeuten, dass wir zu viel Content produzieren, der dann ungenutzt bleibt.
-6. O für Overengineering: Ein ungünstiger Herstellungsprozess kann bedeuten, dass wir zu komplizierte Lösungen für einfache Probleme finden. Im Marketing könnte das bedeuten, dass wir eine komplexe Kampagne für eine einfache Botschaft entwickeln.
-7. D für Defects: Ausschuss, Nacharbeit und Fehler sind offensichtliche Verschwendung. Im Marketing könnte das zum Beispiel eine fehlerhafte Kampagne sein, die korrigiert werden muss.
+![Die 7 Muda im Marketing: Transport (Dateien und Freigaben hin und her), Bestände (fertige Inhalte, die nie erscheinen), Bewegung (Suchen nach Dateien und Daten), Warten (auf Freigaben), Überproduktion (Inhalte ohne Nachfrage), Überbearbeitung (zehn Korrekturrunden) und Fehler (falsche Links, Nacharbeit).](/wp-content/uploads/2026/12/sieben-muda-marketing.jpg)
+
+| Verschwendung | in der Fabrik | im Marketing |
+| --- | --- | --- |
+| **T**ransport | Teile werden unnötig bewegt | Dateien gehen per Mail zwischen Agentur, Team und Freigabe hin und her |
+| **I**nventory, Bestände | volle Lager | fertige Texte und Grafiken, die nie veröffentlicht werden |
+| **M**otion, Bewegung | unnötige Handgriffe | Suchen nach der aktuellen Version, nach Logos, nach Zahlen |
+| **W**aiting, Warten | Maschinen stehen still | Kampagnen warten tagelang auf Freigaben |
+| **O**verproduction, Überproduktion | mehr produziert als bestellt | Inhalte, Berichte und Varianten, die niemand braucht |
+| **O**verprocessing, Überbearbeitung | mehr Aufwand als nötig | zehn Korrekturrunden, Berichte mit 40 Kennzahlen |
+| **D**efects, Fehler | Ausschuss, Nacharbeit | falsche Links, fehlerhafte Preise, Kampagnen, die neu aufgesetzt werden müssen |
 
 ## Muda, Muri und Mura
 
-Neben Muda gibt es zwei weitere Arten von Verschwendung im Lean Management: Muri und Mura. Muri bezieht sich auf die Überlastung von Systemen, während Mura das Ungleichgewicht in der Auslastung beschreibt. Beide können ebenfalls zu Verschwendung führen und sollten daher vermieden werden.
+Im Lean-Denken gehören drei Begriffe zusammen:
 
-## Wie kann Muda im Marketing vermieden werden?
+- **Muda:** Verschwendung, Tätigkeiten ohne Wert.
+- **Muri:** Überlastung von Menschen oder Systemen.
+- **Mura:** Ungleichmäßigkeit, etwa ein ruhiger Monat und dann drei Kampagnen gleichzeitig.
 
-Die gute Nachricht ist, dass es viele Möglichkeiten gibt, Muda im Marketing zu vermeiden. Hier einige Beispiele
+Oft entsteht Muda aus Mura und Muri. Wer alles in letzter Minute erledigt, macht mehr Fehler und wartet häufiger.
 
-- **Optimiere Deine Prozesse**: Versuche unnötige Schritte zu eliminieren und stelle sicher, dass alles so reibungslos und effizient wie möglich abläuft.
-- **Nutze Technologie**: Es gibt viele Tools und Plattformen, die dir helfen können, Verschwendung zu reduzieren. Zum Beispiel können Projektmanagement-Tools dazu beitragen, Wartezeiten zu verkürzen, während Datenanalyse-Tools dir helfen können, Überproduktion zu vermeiden, indem sie dir genau zeigen, welche Art von Inhalten bei deinem Publikum am besten ankommt.
-- **Kommuniziere effektiv**: Viele Arten von Muda können durch schlechte Kommunikation verursacht werden. Stelle sicher, dass alle in deinem Team immer auf dem gleichen Stand sind und dass Informationen effizient und effektiv ausgetauscht werden.
-- **Schulung und Training**: Stelle sicher, dass alle in deinem Team über die Fähigkeiten und Kenntnisse verfügen, die sie benötigen, um ihre Arbeit effizient zu erledigen. Dies kann bedeuten, dass regelmäßige Schulungen und Trainings angeboten werden.
+## Die achte Verschwendung
 
-## Schlussfolgerung
+Später kam eine achte Art hinzu: ungenutzte Fähigkeiten von Mitarbeitenden. Im Marketing etwa, wenn erfahrene Leute nur Vorlagen ausfüllen oder ihre Ideen in Abstimmungsrunden verschwinden.
 
-Die 7 Muda sind ein mächtiges Werkzeug, um Verschwendung im Marketing zu identifizieren und zu eliminieren. Wenn du diese sieben Arten von Verschwendung im Auge behältst und ständig nach Möglichkeiten suchst, sie zu reduzieren, kannst du dein Marketing effizienter, effektiver und erfolgreicher machen.
+## So fängst du an
 
-Vergiss nicht, dass es bei der Vermeidung von Muda nicht nur darum geht, Kosten zu sparen. Es geht auch darum, eine bessere Erfahrung für deine Kunden zu schaffen. Denn wenn du Verschwendung eliminierst, kannst du sicherstellen, dass alle deine Ressourcen darauf ausgerichtet sind, Wert zu schaffen, für dein Unternehmen und für deine Kunden.
+1. **Einen Ablauf auswählen,** etwa vom Briefing bis zur Veröffentlichung eines Newsletters.
+2. **Den Weg aufzeichnen:** Wer macht was, wie lange dauert es, wo wird gewartet?
+3. **Verschwendung markieren:** Welche Schritte schaffen keinen Wert für den Kunden?
+4. **Mit dem größten Problem anfangen,** meist sind das Wartezeiten.
+5. **Ändern, messen, wiederholen.** Das ist der Kern des [PDCA-Zyklus](/der-pdca-zyklus-ein-rundgang-durch-kontinuierliche-verbesserung/).
 
-Sieh dir auch meinen Beitrag zum Thema [Paradox of Choice](/das-paradox-of-choice-und-die-kunst-der-beschraenkung/) an und finde heraus, warum weniger mehr ist.
+Wie man sich den Ablauf vor Ort anschaut, beschreibt der Artikel über den [Gemba Walk](/der-gemba-walk-ein-tiefer-einblick-in-den-tatsaechlichen-arbeitsplatz/). Wie man Arbeit sichtbar macht, der Artikel über [Kanban](/kanban-optimiert-deinen-arbeitsfluss/).
+
+## Was ich davon halte
+
+Die sieben Muda sind für mich eine der nützlichsten Checklisten für Marketingteams, weil Verschwendung im Büro schwerer zu sehen ist als in der Fabrik. Ein halbes Lager fällt auf, ein Ordner mit unveröffentlichten Inhalten nicht.
+
+Ich würde zuerst bei Wartezeiten und Freigaben ansetzen. Wer den Ablauf einer Kampagne aufzeichnet, sieht oft, dass ein großer Teil der Durchlaufzeit Warten ist und nicht Arbeit. Wichtig ist, dass es um Abläufe geht, nicht um Menschen. Wer Muda nutzt, um Mitarbeitende zu bewerten, bekommt keine ehrlichen Antworten.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Agiles Arbeiten](/thema/agil/).
+
+*Quellen: Taiichi Ohno, Das Toyota-Produktionssystem, Campus; James P. Womack und Daniel T. Jones, Lean Thinking, Simon & Schuster; Jeffrey K. Liker, The Toyota Way, McGraw-Hill.*
