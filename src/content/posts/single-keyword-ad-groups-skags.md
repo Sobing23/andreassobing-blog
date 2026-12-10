@@ -1,74 +1,67 @@
 ---
-title: "Single Keyword Ad Groups (SKAGs)"
+title: "Single Keyword Ad Groups (SKAGs): Warum die Methode heute meist überholt ist"
+seoTitle: "SKAGs: Single Keyword Ad Groups heute noch sinnvoll?"
 slug: "single-keyword-ad-groups-skags"
 date: 2023-08-30T09:56:20
-description: "Wie kannst du sicherstellen, dass deine Kampagnen effizient wie möglich sind? Die Antwort könnte in Single Keyword Ad Groups (SKAGs) liegen."
+updated: 2026-12-10T18:00:00
+description: "Was Single Keyword Ad Groups in Google Ads sind, warum sie lange als Best Practice galten, warum Close Variants, Broad Match und Smart Bidding sie heute meist überflüssig machen, was stattdessen empfohlen wird und in welchen Fällen einzelne SKAGs noch Sinn ergeben."
 image: "/wp-content/uploads/2023/08/accountant-2302101_6401.png"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/7326f552c37a47f9bbdcccfbe2226215"
+tags:
+  - "Google Ads"
+  - "SEA"
+  - "SKAG"
 wpId: 5244
 ---
 
-Pay-per-Click (PPC) ist ein wesentlicher Bestandteil jeder modernen Marketingstrategie. Aber wie kannst du sicherstellen, dass deine Kampagnen so effizient wie möglich sind? Die Antwort könnte in Single Keyword Ad Groups (SKAGs) liegen. In diesem Artikel erfährst du, was SKAGs sind und wie sie deine PPC-Kampagnen revolutionieren können.
+Single Keyword Ad Groups, kurz SKAGs, sind Anzeigengruppen in Google Ads mit nur einem einzigen Keyword. Jede Gruppe bekommt eigene Anzeigen und oft eine eigene Zielseite. Über Jahre galt das als Best Practice für maximale Kontrolle. Inzwischen raten viele Fachleute davon ab, weil Google die Art, wie Keywords und Suchanfragen zusammengeführt werden, grundlegend verändert hat.
 
-## Was sind Single Keyword Ad Groups (SKAGs)?
+## Die Idee
 
-SKAGs sind AdWords-Kampagnen, bei denen jede Anzeigengruppe nur ein einziges Keyword enthält. Dies ermöglicht eine sehr spezifische Zielgruppenansprache und eine bessere Kontrolle über deine Anzeigen.
+Ein Shop für Laufschuhe legt nicht eine Gruppe „Laufschuhe“ mit 30 Keywords an, sondern eine eigene Gruppe für „laufschuhe marathon“, eine für „trailschuhe damen“ und so weiter. Die Vorteile, die man sich davon versprach:
 
-### Ursprung und Entwicklung
+- Anzeigentext und Suchanfrage passen genau zusammen.
+- Höhere Klickrate und besserer Qualitätsfaktor.
+- Gebote und Kosten lassen sich pro Keyword steuern.
+- Auswertungen sind einfach.
 
-Die Idee der SKAGs ist nicht neu und wurde von PPC-Experten als Reaktion auf die wachsende Komplexität von AdWords-Kampagnen entwickelt. Es gibt keinen einzelnen "Erfinder" der Methode, aber sie hat sich als effektive Strategie in der PPC-Welt etabliert.
+## Warum SKAGs heute meist überholt sind
 
-## Vorteile von SKAGs
+![Warum SKAGs an Bedeutung verloren haben: Close Variants lassen auch exakte Keywords bei ähnlichen Suchanfragen erscheinen, Smart Bidding braucht gebündelte Daten, Broad Match und KI-Kampagnen steuern über Signale statt über einzelne Keywords, und der Pflegeaufwand ist hoch.](/wp-content/uploads/2026/12/skags-ueberholt.jpg)
 
-### Höhere Relevanz, höhere Klickrate
+**Close Variants.** Google hat die Keyword-Optionen schrittweise geöffnet. Seit 2018 können auch Keywords mit der Option „Genau passend“ bei Suchanfragen erscheinen, die dieselbe Bedeutung haben. Die Annahme „ein Keyword, eine Suchanfrage“ stimmt deshalb nicht mehr.
 
-Da jede Anzeigengruppe nur ein Keyword enthält, können die Anzeigen und Zielseiten speziell für dieses Keyword optimiert werden. Das erhöht die Relevanz und damit die Klickrate (CTR).
+**Smart Bidding braucht Daten.** Automatische Gebotsstrategien lernen aus Conversions. Viele kleine Gruppen mit wenigen Daten erschweren das.
 
-#### Beispiel aus der Praxis
+**Broad Match und KI-Kampagnen.** Google empfiehlt inzwischen weitgehend passende Keywords in Verbindung mit Smart Bidding sowie Kampagnentypen wie Performance Max, die über Signale statt über einzelne Keywords steuern.
 
-Angenommen, du verkaufst Laufschuhe. Anstatt eine Anzeigengruppe für "Sportschuhe" zu haben, könntest du eine SKAG für das Keyword "Laufschuhe für Marathon" erstellen. Die Anzeige und die Zielseite könnten dann speziell auf Marathonläufer ausgerichtet werden.
+**Pflegeaufwand.** Hunderte Anzeigengruppen mit eigenen Anzeigen kosten viel Zeit.
 
-### Verbesserte Qualitätsbewertung
+## Was stattdessen
 
-Eine höhere Relevanz und Klickrate führen oft zu einer besseren Qualitätsbewertung in Google Ads, was wiederum die Kosten pro Klick (CPC) senken kann.
+- **Themen statt Keywords.** Anzeigengruppen nach Thema oder Suchabsicht bilden, in der Praxis oft Single Theme Ad Groups genannt.
+- **Konsolidieren.** Weniger, größere Kampagnen und Gruppen, damit die Gebotsstrategie genug Daten bekommt.
+- **Trennen, wo es wichtig ist.** Markenbegriffe von allgemeinen Begriffen trennen, Produkte mit ähnlichen Preisen und Margen bündeln.
+- **Über Daten steuern.** Saubere Conversion-Messung, Werte für unterschiedliche Conversions, ausschließende Keywords.
 
-### Einfachere Analyse und Optimierung
+## Wann einzelne SKAGs noch sinnvoll sind
 
-Mit SKAGs ist es einfacher, die Leistung jedes Keywords zu analysieren und entsprechende Anpassungen vorzunehmen.
+- für sehr wichtige Keywords mit viel Volumen, bei denen jede Formulierung zählt
+- für Markenbegriffe
+- für Tests einzelner Botschaften
+- bei Konten mit manuellen Geboten
 
-## Wie erstelle ich eine SKAG?
+## Ein Maß für den Erfolg
 
-### Schritt 1: Keyword-Recherche
+Ob SKAG oder Themengruppe: Entscheidend ist, was die Anzeigen einbringen. Der Return on Ad Spend teilt den Umsatz durch die Werbekosten. 500 Euro Umsatz bei 100 Euro Kosten ergeben einen ROAS von 5. Mehr zu den Kennzahlen steht im Artikel über [ROAS, CPA und TKP](/roas-cpa-tkp-werbekennzahlen/).
 
-Identifiziere ein hochwertiges Keyword, das für dein Geschäft relevant ist.
+## Was ich davon halte
 
-### Schritt 2: Erstellen der Anzeigengruppe
+SKAGs waren eine kluge Antwort auf das Google Ads von vor zehn Jahren. Heute würde ich ein neues Konto nicht mehr so aufbauen. Die Kontrolle, die SKAGs versprechen, gibt es in dieser Form nicht mehr, und der Aufwand steht selten im Verhältnis zum Nutzen.
 
-Erstelle eine neue Anzeigengruppe in deinem Google Ads-Konto und füge das ausgewählte Keyword hinzu.
+Wer ein altes Konto mit vielen SKAGs hat, sollte es nicht über Nacht umbauen, sondern schrittweise zusammenlegen und dabei die Ergebnisse vergleichen. Einen Einstieg in die Suchmaschinenwerbung gibt der Artikel über [Google Ads](/einfuehrung-in-die-suchmaschinenwerbung-google-ads/).
 
-### Schritt 3: Anzeigentext und Zielseite
+Weitere Artikel findest du im Handbuch-Kapitel [Content, SEO und Social Media](/thema/content/).
 
-Entwickle einen spezifischen Anzeigentext und eine Zielseite, die genau auf das Keyword abgestimmt sind.
-
-### Schritt 4: Überwachung und Anpassung
-
-Überwache die Leistung der SKAG und nimm bei Bedarf Anpassungen vor.
-
-## Formel für den Erfolg
-
-Die Effektivität einer SKAG kann durch die Formel für die Berechnung der [Return on Ad Spend (ROAS)](/roas-cpa-tkp-werbekennzahlen/) bewertet werden:
-
-ROAS=Umsatz aus der Anzeige / Kosten der Anzeige​
-
-#### Beispiel aus der Praxis
-
-Angenommen, du hast 100 Euro für eine SKAG ausgegeben und dadurch einen Umsatz von 500 Euro erzielt. Der ROAS wäre dann:
-
-ROAS=500/100=5
-
-Das bedeutet, dass du für jeden ausgegebenen Euro 5 Euro zurückbekommst.
-
-## Fazit: SKAGs als effektives Werkzeug im PPC-Marketing
-
-SKAGs bieten eine strukturierte und effiziente Möglichkeit, deine PPC-Kampagnen zu verwalten. Durch die Fokussierung auf einzelne Keywords kannst du die Relevanz, die Klickrate und letztlich den ROAS deiner Anzeigen verbessern.
+*Quellen: Search Engine Land, [Are SKAGs dead after Google's latest match type changes?](https://searchengineland.com/are-skags-dead-after-googles-latest-match-type-changes-320681); Search Engine Land, [How to consolidate legacy SKAGs](https://searchengineland.com/consolidate-legacy-skags-464518); Google Ads Hilfe, [The ABCs of Account Structure](https://support.google.com/google-ads/answer/14752782).*

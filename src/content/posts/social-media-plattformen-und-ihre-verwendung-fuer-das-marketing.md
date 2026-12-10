@@ -1,115 +1,72 @@
 ---
-title: "Social Media Plattformen und ihre Verwendung für das Marketing"
-seoTitle: "Social-Media-Plattformen im Marketing nutzen"
+title: "Social-Media-Plattformen im Marketing: Welche passt zu wem?"
+seoTitle: "Social-Media-Plattformen im Marketing: Welche passt?"
 slug: "social-media-plattformen-und-ihre-verwendung-fuer-das-marketing"
 date: 2024-08-19T11:00:45
-updated: 2026-10-10T12:00:00
-description: "Social Media Plattformen spielen eine zentrale Rolle. Social Media Plattformen und ihre Verwendung für das Marketing"
+updated: 2026-12-10T18:00:00
+description: "Die wichtigsten Social-Media-Plattformen für das Marketing im Vergleich: Instagram, Facebook, TikTok, YouTube, LinkedIn, Pinterest, Snapchat und X. Mit aktuellen Reichweiten aus der ARD/ZDF-Medienstudie 2026, typischen Inhalten, Stärken und einer Anleitung, wie du die richtige Plattform auswählst."
 image: "/wp-content/uploads/2024/08/social-media-3846597_6401.png"
 category: "marketing"
 vgwort: "https://vg08.met.vgwort.de/na/642a7fc7a4e845d6bcf537817f66732a"
+tags:
+  - "Social Media"
+  - "Social Media Marketing"
+  - "Plattformen"
 wpId: 6491
 ---
 
-In der heutigen digitalen Welt spielen Social Media Plattformen eine zentrale Rolle im Leben vieler Menschen. Sie sind nicht nur Orte, an denen wir mit Freunden und Familie in Kontakt bleiben, sondern auch mächtige Werkzeuge für Unternehmen, um ihre Produkte und Dienstleistungen zu vermarkten. Social Media Plattformen und ihre Verwendung für das Marketing
+Nicht jede Plattform passt zu jedem Unternehmen. Instagram lebt von Bildern und kurzen Videos, LinkedIn von Fachwissen, YouTube von ausführlichen Videos. Wer überall ein bisschen präsent ist, ist meist nirgends richtig sichtbar. Dieser Artikel vergleicht die wichtigsten Plattformen und zeigt, wie du auswählst.
 
-### Warum ist Social Media Marketing wichtig?
+## Wie viele Menschen erreichst du?
 
-Social Media Marketing bedeutet, dass Unternehmen soziale Netzwerke wie Facebook, Instagram, Twitter und LinkedIn nutzen, um mit ihren Zielgruppen zu kommunizieren und ihre Produkte oder Dienstleistungen zu bewerben. Der große Vorteil von Social Media ist, dass Unternehmen ihre Zielgruppen direkt und persönlich ansprechen können. Zudem bieten diese Plattformen eine kostengünstige Möglichkeit, eine große Anzahl von Menschen zu erreichen.
+Die ARD/ZDF-Medienstudie 2026 hat Menschen ab 14 Jahren in Deutschland befragt. Wöchentlich genutzt werden:
 
-Für BWL- und VWL-Studierende ist es besonders interessant zu sehen, wie Social Media Marketing in die Gesamtstrategie eines Unternehmens eingebunden wird. Es zeigt, wie Unternehmen ihre Ressourcen effizient nutzen, um ihre Ziele zu erreichen.
+| Plattform | Nutzung mindestens einmal pro Woche |
+| --- | --- |
+| YouTube | 71 % (als Videoplattform erhoben) |
+| Instagram | 40 % |
+| Facebook | 28 % |
+| TikTok | 18 % |
+| Snapchat | 13 % |
+| Pinterest | 11 % |
+| LinkedIn | 8 % |
 
-### Die wichtigsten Social Media Plattformen und ihre Nutzung im Marketing
+Die Unterschiede nach Alter sind groß: Von den 14- bis 29-Jährigen nutzen 91 Prozent mindestens wöchentlich soziale Medien, von den über 70-Jährigen 22 Prozent.
 
-Es gibt viele verschiedene Social Media Plattformen, aber nicht jede Plattform eignet sich für jede Art von Marketing. Hier sind die wichtigsten Plattformen und wie sie am besten genutzt werden können:
+## Die Plattformen im Überblick
 
-#### 1. **Facebook**: Die Allrounder-Plattform
+![Social-Media-Plattformen im Vergleich: Instagram für Bilder und kurze Videos, TikTok für Unterhaltung und Trends, YouTube für Anleitungen und ausführliche Videos, LinkedIn für B2B und Fachwissen, Facebook für Gruppen und lokale Reichweite, Pinterest für Inspiration und Planung.](/wp-content/uploads/2026/12/social-media-plattformen.jpg)
 
-**Überblick:**
-Facebook ist eine der ältesten und größten Social Media Plattformen weltweit. Es bietet Unternehmen zahlreiche Möglichkeiten, mit ihren Kunden in Kontakt zu treten und Werbung zu schalten.
+**Instagram.** Die meistgenutzte Plattform im engeren Sinn. Fotos, Reels und Stories. Gut für Marken mit sichtbaren Produkten: Mode, Essen, Reisen, Einrichtung. Zusammenarbeit mit Influencern ist hier besonders verbreitet. Wie du Partner auswählst und Werbung richtig kennzeichnest, steht im Artikel zum [Influencer Marketing](/influencer-marketing-grundlagen-auswahl-recht/).
 
-**Marketing-Vorteile:**
+**Facebook.** Verliert an Reichweite, bleibt aber für ältere Zielgruppen, lokale Gruppen und Werbung wichtig. Facebook und Instagram teilen sich die Werbeplattform von Meta.
 
-- **Breites Publikum:** Facebook hat eine sehr vielfältige Nutzerbasis, die alle Altersgruppen umfasst.
-- **Gezielte Werbung:** Unternehmen können ihre Werbeanzeigen gezielt an bestimmte demografische Gruppen ausrichten, z. B. nach Alter, Geschlecht oder Interessen.
-- **Interaktive Inhalte:** Unternehmen können verschiedene Arten von Inhalten wie Texte, Bilder, Videos und Umfragen teilen, um das Engagement ihrer Zielgruppe zu steigern.
+**TikTok.** Kurze Videos, ausgespielt nach Interesse statt nach Freundeskreis. Auch Konten ohne Follower können große Reichweite bekommen. Gefragt sind Unterhaltung und Authentizität, nicht polierte Werbung.
 
-**Beispiel:**
-Ein kleines Modegeschäft könnte Facebook nutzen, um seine neuesten Kollektionen zu präsentieren. Durch gezielte Werbung könnten sie potenzielle Kunden in ihrer Region ansprechen und sie zu einem Besuch im Laden oder auf der Website motivieren.
+**YouTube.** Die Suchmaschine für Videos. Gut für Anleitungen, Erklärungen und Tests, die lange gefunden werden. Mit Shorts gibt es auch ein Kurzvideoformat.
 
-#### 2. **Instagram**: Die visuelle Plattform
+**LinkedIn.** Das Netzwerk für Beruf und B2B. Geringe Gesamtreichweite, aber eine klar berufliche Zielgruppe. Für Selbstständige und Fachleute lohnt sich vor allem das persönliche Profil. Mehr dazu im Artikel über [Personal Branding](/personal-branding-aufbauen/).
 
-**Überblick:**
-Instagram ist eine Plattform, die sich auf das Teilen von Fotos und Videos spezialisiert hat. Sie ist besonders bei jüngeren Nutzern beliebt.
+**Pinterest.** Eine visuelle Suchmaschine für Ideen und Planung: Rezepte, Einrichtung, Hochzeiten, Basteln. Pins werden oft lange nach dem Veröffentlichen gefunden.
 
-**Marketing-Vorteile:**
+**Snapchat.** Vor allem bei Jüngeren, stark auf private Kommunikation ausgerichtet. Für die meisten Unternehmen eher Werbekanal als Ort für eigene Inhalte.
 
-- **Visuelles Storytelling:** Unternehmen können ihre Markenbotschaft durch ansprechende Bilder und Videos vermitteln.
-- **Hashtags:** Durch die Nutzung von Hashtags können Unternehmen ihre Reichweite erhöhen und von Nutzern gefunden werden, die sich für bestimmte Themen interessieren.
-- **Influencer Marketing:** Unternehmen können mit Influencern zusammenarbeiten, die ihre Produkte oder Dienstleistungen bewerben. Wie du Partner auswählst und Werbung richtig kennzeichnest, steht im Artikel zum [Influencer Marketing](/influencer-marketing-grundlagen-auswahl-recht/).
+**X.** Twitter heißt seit Juli 2023 X. Die Plattform ist weiterhin für Nachrichten, Politik und Echtzeit-Themen relevant, hat aber nach der Übernahme durch Elon Musk viele Werbekunden und Nutzer an Alternativen wie Threads von Meta oder Bluesky verloren. Ob sich X lohnt, hängt stark davon ab, ob die eigene Zielgruppe dort noch aktiv ist.
 
-**Beispiel:**
-Ein Restaurant könnte Instagram nutzen, um appetitliche Fotos von Gerichten zu posten. Durch die Zusammenarbeit mit lokalen Food-Influencern könnten sie neue Kunden gewinnen und ihre Marke bekannter machen.
+## Die richtige Plattform auswählen
 
-#### 3. **Twitter**: Die Plattform für kurze Nachrichten
+1. **Zielgruppe:** Wo ist sie wirklich unterwegs? Alter und Beruf geben erste Hinweise, Befragungen der eigenen Kunden die besten.
+2. **Ziel:** Bekanntheit, Anfragen, Verkäufe oder Kundenservice?
+3. **Inhalte:** Was kannst du regelmäßig liefern? Wer keine Videos produzieren kann, wird auf TikTok schwer Fuß fassen.
+4. **Ressourcen:** Lieber eine Plattform gut als drei halb.
+5. **Testen und messen:** Nach drei Monaten prüfen, ob die Plattform zum Ziel beiträgt.
 
-**Überblick:**
-Twitter ist bekannt für seine kurzen, prägnanten Nachrichten. Unternehmen nutzen Twitter oft, um schnell mit ihrer Zielgruppe zu kommunizieren und auf aktuelle Ereignisse zu reagieren.
+## Was ich davon halte
 
-**Marketing-Vorteile:**
+Ein verbreiteter Fehler ist der Versuch, auf allen Plattformen gleichzeitig präsent zu sein. Ich würde mit einer, höchstens zwei Plattformen anfangen, die zur Zielgruppe passen, und dort regelmäßig veröffentlichen.
 
-- **Echtzeit-Kommunikation:** Unternehmen können in Echtzeit auf Trends und Nachrichten reagieren, was besonders bei PR-Krisen hilfreich ist.
-- **Hashtags und Trends:** Durch die Teilnahme an beliebten Hashtags und Trends können Unternehmen ihre Sichtbarkeit erhöhen.
-- **Kundensupport:** Viele Unternehmen nutzen Twitter als Plattform für den Kundenservice, da sie direkt auf Fragen und Beschwerden antworten können.
+Außerdem würde ich nicht alles auf gemietetem Land bauen. Reichweite auf Plattformen hängt von Algorithmen ab, die sich jederzeit ändern können. Eine eigene [E-Mail-Liste](/thema/e-mail-marketing/) und eine eigene Website bleiben. Einen Einstieg gibt der Artikel über den [richtigen Start ins Social Media](/der-richtige-start-ins-social-media/).
 
-**Beispiel:**
-Ein Technologieunternehmen könnte Twitter nutzen, um Updates zu neuen Produkten zu teilen und auf Fragen von Kunden zu antworten. Durch die Verwendung von Hashtags wie #TechNews könnten sie ihre Reichweite erhöhen.
+Weitere Artikel findest du im Handbuch-Kapitel [Content, SEO und Social Media](/thema/content/).
 
-#### 4. **LinkedIn**: Die professionelle Plattform
-
-**Überblick:**
-LinkedIn ist das führende soziale Netzwerk für berufliche Kontakte und wird von Unternehmen genutzt, um sich zu vernetzen, Stellenangebote zu posten und ihre Marke zu stärken.
-
-**Marketing-Vorteile:**
-
-- **B2B-Marketing:** LinkedIn eignet sich besonders gut für Unternehmen, die ihre Dienstleistungen an andere Unternehmen verkaufen (Business-to-Business).
-- **Fachliche Inhalte:** Unternehmen können Artikel und Whitepapers teilen, um ihre Expertise in ihrer Branche zu demonstrieren.
-- **Personal Branding:** Führungskräfte können LinkedIn nutzen, um sich als Experten in ihrem Bereich zu positionieren.
-
-**Beispiel:**
-Eine Beratungsfirma könnte LinkedIn nutzen, um Artikel über aktuelle Trends in der Wirtschaft zu veröffentlichen. Dadurch können sie sich als Experten in ihrem Bereich positionieren und potenzielle Geschäftspartner anziehen.
-
-#### 5. **YouTube**: Die Videoplattform
-
-**Überblick:**
-YouTube ist die größte Plattform für Video-Content und eignet sich hervorragend für Unternehmen, die komplexe Informationen oder Tutorials in Videoform anbieten möchten.
-
-**Marketing-Vorteile:**
-
-- **Visuelle Inhalte:** Videos sind eine effektive Möglichkeit, komplizierte Themen einfach zu erklären oder Produkte in Aktion zu zeigen.
-- **Suchmaschinenoptimierung (SEO):** YouTube gehört zu Google, daher können gut optimierte Videos dazu beitragen, dass ein Unternehmen in den Suchmaschinenergebnissen besser platziert wird.
-- **Werbung:** Unternehmen können auf YouTube auch Videoanzeigen schalten, die vor oder während anderer Videos abgespielt werden.
-
-**Beispiel:**
-Ein Unternehmen, das Fitnessgeräte verkauft, könnte YouTube nutzen, um Trainingsvideos zu posten, die zeigen, wie die Geräte verwendet werden. Dadurch können sie potenzielle Kunden erreichen, die nach Fitness-Tipps suchen.
-
-### Tipps für erfolgreiches Social Media Marketing
-
-Um Social Media Marketing erfolgreich zu betreiben, gibt es einige wichtige Punkte, die Unternehmen beachten sollten:
-
-1. **Kenne deine Zielgruppe:** Es ist wichtig zu wissen, wer deine Zielgruppe ist und auf welchen Plattformen sie aktiv ist. Dies hilft dir, deine Botschaften gezielt zu platzieren.
-2. **Konsistenz ist der Schlüssel:** Regelmäßige Beiträge sind wichtig, um im Gedächtnis deiner Zielgruppe zu bleiben. Entwickle einen Content-Plan, um sicherzustellen, dass du regelmäßig interessante Inhalte postest.
-3. **Interagiere mit deiner Community:** Social Media ist keine Einbahnstraße. Es ist wichtig, auf Kommentare und Nachrichten zu reagieren, um eine Beziehung zu deiner Zielgruppe aufzubauen.
-4. **Analysiere und optimiere:** Nutze die Analyse-Tools der Plattformen, um zu sehen, welche Inhalte gut funktionieren und welche nicht. Passe deine Strategie entsprechend an, um kontinuierlich bessere Ergebnisse zu erzielen.
-
-### Zusammenfassung: Die Rolle von Social Media im modernen Marketing
-
-Social Media Plattformen sind heute unverzichtbare Werkzeuge im Marketingmix von Unternehmen. Sie bieten die Möglichkeit, direkt mit der Zielgruppe in Kontakt zu treten, Markenbekanntheit aufzubauen und den Umsatz zu steigern. Für Studierende der BWL und VWL ist es essenziell, die verschiedenen Plattformen und ihre spezifischen Stärken zu verstehen, um sie effektiv in der Praxis einsetzen zu können.
-
-Durch den gezielten Einsatz von Facebook, Instagram, Twitter, LinkedIn und YouTube können Unternehmen nicht nur ihre Produkte und Dienstleistungen bewerben, sondern auch wertvolle Einblicke in das Verhalten und die Vorlieben ihrer Kunden gewinnen. Diese Informationen sind von unschätzbarem Wert, um langfristig erfolgreich im Markt zu agieren.
-
-Sieh dir auch diesen Beitrag von mir an: [Steve Jobs und das Prinzip der Konzentration: Weniger ist mehr](/steve-jobs-ein-visionaer-und-sein-reality-distortion-field/)
-
-## Aktualisierung Oktober 2026
-
-Twitter heißt seit Juli 2023 X, das Vogel-Logo wurde durch ein X ersetzt. Der Abschnitt zu Twitter beschreibt damit heute die Plattform X. Prüfe vor dem Einsatz, ob deine Zielgruppe dort weiterhin aktiv ist. [Quelle: CNBC](https://www.cnbc.com/2023/07/24/elon-musk-rebrands-twitter-to-x-replaces-iconic-bird-logo.html)
+*Quellen: ARD/ZDF-Medienstudie 2026, zusammengefasst von [onlinemarketing.de](https://onlinemarketing.de/cases/ard-zdf-medienstudie-2026-mediennutzung-deutschland); CNBC, [Elon Musk rebrands Twitter to X](https://www.cnbc.com/2023/07/24/elon-musk-rebrands-twitter-to-x-replaces-iconic-bird-logo.html), 2023.*

@@ -1,31 +1,67 @@
 ---
-title: "Die perfekte Produktgeschichte schreiben"
+title: "Die Produktgeschichte: Sieben Fragen nach Jeff Gothelf"
+seoTitle: "Produktgeschichte schreiben: 7 Fragen nach Jeff Gothelf"
 slug: "die-perfekte-produktgeschichte-schreiben"
 date: 2023-06-16T15:12:39
-updated: 2023-06-16T15:40:00
-description: "Wie schreibt man die perfekte Produktgeschichte? Diese Frage beschäftigt viele von uns, und Jeff Gothelfs Artikel bietet wertvolle Einblicke."
+updated: 2026-12-10T18:00:00
+description: "Wie du mit sieben Fragen von Jeff Gothelf eine Produktgeschichte schreibst, die Strategie, Problem, Erfolg, Zielgruppe, Lösung, Lernplan und frühen Nutzen verbindet. Mit einem durchgespielten Beispiel, typischen Fehlern und dem Unterschied zur Markengeschichte."
 image: "/wp-content/uploads/2023/06/garbage-3259455_6401.jpg"
 category: "marketing"
 vgwort: "https://vg05.met.vgwort.de/na/80169975e6094154a44775f1196c10cc"
+tags:
+  - "Produktmanagement"
+  - "Storytelling"
+  - "Strategie"
 wpId: 4737
 ---
 
-Wie schreibt man die perfekte Produktgeschichte? Diese Frage beschäftigt viele von uns, und ich denke, Jeff Gothelfs Artikel "7 Questions to Craft the Perfect Product Story" bietet einige wertvolle Einblicke.
+Eine Produktgeschichte erklärt, warum ein Produkt existiert, welches Problem es löst und woran man erkennt, dass es funktioniert. Sie richtet sich nicht in erster Linie an Kunden, sondern an das eigene Team, die Geschäftsführung und Investoren. Eine gute Produktgeschichte sorgt dafür, dass alle dasselbe Bild im Kopf haben, bevor jemand eine Zeile Code schreibt oder ein Budget freigibt.
 
-## Was ist eine Produktgeschichte?
+Jeff Gothelf, Mitautor des Buchs „Lean UX“, hat dafür sieben Fragen formuliert.
 
-Eine Produktgeschichte ist eine Erzählung, die erklärt, warum ein Produkt existiert, welches Problem es löst und wie es das tut. Es ist eine Möglichkeit, die Vision und Strategie hinter einem Produkt zu kommunizieren und andere davon zu überzeugen, dass es wertvoll und notwendig ist.
+## Die sieben Fragen
 
-[Gothelf](https://jeffgothelf.com/blog/7-questions-to-craft-the-perfect-product-story/) schlägt sieben Fragen vor, die beantwortet werden sollten, um eine effektive Produktgeschichte zu erstellen. Gehen wir diese Fragen gemeinsam durch:
+![Sieben Fragen für eine Produktgeschichte nach Jeff Gothelf: Was ist unsere Strategie? Welches Problem lösen wir? Wie messen wir Erfolg? Für wen? Was wollen wir bauen? Wie finden wir heraus, ob wir richtig liegen? Wie liefern wir früher Nutzen?](/wp-content/uploads/2026/12/produktgeschichte-sieben-fragen.jpg)
 
-1. **Was ist unsere Strategie?** Gothelf betont, dass Strategie eine Hypothese ist. Sie ist unsere beste Vermutung darüber, wo wir uns konzentrieren sollten und wie wir gewinnen können. Die Strategie sollte klar definieren, wo wir spielen (d.h. welchen Markt oder welche Zielgruppe wir ansprechen) und wie wir gewinnen (d.h. welche Lücke wir füllen).
-2. **Welches Problem lösen wir?** Jedes Produkt muss ein Problem lösen. Welches Problem löst das Produkt? Wie schwerwiegend ist es? Wie wirkt es sich auf unser Geschäft und unsere Kunden aus?
-3. **Wie definieren wir Erfolg?** Gothelf betont, dass Erfolg messbar sein sollte. Was ändert sich, wenn wir das Problem lösen? Wie ändert sich das Verhalten unserer Kunden?
-4. **Wer ist unsere Zielgruppe?** Gothelf schlägt vor, dass die Zielgruppe spezifisch sein sollte, auch in B2B-Situationen. Wer sind die Menschen, die das Produkt benutzen werden? Warum interessiert sie das Problem, das du löst?
-5. **Was glauben wir, sollten wir bauen?** Hier kommen wir schließlich zu den Funktionen. Gothelf betont, dass die Funktionen, die wir konstruieren, unsicher sind. Wir sollten unsere Funktionen als Hypothesen betrachten, nicht als feststehende Tatsachen.
-6. **Wie finden wir heraus, ob wir richtig liegen?** Gothelf betont die Wichtigkeit von Experimenten und Lernplänen. Welche Experimente wirst du machen? Mit welchen Kunden sprichst du? Wie oft? Wie wirst du herausfinden, ob deine Hypothesen richtig sind?
-7. **Wie können wir früher Werte schaffen?** Schließlich schlägt Gothelf vor, dass wir immer nach Möglichkeiten suchen sollten, früher Wert zu liefern. Wie kannst du sicherstellen, dass dein Produkt so schnell wie möglich Wert schafft?
+1. **Was ist unsere Strategie?** Die Strategie ist eine Hypothese: die beste Annahme darüber, wo man sich konzentriert und wie man gewinnt.
+2. **Welches Problem lösen wir?** Für wen ist es ein Problem, wie oft tritt es auf und was kostet es?
+3. **Wie messen wir Erfolg?** Nicht an gelieferten Funktionen, sondern an verändertem Verhalten von Kunden.
+4. **Für wen machen wir das?** So konkret wie möglich, auch im B2B. Wer benutzt das Produkt, wer entscheidet über den Kauf?
+5. **Was wollen wir bauen?** Erst an dieser Stelle kommen Funktionen. Sie sind Annahmen, keine Gewissheiten.
+6. **Wie finden wir heraus, ob wir richtig liegen?** Welche Experimente, welche Gespräche mit Kunden, wie oft?
+7. **Wie liefern wir früher Nutzen?** Was ist die kleinste Version, die schon hilft?
 
-Durch die Beantwortung dieser Fragen können wir eine überzeugende Produktgeschichte entwickeln, die unsere Vision und Strategie klar kommuniziert und andere davon überzeugt, dass unser Produkt wertvoll und notwendig ist.
+## Ein Beispiel
 
-Kennst du schon [14 Kategorien für perfekte Überschriften](/14-kategorien-fuer-perfekte-ueberschriften/)?
+Ein fiktives Beispiel für eine App, mit der Handwerksbetriebe Termine vergeben:
+
+| Frage | Antwort |
+| --- | --- |
+| Strategie | kleine Handwerksbetriebe, die heute per Telefon planen |
+| Problem | Meister verbringen täglich viel Zeit am Telefon, Termine gehen verloren |
+| Erfolg | weniger Anrufe pro Woche, weniger verpasste Termine |
+| Für wen | Betriebe mit bis zu zehn Mitarbeitenden, Entscheider ist der Inhaber |
+| Was bauen | Online-Terminbuchung mit Bestätigung per SMS |
+| Lernen | zehn Betriebe testen vier Wochen, wöchentliche Gespräche |
+| Früher Nutzen | zuerst nur eine Buchungsseite, Kalenderanbindung später |
+
+## Typische Fehler
+
+- **Mit der Lösung anfangen.** Wer zuerst Funktionen beschreibt, rechtfertigt im Nachhinein ein Problem dafür.
+- **Erfolg als Liefertermin.** „Version 2 ist fertig“ ist kein Erfolg, wenn niemand sie nutzt.
+- **Zu breite Zielgruppe.** „Kleine und mittlere Unternehmen“ hilft niemandem bei Entscheidungen.
+- **Keine Lernschleife.** Ohne Frage 6 bleiben alle Annahmen ungeprüft.
+
+## Produktgeschichte und Markengeschichte
+
+Die Produktgeschichte ist ein internes Werkzeug. Die Geschichte für Kunden, das [Storytelling](/storytelling-thats-what-it-is-all-about/) im Marketing, baut darauf auf, erzählt aber aus Sicht des Kunden. Wenn die Produktgeschichte klar ist, wird die Markengeschichte deutlich leichter.
+
+## Was ich davon halte
+
+Die sieben Fragen gefallen mir, weil sie die Reihenfolge erzwingen, die in vielen Projekten fehlt: erst Problem und Erfolg, dann Funktionen. Besonders wichtig finde ich Frage drei. Wer Erfolg als verändertes Kundenverhalten definiert, merkt schnell, ob ein Projekt wirkt.
+
+Ich würde die Antworten auf eine Seite schreiben und bei jeder größeren Entscheidung wieder hervorholen. Gut dazu passen [Jobs to be Done](/jobs-to-be-done-jtbd-fuer-die-kundenbeduerfnisse/) für Frage zwei und [OKR](/thema/okr/) für Frage drei.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Content, SEO und Social Media](/thema/content/).
+
+*Quellen: Jeff Gothelf, [7 Questions to Craft the Perfect Product Story](https://jeffgothelf.com/blog/7-questions-to-craft-the-perfect-product-story/); Jeff Gothelf und Josh Seiden, Lean UX, O'Reilly.*
