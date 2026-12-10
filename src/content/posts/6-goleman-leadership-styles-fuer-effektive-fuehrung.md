@@ -1,114 +1,69 @@
 ---
-title: "6 Goleman Leadership Styles für effektive Führung"
+title: "Die sechs Führungsstile nach Goleman: Wann welcher Stil wirkt"
+seoTitle: "6 Führungsstile nach Goleman: Wann welcher wirkt"
 slug: "6-goleman-leadership-styles-fuer-effektive-fuehrung"
 date: 2023-12-06T11:53:52
-updated: 2024-01-18T16:25:42
-description: "Daniel Goleman hat sechs Führungsstile identifiziert, die Dir helfen können, eine effektivere Führungskraft zu werden."
+updated: 2026-12-10T15:00:00
+description: "Die sechs Führungsstile nach Daniel Goleman aus „Leadership That Gets Results“: autoritär, visionär, gefühlsorientiert, demokratisch, fordernd und coachend. Mit Einsatzsituationen, Wirkung auf das Klima, einem Beispiel und Kritik an der Studie."
 image: "/wp-content/uploads/2023/12/compass-5261062_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/c6e82f34a2c2437ea39105af8f51eb94"
+tags:
+  - "Führung"
+  - "Führungsstile"
+  - "Goleman"
 wpId: 5878
 ---
 
-Führen ist eine Kunst, und jeder Führungsstil hat seine Stärken und Schwächen. Der renommierte Psychologe Daniel Goleman hat sechs Führungsstile identifiziert, die Dir helfen können, eine effektivere Führungskraft zu werden. In diesem Artikel erfährst Du alles, was Du über die 6 Goleman Führungsstile wissen musst.
-
-## Einführung
-
-Führung bedeutet mehr als nur Anweisungen zu geben. Es geht darum, Menschen zu inspirieren, zu motivieren und zu unterstützen. Daniel Goleman, bekannt für seine Arbeiten zur emotionalen Intelligenz, hat sechs Führungsstile definiert, die auf unterschiedlichen emotionalen Intelligenzen basieren.
-
-## Video zu 6 Goleman Leadership Styles für effektive Führung
+Der Psychologe Daniel Goleman, bekannt durch sein Buch über emotionale Intelligenz, veröffentlichte im Jahr 2000 im Harvard Business Review den Aufsatz „Leadership That Gets Results“. Grundlage war eine Studie der Beratung Hay/McBer mit 3.871 Führungskräften. Golemans Kernaussage: Es gibt nicht den einen richtigen Führungsstil. Gute Führungskräfte beherrschen mehrere und wechseln je nach Situation, so wie ein Golfspieler je nach Lage einen anderen Schläger nimmt.
 
 <div class="video" data-provider="youtube" data-id="sYRaSAY6eQ4"></div>
 
-## Definition und Ursprung
+## Die sechs Stile
 
-Die 6 Goleman Führungsstile sind
+![Die sechs Führungsstile nach Daniel Goleman mit Kernsatz und Wirkung auf das Arbeitsklima: autoritär („Tu, was ich sage“, negativ), visionär („Komm mit mir“, am stärksten positiv), gefühlsorientiert („Menschen zuerst“, positiv), demokratisch („Was denkst du?“, positiv), fordernd („Mach es wie ich, jetzt“, negativ) und coachend („Probier das mal“, positiv).](/wp-content/uploads/2026/12/goleman-sechs-stile.jpg)
 
-1. Visionär
-2. Coach
-3. Affiliativ
-4. Demokratisch
-5. Pacesetting (Tempo vorgeben)
-6. Commanding (befehlend)
+| Stil | Kernsatz | wann sinnvoll | Wirkung auf das Klima |
+| --- | --- | --- | --- |
+| autoritär (coercive) | „Tu, was ich sage.“ | Krise, Notfall, Kehrtwende | negativ |
+| visionär (authoritative) | „Komm mit mir.“ | neue Richtung, unklare Lage | am stärksten positiv |
+| gefühlsorientiert (affiliative) | „Menschen zuerst.“ | Konflikte, Vertrauen aufbauen, nach Rückschlägen | positiv |
+| demokratisch | „Was denkst du?“ | Zustimmung gewinnen, Ideen sammeln | positiv |
+| fordernd (pacesetting) | „Mach es wie ich, jetzt.“ | schnelle Ergebnisse mit sehr fähigem Team | negativ |
+| coachend | „Probier das mal.“ | Mitarbeitende entwickeln, die lernen wollen | positiv |
 
-Goleman hat diese Führungsstile in seinem Buch „Leadership That Gets Results“ aus dem Jahr 2000 vorgestellt.
+Die deutschen Bezeichnungen sind nicht einheitlich. Der englische Begriff „authoritative“ meint den visionären Stil, nicht den autoritären. Das sorgt häufig für Verwechslungen.
 
-## Beispiele und Anwendung
+## Was die Studie fand
 
-**Visionär**: Inspiriert und motiviert das Team mit einer klaren Vision. Beispiel: Ein CEO, der eine aufregende neue Unternehmensvision präsentiert.
+Goleman maß, wie die Stile das Arbeitsklima beeinflussen: Klarheit, Verantwortung, Standards, Anerkennung, Engagement und Flexibilität. Das Klima wiederum hing mit den Ergebnissen der Unternehmen zusammen. Am stärksten positiv wirkte der visionäre Stil, am stärksten negativ der autoritäre und der fordernde.
 
-**Coach**: Entwickelt die Fähigkeiten der Mitarbeiter durch persönliches Coaching. Beispiel: Ein Manager, der regelmäßig Einzelgespräche führt, um die Entwicklung seiner Mitarbeiter zu fördern.
+Die wichtigste Erkenntnis war aber eine andere: Führungskräfte, die mindestens vier Stile beherrschten, vor allem den visionären, den demokratischen, den gefühlsorientierten und den coachenden, erzielten das beste Klima und die besten Ergebnisse.
 
-**Affiliativ**: Schafft emotionale Bindungen und Harmonie. Beispiel: Ein Teamleiter, der Teamaktivitäten organisiert, um den Zusammenhalt zu stärken.
+## Ein Beispiel
 
-**Demokratisch**: Fördert die Beteiligung und Zusammenarbeit im Team. Beispiel: Ein Projektleiter, der das Team in Entscheidungen einbezieht.
+Eine Marketingleiterin erlebt in einem Jahr mehrere Situationen:
 
-**Pacesetting**: Setzt hohe Leistungsstandards und erwartet Spitzenleistungen. Beispiel: Ein Abteilungsleiter, der klare Ziele vorgibt und Spitzenleistungen erwartet.
+- **Ein Datenleck im Newsletter-Tool:** Sie entscheidet sofort und gibt klare Anweisungen. Autoritär, kurz und begründet.
+- **Neue Strategie für das kommende Jahr:** Sie erklärt das Ziel und warum es wichtig ist, und lässt dem Team viel Freiraum bei der Umsetzung. Visionär.
+- **Zwei Teammitglieder liegen im Streit:** Sie nimmt sich Zeit für Gespräche und stellt die Beziehung in den Vordergrund. Gefühlsorientiert.
+- **Auswahl einer neuen Agentur:** Sie holt die Meinung aller ein, die mit der Agentur arbeiten werden. Demokratisch.
+- **Ein Junior will Kampagnen selbst planen:** Sie gibt ihm ein Projekt und bespricht es wöchentlich mit ihm. Coachend.
 
-**Commanding**: Gibt klare Anweisungen und erwartet sofortige Umsetzung. Beispiel: Ein Krisenmanager, der in Notsituationen schnelle Entscheidungen trifft.
+Den fordernden Stil vermeidet sie bewusst. Er setzt Maßstäbe, erzeugt aber Druck und nimmt dem Team die Eigenständigkeit.
 
-## Worauf ist zu achten?
+## Kritik
 
-Es ist wichtig, den richtigen Stil für die richtige Situation zu wählen. Kein Stil ist perfekt und oft ist eine Kombination von Stilen am effektivsten.
+- **Selbstauskünfte.** Die Studie beruht zum Teil auf Einschätzungen der Beteiligten, nicht auf unabhängigen Messungen.
+- **Keine öffentlich geprüfte Forschung.** Die Daten stammen aus einer Beratungsstudie, die nicht in einer Fachzeitschrift mit Begutachtung veröffentlicht wurde.
+- **Situationen sind selten eindeutig.** In der Praxis überlagern sich Krise, Entwicklung und Konflikt.
 
-## Statistikauszug
+## Was ich davon halte
 
-Laut einer Studie von Hay/McBer haben Führungskräfte, die mehrere dieser Stile effektiv einsetzen, Teams, die um 50% produktiver sind als solche, die das nicht tun. (Quelle: Hay/McBer, 2002)
+Golemans Modell gehört zu den praktischsten Führungsmodellen, weil es eine einfache Frage stellt: Welchen Stil braucht diese Situation? Viele Führungskräfte haben einen bevorzugten Stil und wenden ihn überall an. Allein die Erkenntnis, dass es andere gibt, verändert oft schon das Verhalten.
 
-## Zitat
+Die wissenschaftliche Grundlage würde ich nicht überbewerten. Als Reflexionswerkzeug ist das Modell trotzdem stark, gerade im Gespräch mit dem eigenen Team: Welchen Stil erlebt ihr von mir, und welchen würdet ihr euch wünschen? Einen Überblick über weitere Modelle gibt der Artikel über die [verschiedenen Führungsstile](/die-verschiedenen-fuehrungsstile/).
 
-> "Der effektivste Leader wechselt flexibel zwischen den Führungsstilen, je nach Situation." (Daniel Goleman)
+Weitere Artikel findest du im Handbuch-Kapitel [Führung und Organisation](/thema/fuehrung/).
 
-## Tabelle: Die 6 Goleman Leadership Styles im Überblick
-
-| Stil | Beschreibung |
-| --- | --- |
-| Visionär | Inspiriert das Team durch eine klare Vision. |
-| Coaching | Entwickelt die Fähigkeiten der Mitarbeiter. |
-| Affiliativ | Schafft emotionale Bindungen und Harmonie. |
-| Demokratisch | Fördert Beteiligung und Kollaboration. |
-| Pacesetting | Setzt hohe Leistungsstandards und erwartet Exzellenz. |
-| Befehlend | Gibt klare Anweisungen und erwartet sofortige Umsetzung. |
-
-## Zusammenfassung
-
-### 1. Visionär:
-
-- **Beschreibung:** Inspiriert und motiviert das Team mit einer klaren Vision.
-- **Anwendung im Marketing:** Setze eine aufregende neue Marketingvision, die dein Team motiviert und auf ein gemeinsames Ziel ausrichtet.
-
-### 2. Coach:
-
-- **Beschreibung:** Entwickelt die Fähigkeiten der Mitarbeiter durch persönliches Coaching.
-- **Anwendung im Marketing:** Führe regelmäßige Einzelgespräche, um die Entwicklung deiner Teammitglieder zu fördern und ihre Marketingfähigkeiten zu verbessern.
-
-### 3. Affiliativ:
-
-- **Beschreibung:** Schafft emotionale Bindung und Harmonie im Team.
-- **Anwendung im Marketing:** Organisiere Teamaktivitäten, die den Zusammenhalt stärken und eine positive Arbeitsatmosphäre schaffen.
-
-### 4. Demokratisch:
-
-- **Beschreibung:** Fördert die Beteiligung und Zusammenarbeit im Team.
-- **Anwendung im Marketing:** Beziehe dein Team in Entscheidungen ein und fördere eine Kultur der offenen Kommunikation und des Ideenaustauschs.
-
-### 5. Pace-Setting:
-
-- **Beschreibung:** Setzt hohe Leistungsstandards und erwartet Spitzenleistung.
-- **Anwendung im Marketing:** Gib klare Ziele vor und fordere dein Team heraus, Spitzenleistungen in ihren Marketingprojekten zu erbringen.
-
-### 6. Commanding:
-
-- **Beschreibung:** Gibt klare Anweisungen und erwartet sofortige Umsetzung.
-- **Anwendung im Marketing:** Nutze diesen Stil in Krisensituationen, wenn schnelle Entscheidungen und Handlungen erforderlich sind.
-
-### Wann welchen Stil anwenden?
-
-- **Situationsspezifisch:** Wähle den richtigen Stil für die richtige Situation. Kein Stil ist perfekt, und oft ist eine Kombination von Stilen am effektivsten.
-- **Flexibilität:** Sei bereit, deinen Stil anzupassen, um auf die Bedürfnisse deines Teams und die Anforderungen der Situation zu reagieren.
-
-## **Fazit**
-
-Die 6 Goleman Leadership Styles bieten Dir einen Rahmen, um Deine Führungsfähigkeiten zu verbessern. Indem Du die verschiedenen Stile verstehst und anwendest, kannst Du Dein Team effektiver führen und bessere Ergebnisse erzielen. Denke daran, flexibel zu sein und den Stil an die Situation anzupassen.
-
-Weitere Informationen findest du bei [Personio](https://www.personio.com/hr-lexicon/six-goleman-leadership-styles/). Lerne auch auf meiner Seite das [Jobs-to-be-done Modell](/jobs-to-be-done-jtbd-fuer-die-kundenbeduerfnisse/) für die Kundenbedürfnisse kennen.
+*Quellen: Daniel Goleman, Leadership That Gets Results, Harvard Business Review, März und April 2000.*

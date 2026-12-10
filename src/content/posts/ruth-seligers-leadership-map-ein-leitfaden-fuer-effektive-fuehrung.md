@@ -1,66 +1,65 @@
 ---
-title: "Ruth Seligers Leadership-Map: Ein Leitfaden für effektive Führung"
-seoTitle: "Ruth Seligers Leadership-Map: Leitfaden für Führung"
+title: "Die Leadership-Map von Ruth Seliger: Eine Landkarte für Führung"
+seoTitle: "Leadership-Map nach Ruth Seliger einfach erklärt"
 slug: "ruth-seligers-leadership-map-ein-leitfaden-fuer-effektive-fuehrung"
 date: 2023-07-28T15:41:24
-updated: 2023-10-12T14:44:06
-description: "Es handelt sich um die Leadership-Map, das Führungskräften hilft, sich in der Komplexität ihrer Führungsaufgaben zurechtzufinden."
+updated: 2026-12-10T15:00:00
+description: "Die Führungslandkarte von Ruth Seliger aus „Das Dschungelbuch der Führung“: vier Ebenen von Praxis über Prozess und Professionalität bis zu Prinzipien, die drei Felder sich selbst, Menschen und die Organisation führen, mit Leitfragen, Beispiel und Einordnung."
 image: "/wp-content/uploads/2023/07/achievement-5597527_6401.png"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/e3b3d59f86a4401bb1ae084c515f5bf5"
+tags:
+  - "Führung"
+  - "Leadership-Map"
+  - "Ruth Seliger"
 wpId: 5056
 ---
 
-Es handelt sich um die Leadership-Map von Ruth Seliger, ein Modell, das Führungskräften hilft, sich in der Komplexität ihrer Führungsaufgaben zurechtzufinden.
-
-## Leadership ist mehr als Persönlichkeit
-
-[Ruth Seliger](https://www.seliger-consulting.net/ruth-seliger/), eine Expertin mit 20 Jahren Erfahrung, hat festgestellt, dass Führung mehr eine Frage der Organisation als der Persönlichkeit ist. Sie argumentiert, dass gängige Vorstellungen darüber, was eine Führungskraft zu tun und zu lassen hat, oft kurzsichtig und irreführend sind.
+Die österreichische Organisationsberaterin Ruth Seliger hat ein Modell entwickelt, das Führung nicht über Persönlichkeit oder Stile erklärt, sondern als Aufgabe mit verschiedenen Ebenen. Sie nennt es eine Landkarte durch den Dschungel der Führung und hat es im Buch „Das Dschungelbuch der Führung: Ein Navigationssystem für Führungskräfte“ beschrieben, das im Carl-Auer Verlag erschienen ist. Ihr Grundgedanke: Führung ist weniger eine Frage des Charakters als eine Funktion in der Organisation, und diese Funktion lässt sich beschreiben und lernen.
 
 <div class="video" data-provider="youtube" data-id="Dq9g5FhQ_C8"></div>
 
-## Die Landkarte der Führung: Ein Navigationssystem für Führungskräfte
+## Die vier Ebenen der Landkarte
 
-Die Leadership-Map ist ein Modell zur Navigation von Führungskräften durch den "Führungsdschungel". Sie bietet einen Überblick über die wichtigsten Aufgaben, Schwerpunkte, Fähigkeiten und Haltungen, die für die Führung in postmodernen Organisationen hilfreich sein können.
+![Die Leadership-Map nach Ruth Seliger mit vier Ebenen: Praxis (sich selbst führen, Menschen führen, die Organisation führen), Prozess (Wirksamkeit, Wachsamkeit, Wertschätzung), Professionalität (Instrumente, Wissen, Rollenklarheit) und Prinzipien (Sinn, Freude, Stärken).](/wp-content/uploads/2026/12/seliger-leadership-map.jpg)
 
-### Die Leadership Map besteht aus drei Hauptdimensionen: Praxis, Profession und Prozess von Führung.
+**Praxis: Was tun Führungskräfte?** Drei Felder:
+- **Sich selbst führen:** sich beobachten, reflektieren, organisieren
+- **Menschen führen:** die Verbindung zwischen Menschen und Organisation herstellen, Mitarbeitende entwickeln
+- **Die Organisation führen:** Entscheidungen treffen, Strukturen und Abläufe weiterentwickeln
 
-Praxis der Führung
+**Prozess: Wie wirkt Führung?** Wirksamkeit, Wachsamkeit und Wertschätzung. Führung soll etwas bewirken, aufmerksam für Veränderungen sein und Menschen respektvoll behandeln.
 
-Die Führungspraxis umfasst konkrete Aktivitäten, die erfolgreiche Führung ausmachen. Dazu gehören
+**Professionalität: Womit führen wir?** Instrumente wie Gespräche, Ziele und Besprechungen, Wissen über Organisationen und Menschen und Klarheit über die eigene Rolle.
 
-1. Sich selbst führen: Dazu gehören Selbstbeobachtung, Selbstreflexion und Selbstorganisation.
-2. Menschen führen: Hier geht es darum, eine Verbindung zwischen den Menschen und der Organisation herzustellen.
-3. Die Organisation führen: Hier geht es darum, Entscheidungen zu treffen, die die Organisation weiterentwickeln.
+**Prinzipien: Was trägt Führung?** Sinn, Freude und Stärken. Führung gelingt eher, wenn sie Sinn stiftet, Freude zulässt und auf Stärken aufbaut statt auf Defizite.
 
-## Profession der Führung
+## Die drei Felder der Praxis im Alltag
 
-Die Profession der Führung bezieht sich auf die Qualitätsstandards guter Führung. Dazu gehören
+| Feld | Leitfrage | Beispiel |
+| --- | --- | --- |
+| sich selbst führen | Wie organisiere ich mich, was löst Druck bei mir aus? | feste Zeit für Reflexion am Freitag, eigenes Feedback einholen |
+| Menschen führen | Was braucht dieser Mensch, um gut zu arbeiten? | regelmäßige Einzelgespräche, Entwicklungsziele |
+| Organisation führen | Was muss sich an Strukturen und Abläufen ändern? | Zuständigkeiten klären, Besprechungen neu ordnen |
 
-- Rollenklarheit: Wer bin ich hier? Was soll und darf ich hier tun?
-- Führungstheorien: Warum tue ich, was ich tue?
-- Führungsinstrumente: Wie mache ich es?
+Viele neue Führungskräfte konzentrieren sich fast nur auf das mittlere Feld. Das erste wird vergessen, weil keiner danach fragt, das dritte, weil der Alltag keine Zeit lässt.
 
-## Prozess der Führung
+## Ein Beispiel
 
-Der Führungsprozess umfasst die aufeinander folgenden Schritte, die Führung langfristig erfolgreich machen. Dazu gehören
+Ein neuer Teamleiter im Vertrieb nutzt die Landkarte für seine ersten hundert Tage:
 
-1. Achtsamkeit: Aufmerksamkeit, Neugier und Lernbereitschaft, um Informationen zu erhalten.
-2. Wertschätzung: Anerkennung von Ressourcen und Potenzialen sowie Vertrauen.
-3. Wirksamkeit: Handeln und Entscheiden auf der Basis von Mut, Entschlossenheit, Klarheit und Macht.
+- **Sich selbst führen:** Er führt ein kurzes Tagebuch über Entscheidungen und bittet seine Vorgesetzte monatlich um Rückmeldung.
+- **Menschen führen:** Er führt mit allen acht Teammitgliedern ein Gespräch über Stärken und Ziele.
+- **Organisation führen:** Er stellt fest, dass Angebote doppelt geprüft werden, und vereinfacht den Ablauf mit dem Innendienst.
+- **Professionalität:** Er klärt mit seiner Vorgesetzten, was er selbst entscheiden darf.
+- **Prinzipien:** Er fragt das Team, was ihm an der Arbeit Freude macht, und baut darauf auf.
 
-## Positive Leadership: Mit Freude und Sinn führen
+## Was ich davon halte
 
-Neben der Leadership Map stellt Ruth Seliger die neuesten Entwicklungen im Bereich Positive Leadership vor. Positive Leadership verdeutlicht, was Mitarbeitende heute von Führungskräften erwarten, um weiterhin positiv, engagiert, eigenverantwortlich und ergebnisorientiert im Sinne der Organisation zu handeln.
+Mir gefällt an Seligers Landkarte, dass sie Führung entmystifiziert. Statt nach der richtigen Persönlichkeit zu suchen, fragt sie, welche Aufgaben zu erledigen sind. Das macht Führung lernbar und nimmt neuen Führungskräften Druck.
 
-## Positive Leadership basiert auf drei zentralen Prinzipien:
+Für den Alltag finde ich vor allem die drei Felder der Praxis hilfreich, weil sie zeigen, was oft fehlt: die Führung der eigenen Person und der Organisation. Die oberen Ebenen sind abstrakter und eignen sich eher für Workshops und Coaching als für den täglichen Gebrauch. Einen Überblick über weitere Ansätze gibt der Artikel über die [verschiedenen Führungsstile](/die-verschiedenen-fuehrungsstile/).
 
-1. Führen mit Freude: Positive Leadership steht für eine Haltung des Vertrauens, des Engagements für andere Menschen und für positive Ziele.
-2. Führen mit Sinn: Führen mit Sinn bedeutet, sich selbst, den Mitarbeitenden und der gesamten Organisation immer wieder bewusst zu machen, dass jede Handlung einen größeren Bezugsrahmen hat.
-3. Stärkenorientiert führen: Positive Leadership richtet den Blick auf die Stärken, Chancen und Potenziale von Menschen und Organisationen.
+Weitere Artikel findest du im Handbuch-Kapitel [Führung und Organisation](/thema/fuehrung/).
 
-## Fazit
-
-Die Führungslandkarte von Ruth Seliger ist ein wertvolles Werkzeug für jede Führungskraft. Sie bietet eine klare Struktur und Orientierung in der komplexen Welt der Führung. Gleichzeitig unterstreicht sie die Bedeutung von Positiver Führung, die sich an Freude, Sinn und Stärken orientiert.
-
-Lerne auch mehr über das [Leitbild des Unternehmens](/unternehmensphilosophie-leitbild-des-unternehmens/).
+*Quellen: Ruth Seliger, Das Dschungelbuch der Führung: Ein Navigationssystem für Führungskräfte, Carl-Auer; Ruth Seliger, [The Jungle Book of Leadership, Leseprobe](https://www.carl-auer.de/media/carl-auer/sample/ZM/MB_0000022.pdf), Carl-Auer, 2014.*

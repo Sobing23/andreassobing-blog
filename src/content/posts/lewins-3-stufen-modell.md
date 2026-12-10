@@ -1,91 +1,65 @@
 ---
-title: "Lewins 3-Phasen-Modell: Unfreeze, Change, Refreeze"
-seoTitle: "Lewins 3-Phasen-Modell: Unfreeze, Change, Refreeze erklärt"
+title: "Lewins Drei-Phasen-Modell: Unfreeze, Change, Refreeze mit Beispiel und Kritik"
+seoTitle: "Lewins 3-Phasen-Modell: Unfreeze, Change, Refreeze"
 slug: "lewins-3-stufen-modell"
 date: 2023-11-27T13:29:03
-updated: 2026-10-20T12:00:00
-description: "Lewins 3-Phasen-Modell erklärt: Auftauen, Verändern und Einfrieren, mit Beispielen, Anwendung im Marketing, typischen Fehlern und einer Übersichtstabelle."
+updated: 2026-12-10T15:00:00
+description: "Das Drei-Phasen-Modell des Wandels nach Kurt Lewin: Auftauen, Verändern, Einfrieren mit Maßnahmen je Phase, das Kraftfeld aus treibenden und hemmenden Kräften, ein Beispiel aus dem Marketing und warum Forschende bezweifeln, dass Lewin das Modell so formuliert hat."
 image: "/wp-content/uploads/2023/11/soap-bubble-1959327_6401.jpg"
 category: "strategie"
 vgwort: "https://vg08.met.vgwort.de/na/58d3628a185849db99f6704393c1287e"
+tags:
+  - "Change Management"
+  - "Kurt Lewin"
+  - "Veränderung"
 wpId: 5824
 ---
 
-Veränderung ist ein fester Bestandteil des Geschäftslebens. Märkte verschieben sich, Kundenbedürfnisse ändern sich, und Strategien, die gestern funktioniert haben, tragen morgen nicht mehr. Die Frage ist, wie du Veränderungen erfolgreich gestaltest. Das 3-Phasen-Modell von Kurt Lewin, auch 3-Stufen-Modell oder Phasenmodell genannt, gibt darauf eine einfache und bis heute verbreitete Antwort.
+Das Drei-Phasen-Modell ist eines der bekanntesten Modelle für Veränderungen in Organisationen. Es beschreibt Wandel als Abfolge von drei Schritten: den bisherigen Zustand auftauen, verändern und den neuen Zustand wieder einfrieren. Es wird dem deutsch-amerikanischen Psychologen Kurt Lewin zugeschrieben, der als einer der Begründer der Sozialpsychologie und der Organisationsentwicklung gilt. Viele spätere Modelle, etwa das [8-Stufen-Modell von Kotter](/kotters-8-stufen-modell/), bauen auf dieser Grundidee auf.
 
-## Was ist Lewins 3-Phasen-Modell?
+## Die drei Phasen
 
-Das Modell beschreibt Veränderung als Abfolge von drei Phasen:
+![Lewins Drei-Phasen-Modell: Auftauen (Unfreeze) mit Dringlichkeit zeigen, Bedenken hören und Beteiligte einbinden, Verändern (Change) mit neuen Abläufen einführen, unterstützen und lernen, Einfrieren (Refreeze) mit Verankern in Strukturen, Kennzahlen und Gewohnheiten.](/wp-content/uploads/2026/12/lewin-drei-phasen.jpg)
 
-1. Unfreezing (Auftauen)
-2. Change (Verändern)
-3. Refreezing (Einfrieren)
+**1. Auftauen (Unfreeze).** Der bestehende Zustand ist stabil, weil Gewohnheiten, Strukturen und Interessen ihn stützen. Bevor sich etwas ändern kann, muss diese Stabilität gelockert werden. Das heißt: zeigen, warum der bisherige Weg nicht mehr trägt, Bedenken ernst nehmen und die Betroffenen einbinden.
 
-Die Grundidee: Bevor sich etwas ändern kann, muss der bestehende Zustand aufgebrochen werden. Danach folgt die eigentliche Veränderung. Zum Schluss wird der neue Zustand stabilisiert, damit er sich nicht wieder in den alten zurückentwickelt.
+**2. Verändern (Change).** Neue Abläufe, Strukturen oder Verhaltensweisen werden eingeführt. Menschen brauchen in dieser Phase Orientierung, Unterstützung und Raum zum Lernen. Fehler gehören dazu.
 
-## Herkunft
+**3. Einfrieren (Refreeze).** Der neue Zustand wird stabilisiert, damit nicht alles in alte Muster zurückfällt. Das geschieht über Strukturen, Kennzahlen, Anreize und Gewohnheiten.
 
-[Kurt Lewin](https://de.wikipedia.org/wiki/Kurt_Lewin), ein bekannter Psychologe, hat das Modell in den 1940er Jahren entwickelt. Es hilft, Veränderungsprozesse in Organisationen zu strukturieren und wirksamer zu gestalten. Viele spätere Ansätze des [Change-Managements](/die-change-formel-ein-kompass-fuer-veraenderungen/) bauen auf diesem Grundgedanken auf.
+## Das Kraftfeld: treibende und hemmende Kräfte
 
-## Die drei Phasen im Detail
+Zu Lewins Denken gehört die Kraftfeldanalyse. Jeder Zustand wird von Kräften gehalten, die auf Veränderung drängen, und von Kräften, die sie bremsen. Veränderung gelingt nach Lewin eher, wenn man hemmende Kräfte abbaut, als wenn man nur die treibenden verstärkt. Wer mehr Druck macht, erzeugt oft mehr Widerstand.
 
-### Phase 1: Auftauen (Unfreeze)
+| treibende Kräfte | hemmende Kräfte |
+| --- | --- |
+| sinkende Umsätze | Gewohnheit |
+| neue Technik | Angst vor Kompetenzverlust |
+| Erwartungen der Kunden | fehlende Zeit |
+| neue Führung | unklare Zuständigkeiten |
 
-In dieser Phase geht es darum, den Status quo infrage zu stellen, die Notwendigkeit von Veränderungen zu erkennen und sich darauf vorzubereiten. Gewohnheiten und Annahmen werden gelockert, damit Neues überhaupt Platz bekommt.
+## Ein Beispiel aus dem Marketing
 
-Beispiel: Ein Unternehmen stellt fest, dass seine Verkaufszahlen zurückgehen, und erkennt, dass es neue Strategien braucht.
+Ein Marketingteam soll von Printanzeigen auf digitale Kampagnen umstellen.
 
-### Phase 2: Verändern (Change)
+- **Auftauen:** Die Leitung zeigt die Zahlen: Kosten pro Anfrage bei Print und digital über zwei Jahre. Sie fragt das Team, was es an der Umstellung beunruhigt, und hört vor allem: „Wir können das nicht.“
+- **Verändern:** Zwei Pilotkampagnen mit externer Unterstützung, Schulungen, wöchentliche Auswertung im Team.
+- **Einfrieren:** Neue Kennzahlen im monatlichen Bericht, digitale Kampagnen fest im Jahresplan, das Printbudget wird halbiert.
 
-Ist der Veränderungsbedarf erkannt, folgt die eigentliche Umsetzung. Neue Strategien, Prozesse oder Verhaltensweisen werden entwickelt und eingeführt. In dieser Phase sind Kreativität und Innovation gefragt, aber auch Geduld, denn Neues funktioniert selten auf Anhieb. Begleite die Beteiligten in dieser Phase eng, denn hier ist die Unsicherheit meist am größten.
+Die hemmende Kraft „Wir können das nicht“ wurde mit Schulungen und Pilotprojekten abgebaut, nicht mit mehr Druck.
 
-Beispiel: Das Unternehmen führt neue Marketingstrategien ein.
+## Kritik und eine offene Frage
 
-### Phase 3: Einfrieren (Refreeze)
+- **Ist das Modell überhaupt von Lewin?** Die Forscher Stephen Cummings, Todd Bridgman und Kenneth Brown haben 2016 gezeigt, dass Lewin die drei Phasen in seinen Schriften nur kurz erwähnt und nie als Modell ausgearbeitet hat. Die bekannte Form ist vor allem eine spätere Zuspitzung durch Lehrbücher und Berater.
+- **Einfrieren passt selten.** Viele Organisationen kommen nach einer Veränderung nicht zur Ruhe, sondern stehen vor der nächsten.
+- **Linear gedacht.** In der Praxis laufen die Phasen oft parallel oder springen zurück.
 
-In der letzten Phase werden die Veränderungen gefestigt und zum neuen Standard. Es geht darum, sie zu stabilisieren, in die Kultur der Organisation zu integrieren und ihre Nachhaltigkeit zu sichern.
+## Was ich davon halte
 
-Beispiel: Das Unternehmen führt regelmäßige Schulungen für seine Vertriebsmitarbeiter ein, damit die neue Vorgehensweise dauerhaft gelebt wird.
+Das Modell ist stark vereinfacht, und gerade deshalb so verbreitet. Es erinnert an zwei Dinge, die in vielen Projekten fehlen: die Vorbereitung vor der Veränderung und die Verankerung danach. Viele Veränderungen starten mitten in Phase 2 und enden, sobald das neue System eingeführt ist.
 
-## Anwendung im Marketing
+Wichtiger als die drei Phasen finde ich Lewins Gedanken zu den Kräften. Die Frage „Was hält die Menschen heute im alten Zustand?“ führt oft zu besseren Maßnahmen als jeder Projektplan. Wie man Veränderungen mit messbaren Zielen begleitet, steht im Artikel über [OKR im Change Management](/okr-im-change-management/).
 
-Das Modell lässt sich gut auf Veränderungsprozesse im Marketing übertragen.
+Weitere Artikel findest du im Handbuch-Kapitel [Change Management](/thema/change/).
 
-### Status quo analysieren
-
-Analysiere zunächst deine aktuellen Marketingstrategien. Frag dich, was gut funktioniert und was verbessert werden könnte. Diese Bestandsaufnahme ist der Kern der Auftauphase.
-
-### Offen sein für Veränderungen
-
-Sei offen für neue Ideen und Herangehensweisen. Überdenke bestehende Strategien und Annahmen und experimentiere mit verschiedenen Ansätzen, um herauszufinden, was am besten funktioniert.
-
-### Neue Strategien umsetzen
-
-Setze die neuen Strategien um und beobachte, wie sie wirken. Sei bereit, Anpassungen vorzunehmen, um die besten Ergebnisse zu erzielen.
-
-### Veränderungen festigen
-
-Sobald du eine erfolgreiche Strategie gefunden hast, mach sie zur neuen Norm. Stelle sicher, dass dein Team die Veränderungen versteht und unterstützt.
-
-## Worauf du achten solltest
-
-- Alle drei Phasen durchlaufen: Das Überspringen einer Phase kann den gesamten Veränderungsprozess gefährden. Wer ohne Auftauen sofort verändert, trifft auf Widerstand. Wer das Einfrieren auslässt, fällt schnell in alte Muster zurück.
-- Beteiligte einbeziehen: Bezieh alle Betroffenen ein und gewinne sie für die Veränderung.
-
-## Grenzen des Modells
-
-Die Stärke des Modells ist seine Einfachheit. Gleichzeitig ist sie seine Grenze. Das Bild vom Einfrieren passt zu Organisationen, die nach einer Veränderung längere Zeit stabil bleiben. In Märkten, die sich ständig bewegen, folgt auf eine Veränderung oft schon die nächste. Nutze das Modell deshalb als Denkrahmen für einzelne Veränderungsvorhaben, nicht als Beschreibung eines einmaligen Ereignisses. Einen detaillierteren Fahrplan mit acht Schritten bietet [Kotters 8-Stufen-Modell](/kotters-8-stufen-modell/).
-
-## Tabelle: Lewins 3-Phasen-Modell im Überblick
-
-| Phase | Beschreibung | Anwendung im Marketing |
-| --- | --- | --- |
-| Auftauen (Unfreeze) | Status quo hinterfragen, Notwendigkeit erkennen, Veränderung vorbereiten | Analyse der aktuellen Strategien |
-| Verändern (Change) | Neue Strategien entwickeln und umsetzen | Experimentieren und Implementieren |
-| Einfrieren (Refreeze) | Veränderung stabilisieren und in die Kultur integrieren | Neue Strategien zur Norm machen |
-
-## Fazit
-
-Lewins 3-Phasen-Modell bietet einen einfachen, strukturierten Ansatz, um Veränderungen zu gestalten. Es hilft dir, den Prozess zu ordnen und sicherzustellen, dass die Veränderung nachhaltig wirkt. Wenn du vor einer Veränderung stehst, ob im ganzen Unternehmen oder im Marketing, prüfe für jede Phase, was konkret zu tun ist: Wie schaffst du Bereitschaft, wie setzt du um, und wie sicherst du das Ergebnis?
-
-Weitere Informationen findest du auf der [Webseite von Pichler Training](https://www.pichler-training.at/wie-kann-ich-als-fuehrungskraft-veraenderungen-initiieren/).
+*Quellen: Kurt Lewin, Frontiers in Group Dynamics, Human Relations, 1947; Stephen Cummings, Todd Bridgman und Kenneth G. Brown, Unfreezing change as three steps: Rethinking Kurt Lewin's legacy for change management, Human Relations, 2016.*

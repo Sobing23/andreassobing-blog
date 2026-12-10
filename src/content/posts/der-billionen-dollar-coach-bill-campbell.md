@@ -1,145 +1,71 @@
 ---
-title: "Der Billionen Dollar Coach Bill Campbell"
+title: "Bill Campbell, der Billionen-Dollar-Coach: Seine Führungsprinzipien"
+seoTitle: "Bill Campbell: Die Prinzipien des Trillion Dollar Coach"
 slug: "der-billionen-dollar-coach-bill-campbell"
 date: 2019-07-05T23:56:51
-updated: 2019-07-06T01:53:50
-description: "Bill Campbell half dabei, einige der größten Unternehmen aufzubauen wie Google und Apple und einen Marktwert von über einer Billion Dollar zu erzielen."
+updated: 2026-12-10T15:00:00
+description: "Wer Bill Campbell war, der Coach von Steve Jobs, Larry Page und Eric Schmidt, und welche Führungsprinzipien das Buch „Trillion Dollar Coach“ von Schmidt, Rosenberg und Eagle beschreibt: Menschen zuerst, Team zuerst, Vertrauen, Mut und Entscheidungen. Mit Einordnung."
 image: "/wp-content/uploads/2026/11/titel/der-billionen-dollar-coach-bill-campbell.jpg"
 category: "strategie"
 vgwort: "https://vg06.met.vgwort.de/na/f30e436498f14df09d4045df872fbfd3"
 tags:
   - "Apple"
   - "Google"
+  - "Führung"
+  - "Coaching"
+  - "Bill Campbell"
 wpId: 2202
 ---
 
 [![Lächelnder Bill Campbell mit Schriftzug The Ultimate Coach und Logos von Apple, Google, Amazon](/wp-content/uploads/2019/07/Bill_Campbell-1.jpg)](/wp-content/uploads/2019/07/Bill_Campbell-1.jpg)
 
-Kennst Du bereits Bill Campbell? Viele Leute haben noch nie von ihm und vor allem dem Coaching gehört. Und wenn Google Mastermind und langjähriger CEO Eric Schmidt ein Buch über ihn und seine Lektionen schreibt, dann sagt das eine Menge aus. Daher sehen wir uns einmal genauer seine Verdienste für viele der größten Unternehmen und deren bedeutenden Führungspersönlichkeiten an.
+Bill Campbell ist außerhalb des Silicon Valley kaum bekannt, dort aber eine Legende. Über Jahrzehnte coachte er Gründer und Vorstände der wichtigsten Technologieunternehmen, ohne je selbst eines dieser Unternehmen zu führen. Weil die Firmen, die er begleitete, zusammen weit über eine Billion Dollar wert wurden, nannten ihn seine Schützlinge den Trillion Dollar Coach. 2019 haben drei von ihnen, Eric Schmidt, Jonathan Rosenberg und Alan Eagle, seine Prinzipien in einem gleichnamigen Buch aufgeschrieben.
 
 ## Wer war Bill Campbell?
 
-William Vincent Campbell Jr. (31. August 1940 bis 18. April 2016) war ein US-amerikanischer Geschäftsmann und Vorsitzender des Kuratoriums der Columbia University und Vorstandsvorsitzender von Intuit Inc.
+William Vincent Campbell Jr. lebte von 1940 bis 2016. Er spielte American Football an der Columbia University und trainierte dort später die Mannschaft. Danach wechselte er in die Wirtschaft: zur Werbeagentur J. Walter Thompson, zu Kodak und 1983 als Marketingchef zu Apple, wo er anschließend die Softwaretochter Claris leitete. Später war er Chef und dann lange Verwaltungsratsvorsitzender des Softwareanbieters Intuit und saß im Verwaltungsrat von Apple.
 
-Er arbeitete bei J. Walter Thompson, der Werbeagentur, und dann bei Kodak, wo er das europäische Filmgeschäft von Kodak leitete. Er wurde von John Sculley engagiert, wurde Apples Vice President of Marketing und leitete anschließend die Claris-Softwaresparte von Apple. Als Sculley sich weigerte, Claris in ein unabhängiges Unternehmen abzuwickeln, verließen Campbell und ein Großteil der Claris-Führung das Unternehmen. Seit 1997, als Steve Jobs zu Apple zurückkehrte, war Campbell Corporate Director im Board of Directors von Apple.
-
-Bill Campbell half dabei, einige der größten Unternehmen des Silicon Valley aufzubauen, darunter Google, Apple und Intuit und einen Marktwert von über einer Billion Dollar zu erzielen. Als ehemaliger Footballspieler und -trainer unterrichtete Bill Visionäre wie Larry Page, Sergey Brin, Eric Schmidt, Jonathan Rosenberg und Sundar Pichai bei Google, Steve Jobs bei Apple, Brad Smith bei Intuit, Jeff Bezos bei Amazon, John Donahoe bei eBay, Marissa Mayer bei Yahoo, Dick Costolo bei Twitter und Sheryl Sandberg bei Facebook.
-
-## Das Leadership Playbook
-
-Eric Schmidt, Jonathan Rosenberg und Alan Eagle, die seit über einem Jahrzehnt bei Google führend sind, haben aus erster Hand erfahren, wie der Mann, der liebevoll als Coach Bill bekannt ist, vertrauensvolle Beziehungen aufbaut, persönliches Wachstum fördert. Um ihren Mentor zu ehren und zukünftige Generationen zu inspirieren und zu unterrichten, haben sie seine Weisheiten [in diesem Leitfaden kodifiziert](https://www.amazon.de/gp/product/0062839268/ref=dbs_a_def_rwt_bibl_vppi_i0).
-
-Basierend auf Interviews mit über 80 Personen, die Bill Campbell kannten und liebten, erklärt Trillion Dollar Coach die Prinzipien des Trainers und illustriert sie mit Geschichten von vielen großartigen Menschen und Unternehmen, mit denen er zusammengearbeitet hat. Das Ergebnis ist eine Blaupause für vorausschauende Führungskräfte und Manager, die ihnen dabei helfen, leistungsfähigere und sich schneller bewegende Kulturen, Teams und Unternehmen zu schaffen.
+Bekannt wurde er aber als Coach. Zu den Menschen, die er begleitete, gehörten Steve Jobs bei Apple, Larry Page, Sergey Brin, Eric Schmidt und Sundar Pichai bei Google, Jeff Bezos bei Amazon, Sheryl Sandberg bei Facebook und Dick Costolo bei Twitter, das heute X heißt. Nach Darstellung des Buchs nahm er für dieses Coaching meist kein Geld.
 
 <div class="video" data-provider="youtube" data-id="gishom-3T-Y"></div>
 
-## Die Prinzipien von Bill Campbell
+## Die Prinzipien aus „Trillion Dollar Coach“
 
-**Das intelligente Motiv**
+![Fünf Führungsprinzipien von Bill Campbell: Menschen zuerst (das Wohl der Menschen steht über allem), Team zuerst (Teams, die über Einzelinteressen stehen, gewinnen), Vertrauen aufbauen (Ehrlichkeit, Zuhören, Loyalität), mutig sein (große Ziele, unbequeme Wahrheiten) und entscheiden (wenn die Debatte durch ist, eine Entscheidung treffen).](/wp-content/uploads/2026/12/bill-campbell-prinzipien.jpg)
 
-Es gibt eine neue Generation von Mitarbeitern, die klugen Kreativen, die für das Erreichen dieser Geschwindigkeit und Innovation entscheidend sind. Der smarte Kreative ist jemand, der technische Tiefe mit Geschäftssinn und kreativem Flair verbindet. Diese Menschen gab es schon immer, aber mit dem Aufkommen von Internet, Smartphones, Cloud-Computing und all ihren damit verbundenen Innovationen können sie eine viel größere Wirkung haben als je zuvor. Um erfolgreich zu sein, müssen Unternehmen kontinuierlich großartige Produkte entwickeln und dafür intelligente Kreative gewinnen und ein Umfeld schaffen, in dem diese Mitarbeiter in großem Maßstab erfolgreich sein können.
+Die Autoren stützen sich auf Interviews mit mehr als 80 Menschen, die Campbell kannten. Die wichtigsten Prinzipien:
 
-**Gemeinschaften**
+**Menschen zuerst.** Für Campbell war die wichtigste Aufgabe einer Führungskraft, das Wohl und den Erfolg der Menschen zu sichern, die für sie arbeiten. Er begann Gespräche oft mit Fragen zum Leben außerhalb der Arbeit.
 
-Es gibt einen weiteren ebenso kritischen Erfolgsfaktor. Unternehmen, die Teams bilden, die als Gemeinschaften fungieren. Umgekehrt ist ein Mangel an Gemeinschaft ein Hauptfaktor für den Burnout von Arbeitsplätzen.
+**Deine Mitarbeitenden machen dich zur Führungskraft.** Ein Titel macht jemanden zum Manager. Ob er eine Führungskraft ist, entscheiden die Menschen, die ihm folgen.
 
-**Team zuerst**
+**Team zuerst.** Campbell suchte Menschen, die den Erfolg des Teams über den eigenen stellen. Er glaubte, dass solche Teams besser abschneiden als Teams aus Einzelkämpfern, auch wenn die Einzelkämpfer begabter sind.
 
-Teams von Personen, die der Leistung der Gruppe untergeordnet sind, erzielen in der Regel eine bessere Leistung als Teams, die dies nicht tun.
+**Die richtigen Probleme zuerst.** In Besprechungen ging es ihm darum, das wichtigste Problem zu finden und es offen zu lösen, statt um Nebensächlichkeiten.
 
-**Jedes Team braucht einen Coach**
+**Vertrauen aufbauen.** Ehrlichkeit, Zuhören, Loyalität und Diskretion. Coachen konnte er nach eigener Aussage nur Menschen, die er für coachbar hielt: ehrlich, demütig, ausdauernd und bereit zu lernen.
 
-Jede Sportmannschaft braucht einen Trainer und die besten Trainer machen gute Teams großartig. Das selbe gilt für das Geschäft. Coaching ist der beste Weg, um effektive Menschen zu schlagkräftigen Teams zu formen.
+**Mut.** Große Ziele setzen und unbequeme Wahrheiten aussprechen, auch gegenüber Vorgesetzten.
 
-**Die Essenz der Führung**
+**Entscheiden.** Wenn die Debatte durch ist und kein Konsens entsteht, muss die Führungskraft entscheiden. Danach stehen alle hinter der Entscheidung.
 
-Ihr Titel macht Sie zu einem Manager. Ihre Leute machen Sie zu einem Leader.
+**Wärme.** Campbell war bekannt für Umarmungen, Schimpfwörter und herzliche Direktheit. Die Autoren betonen, dass Zuneigung im Arbeitsleben kein Tabu sein muss.
 
-**Führen Sie Ihr Unternehmen gut**
+## Was Führungskräfte daraus mitnehmen können
 
-Menschen, die erfolgreich sind, leiten ihre Unternehmen gut. Sie haben gute Prozesse, sie stellen sicher, dass ihre Mitarbeiter rechenschaftspflichtig sind, sie wissen, wie man die richtigen Mitarbeiter einstellt, wie man sie bewertet und ihnen Feedback gibt, und sie bezahlen sie gut.
-
-**Ermöglichen Sie großartigen Menschen, erfolgreich zu sein**
-
-Großartige Menschen gedeihen in einer Umgebung, die ihre Energie befreit und verstärkt. Manager müssen unterstützen, respektieren und vertrauen. Unterstützung bedeutet, den Menschen das Informationstraining und Coaching zu geben, das sie zum Erfolg benötigen.
-Respekt bedeutet, die individuellen Karriereziele der Menschen zu verstehen und sensibel auf ihre Lebensentscheidungen zu reagieren.
-Vertrauen bedeutet, an Menschen zu glauben, um ihre Arbeit zu erledigen und Entscheidungen zu treffen.
-
-**Meetings zur Vorbereitung auf Meetings**
-
-Mehr als 50% einer Studie glauben nicht, dass ihre Meetings ihre Zeit effektiv nutzen.
-
-**Entscheidungen fällen**
-
-Verwenden Sie die Zweierregel, um Entscheidungen zu treffen. Binden Sie die beiden Personen eng in die Entscheidung ein, mehr Informationen zu sammeln und gemeinsam an der besten Lösung zu arbeiten. Normalerweise kommen sie ein oder zwei Wochen später wieder, nachdem sie sich zusammen für die beste Vorgehensweise entschieden haben.
-
-**Eine der Hauptaufgaben des Managers ist es, Entscheidungen zu erleichtern.**
-
-Ein Ort, an dem der Top-Manager alle Entscheidungen trifft, führt genau zum Gegenteil, da die Leute ihre Zeit damit verbringen, den Manager davon zu überzeugen, dass ihre Idee die beste ist. In diesem Szenario geht es nicht um die beste Idee.
-
-**Ideengenerierung**
-
-Wenn man es schafft, dass die Leute passiv aggressiv werden, kann es zu heftigen, aber ehrlichen Auseinandersetzungen kommen. Eine Studie aus dem Jahr 2016 zeigt, dass die Teilnehmer eher Informationen austauschen, wenn es sich um eine Debatte als um eine Meinungsverschiedenheit handelt. Sie nehmen wahr, dass andere Teilnehmer empfänglicher für abweichende Meinungen sind.
-Krawatten zu brechen
-
-**Über Genies**
-
-Genies müssen mit anderen Menschen arbeiten können. Wenn sie es nicht können, müssen Sie sie gehen lassen. Genies, die sich ständig über das Team stellen, können nicht toleriert werden.
-
-**Was ist ein Coach und wer ist coachfähig?**
-
-Ein Coach ist jemand, der Ihnen sagt, was Sie nicht hören möchten, wer Sie sehen lässt, was Sie nicht sehen möchten, sodass Sie derjenige sein können, von dem Sie immer gewusst haben, dass Sie derjenige sind, der Sie sein könnten.
-Coaching-fähig zu sein erfordert Ehrlichkeit und Demut, da eine erfolgreiche Coaching-Beziehung ein hohes Maß an Verletzlichkeit erfordert, viel mehr als es für eine Geschäftsbeziehung typisch ist.
-Demut, weil es bei Führung um den Dienst an etwas geht, das größer ist als Sie, Ihr Unternehmen oder Ihr Team. Sie können ein beträchtliches Ego haben und dennoch Teil einer noch größeren Sache sein.
-
-**Über aktives Zuhören.**
-> „Wir wären viel weiser, wenn wir mehr zuhören würden. Nicht nur die Worte hören, sondern zuhören und nicht darüber nachdenken, was wir sagen werden. "- John Wooden
-
-Hören Sie Menschen mit Ihrer vollen und ungeteilten Aufmerksamkeit zu. Überlegen Sie nicht, was Sie als Nächstes sagen sollen, und stellen Sie Fragen, um zum eigentlichen Problem zu gelangen. Menschen empfinden die besten Zuhörer als diejenigen, die regelmäßig Fragen stellen, die Entdeckung und Einsicht fördern. Wenn Sie Leuten zuhören, fühlen sie sich geschätzt. Eine Studie aus dem Jahr 2003 ergab, dass banale und fast triviale Dinge wie Zuhören und Plaudern mit Mitarbeitern wichtige Aspekte einer erfolgreichen Führung sind, da sich die Mitarbeiter respektierter, sichtbarer, weniger anonym und in die Teamarbeit eingebunden fühlen.
-
-**Radikale Transparenz**
-
-Ein großartiger Chef zu sein, bedeutet zu sagen, was Sie wirklich denken, sodass die Leute wissen, dass es Ihnen wichtig ist. Sei aggressiv und hartnäckig und gib negatives Feedback. Seien Sie unerbittlich ehrlich und offen, koppeln Sie negatives Feedback mit Fürsorge, geben Sie Feedback so schnell wie möglich und geben Sie es privat weiter, wenn das Feedback negativ ist.
-
-**Keine Lücke zwischen Aussagen und Fakten**
-
-"Ich weiß es nicht" Wenn Ihnen jemand eine Frage stellt und Sie die Antwort nicht kennen. Sagen Sie ihm, dass Sie es nicht wissen.
-
-**Auf Mikromanagement**
-
-Sagen Sie den Leuten nicht, was sie tun sollen, erzählen Sie keine Geschichten und helfen Sie ihnen, die besten Entscheidungen für sie zu treffen.
-
-**Auf dem Kollektiv**
-
-Ohne Team geht nichts. Sie können nur durch das Kollektiv, den gemeinsamen Zweck wirklich erfolgreich sein und Dinge erreichen.
-
-**Zur Einstellung und Problemlösung**
-
-Erst das Team, dann das Problem. Wenn Sie das richtige Team haben, das an dem Problem arbeitet, wird es Ihnen gut gehen. Wenn ein Problem oder eine Chance auftaucht, besteht der erste Schritt darin, sicherzustellen, dass das richtige Team vorhanden ist.
-
-**Wählen Sie Ihr Team und überlegen Sie viel genauer.**
-
-Wenn Sie ein Unternehmen leiten, müssen Sie sich mit wirklich, wirklich guten Leuten umgeben. Jeder, der eine Funktion im Auftrag des CEO verwaltet, muss darin besser sein als der CEO. Fragen Sie die Leute nicht nur, was sie getan haben, sondern auch, wie sie es getan haben.
-
-**Kameradschaft aufbauen**
-
-Nehmen Sie ein paar Leute, die normalerweise nicht zusammenarbeiten, und weisen Sie ihnen ein Aufgabenprojekt oder eine Entscheidung zu. Lassen Sie sie dann alleine daran arbeiten. Dies schafft Vertrauen zwischen den beiden Menschen, in der Regel unabhängig von der Art der Arbeit.
-
-**Engagement**
-
-Sie können Fehler machen, aber Sie müssen sich verpflichten. Sie können nicht einen Fuß rein und einen Fuß raus, denn wenn Sie sich nicht voll und ganz dafür einsetzen, werden es auch die Menschen in Ihrer Umgebung nicht sein. Wenn Sie dabei sind, sind Sie dabei.
-
-**Entscheidungsfreudigkeit**
-
-Starke Manager erkennen, wann die Zeit für Debatten vorbei ist, und treffen eine Entscheidung.
-
-## Auf die Ohren
-
-Und noch einmal Infos in Podcast Form
-
-[Eingebetteter Inhalt: [Link](https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/235807189&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true)]
+1. **Einzelgespräche menschlich beginnen.** Erst fragen, wie es jemandem geht, dann über Arbeit sprechen.
+2. **Besprechungen mit einer klaren Frage anfangen.** Was ist das wichtigste Problem, das wir heute lösen müssen?
+3. **Entscheidungen nicht ewig vertagen.** Debatte ja, aber mit einem Ende.
+4. **Teams nach Haltung auswählen,** nicht nur nach Können.
 
 <div class="video" data-provider="youtube" data-id="O1IgduDUzIY"></div>
 
-**Quellen**[Wikipedia Eintrag Bill Campbell](https://en.wikipedia.org/wiki/William_Campbell_(business_executive))
-[Medium Lessons from Bill Campbell](https://medium.com/steveglaveski/leadership-lessons-from-bill-campbell-the-trillion-dollar-coach-37d5494c8be2)
+## Was ich davon halte
+
+Das Buch ist eine Hommage und liest sich auch so. Es erzählt die Erfolge, nicht die Fälle, in denen Campbells Rat nicht half. Dass die Unternehmen, die er coachte, so wertvoll wurden, hat viele Gründe, und sein Anteil lässt sich nicht messen.
+
+Trotzdem halte ich die Prinzipien für wertvoll, weil sie das Gegenbild zu vielen Führungsmoden sind. Kein Modell, keine Methode, sondern Haltung: sich um Menschen kümmern, ehrlich sein, Teams über Einzelne stellen, entscheiden. Das klingt einfach und ist im Alltag schwer. Wer mehr über Coaching im Führungsalltag lesen will, findet konkrete Gesprächsmodelle im Artikel über das [OSKAR-Modell](/die-oskar-coaching-methode-2/).
+
+Weitere Artikel findest du im Handbuch-Kapitel [Führung und Organisation](/thema/fuehrung/).
+
+*Quellen: Eric Schmidt, Jonathan Rosenberg und Alan Eagle, Trillion Dollar Coach, Harper Business, 2019; Wikipedia, [William Campbell (business executive)](https://en.wikipedia.org/wiki/William_Campbell_(business_executive)).*

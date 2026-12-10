@@ -1,39 +1,72 @@
 ---
-title: "Management by Walking Around: Eine direkte Art der Führung"
+title: "Management by Walking Around: Führen durch Präsenz vor Ort"
+seoTitle: "Management by Walking Around: Führen vor Ort"
 slug: "management-by-walking-around-eine-direkte-art-der-fuehrung"
 date: 2023-07-11T17:26:06
-updated: 2023-07-11T17:27:54
-description: "Eine der Führungstechniken kann stattfinden, wenn man von seinem Schreibtisch aufsteht bekannt als Management by Walking Around."
+updated: 2026-12-10T15:00:00
+description: "Was Management by Walking Around ist, woher es kommt (Hewlett-Packard, Peters und Waterman), wie du es richtig umsetzt, mit Leitfragen und Rhythmus, wie es im Homeoffice funktioniert, ein Beispiel, verwandte Ansätze wie Gemba Walk und typische Fehler."
 image: "/wp-content/uploads/2023/07/fantasies-4066196_640.jpg"
 category: "strategie"
 vgwort: "https://vg05.met.vgwort.de/na/7f71f27e274f4d11b9e278a68ae9d2f6"
+tags:
+  - "Führung"
+  - "MBWA"
+  - "Management"
 wpId: 4923
 ---
 
-Wenn du denkst, dass Führung nur am Schreibtisch stattfindet, denk noch einmal nach. Eine der effektivsten Führungstechniken kann tatsächlich stattfinden, wenn man von seinem Schreibtisch aufsteht und einen Spaziergang macht. Diese Methode ist bekannt als "Management by Walking Around" (MBWA).
+Management by Walking Around, kurz MBWA, beschreibt eine einfache Führungspraxis: Führungskräfte verlassen regelmäßig ihr Büro, gehen dorthin, wo die Arbeit passiert, und sprechen mit den Menschen. Ohne festen Anlass, ohne Tagesordnung, mit echtem Interesse. Ziel ist, zu verstehen, was wirklich passiert, Probleme früh zu erkennen und ansprechbar zu sein.
 
-## Was ist "Management by Walking Around"?
+## Woher die Idee kommt
 
-MBWA ist eine Managementtechnik, die in den 1970er Jahren von den Top-Managern von Hewlett-Packard populär gemacht wurde, obwohl das Konzept auf Führungsstile aus der Antike zurückgeht. Im Kern ist MBWA einfach: Führungskräfte verlassen ihre Büros und gehen direkt zu ihren Mitarbeitern, um zu beobachten, zuzuhören und Fragen zu stellen.
+Die Praxis wird vor allem mit Hewlett-Packard verbunden. Die Gründer Bill Hewlett und David Packard machten das Herumgehen und Zuhören zu einem Teil ihrer Unternehmenskultur, die als „HP Way“ bekannt wurde. Einem breiten Publikum bekannt wurde MBWA 1982 durch das Buch „In Search of Excellence“ von Tom Peters und Robert Waterman, die es als Merkmal besonders erfolgreicher Unternehmen beschrieben.
 
-## Wie wendet man MBWA an?
+## So setzt du es richtig um
 
-Die Anwendung von MBWA erfordert mehr als nur einen Spaziergang. Es erfordert echtes Engagement und Interesse an der Arbeit der Mitarbeiter. Hier sind einige Schritte, um MBWA erfolgreich anzuwenden:
+![Management by Walking Around in vier Schritten: 1 regelmäßig und ohne Anlass vor Ort sein, 2 offene Fragen stellen und zuhören, 3 nicht sofort eingreifen, sondern Hinweise sammeln, 4 Rückmeldung geben, was aus den Gesprächen geworden ist.](/wp-content/uploads/2026/12/mbwa-vier-schritte.jpg)
 
-- **Plane deine Runden**: Obwohl MBWA spontan sein kann, ist es hilfreich, regelmäßige Zeiten festzulegen, zu denen du deinen Arbeitsplatz verlässt und dich unter die Mitarbeiter mischst.
-- **Sei präsent und aufmerksam**: Wenn du mit deinen Mitarbeitern sprichst, sei ganz bei ihnen. Höre zu, stelle Fragen und zeige echtes Interesse an ihrer Arbeit.
-- **Bitte um Feedback**: Nutze jede Gelegenheit, um Feedback zu erhalten. Frage die Mitarbeiter, was gut läuft, wo sie Unterstützung brauchen und wie du ihnen helfen kannst, erfolgreicher zu sein.
+**1. Regelmäßig und ohne Anlass.** Wer nur auftaucht, wenn etwas schiefläuft, wird als Kontrolle erlebt. Feste Zeiten im Kalender helfen, etwa zweimal pro Woche eine halbe Stunde.
 
-## Worauf musst du achten?
+**2. Fragen und zuhören.** Offene Fragen statt Statusabfragen:
+- Was läuft gerade gut?
+- Was hält dich bei der Arbeit auf?
+- Was sollte ich wissen, was ich nicht weiß?
+- Was würdest du ändern, wenn du könntest?
 
-Während MBWA viele Vorteile bietet, gibt es auch einige potenzielle Fallstricke, die es zu vermeiden gilt:
+**3. Nicht sofort eingreifen.** Wer bei jedem Gespräch Anweisungen gibt, untergräbt die Verantwortung der direkten Vorgesetzten. Hinweise sammeln und über den normalen Weg klären.
 
-1. Vermeide Mikromanagement: MBWA sollte nicht als Möglichkeit genutzt werden, jeden Aspekt der Arbeit deiner Mitarbeiter zu überwachen. Es geht darum, präsent zu sein und zu unterstützen, nicht zu kontrollieren.
-2. Sei authentisch: Deine Mitarbeiter werden schnell merken, wenn dein Interesse nicht echt ist. Sei ehrlich in deinen Gesprächen und zeige echtes Interesse an ihrer Meinung und ihrem Wohlergehen.
-3. Achte auf dein Zeitmanagement: Obwohl es wichtig ist, Zeit mit deinen Mitarbeitern zu verbringen, musst du auch deine eigene Zeit im Auge behalten. Achte darauf, dass du genügend Zeit für deine eigenen Aufgaben und Verantwortlichkeiten hast.
+**4. Rückmeldung geben.** Das Wichtigste und am häufigsten Vergessene. Wenn Mitarbeitende Probleme nennen und nie wieder etwas davon hören, hören sie auf, ehrlich zu sein.
 
-## Beispiel für MBWA
+## Ein Beispiel
 
-Stell dir vor, du bist der Manager eines Restaurants. Anstatt den ganzen Tag im Büro zu verbringen, gehst du regelmäßig durch das Restaurant. Du sprichst mit deinen Mitarbeitern, hilfst bei Problemen und lernst die täglichen Abläufe besser kennen. Gleichzeitig erhältst du wertvolles Feedback und bekommst ein Gefühl dafür, was in deinem Unternehmen passiert. Dieses Wissen kannst du dann nutzen, um Verbesserungen vorzunehmen und ein besseres Arbeitsumfeld zu schaffen.
+Der Geschäftsführer eines Versandhändlers geht jeden Dienstag eine halbe Stunde durch Lager und Kundenservice. Im Lager erfährt er, dass die Packstationen für neue, größere Kartons zu klein sind und dadurch täglich viel Zeit verloren geht. Im Kundenservice hört er, dass viele Anrufe sich um dieselbe unklare Formulierung in der Versandbestätigung drehen. Beides war in keinem Bericht aufgetaucht. Beides ist in zwei Wochen behoben, und in der nächsten Woche erzählt er den Teams, was daraus geworden ist.
 
-Lerne auch [Peter Drucker und seine beeindruckenden Management Techniken](/peter-drucker-der-meister-des-modernen-managements/) kennen.
+## MBWA im Homeoffice und in verteilten Teams
+
+Wenn das Team nicht im selben Gebäude sitzt, lässt sich das Prinzip übertragen:
+
+- **Offene Sprechzeiten** per Video, in die jeder ohne Anmeldung kommen kann
+- **Kurze, informelle Einzelgespräche** ohne Tagesordnung, etwa 15 Minuten im Monat
+- **Teilnahme an Arbeitstreffen** der Teams als Zuhörer, nicht als Leitung
+- **Einen Tag vor Ort** in Filialen, Lagern oder beim Kunden
+
+## Verwandte Ansätze
+
+Im Lean Management heißt eine ähnliche Praxis [Gemba Walk](/der-gemba-walk-ein-tiefer-einblick-in-den-tatsaechlichen-arbeitsplatz/). Gemba ist japanisch und bedeutet ungefähr „der Ort, an dem es passiert“. Der Gemba Walk ist strukturierter und richtet sich stärker auf Abläufe und Verschwendung, MBWA mehr auf Menschen und Stimmung.
+
+## Typische Fehler
+
+- **Kontrolle statt Interesse.** Wer Fehler sucht, findet Schweigen.
+- **Nur mit denen reden, die gern reden.** Gerade ruhige Mitarbeitende haben oft wichtige Beobachtungen.
+- **Direkte Vorgesetzte übergehen.** Entscheidungen aus Flurgesprächen schwächen die Führungsebene darunter.
+- **Keine Folgen.** Gespräche ohne Rückmeldung machen das Ganze zur Show.
+
+## Was ich davon halte
+
+MBWA ist so einfach, dass es oft unterschätzt wird. Gerade in wachsenden Unternehmen entfernt sich die Führung schnell vom Alltag. Berichte und Kennzahlen zeigen viel, aber nicht, warum etwas passiert. Ein Gespräch am Arbeitsplatz zeigt es oft in fünf Minuten.
+
+Ich würde MBWA nicht als Technik einführen, sondern als Gewohnheit. Feste Termine, echte Fragen und vor allem sichtbare Folgen. Wenn Mitarbeitende merken, dass ihre Hinweise etwas verändern, wird das Herumgehen zu einem der wertvollsten Termine in der Woche.
+
+Weitere Artikel findest du im Handbuch-Kapitel [Führung und Organisation](/thema/fuehrung/).
+
+*Quellen: Tom Peters und Robert H. Waterman, In Search of Excellence, Harper & Row, 1982; David Packard, The HP Way, HarperBusiness, 1995.*
