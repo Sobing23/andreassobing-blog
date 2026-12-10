@@ -262,6 +262,10 @@
    {
     "slug": "conversion-rate-optimierung-cro-ueberblick",
     "titel": "Conversion-Rate-Optimierung: Wie du mehr aus deinen Besuchern machst"
+   },
+   {
+    "slug": "multivariates-testen-eye-tracking",
+    "titel": "Testverfahren im Marketing: A/B-Test, multivariates Testen und Eye Tracking"
    }
   ],
   "anker": "a-b-test",
@@ -592,6 +596,18 @@
   "buchstabe": "A"
  },
  {
+  "begriff": "Amplification Rate",
+  "definition": "Eine Social-Media-Kennzahl nach Avinash Kaushik: die durchschnittliche Zahl der Shares oder Reposts pro Beitrag. Sie zeigt, wie stark Inhalte weiterverbreitet werden.",
+  "artikel": [
+   {
+    "slug": "social-media-kennzahlen",
+    "titel": "Social-Media-Kennzahlen: Applause Rate, Amplification Rate und was wirklich zählt"
+   }
+  ],
+  "anker": "amplification-rate",
+  "buchstabe": "A"
+ },
+ {
   "begriff": "Analyse-Paralyse",
   "definition": "Analyse-Paralyse bezeichnet das Phänomen, in einer endlosen Schleife von Überlegungen und Analysen festzustecken, ohne eine klare Entscheidung treffen zu können. In Unternehmen kann sie Fortschritt und Innovation erheblich hemmen.",
   "artikel": [
@@ -625,6 +641,18 @@
    }
   ],
   "anker": "ansoff-matrix",
+  "buchstabe": "A"
+ },
+ {
+  "begriff": "Applause Rate",
+  "definition": "Eine Social-Media-Kennzahl nach Avinash Kaushik: die durchschnittliche Zahl der Likes oder ähnlicher Zustimmung pro Beitrag, oft bezogen auf die Zahl der Follower.",
+  "artikel": [
+   {
+    "slug": "social-media-kennzahlen",
+    "titel": "Social-Media-Kennzahlen: Applause Rate, Amplification Rate und was wirklich zählt"
+   }
+  ],
+  "anker": "applause-rate",
   "buchstabe": "A"
  },
  {
@@ -868,6 +896,18 @@
   "buchstabe": "B"
  },
  {
+  "begriff": "Brand Audit",
+  "definition": "Eine gründliche Untersuchung einer Marke, die den eigenen Auftritt (Bestandsaufnahme) mit der Wahrnehmung der Kunden vergleicht und Stärken, Schwächen und Lücken aufzeigt.",
+  "artikel": [
+   {
+    "slug": "brand-audit-marke-pruefen",
+    "titel": "Brand Audit: So prüfst du, wie gesund deine Marke ist"
+   }
+  ],
+  "anker": "brand-audit",
+  "buchstabe": "B"
+ },
+ {
   "begriff": "Brand Awareness (Markenbekanntheit)",
   "definition": "Brand Awareness, auch Markenbekanntheit oder Markenbewusstsein genannt, ist ein Wert, der den Bekanntheitsgrad einer Marke widerspiegelt. Er beschreibt, wie viele Menschen eine Marke erkennen und sie der richtigen Branche oder Produktkategorie zuordnen können.",
   "artikel": [
@@ -913,6 +953,18 @@
    }
   ],
   "anker": "brand-mantra",
+  "buchstabe": "B"
+ },
+ {
+  "begriff": "Brand Report Card",
+  "definition": "Ein Zeugnis mit zehn Eigenschaften starker Marken, das Kevin Lane Keller im Jahr 2000 in der Harvard Business Review vorgestellt hat.",
+  "artikel": [
+   {
+    "slug": "brand-audit-marke-pruefen",
+    "titel": "Brand Audit: So prüfst du, wie gesund deine Marke ist"
+   }
+  ],
+  "anker": "brand-report-card",
   "buchstabe": "B"
  },
  {
@@ -1204,6 +1256,18 @@
   "buchstabe": "C"
  },
  {
+  "begriff": "Community Management",
+  "definition": "Die Pflege der Gespräche mit Kunden und Fans in sozialen Netzwerken und Foren: antworten, moderieren, zuhören und Krisen bewältigen.",
+  "artikel": [
+   {
+    "slug": "community-management-shitstorm",
+    "titel": "Community Management: Gespräche pflegen, Hasskommentare und Shitstorms meistern"
+   }
+  ],
+  "anker": "community-management",
+  "buchstabe": "C"
+ },
+ {
   "begriff": "Composable Commerce",
   "definition": "Composable Commerce ist ein Ansatz, bei dem Geschäftsanwendungen aus unabhängigen, austauschbaren Komponenten bestehen, im Gegensatz zu monolithischen Systemen. Er setzt eine Microservices-Architektur voraus: Funktionen wie Produktinformationen, Kundenmanagement oder Zahlung werden durch einzelne Services abgedeckt, die unabhängig entwickelt und skaliert werden.",
   "artikel": [
@@ -1336,6 +1400,18 @@
   "buchstabe": "C"
  },
  {
+  "begriff": "Conversation Rate",
+  "definition": "Eine Social-Media-Kennzahl nach Avinash Kaushik: die durchschnittliche Zahl der Kommentare und Antworten pro Beitrag.",
+  "artikel": [
+   {
+    "slug": "social-media-kennzahlen",
+    "titel": "Social-Media-Kennzahlen: Applause Rate, Amplification Rate und was wirklich zählt"
+   }
+  ],
+  "anker": "conversation-rate",
+  "buchstabe": "C"
+ },
+ {
   "begriff": "Conversational Commerce",
   "definition": "Conversational Commerce bezeichnet den Einsatz von Chatbots und KI-Technologien, um den Einkaufsprozess für Kunden einfacher und bequemer zu gestalten. Er findet über Kanäle wie Messaging-Apps, Sprachassistenten oder E-Commerce-Websites statt.",
   "artikel": [
@@ -1345,6 +1421,18 @@
    }
   ],
   "anker": "conversational-commerce",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Conversion API",
+  "definition": "Eine Schnittstelle von Meta, über die Unternehmen Ereignisse wie Käufe direkt von ihrem Server an die Werbeplattform senden, statt nur über das Pixel im Browser.",
+  "artikel": [
+   {
+    "slug": "cookies-tracking-first-party-third-party",
+    "titel": "Cookies und Tracking: First Party, Third Party und Conversion API"
+   }
+  ],
+  "anker": "conversion-api",
   "buchstabe": "C"
  },
  {
@@ -1373,6 +1461,42 @@
    }
   ],
   "anker": "conversion-rate-optimierung",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Corporate Behaviour",
+  "definition": "Das Verhalten eines Unternehmens gegenüber Kunden, Mitarbeitenden, Partnern und Öffentlichkeit, als Teil der Corporate Identity.",
+  "artikel": [
+   {
+    "slug": "corporate-identity-corporate-design",
+    "titel": "Corporate Identity und Corporate Design: Wer du bist und wie du aussiehst"
+   }
+  ],
+  "anker": "corporate-behaviour",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Corporate Design",
+  "definition": "Das einheitliche visuelle Erscheinungsbild eines Unternehmens mit Logo, Farben, Schriften, Bildsprache und Layout, meist in einem Designhandbuch festgehalten.",
+  "artikel": [
+   {
+    "slug": "corporate-identity-corporate-design",
+    "titel": "Corporate Identity und Corporate Design: Wer du bist und wie du aussiehst"
+   }
+  ],
+  "anker": "corporate-design",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Corporate Identity",
+  "definition": "Das Selbstverständnis eines Unternehmens: wofür es steht und wie es sich zeigt. Nach Birkigt und Stadler wird sie in Corporate Design, Corporate Communication und Corporate Behaviour sichtbar.",
+  "artikel": [
+   {
+    "slug": "corporate-identity-corporate-design",
+    "titel": "Corporate Identity und Corporate Design: Wer du bist und wie du aussiehst"
+   }
+  ],
+  "anker": "corporate-identity",
   "buchstabe": "C"
  },
  {
@@ -2164,6 +2288,18 @@
   "buchstabe": "E"
  },
  {
+  "begriff": "Engagement Rate",
+  "definition": "Der Anteil der Interaktionen wie Likes, Kommentare und Shares an der Reichweite oder an der Zahl der Follower.",
+  "artikel": [
+   {
+    "slug": "social-media-kennzahlen",
+    "titel": "Social-Media-Kennzahlen: Applause Rate, Amplification Rate und was wirklich zählt"
+   }
+  ],
+  "anker": "engagement-rate",
+  "buchstabe": "E"
+ },
+ {
   "begriff": "Engpasskonzentrierte Strategie",
   "definition": "Engpasskonzentrierte Strategien zielen darauf, die Schlüsselhindernisse zu identifizieren und zu überwinden, die Wachstum und Erfolg eines Unternehmens begrenzen. Sie beruhen auf dem Prinzip, dass oft wenige entscheidende Faktoren das Ergebnis bestimmen, und bündeln die Ressourcen dort.",
   "artikel": [
@@ -2284,6 +2420,30 @@
   "buchstabe": "E"
  },
  {
+  "begriff": "Eye Tracking",
+  "definition": "Ein Verfahren, das aufzeichnet, wohin Menschen auf einem Bildschirm, einer Verpackung oder einer Anzeige schauen und wie lange.",
+  "artikel": [
+   {
+    "slug": "multivariates-testen-eye-tracking",
+    "titel": "Testverfahren im Marketing: A/B-Test, multivariates Testen und Eye Tracking"
+   }
+  ],
+  "anker": "eye-tracking",
+  "buchstabe": "E"
+ },
+ {
+  "begriff": "F-Muster",
+  "definition": "Ein Blickmuster, das die Nielsen Norman Group 2006 beschrieb: Viele Nutzer überfliegen Webseiten in Form eines F, zwei horizontale Bewegungen oben, dann am linken Rand hinab.",
+  "artikel": [
+   {
+    "slug": "multivariates-testen-eye-tracking",
+    "titel": "Testverfahren im Marketing: A/B-Test, multivariates Testen und Eye Tracking"
+   }
+  ],
+  "anker": "f-muster",
+  "buchstabe": "F"
+ },
+ {
   "begriff": "Farbpsychologie",
   "definition": "Die Farbpsychologie beschreibt, wie Farben Stimmung, Entscheidungen und Verhalten beeinflussen, weil jede Farbe bestimmte Emotionen und Assoziationen hervorruft. Im Marketing nutzt du sie etwa bei der Wahl der CTA-Farbe: Rot steht für Leidenschaft und Dringlichkeit, Blau für Vertrauen und Sicherheit.",
   "artikel": [
@@ -2333,6 +2493,18 @@
    }
   ],
   "anker": "first-principles-thinking",
+  "buchstabe": "F"
+ },
+ {
+  "begriff": "First-Party-Cookie",
+  "definition": "Ein Cookie, das von der besuchten Website selbst gesetzt wird und nur dort gilt, etwa für Warenkorb, Anmeldung oder eigene Webanalyse.",
+  "artikel": [
+   {
+    "slug": "cookies-tracking-first-party-third-party",
+    "titel": "Cookies und Tracking: First Party, Third Party und Conversion API"
+   }
+  ],
+  "anker": "first-party-cookie",
   "buchstabe": "F"
  },
  {
@@ -2721,6 +2893,18 @@
    }
   ],
   "anker": "hawthorne-effekt",
+  "buchstabe": "H"
+ },
+ {
+  "begriff": "Heatmap",
+  "definition": "Eine farbige Darstellung, die zeigt, wo Besucher auf einer Seite klicken, wie weit sie scrollen oder wohin sie schauen.",
+  "artikel": [
+   {
+    "slug": "multivariates-testen-eye-tracking",
+    "titel": "Testverfahren im Marketing: A/B-Test, multivariates Testen und Eye Tracking"
+   }
+  ],
+  "anker": "heatmap",
   "buchstabe": "H"
  },
  {
@@ -3428,6 +3612,30 @@
   "buchstabe": "L"
  },
  {
+  "begriff": "Lead Nurturing",
+  "definition": "Die Pflege von Interessenten, die noch nicht kaufbereit sind: Sie erhalten passende Inhalte zur richtigen Zeit, meist per E-Mail, bis sie bereit für ein Gespräch mit dem Vertrieb sind.",
+  "artikel": [
+   {
+    "slug": "lead-nurturing",
+    "titel": "Lead Nurturing: Interessenten begleiten, bis sie kaufbereit sind"
+   }
+  ],
+  "anker": "lead-nurturing",
+  "buchstabe": "L"
+ },
+ {
+  "begriff": "Lead Scoring",
+  "definition": "Ein Punktesystem, das Leads nach Passung zur Zielgruppe und nach ihrem Verhalten bewertet. Ab einer festgelegten Schwelle wird ein Lead an den Vertrieb übergeben.",
+  "artikel": [
+   {
+    "slug": "lead-nurturing",
+    "titel": "Lead Nurturing: Interessenten begleiten, bis sie kaufbereit sind"
+   }
+  ],
+  "anker": "lead-scoring",
+  "buchstabe": "L"
+ },
+ {
   "begriff": "Leadership-Map",
   "definition": "Die Leadership-Map von Ruth Seliger ist ein Modell, das Führungskräften Orientierung in der Komplexität ihrer Aufgaben gibt. Sie bietet einen Überblick über wichtige Aufgaben, Fähigkeiten und Haltungen und besteht aus drei Dimensionen: Praxis, Profession und Prozess von Führung. Zur Praxis gehören das Führen von sich selbst, von Menschen und der Organisation.",
   "artikel": [
@@ -3832,6 +4040,18 @@
   "buchstabe": "M"
  },
  {
+  "begriff": "Marketing Qualified Lead (MQL)",
+  "definition": "Ein Lead, der zur Zielgruppe passt und aktives Interesse zeigt, aber noch nicht vom Vertrieb geprüft wurde.",
+  "artikel": [
+   {
+    "slug": "lead-nurturing",
+    "titel": "Lead Nurturing: Interessenten begleiten, bis sie kaufbereit sind"
+   }
+  ],
+  "anker": "marketing-qualified-lead-mql",
+  "buchstabe": "M"
+ },
+ {
   "begriff": "Marketing Value Wheel",
   "definition": "Das Marketing Value Wheel ist ein von David J. Carr entwickeltes Modell, das zeigt, wie Marketing Wert schafft. Carr unterscheidet drei Arten von Wert: Geschäftswert wie Wachstum und Effizienz, Verbraucherwert wie Markenwahl und Loyalität sowie kulturellen Wert durch gemeinsame Überzeugungen. Das Rad zeigt die Haupttreiber des Unternehmens- und Verbraucherwerts und die Strategien, die diese beeinflussen.",
   "artikel": [
@@ -4188,6 +4408,18 @@
   "buchstabe": "M"
  },
  {
+  "begriff": "Multivariates Testen",
+  "definition": "Ein Testverfahren, bei dem mehrere Elemente einer Seite gleichzeitig verändert und alle Kombinationen getestet werden. Es braucht sehr viel Traffic.",
+  "artikel": [
+   {
+    "slug": "multivariates-testen-eye-tracking",
+    "titel": "Testverfahren im Marketing: A/B-Test, multivariates Testen und Eye Tracking"
+   }
+  ],
+  "anker": "multivariates-testen",
+  "buchstabe": "M"
+ },
+ {
   "begriff": "Mundpropaganda (Word of Mouth)",
   "definition": "Weitergabe von Erfahrungen mit Produkten oder Unternehmen im persönlichen Gespräch oder in Nachrichten zwischen Menschen, die sich kennen. Sie gilt als besonders glaubwürdig, weil der Empfehlende nichts zu verkaufen hat. Der größere Teil findet außerhalb des Internets statt und ist deshalb schwer zu messen.",
   "artikel": [
@@ -4269,6 +4501,18 @@
    }
   ],
   "anker": "net-promoter-score",
+  "buchstabe": "N"
+ },
+ {
+  "begriff": "Netiquette",
+  "definition": "Eine veröffentlichte Gesprächsordnung für eine Community oder Seite, die festlegt, welche Beiträge erlaubt sind und welche entfernt werden.",
+  "artikel": [
+   {
+    "slug": "community-management-shitstorm",
+    "titel": "Community Management: Gespräche pflegen, Hasskommentare und Shitstorms meistern"
+   }
+  ],
+  "anker": "netiquette",
   "buchstabe": "N"
  },
  {
@@ -5568,6 +5812,18 @@
   "buchstabe": "S"
  },
  {
+  "begriff": "Sales Qualified Lead (SQL)",
+  "definition": "Ein Lead, bei dem der Vertrieb Bedarf und Zeitpunkt bestätigt hat und der für ein Verkaufsgespräch bereit ist.",
+  "artikel": [
+   {
+    "slug": "lead-nurturing",
+    "titel": "Lead Nurturing: Interessenten begleiten, bis sie kaufbereit sind"
+   }
+  ],
+  "anker": "sales-qualified-lead-sql",
+  "buchstabe": "S"
+ },
+ {
   "begriff": "Sandbagging",
   "definition": "Sandbagging bedeutet, sich bewusst vorsichtige Ziele zu setzen, die man sicher erreicht. Es entsteht oft, wenn Bonus oder Beförderung an die Zielerreichung gekoppelt sind, und nimmt OKRs ihren Ehrgeiz.",
   "artikel": [
@@ -5740,6 +5996,18 @@
   "buchstabe": "S"
  },
  {
+  "begriff": "Serverseitiges Tracking",
+  "definition": "Tracking, bei dem Daten zuerst an einen Server des Websitebetreibers gehen und von dort an Analyse- oder Werbedienste weitergegeben werden.",
+  "artikel": [
+   {
+    "slug": "cookies-tracking-first-party-third-party",
+    "titel": "Cookies und Tracking: First Party, Third Party und Conversion API"
+   }
+  ],
+  "anker": "serverseitiges-tracking",
+  "buchstabe": "S"
+ },
+ {
   "begriff": "Service-Marketing (Dienstleistungsmarketing)",
   "definition": "Service-Marketing ist der Teilbereich des Marketings, der sich mit Planung, Durchführung und Kontrolle von Marketingmaßnahmen für Dienstleistungen beschäftigt. Er umfasst alle Aktivitäten, die darauf abzielen, die Bedürfnisse und Erwartungen der Kunden zu erfüllen und zu übertreffen, um Kundenzufriedenheit und Kundenbindung zu erreichen.",
   "artikel": [
@@ -5761,6 +6029,30 @@
    }
   ],
   "anker": "setter-closer-prinzip",
+  "buchstabe": "S"
+ },
+ {
+  "begriff": "Share of Voice",
+  "definition": "Der Anteil einer Marke an allen Erwähnungen oder an der gesamten Werbepräsenz in einem Markt.",
+  "artikel": [
+   {
+    "slug": "social-media-kennzahlen",
+    "titel": "Social-Media-Kennzahlen: Applause Rate, Amplification Rate und was wirklich zählt"
+   }
+  ],
+  "anker": "share-of-voice",
+  "buchstabe": "S"
+ },
+ {
+  "begriff": "Shitstorm",
+  "definition": "Eine Welle öffentlicher Empörung, meist in sozialen Netzwerken, bei der in kurzer Zeit sehr viele kritische Beiträge entstehen. Anglizismus des Jahres 2011.",
+  "artikel": [
+   {
+    "slug": "community-management-shitstorm",
+    "titel": "Community Management: Gespräche pflegen, Hasskommentare und Shitstorms meistern"
+   }
+  ],
+  "anker": "shitstorm",
   "buchstabe": "S"
  },
  {
@@ -6065,6 +6357,18 @@
    }
   ],
   "anker": "spiralmodell-der-crm-einfuhrung",
+  "buchstabe": "S"
+ },
+ {
+  "begriff": "Split-URL-Test",
+  "definition": "Ein Test, bei dem zwei vollständig unterschiedliche Seiten unter eigenen Adressen gegeneinander laufen.",
+  "artikel": [
+   {
+    "slug": "multivariates-testen-eye-tracking",
+    "titel": "Testverfahren im Marketing: A/B-Test, multivariates Testen und Eye Tracking"
+   }
+  ],
+  "anker": "split-url-test",
   "buchstabe": "S"
  },
  {
@@ -6412,6 +6716,18 @@
   "buchstabe": "T"
  },
  {
+  "begriff": "Third-Party-Cookie",
+  "definition": "Ein Cookie eines anderen Anbieters, etwa eines Werbenetzwerks, das einen Besucher über alle Websites hinweg wiedererkennen kann, auf denen dieser Anbieter eingebunden ist.",
+  "artikel": [
+   {
+    "slug": "cookies-tracking-first-party-third-party",
+    "titel": "Cookies und Tracking: First Party, Third Party und Conversion API"
+   }
+  ],
+  "anker": "third-party-cookie",
+  "buchstabe": "T"
+ },
+ {
   "begriff": "Time Blocking",
   "definition": "Time Blocking ist eine Zeitmanagementmethode, bei der du deinen Tag in Zeitblöcke einteilst und jedem Block eine bestimmte Aufgabe oder Aufgabengruppe zuordnest. Statt zwischen Aufgaben zu springen und dich ablenken zu lassen, konzentrierst du dich auf eine Sache nach der anderen.",
   "artikel": [
@@ -6717,6 +7033,18 @@
    }
   ],
   "anker": "van-westendorp-methode",
+  "buchstabe": "V"
+ },
+ {
+  "begriff": "Vanity Metrics",
+  "definition": "Eitelkeitskennzahlen wie Follower oder Impressionen, die gut aussehen, aber wenig über den geschäftlichen Erfolg aussagen.",
+  "artikel": [
+   {
+    "slug": "social-media-kennzahlen",
+    "titel": "Social-Media-Kennzahlen: Applause Rate, Amplification Rate und was wirklich zählt"
+   }
+  ],
+  "anker": "vanity-metrics",
   "buchstabe": "V"
  },
  {
