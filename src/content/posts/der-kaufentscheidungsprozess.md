@@ -19,7 +19,7 @@ In diesem Artikel lernst du die Herkunft des Modells kennen, die fünf Phasen mi
 
 Philip Kotler gilt als einer der Begründer des modernen Marketings. Bereits 1967 veröffentlichte er sein Standardwerk „Marketing Management“. Darin beschreibt er den klassischen Ablauf einer Kaufentscheidung. Kotler wollte verstehen, warum Menschen bestimmte Produkte bevorzugen. Sein Modell reduziert die Komplexität menschlichen Handelns auf logische Schritte und ist bis heute Grundlage fast jedes BWL-Studiums.
 
-Neben Kotler entwickelten auch die Forscher Engel, Kollat und Blackwell wichtige Theorien zum Konsumentenverhalten. Diese Modelle werden heute oft als EKB-Modelle bezeichnet. Sie integrieren psychologische Faktoren in den Entscheidungsprozess.
+Neben Kotler entwickelten auch die Forscher Engel, Kollat und Blackwell wichtige Theorien zum Konsumentenverhalten. Ihr Modell heißt nach ihnen [EKB-Modell](/ekb-modell-konsumentenverhalten/). Es bezieht die Verarbeitung von Informationen und psychologische Einflussfaktoren in den Entscheidungsprozess ein.
 
 ## Die fünf Phasen des Kaufentscheidungsprozesses
 
