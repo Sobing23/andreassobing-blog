@@ -4540,6 +4540,18 @@
   "buchstabe": "N"
  },
  {
+  "begriff": "New Coke",
+  "definition": "Die neue, süßere Rezeptur von Coca-Cola, eingeführt am 23. April 1985 und nach 79 Tagen wegen heftiger Proteste durch die Rückkehr der alten Rezeptur als Coca-Cola Classic ergänzt.",
+  "artikel": [
+   {
+    "slug": "pepsi-paradox",
+    "titel": "Das Pepsi-Paradox: Warum die Marke mitschmeckt"
+   }
+  ],
+  "anker": "new-coke",
+  "buchstabe": "N"
+ },
+ {
   "begriff": "Nischenmarkt",
   "definition": "Ein Nischenmarkt ist eine konzentrierte Gruppe von Menschen oder Unternehmen, die ein bestimmtes Produkt kaufen möchten. Wer ihn bedient, bietet spezifische Produkte oder Dienstleistungen für spezifische Zielgruppen an, statt den Massenmarkt mit einer breiten Palette zu bedienen. Das verengt den Fokus, erhöht die Glaubwürdigkeit und verschafft einen Vorteil gegenüber Generalisten.",
   "artikel": [
@@ -4857,6 +4869,30 @@
    }
   ],
   "anker": "peeking",
+  "buchstabe": "P"
+ },
+ {
+  "begriff": "Pepsi Challenge",
+  "definition": "Eine Werbekampagne von Pepsi ab 1975, bei der Passanten Pepsi und Coca-Cola blind verglichen. Sie gilt als Ausgangspunkt des Pepsi-Paradox.",
+  "artikel": [
+   {
+    "slug": "pepsi-paradox",
+    "titel": "Das Pepsi-Paradox: Warum die Marke mitschmeckt"
+   }
+  ],
+  "anker": "pepsi-challenge",
+  "buchstabe": "P"
+ },
+ {
+  "begriff": "Pepsi-Paradox",
+  "definition": "Das Phänomen, dass viele Menschen im Blindtest Pepsi bevorzugen, mit sichtbarer Marke aber Coca-Cola. Es zeigt, dass Markenwissen das Erleben eines Produkts verändert.",
+  "artikel": [
+   {
+    "slug": "pepsi-paradox",
+    "titel": "Das Pepsi-Paradox: Warum die Marke mitschmeckt"
+   }
+  ],
+  "anker": "pepsi-paradox",
   "buchstabe": "P"
  },
  {
