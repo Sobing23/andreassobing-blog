@@ -2588,6 +2588,10 @@
   "definition": "Ein hervorgehobenes Suchergebnis über den normalen Treffern, in dem Google direkt eine Antwort aus einer Seite zeigt, etwa eine Definition, eine Liste oder eine Tabelle.",
   "artikel": [
    {
+    "slug": "featured-snippets-zero-click",
+    "titel": "Featured Snippets und Zero-Click: Wenn Google selbst antwortet"
+   },
+   {
     "slug": "grundlagen-der-suchmaschinenoptimierung",
     "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
    },
@@ -3581,6 +3585,18 @@
    }
   ],
   "anker": "ki-marketing",
+  "buchstabe": "K"
+ },
+ {
+  "begriff": "KI-Übersicht (AI Overview)",
+  "definition": "Eine von Google mit KI erzeugte Antwort über den Suchergebnissen, die Informationen aus mehreren Quellen zusammenfasst und auf einige davon verlinkt.",
+  "artikel": [
+   {
+    "slug": "featured-snippets-zero-click",
+    "titel": "Featured Snippets und Zero-Click: Wenn Google selbst antwortet"
+   }
+  ],
+  "anker": "ki-ubersicht-ai-overview",
   "buchstabe": "K"
  },
  {
@@ -4965,6 +4981,18 @@
    }
   ],
   "anker": "north-star-metric",
+  "buchstabe": "N"
+ },
+ {
+  "begriff": "Nosnippet",
+  "definition": "Eine Anweisung im Quelltext, mit der Website-Betreiber verhindern, dass Google Auszüge einer Seite in den Suchergebnissen zeigt, auch als Featured Snippet.",
+  "artikel": [
+   {
+    "slug": "featured-snippets-zero-click",
+    "titel": "Featured Snippets und Zero-Click: Wenn Google selbst antwortet"
+   }
+  ],
+  "anker": "nosnippet",
   "buchstabe": "N"
  },
  {
@@ -6483,6 +6511,10 @@
   "begriff": "SERP",
   "definition": "Abkürzung für Search Engine Result Page, die Ergebnisseite einer Suchmaschine. Neben den organischen Treffern zeigt sie Anzeigen, Karten, Bilder, Fragen und KI-Antworten.",
   "artikel": [
+   {
+    "slug": "featured-snippets-zero-click",
+    "titel": "Featured Snippets und Zero-Click: Wenn Google selbst antwortet"
+   },
    {
     "slug": "grundlagen-der-suchmaschinenoptimierung",
     "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
@@ -8047,6 +8079,10 @@
   "begriff": "Zero-Click-Suche",
   "definition": "Eine Suche, nach der niemand auf ein Ergebnis klickt, weil die Antwort schon auf der Ergebnisseite steht, etwa in einem Featured Snippet, einer KI-Übersicht oder einem Wetterkasten.",
   "artikel": [
+   {
+    "slug": "featured-snippets-zero-click",
+    "titel": "Featured Snippets und Zero-Click: Wenn Google selbst antwortet"
+   },
    {
     "slug": "generative-engine-optimization-geo-sichtbarkeit-in-ki",
     "titel": "Generative Engine Optimization (GEO): So wirst du in KI-Antworten sichtbar"

@@ -46,12 +46,12 @@ Messen ist schwierig, weil KI-Antworten je nach Nutzer, Ort und Formulierung unt
 
 - **Stichproben.** 20 bis 50 typische Fragen aus deinem Thema regelmäßig in den wichtigsten KI-Suchen stellen und festhalten, ob und wie du genannt wirst.
 - **Besuche aus KI-Quellen.** In der Web-Analyse Zugriffe von chatgpt.com, perplexity.ai und ähnlichen Quellen auswerten.
-- **Search Console.** Google weist Impressionen aus KI-Übersichten nicht getrennt aus, Veränderungen bei Klicks und Impressionen geben aber Hinweise.
+- **Search Console.** Seit dem 31. August 2026 gibt es für alle Websites einen eigenen Bericht für die KI-Funktionen der Google-Suche mit Klicks und Impressionen aus KI-Übersichten und dem KI-Modus. Er erscheint, sobald eine Website dort genug Impressionen hat.
 - **Spezialisierte Werkzeuge.** Es gibt inzwischen Dienste, die KI-Antworten automatisiert auswerten. Ihre Kennzahlen sind nicht standardisiert und je nach Anbieter verschieden.
 
 ## Zero-Click: Sichtbar, aber ohne Besuch
 
-Schon vor den KI-Antworten endeten viele Suchen ohne Klick. Eine Auswertung von SparkToro mit Daten von Datos kam für den Zeitraum September 2022 bis Mai 2024 auf 58,5 Prozent solcher Zero-Click-Suchen in den USA und 59,7 Prozent in der EU. KI-Antworten verstärken diese Entwicklung. Für Unternehmen heißt das: Sichtbarkeit in der Antwort ist wertvoll für die Marke, bringt aber nicht automatisch Besucher. Inhalte brauchen einen Grund zum Klicken, etwa Werkzeuge, Vorlagen oder Tiefe, die eine Kurzantwort nicht liefert.
+Schon vor den KI-Antworten endeten viele Suchen ohne Klick. Eine Auswertung von SparkToro mit Daten von Datos kam für den Zeitraum September 2022 bis Mai 2024 auf 58,5 Prozent solcher Zero-Click-Suchen in den USA und 59,7 Prozent in der EU. Für Januar bis April 2026 ermittelte SparkToro mit Daten von Similarweb 68,0 Prozent in den USA und 62,1 Prozent in Deutschland. KI-Antworten verstärken diese Entwicklung, mehr dazu im Artikel über [Featured Snippets und Zero-Click](/featured-snippets-zero-click/). Für Unternehmen heißt das: Sichtbarkeit in der Antwort ist wertvoll für die Marke, bringt aber nicht automatisch Besucher. Inhalte brauchen einen Grund zum Klicken, etwa Werkzeuge, Vorlagen oder Tiefe, die eine Kurzantwort nicht liefert.
 
 ## Was ich davon halte
 
@@ -61,4 +61,4 @@ Ernst nehmen würde ich die Veränderung dahinter. Wer heute nur Texte schreibt,
 
 Weitere Artikel findest du im Handbuch-Kapitel [Content, SEO und Social Media](/thema/content/).
 
-*Quellen: Pranjal Aggarwal und andere, [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735), 2023; Google Search Central, [KI-Funktionen und deine Website](https://developers.google.com/search/docs/appearance/ai-features); Search Engine Land, [Zero-click searches: SparkToro study 2024](https://searchengineland.com/google-search-zero-click-study-2024-443869); Google, [Google-Extended](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers).*
+*Quellen: Pranjal Aggarwal und andere, [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735), 2023; Google Search Central, [KI-Funktionen und deine Website](https://developers.google.com/search/docs/appearance/ai-features); Search Engine Land, [Zero-click searches: SparkToro study 2024](https://searchengineland.com/google-search-zero-click-study-2024-443869); SparkToro, [Zero-Click Searches Highest in the UK, Lowest in Germany](https://sparktoro.com/blog/zero-click-searches-highest-in-the-uk-lowest-in-germany-and-france-has-the-most-efficient-searchers/), 2026; Search Console-Hilfe, [Generative AI performance report (Search)](https://support.google.com/webmasters/answer/16984139?hl=en); Google, [Google-Extended](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers).*
