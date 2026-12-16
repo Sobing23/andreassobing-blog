@@ -82,9 +82,9 @@ Die technische SEO bezieht sich auf die Verbesserung der technischen Aspekte ein
 **Off-Page-SEO** bezieht sich auf alle Aktivitäten, die außerhalb der eigenen Website stattfinden und das Ranking in den Suchmaschinen verbessern. Der wichtigste Teil davon sind **Backlinks**, also Links von anderen Websites, die auf deine Seite verweisen. Diese Links zeigen Google, dass deine Seite relevant und vertrauenswürdig ist.
 
 - **Qualität statt Quantität**: Es ist besser, wenige hochwertige Backlinks von vertrauenswürdigen Seiten zu haben, als viele minderwertige Links. Backlinks von Nachrichtenportalen, Blogs oder großen Websites sind wertvoller.
-- **Gastbeiträge**: Eine Möglichkeit, Backlinks zu erhalten, ist das Schreiben von Gastbeiträgen für andere Blogs oder Websites. In diesen Beiträgen kann auf die eigene Website verlinkt werden.
+- **Gastbeiträge**: Gastbeiträge für andere Blogs oder Websites machen dich bei einem neuen Publikum bekannt. Vorsicht bei Links darin: Google zählt Gastbeiträge, die vor allem für Links mit optimiertem Ankertext geschrieben werden, zum Link-Spam. Was erlaubt ist und wie du gute Links verdienst, steht im Artikel über [Backlinks und Linkaufbau](/backlinks-linkaufbau/).
 
-**Beispiel:** Ein Modeblog könnte einen Gastartikel über nachhaltige Bekleidung für eine größere Website schreiben und im Artikel auf den eigenen Shop verlinken. Dieser Backlink verbessert nicht nur die SEO, sondern bringt auch mehr Besucher auf die Website.
+**Beispiel:** Ein Modeblog könnte einen Gastartikel über nachhaltige Bekleidung für eine größere Website schreiben. Der eigentliche Gewinn sind die Leser, die so auf den Blog aufmerksam werden. Ein schlichter Link zum Blog in der Autorenzeile ist üblich. Ein Link mit Suchbegriff als Ankertext mitten im Text entspricht dagegen genau dem, was Google als Link-Spam beschreibt.
 
 ### Analyse und Optimierung
 

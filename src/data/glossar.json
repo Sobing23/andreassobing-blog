@@ -652,6 +652,10 @@
   "definition": "Der sichtbare, anklickbare Text eines Links. Er sagt Lesern und Suchmaschinen, was sie auf der verlinkten Seite erwartet. „Hier klicken“ sagt wenig, „Checkliste für Landingpages“ viel.",
   "artikel": [
    {
+    "slug": "backlinks-linkaufbau",
+    "titel": "Backlinks und Linkaufbau: Was heute noch zählt"
+   },
+   {
     "slug": "grundlagen-der-suchmaschinenoptimierung",
     "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
    }
@@ -783,6 +787,10 @@
   "begriff": "Backlink",
   "definition": "Ein Link von einer fremden Website auf die eigene. Backlinks von seriösen, thematisch passenden Seiten gelten als Empfehlung und sind ein wichtiger Faktor für das Ranking bei Google.",
   "artikel": [
+   {
+    "slug": "backlinks-linkaufbau",
+    "titel": "Backlinks und Linkaufbau: Was heute noch zählt"
+   },
    {
     "slug": "grundlagen-der-suchmaschinenoptimierung",
     "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
@@ -4004,9 +4012,25 @@
   "buchstabe": "L"
  },
  {
+  "begriff": "Link-Spam",
+  "definition": "Links, die vor allem gesetzt werden, um das Ranking in Suchmaschinen zu manipulieren, etwa gekaufte Links ohne Kennzeichnung, übermäßiger Linktausch oder automatisch erzeugte Links. Google wertet solche Links nicht und kann Websites dafür abstrafen.",
+  "artikel": [
+   {
+    "slug": "backlinks-linkaufbau",
+    "titel": "Backlinks und Linkaufbau: Was heute noch zählt"
+   }
+  ],
+  "anker": "link-spam",
+  "buchstabe": "L"
+ },
+ {
   "begriff": "Linkbuilding",
   "definition": "Alle Maßnahmen, um Backlinks von anderen Websites zu bekommen, etwa durch gute Inhalte, Pressearbeit, Kooperationen oder Hinweise auf defekte Links. Gekaufte Links verstoßen gegen die Richtlinien von Google.",
   "artikel": [
+   {
+    "slug": "backlinks-linkaufbau",
+    "titel": "Backlinks und Linkaufbau: Was heute noch zählt"
+   },
    {
     "slug": "aufbau-einer-seo-strategie",
     "titel": "Aufbau einer SEO-Strategie"
@@ -4900,6 +4924,10 @@
   "definition": "Eine Kennzeichnung für Links, mit der eine Website sagt, dass sie den Link nicht empfiehlt. Für bezahlte Links ist das Attribut sponsored vorgesehen, für Inhalte von Nutzern ugc.",
   "artikel": [
    {
+    "slug": "backlinks-linkaufbau",
+    "titel": "Backlinks und Linkaufbau: Was heute noch zählt"
+   },
+   {
     "slug": "grundlagen-der-suchmaschinenoptimierung",
     "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
    }
@@ -5110,6 +5138,18 @@
   ],
   "anker": "outcome",
   "buchstabe": "O"
+ },
+ {
+  "begriff": "PageRank",
+  "definition": "Das Verfahren, mit dem Google Seiten anhand der Links bewertet, die auf sie verweisen. Es stammt aus der Gründungszeit von Google, wurde seitdem stark verändert und ist laut Google weiterhin Teil seiner wichtigsten Ranking-Systeme.",
+  "artikel": [
+   {
+    "slug": "backlinks-linkaufbau",
+    "titel": "Backlinks und Linkaufbau: Was heute noch zählt"
+   }
+  ],
+  "anker": "pagerank",
+  "buchstabe": "P"
  },
  {
   "begriff": "Paid, Owned und Earned Media",
@@ -5985,6 +6025,18 @@
    }
   ],
   "anker": "redaktionsplan",
+  "buchstabe": "R"
+ },
+ {
+  "begriff": "Rel-Attribute (sponsored, ugc, nofollow)",
+  "definition": "Angaben im Quelltext eines Links, die Suchmaschinen sagen, welche Art von Link das ist: sponsored für bezahlte Links, ugc für Inhalte von Nutzern und nofollow für Links, für die man keine Empfehlung aussprechen will.",
+  "artikel": [
+   {
+    "slug": "backlinks-linkaufbau",
+    "titel": "Backlinks und Linkaufbau: Was heute noch zählt"
+   }
+  ],
+  "anker": "rel-attribute-sponsored-ugc-nofollow",
   "buchstabe": "R"
  },
  {
