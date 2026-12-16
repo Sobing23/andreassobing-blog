@@ -108,6 +108,18 @@
   "buchstabe": "0–9"
  },
  {
+  "begriff": "404-Fehler",
+  "definition": "Die Antwort eines Servers, wenn eine Seite nicht gefunden wird. Einzelne 404-Fehler schaden nicht, verlinkte tote Seiten verärgern aber Besucher und verschwenden Linkkraft. Wichtige alte Adressen sollten deshalb weitergeleitet werden.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "404-fehler",
+  "buchstabe": "0–9"
+ },
+ {
   "begriff": "4C-Modell",
   "definition": "Das 4C-Modell wurde von Robert F. Lauterborn entwickelt und steht für Customer Solution (Kundenlösung), Cost (Kosten für den Kunden), Convenience (Bequemlichkeit) und Communication (Kommunikation). Während die 4Ps aus Sicht des Verkäufers definiert sind, betrachtet das 4C-Modell Marketing aus der Sicht des Kunden.",
   "artikel": [
@@ -566,6 +578,10 @@
    {
     "slug": "barrierefreiheit-im-marketing-bfsg",
     "titel": "Barrierefreiheit im Marketing: Was das BFSG verlangt und was du sofort verbessern kannst"
+   },
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
    }
   ],
   "anker": "alt-text",
@@ -629,6 +645,18 @@
    }
   ],
   "anker": "angebot-und-nachfrage",
+  "buchstabe": "A"
+ },
+ {
+  "begriff": "Ankertext",
+  "definition": "Der sichtbare, anklickbare Text eines Links. Er sagt Lesern und Suchmaschinen, was sie auf der verlinkten Seite erwartet. „Hier klicken“ sagt wenig, „Checkliste für Landingpages“ viel.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "ankertext",
   "buchstabe": "A"
  },
  {
@@ -749,6 +777,22 @@
    }
   ],
   "anker": "b2c-marketing",
+  "buchstabe": "B"
+ },
+ {
+  "begriff": "Backlink",
+  "definition": "Ein Link von einer fremden Website auf die eigene. Backlinks von seriösen, thematisch passenden Seiten gelten als Empfehlung und sind ein wichtiger Faktor für das Ranking bei Google.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   },
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "backlink",
   "buchstabe": "B"
  },
  {
@@ -1101,6 +1145,18 @@
    }
   ],
   "anker": "call-to-action",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Canonical Tag",
+  "definition": "Eine Angabe im Quelltext, die Suchmaschinen sagt, welche von mehreren ähnlichen oder gleichen Seiten das Original ist. Sie verhindert, dass sich doppelte Inhalte gegenseitig Konkurrenz machen.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "canonical-tag",
   "buchstabe": "C"
  },
  {
@@ -1464,6 +1520,18 @@
   "buchstabe": "C"
  },
  {
+  "begriff": "Core Web Vitals",
+  "definition": "Drei Kennzahlen, mit denen Google die Nutzererfahrung einer Seite misst: Ladezeit des größten Elements (LCP), Reaktionszeit auf Eingaben (INP) und Stabilität des Layouts (CLS). Sie fließen in das Ranking ein.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "core-web-vitals",
+  "buchstabe": "C"
+ },
+ {
   "begriff": "Corporate Behaviour",
   "definition": "Das Verhalten eines Unternehmens gegenüber Kunden, Mitarbeitenden, Partnern und Öffentlichkeit, als Teil der Corporate Identity.",
   "artikel": [
@@ -1565,6 +1633,22 @@
    }
   ],
   "anker": "coupon",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Crawling",
+  "definition": "Das automatische Durchsuchen des Internets durch Programme der Suchmaschinen, sogenannte Crawler oder Bots. Sie folgen Links, lesen Seiten und geben sie zur Indexierung weiter.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   },
+   {
+    "slug": "generative-engine-optimization-geo-sichtbarkeit-in-ki",
+    "titel": "Generative Engine Optimization (GEO): So wirst du in KI-Antworten sichtbar"
+   }
+  ],
+  "anker": "crawling",
   "buchstabe": "C"
  },
  {
@@ -2056,6 +2140,18 @@
   "buchstabe": "D"
  },
  {
+  "begriff": "Duplicate Content",
+  "definition": "Gleiche oder sehr ähnliche Inhalte unter mehreren Adressen, auf der eigenen oder auf fremden Websites. Suchmaschinen zeigen dann meist nur eine Version, und die Wirkung verteilt sich.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "duplicate-content",
+  "buchstabe": "D"
+ },
+ {
   "begriff": "Dynamische Preisgestaltung (Dynamic Pricing)",
   "definition": "Dynamische Preisgestaltung ist eine flexible Preisstrategie, bei der Preise in Echtzeit an die Marktsituation angepasst werden. Berücksichtigt werden etwa Angebot und Nachfrage, Konkurrenzpreise, Kaufverhalten, Zeitpunkt und regionale Unterschiede. Ziel ist es, Umsatz und Gewinn zu maximieren.",
   "artikel": [
@@ -2089,6 +2185,18 @@
    }
   ],
   "anker": "e-a-t",
+  "buchstabe": "E"
+ },
+ {
+  "begriff": "E-E-A-T",
+  "definition": "Abkürzung für Experience, Expertise, Authoritativeness und Trustworthiness, also Erfahrung, Expertise, Autorität und Vertrauen. Google nutzt diese Kriterien in seinen Richtlinien zur Bewertung der Qualität von Suchergebnissen.",
+  "artikel": [
+   {
+    "slug": "die-drei-saeulen-von-e-a-t",
+    "titel": "E-E-A-T: Erfahrung, Expertise, Autorität und Vertrauen bei Google"
+   }
+  ],
+  "anker": "e-e-a-t",
   "buchstabe": "E"
  },
  {
@@ -2468,6 +2576,22 @@
   "buchstabe": "F"
  },
  {
+  "begriff": "Featured Snippet",
+  "definition": "Ein hervorgehobenes Suchergebnis über den normalen Treffern, in dem Google direkt eine Antwort aus einer Seite zeigt, etwa eine Definition, eine Liste oder eine Tabelle.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   },
+   {
+    "slug": "generative-engine-optimization-geo-sichtbarkeit-in-ki",
+    "titel": "Generative Engine Optimization (GEO): So wirst du in KI-Antworten sichtbar"
+   }
+  ],
+  "anker": "featured-snippet",
+  "buchstabe": "F"
+ },
+ {
   "begriff": "Feynman-Methode",
   "definition": "Eine Lehr- und Lernmethode, die komplexe Ideen in einfache, leicht verständliche Begriffe übersetzt. Du wählst ein Thema, lernst es gründlich und erklärst es so einfach, als würdest du es einem Kind beibringen. Wo die Erklärung hakt, schließt du die Wissenslücken und wiederholst den Prozess.",
   "artikel": [
@@ -2789,6 +2913,30 @@
    }
   ],
   "anker": "goodharts-gesetz",
+  "buchstabe": "G"
+ },
+ {
+  "begriff": "Google Search Console",
+  "definition": "Ein kostenloses Werkzeug von Google, das zeigt, wie eine Website in der Suche abschneidet: mit welchen Suchanfragen sie gefunden wird, wie oft sie geklickt wird und welche technischen Probleme es gibt.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "google-search-console",
+  "buchstabe": "G"
+ },
+ {
+  "begriff": "Google-Unternehmensprofil",
+  "definition": "Der kostenlose Eintrag eines Unternehmens bei Google, früher Google My Business. Er erscheint in der Suche und bei Google Maps mit Adresse, Öffnungszeiten, Fotos und Bewertungen.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "google-unternehmensprofil",
   "buchstabe": "G"
  },
  {
@@ -3120,6 +3268,18 @@
   "buchstabe": "I"
  },
  {
+  "begriff": "Indexierung",
+  "definition": "Das Aufnehmen einer Seite in den Suchindex. Nur indexierte Seiten können in den Suchergebnissen erscheinen. Mit noindex lässt sich eine Seite bewusst ausschließen.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "indexierung",
+  "buchstabe": "I"
+ },
+ {
   "begriff": "Indirekter Wettbewerb",
   "definition": "Indirekte Wettbewerber bedienen dieselben Kunden wie das eigene Unternehmen, aber mit einer anderen Lösung für deren Problem. Neben direkten Wettbewerbern gehören auch alternative Lösungen wie Tabellen oder Berater und selbst kombinierte Werkzeuge zur Konkurrenz, mit der Kunden ein Angebot vergleichen.",
   "artikel": [
@@ -3189,6 +3349,22 @@
    }
   ],
   "anker": "internationale-marktsegmentierung",
+  "buchstabe": "I"
+ },
+ {
+  "begriff": "Interne Verlinkung",
+  "definition": "Links zwischen Seiten derselben Website. Sie helfen Besuchern, weiterzulesen, und zeigen Suchmaschinen, welche Seiten zusammengehören und welche besonders wichtig sind.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   },
+   {
+    "slug": "generative-engine-optimization-geo-sichtbarkeit-in-ki",
+    "titel": "Generative Engine Optimization (GEO): So wirst du in KI-Antworten sichtbar"
+   }
+  ],
+  "anker": "interne-verlinkung",
   "buchstabe": "I"
  },
  {
@@ -3305,6 +3481,30 @@
    }
   ],
   "anker": "kennzeichnungspflicht-werbung",
+  "buchstabe": "K"
+ },
+ {
+  "begriff": "Keyword-Kannibalisierung",
+  "definition": "Mehrere Seiten einer Website zielen auf dieselbe Suchanfrage und machen sich gegenseitig Konkurrenz. Oft rankt dann keine davon richtig gut. Abhilfe schaffen Zusammenlegen oder klare Abgrenzung.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "keyword-kannibalisierung",
+  "buchstabe": "K"
+ },
+ {
+  "begriff": "Keyword-Recherche",
+  "definition": "Die Suche nach den Begriffen und Fragen, die die Zielgruppe in Suchmaschinen eingibt, mit Suchvolumen, Wettbewerb und Suchintention. Sie ist die Grundlage für Inhalte und Anzeigen.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "keyword-recherche",
   "buchstabe": "K"
  },
  {
@@ -3761,6 +3961,42 @@
    }
   ],
   "anker": "lewins-drei-phasen-modell",
+  "buchstabe": "L"
+ },
+ {
+  "begriff": "Linkbuilding",
+  "definition": "Alle Maßnahmen, um Backlinks von anderen Websites zu bekommen, etwa durch gute Inhalte, Pressearbeit, Kooperationen oder Hinweise auf defekte Links. Gekaufte Links verstoßen gegen die Richtlinien von Google.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "linkbuilding",
+  "buchstabe": "L"
+ },
+ {
+  "begriff": "Local SEO",
+  "definition": "Suchmaschinenoptimierung für Suchen mit Ortsbezug wie „Fahrradladen Bremen“ oder „Friseur in der Nähe“. Wichtig sind das Google-Unternehmensprofil, einheitliche Adressangaben und Bewertungen.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "local-seo",
+  "buchstabe": "L"
+ },
+ {
+  "begriff": "Long-Tail-Keyword",
+  "definition": "Eine längere, spezifische Suchanfrage mit wenig Suchvolumen, etwa „Laufschuhe für breite Füße Damen“. Einzeln selten gesucht, zusammen aber ein großer Teil aller Suchen und oft mit klarer Kaufabsicht.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "long-tail-keyword",
   "buchstabe": "L"
  },
  {
@@ -4260,6 +4496,18 @@
   "buchstabe": "M"
  },
  {
+  "begriff": "Meta Description",
+  "definition": "Eine kurze Beschreibung einer Seite im Quelltext, die Google oft als Text unter dem Titel in den Suchergebnissen zeigt. Sie beeinflusst nicht das Ranking, aber ob jemand klickt.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "meta-description",
+  "buchstabe": "M"
+ },
+ {
   "begriff": "Micro Conversion",
   "definition": "Micro Conversions sind kleine Zwischenziele vor der finalen Conversion, etwa ein Klick auf „In den Warenkorb“, das Öffnen eines Filters, eine Newsletter-Anmeldung oder der Start eines Checkouts. Wenn du Micro Conversions verbesserst, verbessert sich oft auch der Rest. Gerade UX Writing wirkt häufig bei diesen kleinen Entscheidungen.",
   "artikel": [
@@ -4345,6 +4593,18 @@
    }
   ],
   "anker": "mobile-first",
+  "buchstabe": "M"
+ },
+ {
+  "begriff": "Mobile-First-Indexing",
+  "definition": "Google bewertet und indexiert Websites anhand ihrer mobilen Version. Was auf dem Smartphone fehlt, zählt für das Ranking nicht.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "mobile-first-indexing",
   "buchstabe": "M"
  },
  {
@@ -4576,6 +4836,30 @@
   "buchstabe": "N"
  },
  {
+  "begriff": "Nofollow",
+  "definition": "Eine Kennzeichnung für Links, mit der eine Website sagt, dass sie den Link nicht empfiehlt. Für bezahlte Links ist das Attribut sponsored vorgesehen, für Inhalte von Nutzern ugc.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "nofollow",
+  "buchstabe": "N"
+ },
+ {
+  "begriff": "Noindex",
+  "definition": "Eine Anweisung an Suchmaschinen, eine Seite nicht in den Suchindex aufzunehmen. Die Seite bleibt für Besucher erreichbar, erscheint aber nicht in den Suchergebnissen.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "noindex",
+  "buchstabe": "N"
+ },
+ {
   "begriff": "North Star Metric (NSM)",
   "definition": "Die North Star Metric ist eine einzige Kennzahl, die das gesamte Unternehmen auf eine übergeordnete Mission ausrichtet und gleichzeitig den Wert widerspiegelt, den Kunden erhalten. Sie macht die Mission messbar und verfolgbar und gibt der Organisation Orientierung, Fokus und Richtung.",
   "artikel": [
@@ -4705,6 +4989,18 @@
    }
   ],
   "anker": "organisatorische-ausrichtung",
+  "buchstabe": "O"
+ },
+ {
+  "begriff": "Organischer Traffic",
+  "definition": "Besuche, die über die unbezahlten Ergebnisse von Suchmaschinen auf eine Website kommen, im Unterschied zu Besuchen über Anzeigen.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "organischer-traffic",
   "buchstabe": "O"
  },
  {
@@ -5764,6 +6060,18 @@
   "buchstabe": "R"
  },
  {
+  "begriff": "Rich Snippets",
+  "definition": "Suchergebnisse mit zusätzlichen Informationen wie Sternebewertungen, Preisen, Zubereitungszeiten oder Veranstaltungsdaten. Grundlage sind strukturierte Daten auf der Seite.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "rich-snippets",
+  "buchstabe": "R"
+ },
+ {
   "begriff": "Roach Motel (Kündigungsfalle)",
   "definition": "Ein Dark Pattern, bei dem der Einstieg leicht und der Ausstieg schwer ist, etwa ein Abo, das sich mit einem Klick abschließen, aber nur über viele Seiten kündigen lässt. Der Name stammt von einer Kakerlakenfalle.",
   "artikel": [
@@ -5773,6 +6081,22 @@
    }
   ],
   "anker": "roach-motel",
+  "buchstabe": "R"
+ },
+ {
+  "begriff": "Robots.txt",
+  "definition": "Eine Textdatei im Hauptverzeichnis einer Website, die Crawlern sagt, welche Bereiche sie nicht durchsuchen sollen. Sie ist eine Bitte, kein Schutz, und verhindert nicht sicher, dass eine Seite im Index landet.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   },
+   {
+    "slug": "generative-engine-optimization-geo-sichtbarkeit-in-ki",
+    "titel": "Generative Engine Optimization (GEO): So wirst du in KI-Antworten sichtbar"
+   }
+  ],
+  "anker": "robots-txt",
   "buchstabe": "R"
  },
  {
@@ -6041,6 +6365,18 @@
    }
   ],
   "anker": "seo",
+  "buchstabe": "S"
+ },
+ {
+  "begriff": "SERP",
+  "definition": "Abkürzung für Search Engine Result Page, die Ergebnisseite einer Suchmaschine. Neben den organischen Treffern zeigt sie Anzeigen, Karten, Bilder, Fragen und KI-Antworten.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "serp",
   "buchstabe": "S"
  },
  {
@@ -6608,6 +6944,30 @@
   "buchstabe": "S"
  },
  {
+  "begriff": "Strukturierte Daten",
+  "definition": "Zusätzliche Angaben im Quelltext, meist nach dem Standard Schema.org, die Suchmaschinen sagen, was eine Seite enthält: ein Rezept, ein Produkt, eine Veranstaltung oder ein Unternehmen.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "strukturierte-daten",
+  "buchstabe": "S"
+ },
+ {
+  "begriff": "Suchintention",
+  "definition": "Das, was jemand mit einer Suchanfrage wirklich erreichen will: sich informieren, eine bestimmte Seite finden, etwas vergleichen oder kaufen. Inhalte ranken nur dann gut, wenn sie zur Suchintention passen.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "suchintention",
+  "buchstabe": "S"
+ },
+ {
   "begriff": "Suchmaschinenwerbung (SEA)",
   "definition": "Suchmaschinenwerbung bedeutet, bezahlte Anzeigen in Suchergebnissen zu schalten, etwa mit Google Ads. Die Anzeigen erscheinen, wenn Nutzer nach bestimmten Keywords suchen, und Unternehmen zahlen nur, wenn jemand klickt (Pay-per-Click).",
   "artikel": [
@@ -6617,6 +6977,18 @@
    }
   ],
   "anker": "suchmaschinenwerbung",
+  "buchstabe": "S"
+ },
+ {
+  "begriff": "Suchvolumen",
+  "definition": "Die durchschnittliche Zahl der Suchanfragen nach einem Begriff in einem Zeitraum, meist pro Monat. Hohes Suchvolumen heißt meist auch hoher Wettbewerb.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "suchvolumen",
   "buchstabe": "S"
  },
  {
@@ -6800,6 +7172,18 @@
   "buchstabe": "T"
  },
  {
+  "begriff": "Title-Tag",
+  "definition": "Der Seitentitel im Quelltext. Er erscheint als Überschrift in den Suchergebnissen und im Browser-Tab und ist einer der wichtigsten Hinweise für Suchmaschinen, worum es auf einer Seite geht.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "title-tag",
+  "buchstabe": "T"
+ },
+ {
   "begriff": "Top-Down Strategic Planning",
   "definition": "Top-Down Strategic Planning ist ein Ansatz der Unternehmensplanung, bei dem die oberste Führungsebene die wichtigsten Ziele und strategischen Leitlinien festlegt. Diese werden schrittweise auf die untergeordneten Ebenen heruntergebrochen, damit alle Abteilungen und Mitarbeitenden auf gemeinsame Unternehmensziele hinarbeiten.",
   "artikel": [
@@ -6809,6 +7193,18 @@
    }
   ],
   "anker": "top-down-strategic-planning",
+  "buchstabe": "T"
+ },
+ {
+  "begriff": "Topic Cluster",
+  "definition": "Eine Gruppe von Inhalten zu einem Thema: eine Übersichtsseite, auch Pillar Page genannt, und mehrere Detailartikel, die eng miteinander verlinkt sind. So zeigt eine Website, dass sie ein Thema umfassend abdeckt.",
+  "artikel": [
+   {
+    "slug": "aufbau-einer-seo-strategie",
+    "titel": "Aufbau einer SEO-Strategie"
+   }
+  ],
+  "anker": "topic-cluster",
   "buchstabe": "T"
  },
  {
@@ -7380,6 +7776,18 @@
   "buchstabe": "W"
  },
  {
+  "begriff": "Weiterleitung (301/302)",
+  "definition": "Eine Anweisung, die Besucher und Suchmaschinen von einer alten auf eine neue Adresse schickt. 301 steht für dauerhaft und überträgt die Wirkung der alten Seite, 302 für vorübergehend.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "weiterleitung-301-302",
+  "buchstabe": "W"
+ },
+ {
   "begriff": "Wertproposition (Value Proposition)",
   "definition": "Eine Wertproposition ist eine klare Aussage, die erklärt, wie dein Produkt oder deine Dienstleistung die Probleme deiner Kunden löst, welche Vorteile es bietet und warum Kunden bei dir statt beim Wettbewerber kaufen sollten. Sie unterscheidet dich von deinen Mitbewerbern. Für eine starke Wertproposition brauchst du ein tiefes Verständnis von Zielgruppe, Produkt und Markt.",
   "artikel": [
@@ -7456,6 +7864,18 @@
   "buchstabe": "W"
  },
  {
+  "begriff": "XML-Sitemap",
+  "definition": "Eine Datei, die alle wichtigen Seiten einer Website auflistet und Suchmaschinen hilft, sie schneller zu finden und zu crawlen.",
+  "artikel": [
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "xml-sitemap",
+  "buchstabe": "X"
+ },
+ {
   "begriff": "Y&R 4C-Zielgruppenmodell",
   "definition": "Ein Zielgruppenmodell der Werbeagentur Young & Rubicam, das Verbraucher nach Werten, Einstellungen und Verhalten in sieben Segmente einteilt: Mainstreamers, Aspirers, Succeeders, Reformers, Explorers, Strugglers und Resigned. Es hilft, Zielgruppen besser zu verstehen und Marketing gezielter auszurichten.",
   "artikel": [
@@ -7489,6 +7909,22 @@
    }
   ],
   "anker": "zero-click-content",
+  "buchstabe": "Z"
+ },
+ {
+  "begriff": "Zero-Click-Suche",
+  "definition": "Eine Suche, nach der niemand auf ein Ergebnis klickt, weil die Antwort schon auf der Ergebnisseite steht, etwa in einem Featured Snippet, einer KI-Übersicht oder einem Wetterkasten.",
+  "artikel": [
+   {
+    "slug": "generative-engine-optimization-geo-sichtbarkeit-in-ki",
+    "titel": "Generative Engine Optimization (GEO): So wirst du in KI-Antworten sichtbar"
+   },
+   {
+    "slug": "grundlagen-der-suchmaschinenoptimierung",
+    "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
+   }
+  ],
+  "anker": "zero-click-suche",
   "buchstabe": "Z"
  },
  {
