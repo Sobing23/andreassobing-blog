@@ -2920,6 +2920,10 @@
   "definition": "Ein kostenloses Werkzeug von Google, das zeigt, wie eine Website in der Suche abschneidet: mit welchen Suchanfragen sie gefunden wird, wie oft sie geklickt wird und welche technischen Probleme es gibt.",
   "artikel": [
    {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   },
+   {
     "slug": "grundlagen-der-suchmaschinenoptimierung",
     "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
    }
@@ -2928,9 +2932,25 @@
   "buchstabe": "G"
  },
  {
+  "begriff": "Google Trends",
+  "definition": "Ein kostenloses Werkzeug von Google, das zeigt, wie sich das Interesse an Suchbegriffen über die Zeit und nach Regionen entwickelt. Es zeigt keine absoluten Suchzahlen, sondern relative Werte von 0 bis 100.",
+  "artikel": [
+   {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   }
+  ],
+  "anker": "google-trends",
+  "buchstabe": "G"
+ },
+ {
   "begriff": "Google-Unternehmensprofil",
   "definition": "Der kostenlose Eintrag eines Unternehmens bei Google, früher Google My Business. Er erscheint in der Suche und bei Google Maps mit Adresse, Öffnungszeiten, Fotos und Bewertungen.",
   "artikel": [
+   {
+    "slug": "local-seo-google-unternehmensprofil",
+    "titel": "Local SEO: So wirst du mit dem Google-Unternehmensprofil lokal gefunden"
+   },
    {
     "slug": "aufbau-einer-seo-strategie",
     "titel": "Aufbau einer SEO-Strategie"
@@ -3488,6 +3508,10 @@
   "definition": "Mehrere Seiten einer Website zielen auf dieselbe Suchanfrage und machen sich gegenseitig Konkurrenz. Oft rankt dann keine davon richtig gut. Abhilfe schaffen Zusammenlegen oder klare Abgrenzung.",
   "artikel": [
    {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   },
+   {
     "slug": "aufbau-einer-seo-strategie",
     "titel": "Aufbau einer SEO-Strategie"
    }
@@ -3496,9 +3520,25 @@
   "buchstabe": "K"
  },
  {
+  "begriff": "Keyword-Planer",
+  "definition": "Ein kostenloses Werkzeug in Google Ads, das geschätzte monatliche Suchvolumen und verwandte Suchbegriffe anzeigt. Es setzt ein eingerichtetes Google-Ads-Konto voraus.",
+  "artikel": [
+   {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   }
+  ],
+  "anker": "keyword-planer",
+  "buchstabe": "K"
+ },
+ {
   "begriff": "Keyword-Recherche",
   "definition": "Die Suche nach den Begriffen und Fragen, die die Zielgruppe in Suchmaschinen eingibt, mit Suchvolumen, Wettbewerb und Suchintention. Sie ist die Grundlage für Inhalte und Anzeigen.",
   "artikel": [
+   {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   },
    {
     "slug": "aufbau-einer-seo-strategie",
     "titel": "Aufbau einer SEO-Strategie"
@@ -3980,6 +4020,10 @@
   "definition": "Suchmaschinenoptimierung für Suchen mit Ortsbezug wie „Fahrradladen Bremen“ oder „Friseur in der Nähe“. Wichtig sind das Google-Unternehmensprofil, einheitliche Adressangaben und Bewertungen.",
   "artikel": [
    {
+    "slug": "local-seo-google-unternehmensprofil",
+    "titel": "Local SEO: So wirst du mit dem Google-Unternehmensprofil lokal gefunden"
+   },
+   {
     "slug": "aufbau-einer-seo-strategie",
     "titel": "Aufbau einer SEO-Strategie"
    }
@@ -3991,6 +4035,10 @@
   "begriff": "Long-Tail-Keyword",
   "definition": "Eine längere, spezifische Suchanfrage mit wenig Suchvolumen, etwa „Laufschuhe für breite Füße Damen“. Einzeln selten gesucht, zusammen aber ein großer Teil aller Suchen und oft mit klarer Kaufabsicht.",
   "artikel": [
+   {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   },
    {
     "slug": "aufbau-einer-seo-strategie",
     "titel": "Aufbau einer SEO-Strategie"
@@ -4749,6 +4797,18 @@
    }
   ],
   "anker": "nachahmerprodukt",
+  "buchstabe": "N"
+ },
+ {
+  "begriff": "NAP (Name, Address, Phone)",
+  "definition": "Die Kontaktdaten eines Unternehmens aus Name, Adresse und Telefonnummer. Im Local SEO sollen sie auf Website, Google-Unternehmensprofil und in Verzeichnissen einheitlich geschrieben sein.",
+  "artikel": [
+   {
+    "slug": "local-seo-google-unternehmensprofil",
+    "titel": "Local SEO: So wirst du mit dem Google-Unternehmensprofil lokal gefunden"
+   }
+  ],
+  "anker": "nap-name-address-phone",
   "buchstabe": "N"
  },
  {
@@ -6452,6 +6512,18 @@
   "buchstabe": "S"
  },
  {
+  "begriff": "Short-Head-Keyword",
+  "definition": "Ein kurzer, allgemeiner Suchbegriff wie „Laufschuhe“, der sehr oft gesucht wird. Er hat meist viel Konkurrenz und lässt offen, was der Suchende eigentlich will. Das Gegenstück ist das Long-Tail-Keyword.",
+  "artikel": [
+   {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   }
+  ],
+  "anker": "short-head-keyword",
+  "buchstabe": "S"
+ },
+ {
   "begriff": "Silent Meeting (stilles Meeting)",
   "definition": "Ein Silent Meeting ist eine geplante Besprechung, bei der die Kommunikation hauptsächlich schriftlich und schweigend erfolgt. Vorteile sind ein besserer Fokus, gleiche Chancen für alle Teilnehmenden, ihre Meinung zu äußern, eine effizientere Abarbeitung der Agenda und eine automatische Dokumentation.",
   "artikel": [
@@ -6960,6 +7032,10 @@
   "definition": "Das, was jemand mit einer Suchanfrage wirklich erreichen will: sich informieren, eine bestimmte Seite finden, etwas vergleichen oder kaufen. Inhalte ranken nur dann gut, wenn sie zur Suchintention passen.",
   "artikel": [
    {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   },
+   {
     "slug": "grundlagen-der-suchmaschinenoptimierung",
     "titel": "SEO-Grundlagen: Technik, Inhalt, Links und Suchintention"
    }
@@ -6983,6 +7059,10 @@
   "begriff": "Suchvolumen",
   "definition": "Die durchschnittliche Zahl der Suchanfragen nach einem Begriff in einem Zeitraum, meist pro Monat. Hohes Suchvolumen heißt meist auch hoher Wettbewerb.",
   "artikel": [
+   {
+    "slug": "keyword-recherche-anleitung",
+    "titel": "Keyword-Recherche: So findest du heraus, wonach deine Zielgruppe sucht"
+   },
    {
     "slug": "aufbau-einer-seo-strategie",
     "titel": "Aufbau einer SEO-Strategie"

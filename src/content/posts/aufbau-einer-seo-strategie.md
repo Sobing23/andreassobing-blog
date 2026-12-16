@@ -27,13 +27,13 @@ Der Prozess der Suchmaschinenoptimierung besteht aus mehreren Schritten, die gem
 
 ### Keyword-Recherche
 
-Der erste Schritt jeder SEO-Strategie ist die **Keyword-Recherche**. Keywords sind die Begriffe und Phrasen, die Nutzer in Suchmaschinen eingeben, um Informationen zu finden. Es ist wichtig, die richtigen Keywords zu finden, die deine Zielgruppe verwendet, um deine Website oder deine Produkte zu suchen.
+Der erste Schritt jeder SEO-Strategie ist die **Keyword-Recherche**. Keywords sind die Begriffe und Phrasen, die Nutzer in Suchmaschinen eingeben, um Informationen zu finden. Es ist wichtig, die richtigen Keywords zu finden, die deine Zielgruppe verwendet, um deine Website oder deine Produkte zu suchen. Wie du dabei Schritt für Schritt vorgehst, zeigt die Anleitung zur [Keyword-Recherche](/keyword-recherche-anleitung/).
 
 **Beispiel:** Ein Online-Shop für nachhaltige Mode könnte Keywords wie „ökologische Kleidung“, „faire Mode“ oder „nachhaltige Bekleidung“ nutzen. Diese Begriffe helfen der Website, von Nutzern gefunden zu werden, die speziell nach solchen Produkten suchen.
 
 #### Tools für die Keyword-Recherche
 
-- [**Google Keyword Planner**](https://ads.google.com/intl/de_de/home/tools/keyword-planner/?subid=de-de-ha-aw-bk-c-bau!o3~Cj0KCQjwo8S3BhDeARIsAFRmkOML4mi7lkOj_XF2ODnPtpVKsOdxSVXHiGjId98izPRegeoHaREEqzcaAu8vEALw_wcB~149846664442~kwd-58879037234~20010077714~655760147734&utm_source=aw&utm_medium=ha&utm_campaign=de-de-ha-aw-bk-c-bau!o3~Cj0KCQjwo8S3BhDeARIsAFRmkOML4mi7lkOj_XF2ODnPtpVKsOdxSVXHiGjId98izPRegeoHaREEqzcaAu8vEALw_wcB~149846664442~kwd-58879037234~20010077714~655760147734&gad_source=1&gclid=Cj0KCQjwo8S3BhDeARIsAFRmkOML4mi7lkOj_XF2ODnPtpVKsOdxSVXHiGjId98izPRegeoHaREEqzcaAu8vEALw_wcB&gclsrc=aw.ds): Bietet Vorschläge für Keywords und zeigt an, wie oft sie gesucht werden.
+- [**Google Keyword Planner**](https://ads.google.com/intl/de_de/home/tools/keyword-planner/): Bietet Vorschläge für Keywords und zeigt an, wie oft sie gesucht werden.
 - [**Ubersuggest**](https://neilpatel.com/de/ubersuggest/): Ein einfaches Tool, um Keyword-Ideen zu sammeln und deren Suchvolumen zu überprüfen.
 
 ### On-Page-Optimierung
