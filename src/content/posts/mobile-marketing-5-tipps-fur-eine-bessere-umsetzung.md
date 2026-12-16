@@ -29,7 +29,7 @@ Vermeidet Scrollen nach rechts und links und verwendet nur bedingt Scrollen nach
 Der mobile User legt Wert auf Schnelligkeit und intuitive Bedienung. Reduziert Eure Message an die User auf das Wichtigste.Desweiteren achtet darauf das die verlinkten Landingpages für die mobile Nutzung ausgelegt sind.
 
 **4. Platzierung der wichtigen Botschaften**
-Hier ist die Platzierung wichtiger Botschaften (zentrale Bilder sowie Call-to-Action-Buttons) entscheidend. Mobil wird weniger gescrollt. [Above the fold](http://www.seolytics.de/lexicon/above-the-fold/ "Defintion Above the Fold") bezeichnet den Kopfbereich der E-Mail, der sofort für den Empfänger sichtbar ist
+Hier ist die Platzierung wichtiger Botschaften (zentrale Bilder sowie Call-to-Action-Buttons) entscheidend. Mobil wird weniger gescrollt. [Above the fold](/warum-above-the-fold-immer-noch-wichtig-ist/) bezeichnet den Kopfbereich der E-Mail, der sofort für den Empfänger sichtbar ist
 
 **5. Bilder sprechen lassen**Die wichtigen Inhalte der Mail wie Bilder und Call-to-Action-Buttons sollten immer mit einem beschreibenden Text versehen werden da nicht bei allen Empfänger die Bilder heruntergeladen werden.
 
