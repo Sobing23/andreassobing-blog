@@ -440,6 +440,18 @@
   "buchstabe": "A"
  },
  {
+  "begriff": "Affinität (Mediaplanung)",
+  "definition": "Ein Index, der zeigt, wie stark eine Zielgruppe unter den Nutzern eines Mediums vertreten ist, verglichen mit ihrem Anteil an der Gesamtbevölkerung. Werte über 100 bedeuten eine überdurchschnittliche Passung.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "affinitat-mediaplanung",
+  "buchstabe": "A"
+ },
+ {
   "begriff": "Agile OKRs",
   "definition": "Agile OKRs verbinden agile Methoden mit OKRs (Objectives and Key Results), um Ziele flexibel und dynamisch zu verfolgen. Agile ist ein Projektmanagement-Ansatz aus der Softwareentwicklung, der auf kontinuierliche Verbesserung, Zusammenarbeit und Iteration setzt, mit Frameworks wie Scrum und Kanban.",
   "artikel": [
@@ -1101,6 +1113,18 @@
    }
   ],
   "anker": "briefing",
+  "buchstabe": "B"
+ },
+ {
+  "begriff": "Bruttoreichweite",
+  "definition": "Die Summe aller Werbekontakte in einer Zielgruppe, einschließlich Mehrfachkontakten derselben Person. Auch Kontaktsumme genannt.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "bruttoreichweite",
   "buchstabe": "B"
  },
  {
@@ -2256,6 +2280,18 @@
   "buchstabe": "D"
  },
  {
+  "begriff": "Durchschnittskontakte (OTS)",
+  "definition": "Wie oft eine erreichte Person eine Werbung im Durchschnitt gesehen hat. Berechnet als Bruttoreichweite geteilt durch Nettoreichweite. OTS steht für Opportunity to see.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "durchschnittskontakte-ots",
+  "buchstabe": "D"
+ },
+ {
   "begriff": "Dynamische Preisgestaltung (Dynamic Pricing)",
   "definition": "Dynamische Preisgestaltung ist eine flexible Preisstrategie, bei der Preise in Echtzeit an die Marktsituation angepasst werden. Berücksichtigt werden etwa Angebot und Nachfrage, Konkurrenzpreise, Kaufverhalten, Zeitpunkt und regionale Unterschiede. Ziel ist es, Umsatz und Gewinn zu maximieren.",
   "artikel": [
@@ -2349,6 +2385,18 @@
    }
   ],
   "anker": "eat-the-frog",
+  "buchstabe": "E"
+ },
+ {
+  "begriff": "Effektive Frequenz",
+  "definition": "Die Zahl der Kontakte, die eine Person mit einer Werbung braucht, damit sie wirkt. Bekannt ist die These von Herbert Krugman von 1972, drei Kontakte könnten genügen. Eine allgemeingültige Zahl gibt es nicht.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "effektive-frequenz",
   "buchstabe": "E"
  },
  {
@@ -2812,6 +2860,10 @@
   "definition": "Begrenzung, wie oft eine Person dieselbe Anzeige in einem Zeitraum höchstens sieht. Schützt vor Streuverlust und davor, dass Werbung als aufdringlich wahrgenommen wird.",
   "artikel": [
    {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   },
+   {
     "slug": "retargeting-remarketing-grundlagen",
     "titel": "Retargeting: Wie du Besucher zurückholst und was es wirklich bringt"
    }
@@ -3129,6 +3181,18 @@
    }
   ],
   "anker": "growth-marketing",
+  "buchstabe": "G"
+ },
+ {
+  "begriff": "GRP (Gross Rating Point)",
+  "definition": "Die Bruttoreichweite in Prozent der Zielgruppe, also Nettoreichweite in Prozent mal Durchschnittskontakte. Maß für den Werbedruck einer Kampagne. Kann über 100 liegen.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "grp-gross-rating-point",
   "buchstabe": "G"
  },
  {
@@ -4652,6 +4716,18 @@
   "buchstabe": "M"
  },
  {
+  "begriff": "Mediaplanung",
+  "definition": "Die Planung, in welchen Medien, wann, wie oft und in welchen Regionen eine Werbung läuft, damit das Budget die Zielgruppe möglichst wirksam erreicht.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "mediaplanung",
+  "buchstabe": "M"
+ },
+ {
   "begriff": "Mehrstufige E-Mail-Kampagne",
   "definition": "Eine mehrstufige E-Mail-Kampagne besteht aus mehreren aufeinanderfolgenden Mailings statt eines Einzelmailings. Die erste Mail wird durch einen Trigger ausgelöst, die weiteren durch zusätzliche Auslöser in Form von Aktionen oder Zeiträumen. Typische Anlässe sind Onboarding neuer Kunden oder Warenkorbabbrüche.",
   "artikel": [
@@ -5016,6 +5092,18 @@
   "buchstabe": "N"
  },
  {
+  "begriff": "Nettoreichweite",
+  "definition": "Die Zahl oder der Anteil der Menschen einer Zielgruppe, die eine Werbung mindestens einmal gesehen haben. Jede Person zählt nur einmal.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "nettoreichweite",
+  "buchstabe": "N"
+ },
+ {
   "begriff": "Neuromarketing",
   "definition": "Neuromarketing misst, bewertet und optimiert Werbung, Broschüren und Markenführung mit psychologischen Methoden. Es betrachtet, wie Informationen über Sensorik, Geschichten, Symbole und Sprache ins Gehirn gelangen und dort gefiltert werden.",
   "artikel": [
@@ -5049,6 +5137,18 @@
    }
   ],
   "anker": "new-coke",
+  "buchstabe": "N"
+ },
+ {
+  "begriff": "Nielsen-Gebiete",
+  "definition": "Eine Einteilung Deutschlands in Regionen aus zusammengefassten Bundesländern, die das Marktforschungsunternehmen Nielsen eingeführt hat. Sie wird in Marktforschung, Vertrieb und Mediaplanung genutzt.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "nielsen-gebiete",
   "buchstabe": "N"
  },
  {
@@ -7276,6 +7376,10 @@
   "definition": "Der Teil einer Werbung, der Menschen außerhalb der Zielgruppe erreicht und damit Geld kostet, ohne zu wirken.",
   "artikel": [
    {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   },
+   {
     "slug": "influencer-marketing-grundlagen-auswahl-recht",
     "titel": "Influencer Marketing: Wie du die richtigen Partner findest und sauber kennzeichnest"
    },
@@ -7431,6 +7535,10 @@
   "begriff": "Tausend-Kontakt-Preis (TKP)",
   "definition": "Kosten für 1.000 Kontakte mit einer Werbung: Kosten geteilt durch Kontakte mal 1.000. Im Englischen CPM (Cost per Mille). Der TKP macht unterschiedliche Medien vergleichbar, zählt aber meist Bruttokontakte und sagt nichts über Aufmerksamkeit oder Passung der Zielgruppe.",
   "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   },
    {
     "slug": "roas-cpa-tkp-werbekennzahlen",
     "titel": "ROAS, CPA und TKP: Woran du erkennst, ob sich eine Kampagne lohnt"
@@ -8313,6 +8421,18 @@
    }
   ],
   "anker": "zielbild",
+  "buchstabe": "Z"
+ },
+ {
+  "begriff": "Zielgruppenpotenzial",
+  "definition": "Die Zahl der Menschen, die zu einer Zielgruppe gehören. Alle Reichweitenwerte der Mediaplanung beziehen sich darauf.",
+  "artikel": [
+   {
+    "slug": "mediaplanung-reichweite-frequenz-tkp",
+    "titel": "Mediaplanung verständlich: Reichweite, Frequenz, Streuverlust, TKP und Nielsen-Gebiete"
+   }
+  ],
+  "anker": "zielgruppenpotenzial",
   "buchstabe": "Z"
  },
  {

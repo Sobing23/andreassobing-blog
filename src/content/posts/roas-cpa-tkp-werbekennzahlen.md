@@ -41,6 +41,9 @@ Der TKP ist die älteste der drei Kennzahlen und stammt aus der klassischen Medi
 
 Die Schwäche des TKP liegt in seiner Einfachheit. Er zählt in der Regel Bruttokontakte. Wer die Anzeige fünfmal sieht, zählt fünfmal. Ob jemand die Werbung wahrgenommen hat und ob er überhaupt zur Zielgruppe gehört, sagt der TKP nicht. Im Beispiel oben haben beide Kanäle denselben TKP. Der Newsletter des Foodblogs erreicht aber vermutlich mehr Menschen, die Nüsse kaufen, als eine breit gestreute Anzeige. Bei Newsletter-Platzierungen kommt hinzu, dass sich der Preis meist auf versendete E-Mails bezieht und nicht auf geöffnete. Mehr dazu steht in meinem Artikel über [externe Adressgewinnung](/extern-neue-adressen-generieren-fuer-deinen-e-mail-verteiler/).
 
+
+Wie der TKP mit Reichweite, Frequenz und Streuverlust zusammenhängt, zeigt der Artikel [Mediaplanung verständlich](/mediaplanung-reichweite-frequenz-tkp/).
+
 ## CPA: Was ein Abschluss kostet
 
 Der CPA steht für Cost per Acquisition oder Cost per Action. Er gibt an, wie viel du im Schnitt für einen Abschluss bezahlst. Google definiert den durchschnittlichen CPA als Gesamtkosten geteilt durch die Zahl der Conversions.
