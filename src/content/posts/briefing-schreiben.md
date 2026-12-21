@@ -58,7 +58,7 @@ In der klassischen Werbung werden die Bausteine 4 bis 6 als **Copy-Strategie** z
 - **Reason Why:** die Begründung, warum das Versprechen stimmt. Hier stehen die 5.000 mAh, ein Testergebnis oder eine Garantie.
 - **Tonalität:** die Art, wie die Botschaft rüberkommt, in Sprache, Bild und Ton.
 
-Der häufigste Fehler ist, mehrere Versprechen gleichzeitig zu machen. Ein Produkt, das günstig, nachhaltig, schnell und schön ist, bleibt in keinem Punkt hängen. Die Copy-Strategie zwingt dazu, sich zu entscheiden. Was das Versprechen von der Konkurrenz abhebt, beschreibt der Artikel über [USP und UVP](/uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben/).
+Der häufigste Fehler ist, mehrere Versprechen gleichzeitig zu machen. Ein Produkt, das günstig, nachhaltig, schnell und schön ist, bleibt in keinem Punkt hängen. Die Copy-Strategie zwingt dazu, sich zu entscheiden. Was das Versprechen von der Konkurrenz abhebt, beschreibt der Artikel über [USP und UVP](/uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben/). Ausführlich mit Beispielen und Vorlage steht die Copy-Strategie in einem [eigenen Artikel](/copy-strategie-consumer-benefit-reason-why/).
 
 ## Typische Fehler
 

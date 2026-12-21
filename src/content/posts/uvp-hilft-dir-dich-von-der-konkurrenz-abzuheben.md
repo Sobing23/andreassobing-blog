@@ -20,7 +20,7 @@ Die Unique Value Proposition ist das Alleinstellungsmerkmal, das ein Produkt ode
 
 ## Wer hat die UVP erfunden?
 
-Der Begriff "Unique Value Proposition" wurde erstmals in den 1960er Jahren von [Rosser Reeves](https://de.wikipedia.org/wiki/Rosser_Reeves) geprägt. Er war ein bekannter Werbefachmann und verwendete den Begriff im Rahmen seiner Arbeit bei der Ted Bates Agency. Seitdem hat sich die UVP zu einem wichtigen Konzept im Marketing entwickelt.
+Die UVP geht auf die Unique Selling Proposition zurück, die der Werbefachmann [Rosser Reeves](https://de.wikipedia.org/wiki/Rosser_Reeves) bei der Agentur Ted Bates entwickelte und 1961 in seinem Buch „Reality in Advertising“ beschrieb. Wer den Begriff „Unique Value Proposition“ als Erster verwendet hat, ist nicht eindeutig belegt. Wie Versprechen, Begründung und Ton in einer Werbung zusammenspielen, zeigt der Artikel über die [Copy-Strategie](/copy-strategie-consumer-benefit-reason-why/).
 
 ## Unterschied UVP und USP
 
