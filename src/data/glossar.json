@@ -356,6 +356,18 @@
   "buchstabe": "A"
  },
  {
+  "begriff": "Above-the-Line",
+  "definition": "Klassische Werbung in Massenmedien wie Fernsehen, Radio, Zeitung, Zeitschrift, Kino und Plakat, die viele Menschen gleichzeitig erreicht. Das Gegenstück ist Below-the-Line. Die Grenze verschwimmt heute, weil viele digitale Kanäle beides können.",
+  "artikel": [
+   {
+    "slug": "marketing-mix-einfach-erklaert",
+    "titel": "Marketing-Mix einfach erklärt: 4Ps, 7Ps und 4Cs mit Beispiel"
+   }
+  ],
+  "anker": "above-the-line",
+  "buchstabe": "A"
+ },
+ {
   "begriff": "Absatzmarketing",
   "definition": "Absatzmarketing, oft auch Vertriebsmarketing genannt, umfasst alle Maßnahmen, die darauf abzielen, Produkte oder Dienstleistungen an den Kunden zu bringen. Es ist ein Teil des Marketings und konzentriert sich auf Verkaufsstrategien und Vertriebskanäle.",
   "artikel": [
@@ -864,6 +876,18 @@
   "buchstabe": "B"
  },
  {
+  "begriff": "Below-the-Line",
+  "definition": "Gezieltere Maßnahmen außerhalb der klassischen Massenmedien, etwa Direktwerbung, Verkaufsförderung am Point of Sale, Messen, Sponsoring oder Produktproben. Das Gegenstück ist Above-the-Line.",
+  "artikel": [
+   {
+    "slug": "marketing-mix-einfach-erklaert",
+    "titel": "Marketing-Mix einfach erklärt: 4Ps, 7Ps und 4Cs mit Beispiel"
+   }
+  ],
+  "anker": "below-the-line",
+  "buchstabe": "B"
+ },
+ {
   "begriff": "Bestandskunde",
   "definition": "Ein Kunde mit einer bestehenden Geschäftsbeziehung. Im Onlinehandel gilt meist als Bestandskunde, wer mindestens zweimal gekauft hat, bei Verträgen und Abos schon mit dem ersten Abschluss. Wer regelmäßig wiederkauft, wird oft als Stammkunde bezeichnet.",
   "artikel": [
@@ -1065,6 +1089,18 @@
    }
   ],
   "anker": "brice",
+  "buchstabe": "B"
+ },
+ {
+  "begriff": "Briefing",
+  "definition": "Die schriftliche Aufgabenstellung für eine Agentur, einen Freelancer, das eigene Team oder eine KI. Es beschreibt Anlass, Ziel, Zielgruppe, Botschaft, Rahmen und Erfolgsmessung.",
+  "artikel": [
+   {
+    "slug": "briefing-schreiben",
+    "titel": "Briefing schreiben: Was in ein gutes Briefing gehört"
+   }
+  ],
+  "anker": "briefing",
   "buchstabe": "B"
  },
  {
@@ -1380,6 +1416,22 @@
   "buchstabe": "C"
  },
  {
+  "begriff": "Consumer Benefit",
+  "definition": "Der Nutzen, den eine Werbebotschaft der Zielgruppe verspricht. Er beschreibt, was der Kunde davon hat, nicht welche Eigenschaft das Produkt hat. Teil der Copy-Strategie.",
+  "artikel": [
+   {
+    "slug": "briefing-schreiben",
+    "titel": "Briefing schreiben: Was in ein gutes Briefing gehört"
+   },
+   {
+    "slug": "uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben",
+    "titel": "UVP hilft dir dich von der Konkurrenz abzuheben"
+   }
+  ],
+  "anker": "consumer-benefit",
+  "buchstabe": "C"
+ },
+ {
   "begriff": "Content Creation",
   "definition": "Content Creation ist das Erstellen von Inhalten, die nicht nur informativ, sondern auch ansprechend und einprägsam sind. Guter Content ist die Grundlage für erfolgreiches Storytelling und damit immer auch Markenbildung. Formate sind etwa Artikel und Podcasts.",
   "artikel": [
@@ -1525,6 +1577,18 @@
    }
   ],
   "anker": "conversion-rate-optimierung",
+  "buchstabe": "C"
+ },
+ {
+  "begriff": "Copy-Strategie",
+  "definition": "Der Kern eines Kreativbriefings aus Consumer Benefit, Reason Why und Tonalität. Sie legt fest, was eine Werbung verspricht, wie sie es begründet und wie sie klingt.",
+  "artikel": [
+   {
+    "slug": "briefing-schreiben",
+    "titel": "Briefing schreiben: Was in ein gutes Briefing gehört"
+   }
+  ],
+  "anker": "copy-strategie",
   "buchstabe": "C"
  },
  {
@@ -1720,6 +1784,18 @@
   "buchstabe": "C"
  },
  {
+  "begriff": "Crossmedia",
+  "definition": "Eine Kampagne, die mehrere Medien so verbindet, dass sie aufeinander verweisen und eine gemeinsame Idee erzählen, etwa ein Plakat, das zu einem Video oder einer Aktion im Netz führt.",
+  "artikel": [
+   {
+    "slug": "multi-channel-vertrieb-im-marketing",
+    "titel": "Multi-Channel Vertrieb im Marketing"
+   }
+  ],
+  "anker": "crossmedia",
+  "buchstabe": "C"
+ },
+ {
   "begriff": "CSAT (Customer Satisfaction Score)",
   "definition": "Der CSAT ist ein Maß dafür, wie zufrieden deine Kunden zu einem bestimmten Zeitpunkt mit deinem Produkt oder deiner Dienstleistung sind. Über einen längeren Zeitraum beobachtet und analysiert, hilft er dir, die operative Leistung deines Unternehmens zu verstehen.",
   "artikel": [
@@ -1846,6 +1922,18 @@
   ],
   "anker": "cx",
   "buchstabe": "C"
+ },
+ {
+  "begriff": "Dachmarke",
+  "definition": "Eine Marke, unter der ein Unternehmen viele oder alle seine Produkte anbietet, sodass die Produkte vom Ruf der Marke profitieren. Gegenstücke sind Einzelmarken und Familienmarken.",
+  "artikel": [
+   {
+    "slug": "branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie",
+    "titel": "Marke aufbauen: Die Branding-Checkliste in fünf Schritten"
+   }
+  ],
+  "anker": "dachmarke",
+  "buchstabe": "D"
  },
  {
   "begriff": "DAGMAR-Modell (Defining Advertising Goals for Measured Advertising Results)",
@@ -2781,6 +2869,18 @@
    }
   ],
   "anker": "gastbestellung",
+  "buchstabe": "G"
+ },
+ {
+  "begriff": "Gatekeeper",
+  "definition": "Eine Person oder Stelle, die entscheidet, welche Informationen eine Zielgruppe erreichen, etwa Redaktionen, Plattformen oder im B2B-Vertrieb Assistenzen und Einkauf.",
+  "artikel": [
+   {
+    "slug": "neue-form-des-user-generated-content",
+    "titel": "Neue Form des User Generated Content"
+   }
+  ],
+  "anker": "gatekeeper",
   "buchstabe": "G"
  },
  {
@@ -4266,6 +4366,10 @@
    {
     "slug": "acht-prinzipien-der-kommunikation-im-marketing",
     "titel": "Die 8 Prinzipien der Kommunikation im Marketing: Von den 7 Cs zur Praxis"
+   },
+   {
+    "slug": "briefing-schreiben",
+    "titel": "Briefing schreiben: Was in ein gutes Briefing gehört"
    }
   ],
   "anker": "markentonalitat",
@@ -4545,6 +4649,18 @@
    }
   ],
   "anker": "mehrstufige-e-mail-kampagne",
+  "buchstabe": "M"
+ },
+ {
+  "begriff": "Meinungsführer (Opinion Leader)",
+  "definition": "Menschen, deren Urteil andere in einem Themenfeld besonders beeinflusst, etwa Fachleute, Journalisten oder Influencer.",
+  "artikel": [
+   {
+    "slug": "influencer-marketing-grundlagen-auswahl-recht",
+    "titel": "Influencer Marketing: Wie du die richtigen Partner findest und sauber kennzeichnest"
+   }
+  ],
+  "anker": "meinungsfuhrer-opinion-leader",
   "buchstabe": "M"
  },
  {
@@ -5632,6 +5748,22 @@
   "buchstabe": "P"
  },
  {
+  "begriff": "Product Placement",
+  "definition": "Die bezahlte Platzierung eines Produkts in Filmen, Serien, Videos oder Spielen. In Deutschland muss Produktplatzierung gekennzeichnet werden.",
+  "artikel": [
+   {
+    "slug": "70-sekunden-lang-james-bond-sein",
+    "titel": "70 Sekunden lang James Bond sein"
+   },
+   {
+    "slug": "influencer-marketing-grundlagen-auswahl-recht",
+    "titel": "Influencer Marketing: Wie du die richtigen Partner findest und sauber kennzeichnest"
+   }
+  ],
+  "anker": "product-placement",
+  "buchstabe": "P"
+ },
+ {
   "begriff": "Product-Led Growth (PLG)",
   "definition": "Product-Led Growth ist ein Geschäftsmodell, bei dem das Produkt selbst als Hauptkanal zur Kundengewinnung, Konvertierung und Kundenbindung dient. Die Produkt-Roadmap sollte dafür Funktionen enthalten, die Benutzerfreundlichkeit, Kundenbindung und Verbreitung des Produkts fördern. Genutzt wird das Modell zum Beispiel von Slack, Zoom und Dropbox.",
   "artikel": [
@@ -5996,6 +6128,18 @@
   "buchstabe": "R"
  },
  {
+  "begriff": "Reason Why",
+  "definition": "Die Begründung, warum ein Werbeversprechen glaubwürdig ist, etwa durch Fakten, Testergebnisse, Zertifikate oder Kundenstimmen. Teil der Copy-Strategie.",
+  "artikel": [
+   {
+    "slug": "briefing-schreiben",
+    "titel": "Briefing schreiben: Was in ein gutes Briefing gehört"
+   }
+  ],
+  "anker": "reason-why",
+  "buchstabe": "R"
+ },
+ {
   "begriff": "Reasons to Believe",
   "definition": "Reasons to Believe sind Belege, die ein Markenversprechen glaubwürdig machen, etwa eine besondere Herstellung, eine Garantie, eine Auszeichnung oder eine messbare Leistung. Ohne sie bleibt ein Versprechen eine Behauptung.",
   "artikel": [
@@ -6017,6 +6161,18 @@
    }
   ],
   "anker": "rebranding",
+  "buchstabe": "R"
+ },
+ {
+  "begriff": "Rebriefing",
+  "definition": "Die Rückmeldung der Agentur oder des Freelancers auf ein Briefing, in der sie die Aufgabe mit eigenen Worten zusammenfassen und Fragen stellen. Es zeigt, ob das Briefing verstanden wurde.",
+  "artikel": [
+   {
+    "slug": "briefing-schreiben",
+    "titel": "Briefing schreiben: Was in ein gutes Briefing gehört"
+   }
+  ],
+  "anker": "rebriefing",
   "buchstabe": "R"
  },
  {
@@ -7100,6 +7256,22 @@
   "buchstabe": "S"
  },
  {
+  "begriff": "Streuverlust",
+  "definition": "Der Teil einer Werbung, der Menschen außerhalb der Zielgruppe erreicht und damit Geld kostet, ohne zu wirken.",
+  "artikel": [
+   {
+    "slug": "influencer-marketing-grundlagen-auswahl-recht",
+    "titel": "Influencer Marketing: Wie du die richtigen Partner findest und sauber kennzeichnest"
+   },
+   {
+    "slug": "ideal-customer-profile-icp-definition-erstellung-und-vorteile",
+    "titel": "Ideal Customer Profile (ICP): Definition, Erstellung und Vorteile"
+   }
+  ],
+  "anker": "streuverlust",
+  "buchstabe": "S"
+ },
+ {
   "begriff": "Strukturierte Daten",
   "definition": "Zusätzliche Angaben im Quelltext, meist nach dem Standard Schema.org, die Suchmaschinen sagen, was eine Seite enthält: ein Rezept, ein Produkt, eine Veranstaltung oder ein Unternehmen.",
   "artikel": [
@@ -7273,6 +7445,18 @@
    }
   ],
   "anker": "testhypothese",
+  "buchstabe": "T"
+ },
+ {
+  "begriff": "Testimonial",
+  "definition": "Eine Person, die in der Werbung für ein Produkt spricht, etwa ein zufriedener Kunde, ein Experte oder ein Prominenter. Testimonials nutzen den Effekt des Social Proof.",
+  "artikel": [
+   {
+    "slug": "social-proof-der-unsichtbare-einfluss-auf-deine-kundenentscheidungen",
+    "titel": "Social Proof: Wie das Verhalten anderer deine Kunden beeinflusst"
+   }
+  ],
+  "anker": "testimonial",
   "buchstabe": "T"
  },
  {
@@ -7546,6 +7730,10 @@
    {
     "slug": "uvp-hilft-dir-dich-von-der-konkurrenz-abzuheben",
     "titel": "UVP hilft dir dich von der Konkurrenz abzuheben"
+   },
+   {
+    "slug": "briefing-schreiben",
+    "titel": "Briefing schreiben: Was in ein gutes Briefing gehört"
    }
   ],
   "anker": "usp",
