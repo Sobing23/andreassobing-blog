@@ -64,7 +64,7 @@ Weitere Möglichkeiten, einen Anreiz zu schaffen, ohne den Preis zu senken:
 
 ## Rechtliche Regeln
 
-Seit 2001 gibt es in Deutschland kein Rabattgesetz mehr, Rabatte sind grundsätzlich frei. Es gelten aber Regeln gegen Irreführung. Besonders wichtig: Nach § 11 der Preisangabenverordnung muss bei einer Preisermäßigung für eine Ware gegenüber Verbrauchern der niedrigste Preis der letzten 30 Tage vor der Ermäßigung angegeben werden. Ein Preis, der eine Woche vor der Aktion künstlich erhöht wird, um danach einen großen Rabatt zu zeigen, ist damit nicht mehr zulässig. Auch erfundene Fristen oder ein Countdown, der nach Ablauf neu startet, sind irreführend. Das ist keine Rechtsberatung.
+Seit 2001 gibt es in Deutschland kein [Rabattgesetz](/rabattgesetz-deutschland-geschichte/) mehr, Rabatte sind grundsätzlich frei. Es gelten aber Regeln gegen Irreführung. Besonders wichtig: Nach § 11 der Preisangabenverordnung muss bei einer Preisermäßigung für eine Ware gegenüber Verbrauchern der niedrigste Preis der letzten 30 Tage vor der Ermäßigung angegeben werden. Ein Preis, der eine Woche vor der Aktion künstlich erhöht wird, um danach einen großen Rabatt zu zeigen, ist damit nicht mehr zulässig. Auch erfundene Fristen oder ein Countdown, der nach Ablauf neu startet, sind irreführend. Das ist keine Rechtsberatung.
 
 ## So planst du eine Rabattaktion
 

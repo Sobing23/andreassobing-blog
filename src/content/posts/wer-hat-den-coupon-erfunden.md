@@ -49,7 +49,7 @@ In der Weltwirtschaftskrise steigt die Arbeitslosigkeit in den USA auf fast 25 P
 
 In Deutschland verläuft die Geschichte anders. 1933 tritt das Rabattgesetz in Kraft. Es erlaubt Nachlässe an Endkunden nur in engen Grenzen, bei Barzahlung höchstens drei Prozent. Dazu kommt die Zugabeverordnung von 1932, die kostenlose Beigaben zum Einkauf weitgehend verbietet.
 
-Fast 70 Jahre bleibt das so. Erst im Sommer 2001 werden beide Regelwerke abgeschafft. Seitdem dürfen Händler viel freier mit Preisnachlässen werben, und Rabattaktionen, Gutscheinhefte und Kundenkarten mit Punkten gehören zum Alltag. Welche Arten von Rabatten es gibt und wann sie sich rechnen, steht im Artikel zu [Rabattstrategien](/rabatt-und-sonderangebotsstrategien/). Das ist keine Rechtsberatung.
+Fast 70 Jahre bleibt das so. Erst im Sommer 2001 werden beide Regelwerke abgeschafft. Seitdem dürfen Händler viel freier mit Preisnachlässen werben, und Rabattaktionen, Gutscheinhefte und Kundenkarten mit Punkten gehören zum Alltag. Die ganze Geschichte erzählt der Artikel zum [Rabattgesetz](/rabattgesetz-deutschland-geschichte/). Welche Arten von Rabatten es gibt und wann sie sich rechnen, steht im Artikel zu [Rabattstrategien](/rabatt-und-sonderangebotsstrategien/). Das ist keine Rechtsberatung.
 
 ## Honey: der Coupon wird zum Milliardengeschäft
 

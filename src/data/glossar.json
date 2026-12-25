@@ -84,6 +84,18 @@
   "buchstabe": "0–9"
  },
  {
+  "begriff": "30-Tage-Regel (Preisangabenverordnung)",
+  "definition": "Vorschrift aus § 11 der Preisangabenverordnung. Wer gegenüber Verbrauchern mit einer Preisermäßigung wirbt, muss den niedrigsten Preis der letzten 30 Tage angeben und den Rabatt darauf beziehen. Gilt seit 2022.",
+  "artikel": [
+   {
+    "slug": "rabattgesetz-deutschland-geschichte",
+    "titel": "Rabattgesetz: Warum Rabatte in Deutschland 67 Jahre lang fast verboten waren"
+   }
+  ],
+  "anker": "30-tage-regel-preisangabenverordnung",
+  "buchstabe": "0–9"
+ },
+ {
   "begriff": "3x3-Strategie",
   "definition": "Eine Methode zur Zielerreichung in drei Schritten: Du definierst drei Quartalsziele, legst jede Woche drei Etappenziele fest und wählst jeden Tag drei Aufgaben, die darauf einzahlen. So reduzierst du die Komplexität der Zielverfolgung auf wenige, wesentliche Aufgaben.",
   "artikel": [
@@ -6168,6 +6180,18 @@
   "buchstabe": "Q"
  },
  {
+  "begriff": "Rabattgesetz",
+  "definition": "Deutsches Gesetz von 1933, das Preisnachlässe an Endkunden stark begrenzte, bei Barzahlung auf höchstens drei Prozent. Es wurde am 25. Juli 2001 zusammen mit der Zugabeverordnung abgeschafft.",
+  "artikel": [
+   {
+    "slug": "rabattgesetz-deutschland-geschichte",
+    "titel": "Rabattgesetz: Warum Rabatte in Deutschland 67 Jahre lang fast verboten waren"
+   }
+  ],
+  "anker": "rabattgesetz",
+  "buchstabe": "R"
+ },
+ {
   "begriff": "RACE-Modell",
   "definition": "Ein Rahmen für die Planung und Messung digitaler Marketingaktivitäten mit vier Phasen: Reach (Reichweite), Act (Handeln), Convert (Umwandeln) und Engage (Binden). Potenzielle Kunden werden zunächst erreicht, zu einer ersten Handlung bewegt, zu Kunden gemacht und schließlich langfristig gebunden.",
   "artikel": [
@@ -7372,6 +7396,18 @@
   "buchstabe": "S"
  },
  {
+  "begriff": "Streichpreis",
+  "definition": "Ein durchgestrichener höherer Preis neben dem aktuellen Preis, der die Ersparnis sichtbar macht. In Deutschland gelten dafür die Regeln der Preisangabenverordnung.",
+  "artikel": [
+   {
+    "slug": "rabattgesetz-deutschland-geschichte",
+    "titel": "Rabattgesetz: Warum Rabatte in Deutschland 67 Jahre lang fast verboten waren"
+   }
+  ],
+  "anker": "streichpreis",
+  "buchstabe": "S"
+ },
+ {
   "begriff": "Streuverlust",
   "definition": "Der Teil einer Werbung, der Menschen außerhalb der Zielgruppe erreicht und damit Geld kostet, ohne zu wirken.",
   "artikel": [
@@ -8433,6 +8469,18 @@
    }
   ],
   "anker": "zielgruppenpotenzial",
+  "buchstabe": "Z"
+ },
+ {
+  "begriff": "Zugabeverordnung",
+  "definition": "Verordnung von 1932, die es Händlern in Deutschland weitgehend verbot, Kunden kostenlose Beigaben zum Einkauf zu geben. Sie galt bis 2001.",
+  "artikel": [
+   {
+    "slug": "rabattgesetz-deutschland-geschichte",
+    "titel": "Rabattgesetz: Warum Rabatte in Deutschland 67 Jahre lang fast verboten waren"
+   }
+  ],
+  "anker": "zugabeverordnung",
   "buchstabe": "Z"
  },
  {
