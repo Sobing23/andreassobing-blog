@@ -2668,6 +2668,18 @@
   "buchstabe": "E"
  },
  {
+  "begriff": "Excess Share of Voice (ESOV)",
+  "definition": "Der Abstand zwischen dem Anteil einer Marke an der Werbung ihrer Branche und ihrem Marktanteil. Liegt er über null, wirbt die Marke mehr, als es ihrer Größe entspricht.",
+  "artikel": [
+   {
+    "slug": "werbebudget-festlegen-methoden",
+    "titel": "Werbebudget festlegen: Vier Methoden und eine Rechnung, die wirklich hilft"
+   }
+  ],
+  "anker": "excess-share-of-voice-esov",
+  "buchstabe": "E"
+ },
+ {
   "begriff": "Experimentelles Design",
   "definition": "Ein experimentelles Design in der Marktforschung bedeutet, gezielt Experimente durchzuführen, um Ursache-Wirkungs-Beziehungen zwischen Variablen zu untersuchen. Eine unabhängige Variable, etwa ein Werbeslogan, wird verändert und ihre Wirkung auf eine abhängige Variable, etwa die Kaufbereitschaft, gemessen.",
   "artikel": [
@@ -6112,6 +6124,18 @@
   "buchstabe": "P"
  },
  {
+  "begriff": "Prozyklische Werbung",
+  "definition": "Werbung, deren Budget mit dem Umsatz steigt und fällt. In schwachen Zeiten wird also gekürzt. Das Gegenteil ist antizyklische Werbung.",
+  "artikel": [
+   {
+    "slug": "werbebudget-festlegen-methoden",
+    "titel": "Werbebudget festlegen: Vier Methoden und eine Rechnung, die wirklich hilft"
+   }
+  ],
+  "anker": "prozyklische-werbung",
+  "buchstabe": "P"
+ },
+ {
   "begriff": "Psychologische Einflüsse (Konsumentenverhalten)",
   "definition": "Psychologische Einflüsse sind interne Faktoren wie Emotionen, Überzeugungen und Einstellungen, die das Verhalten eines Menschen beeinflussen. Im Marketing spielen dabei etwa emotionale Trigger, die Wirkung von Farben und kognitive Verzerrungen wie der Ankereffekt eine Rolle.",
   "artikel": [
@@ -6910,6 +6934,10 @@
    {
     "slug": "social-media-kennzahlen",
     "titel": "Social-Media-Kennzahlen: Applause Rate, Amplification Rate und was wirklich zählt"
+   },
+   {
+    "slug": "werbebudget-festlegen-methoden",
+    "titel": "Werbebudget festlegen: Vier Methoden und eine Rechnung, die wirklich hilft"
    }
   ],
   "anker": "share-of-voice",
@@ -8352,6 +8380,18 @@
   "buchstabe": "W"
  },
  {
+  "begriff": "Werbebudget (Werbeetat)",
+  "definition": "Alle Ausgaben, die ein Unternehmen in einem Zeitraum für Werbung einplant, etwa für Anzeigen, Plakate, Spots und deren Gestaltung. Es ist ein Teil des Marketingbudgets.",
+  "artikel": [
+   {
+    "slug": "werbebudget-festlegen-methoden",
+    "titel": "Werbebudget festlegen: Vier Methoden und eine Rechnung, die wirklich hilft"
+   }
+  ],
+  "anker": "werbebudget-werbeetat",
+  "buchstabe": "W"
+ },
+ {
   "begriff": "Wertproposition (Value Proposition)",
   "definition": "Eine Wertproposition ist eine klare Aussage, die erklärt, wie dein Produkt oder deine Dienstleistung die Probleme deiner Kunden löst, welche Vorteile es bietet und warum Kunden bei dir statt beim Wettbewerber kaufen sollten. Sie unterscheidet dich von deinen Mitbewerbern. Für eine starke Wertproposition brauchst du ein tiefes Verständnis von Zielgruppe, Produkt und Markt.",
   "artikel": [
@@ -8493,6 +8533,18 @@
    }
   ],
   "anker": "zero-click-suche",
+  "buchstabe": "Z"
+ },
+ {
+  "begriff": "Ziel-Aufgaben-Methode",
+  "definition": "Methode zur Festlegung des Werbebudgets. Zuerst wird das Ziel bestimmt, dann die nötigen Maßnahmen und zuletzt deren Kosten. Die Summe ergibt das Budget.",
+  "artikel": [
+   {
+    "slug": "werbebudget-festlegen-methoden",
+    "titel": "Werbebudget festlegen: Vier Methoden und eine Rechnung, die wirklich hilft"
+   }
+  ],
+  "anker": "ziel-aufgaben-methode",
   "buchstabe": "Z"
  },
  {

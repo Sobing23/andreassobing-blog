@@ -110,7 +110,7 @@ Online werden viele Begriffe anders genannt, die Logik bleibt gleich. Aus Kontak
 1. **Zielgruppe festlegen,** so genau wie möglich. Sie ist die Grundlage aller Zahlen. Sie steht idealerweise schon im [Briefing](/briefing-schreiben/).
 2. **Ziel klären:** Geht es um Bekanntheit, dann zählt Reichweite. Geht es um eine erklärungsbedürftige Botschaft, braucht es mehr Frequenz.
 3. **Medien nach Affinität auswählen,** also dort werben, wo die Zielgruppe überdurchschnittlich vertreten ist.
-4. **Reichweite und Frequenz gegen das Budget abwägen.** Mit festem Budget heißt mehr vom einen fast immer weniger vom anderen.
+4. **Reichweite und Frequenz gegen das Budget abwägen.** Mit festem Budget heißt mehr vom einen fast immer weniger vom anderen. Wie du die Höhe bestimmst, erklärt der Artikel zum [Werbebudget](/werbebudget-festlegen-methoden/).
 5. **Nach der Kampagne prüfen,** ob die geplanten Werte erreicht wurden, und den TKP in der eigentlichen Zielgruppe berechnen, nicht in der größten.
 
 ## Was ich davon halte
