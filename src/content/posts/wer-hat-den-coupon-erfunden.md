@@ -63,7 +63,7 @@ Die Folgen sind groß. Innerhalb von zwei Wochen verliert Honey rund drei Millio
 
 ## Warum Coupons überhaupt funktionieren
 
-Bleibt die Frage, warum Unternehmen nicht einfach den Preis senken. Eine der bekanntesten Antworten stammt vom Ökonomen Chakravarthi Narasimhan. Er beschreibt Coupons 1984 als Werkzeug der Preisdifferenzierung. Einen Coupon zu nutzen kostet Zeit, Aufmerksamkeit und Mühe. Wer diesen Aufwand trägt, achtet meist stärker auf den Preis. Genau diese Kunden bekommen den Rabatt, alle anderen zahlen den vollen Preis.
+Bleibt die Frage, warum Unternehmen nicht einfach den Preis senken. Eine der bekanntesten Antworten stammt vom Ökonomen Chakravarthi Narasimhan. Er beschreibt Coupons 1984 als Werkzeug der [Preisdifferenzierung](/preisdifferenzierung-arten-beispiele/). Einen Coupon zu nutzen kostet Zeit, Aufmerksamkeit und Mühe. Wer diesen Aufwand trägt, achtet meist stärker auf den Preis. Genau diese Kunden bekommen den Rabatt, alle anderen zahlen den vollen Preis.
 
 ![Der Coupon als Filter: Preisbewusste Kunden nehmen Zeit, Aufmerksamkeit und Mühe in Kauf und zahlen im Beispiel 4,00 Euro. Alle anderen kaufen ohne zu suchen und zahlen den vollen Preis von 5,00 Euro. Die Zahlen sind ein erfundenes Rechenbeispiel.](/wp-content/uploads/2026/12/coupon-preisdifferenzierung-filter.jpg)
 

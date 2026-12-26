@@ -2004,6 +2004,18 @@
   "buchstabe": "D"
  },
  {
+  "begriff": "Damaged Goods",
+  "definition": "Produkte, die ein Hersteller absichtlich verschlechtert, um sie günstiger zu verkaufen, ohne Käufer der teuren Version zu verlieren. Der Begriff stammt von Deneckere und McAfee (1996).",
+  "artikel": [
+   {
+    "slug": "preisdifferenzierung-arten-beispiele",
+    "titel": "Preisdifferenzierung: Warum dein Sitznachbar weniger bezahlt hat"
+   }
+  ],
+  "anker": "damaged-goods",
+  "buchstabe": "D"
+ },
+ {
   "begriff": "Dark Patterns",
   "definition": "Gestaltungen von Websites und Apps, die Nutzer täuschen, unter Druck setzen oder eine Wahl absichtlich erschweren, damit sie Entscheidungen gegen ihre eigenen Interessen treffen. Beispiele sind falsche Countdowns, vorausgewählte Extras und Kündigungsfallen. Der Begriff stammt von Harry Brignull (2010).",
   "artikel": [
@@ -5596,6 +5608,18 @@
   "buchstabe": "P"
  },
  {
+  "begriff": "Personalisierte Preise",
+  "definition": "Preise, die ein Anbieter auf Basis persönlicher Daten für einzelne Käufer berechnet, etwa aus Surfverhalten oder früheren Käufen. Onlineshops müssen Verbraucher seit Mai 2022 darauf hinweisen.",
+  "artikel": [
+   {
+    "slug": "preisdifferenzierung-arten-beispiele",
+    "titel": "Preisdifferenzierung: Warum dein Sitznachbar weniger bezahlt hat"
+   }
+  ],
+  "anker": "personalisierte-preise",
+  "buchstabe": "P"
+ },
+ {
   "begriff": "PESO-Modell",
   "definition": "Das PESO-Modell erweitert Paid, Owned und Earned Media um Shared Media, also Inhalte, die in sozialen Netzwerken geteilt und weitergetragen werden. Bekannt gemacht hat es vor allem die PR-Beraterin Gini Dietrich.",
   "artikel": [
@@ -5769,6 +5793,18 @@
    }
   ],
   "anker": "preisbundelung",
+  "buchstabe": "P"
+ },
+ {
+  "begriff": "Preisdifferenzierung",
+  "definition": "Der Verkauf des gleichen oder fast gleichen Produkts zu unterschiedlichen Preisen, ohne dass Kosten den Unterschied erklären. Unterschieden wird zum Beispiel nach Zeit, Menge, Leistung, Person oder Ort.",
+  "artikel": [
+   {
+    "slug": "preisdifferenzierung-arten-beispiele",
+    "titel": "Preisdifferenzierung: Warum dein Sitznachbar weniger bezahlt hat"
+   }
+  ],
+  "anker": "preisdifferenzierung",
   "buchstabe": "P"
  },
  {
@@ -6225,6 +6261,18 @@
    }
   ],
   "anker": "radikale-transparenz",
+  "buchstabe": "R"
+ },
+ {
+  "begriff": "Rate Fence (Preiszaun)",
+  "definition": "Eine Bedingung, die Kundengruppen mit unterschiedlichen Preisen voneinander trennt, etwa Frühbuchung, Ausweis oder eingeschränkte Leistung.",
+  "artikel": [
+   {
+    "slug": "preisdifferenzierung-arten-beispiele",
+    "titel": "Preisdifferenzierung: Warum dein Sitznachbar weniger bezahlt hat"
+   }
+  ],
+  "anker": "rate-fence-preiszaun",
   "buchstabe": "R"
  },
  {
