@@ -66,6 +66,8 @@ Wer mehrere Produkte anbietet, muss entscheiden, wie sie zueinander stehen:
 - **Markenfamilie:** Mehrere verwandte Produkte laufen unter einer gemeinsamen Marke.
 - **Dachmarke:** Alle Produkte tragen den Namen des Unternehmens. Bekanntheit überträgt sich, aber auch Probleme.
 
+Welche Form wann passt, erklärt der Artikel zur [Markenarchitektur](/markenarchitektur-dachmarke-familienmarke-einzelmarke/).
+
 ## Schritt 5: Sichtbar werden und die Marke pflegen
 
 Eine Marke entsteht durch Wiederholung. Wähle die Kanäle, die deine Zielgruppe tatsächlich nutzt, und tritt dort immer gleich auf. Entscheidend ist dabei nicht nur Werbung, sondern jedes Erlebnis: die Verpackung, der Kundenservice, die Rechnung, der Umgang mit Beschwerden. Mehr dazu im Artikel [Markenverhalten](/markenverhalten-der-schluessel-zu-einer-erfolgreichen-markenstrategie/).

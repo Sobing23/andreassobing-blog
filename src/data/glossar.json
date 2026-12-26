@@ -1972,6 +1972,10 @@
   "definition": "Eine Marke, unter der ein Unternehmen viele oder alle seine Produkte anbietet, sodass die Produkte vom Ruf der Marke profitieren. Gegenstücke sind Einzelmarken und Familienmarken.",
   "artikel": [
    {
+    "slug": "markenarchitektur-dachmarke-familienmarke-einzelmarke",
+    "titel": "Markenarchitektur: Dachmarke, Familienmarke oder Einzelmarke?"
+   },
+   {
     "slug": "branding-checkliste-in-4-schritten-zur-erfolgreichen-markenstrategie",
     "titel": "Marke aufbauen: Die Branding-Checkliste in fünf Schritten"
    }
@@ -2472,6 +2476,18 @@
   "buchstabe": "E"
  },
  {
+  "begriff": "Einzelmarke",
+  "definition": "Ein Produkt mit eigenem Namen und eigenem Auftritt. Das Unternehmen dahinter bleibt meist im Hintergrund, wie Procter & Gamble bei Pampers.",
+  "artikel": [
+   {
+    "slug": "markenarchitektur-dachmarke-familienmarke-einzelmarke",
+    "titel": "Markenarchitektur: Dachmarke, Familienmarke oder Einzelmarke?"
+   }
+  ],
+  "anker": "einzelmarke",
+  "buchstabe": "E"
+ },
+ {
   "begriff": "Eisberg-Theorie",
   "definition": "Die Eisberg-Theorie von Ernest Hemingway, auch Theorie des Weglassens genannt, ist eine Schreibmethode, bei der nur ein kleiner Teil des Inhalts sichtbar im Text steht. Der größere Teil bleibt implizit und erschließt sich dem Leser über Kontext und Interpretation, was Tiefe und Spannung erzeugt.",
   "artikel": [
@@ -2581,6 +2597,18 @@
    }
   ],
   "anker": "employer-branding",
+  "buchstabe": "E"
+ },
+ {
+  "begriff": "Endorsed Brand (gestützte Marke)",
+  "definition": "Eine eigenständige Marke, die ihren Absender als Vertrauenshinweis nennt, zum Beispiel Courtyard by Marriott.",
+  "artikel": [
+   {
+    "slug": "markenarchitektur-dachmarke-familienmarke-einzelmarke",
+    "titel": "Markenarchitektur: Dachmarke, Familienmarke oder Einzelmarke?"
+   }
+  ],
+  "anker": "endorsed-brand-gest-tzte-marke",
   "buchstabe": "E"
  },
  {
@@ -2749,6 +2777,18 @@
    }
   ],
   "anker": "f-muster",
+  "buchstabe": "F"
+ },
+ {
+  "begriff": "Familienmarke",
+  "definition": "Ein gemeinsamer Markenname für mehrere verwandte Produkte. Nivea steht zum Beispiel auf Creme, Deo und Shampoo, während der Konzern Beiersdorf daneben weitere Marken führt.",
+  "artikel": [
+   {
+    "slug": "markenarchitektur-dachmarke-familienmarke-einzelmarke",
+    "titel": "Markenarchitektur: Dachmarke, Familienmarke oder Einzelmarke?"
+   }
+  ],
+  "anker": "familienmarke",
   "buchstabe": "F"
  },
  {
@@ -3413,6 +3453,18 @@
    }
   ],
   "anker": "hoshin-kanri",
+  "buchstabe": "H"
+ },
+ {
+  "begriff": "House of Brands und Branded House",
+  "definition": "Die beiden Enden der Markenarchitektur nach Aaker und Joachimsthaler. Beim House of Brands stehen viele eigenständige Marken nebeneinander, beim Branded House trägt alles denselben Namen.",
+  "artikel": [
+   {
+    "slug": "markenarchitektur-dachmarke-familienmarke-einzelmarke",
+    "titel": "Markenarchitektur: Dachmarke, Familienmarke oder Einzelmarke?"
+   }
+  ],
+  "anker": "house-of-brands-und-branded-house",
   "buchstabe": "H"
  },
  {
@@ -4353,6 +4405,18 @@
    }
   ],
   "anker": "maps-formel",
+  "buchstabe": "M"
+ },
+ {
+  "begriff": "Markenarchitektur",
+  "definition": "Die Ordnung aller Marken eines Unternehmens: welche Namen es gibt, wie sie zusammenhängen und was der Kunde davon sieht. Grundformen sind Dachmarke, Familienmarke und Einzelmarke.",
+  "artikel": [
+   {
+    "slug": "markenarchitektur-dachmarke-familienmarke-einzelmarke",
+    "titel": "Markenarchitektur: Dachmarke, Familienmarke oder Einzelmarke?"
+   }
+  ],
+  "anker": "markenarchitektur",
   "buchstabe": "M"
  },
  {
